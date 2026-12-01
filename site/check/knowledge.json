@@ -1,0 +1,5041 @@
+{
+ "matcher": "0.1.0",
+ "params": {
+  "nameBonus": 0.2,
+  "unknown": 0.5,
+  "threshold": 0.4,
+  "margin": -0.1
+ },
+ "exemplars": [
+  [
+   "",
+   "SEQN",
+   "Respondent sequence number Respondent sequence number."
+  ],
+  [
+   "",
+   "RHQ010",
+   "Age when first menstrual period occurred The next series of questions are about {your/SP's} reproductive history. I will begin by asking about {your/SP's} periods or menstrual cycles. How old {were you/was SP} when {you/SP} had {your/her} first menstrual period?"
+  ],
+  [
+   "",
+   "RHQ020",
+   "Age range at first menstrual period {Were you/Was SP}..."
+  ],
+  [
+   "mcde-c02",
+   "RHQ030",
+   "Had regular periods in past 12 months {Have you/Has SP} had regular periods in the past 12 months? {Please do not include bleedings caused by medical conditions or surgeries.}"
+  ],
+  [
+   "mcde-c06",
+   "RHQ040",
+   "Reason not having regular periods What is the reason that {you have/SP has} not had regular periods in the past 12 months?"
+  ],
+  [
+   "mcde-c03",
+   "RHQ050",
+   "When did SP have last period? When did {you/SP} have {your/her} last period? PROBE: How many years or months ago was {your/her} last period?"
+  ],
+  [
+   "mcde-k03",
+   "RHQ060",
+   "Age at last menstrual period About how old {were you/was SP} when {you/SP} had {your/her} last menstrual period?"
+  ],
+  [
+   "mcde-k03",
+   "RHQ070",
+   "Age range at last menstrual period {Were you/Was SP}..."
+  ],
+  [
+   "mcde-c03",
+   "RHD080",
+   "Days since last period Number of days since the last period started."
+  ],
+  [
+   "",
+   "RHQ090",
+   "Menstrual cycle regularity/last 5 years The next questions are about symptoms that can be associated with menopause. During the last 5 years, have {your/SP's} menstrual cycles become…"
+  ],
+  [
+   "",
+   "RHQ100",
+   "Menstrual bleeding rate/last 5 years During the last 5 years, has {your/SP's} menstrual flow or bleeding become..."
+  ],
+  [
+   "",
+   "RHD130",
+   "Ever been pregnant? The next questions are about {your/SP's} pregnancy history. {Have you/Has SP ever been pregnant? Please include (current pregnancy,) live births, miscarriages, stillbirths, tubal pregnancies and abortions."
+  ],
+  [
+   "",
+   "RHQ140",
+   "Think that you are pregnant now? {Do you/Does SP} think {you are/he/she is} pregnant now?"
+  ],
+  [
+   "",
+   "RHQ150",
+   "What month of pregnancy are you in? {The next questions are about {your/SP's} pregnancy history.} Which month of pregnancy {are you/is she} in?"
+  ],
+  [
+   "",
+   "RHQ160",
+   "How many times have been pregnant? How many times {have you/has SP} been pregnant? ({Again, be/Be} sure to count all {your/her} pregnancies including (current pregnancy,) live births, miscarriages, stillbirths, tubal pregnancies or abortions.)"
+  ],
+  [
+   "",
+   "RHD170",
+   "# pregnancies resulting in live births How many of {your/her} pregnancies resulted in a live birth?"
+  ],
+  [
+   "",
+   "RHQ180",
+   "Age at first live birth How old {were you/was SP} at the time of {your/her} first live birth?"
+  ],
+  [
+   "",
+   "RHQ190",
+   "Age at last live birth How old {were you/was SP} at the time of {your/her} last live birth?"
+  ],
+  [
+   "",
+   "RHQ200",
+   "Now breastfeeding a child? {Are you/Is SP} now breast feeding a child?"
+  ],
+  [
+   "",
+   "RHQ210",
+   "Breastfed any of your children? Did {you/SP} breast feed {your/her} child/any of {your/her} children?"
+  ],
+  [
+   "",
+   "RHD230",
+   "# of children breastfed at least 1 month How many of {your/SP's} children did {you/she} breast feed for at least 1 month?"
+  ],
+  [
+   "",
+   "RHQ240A",
+   "Reason not breastfed - job/schedule What were {your/SP's} reasons for {not breast feeding {your/her} child at least 1 month?/not breast feeding all of {your/her} children at least 1 month?}"
+  ],
+  [
+   "",
+   "RHQ240B",
+   "Reason not breastfed - mother's phys/med What were {your/SP's} reasons for {not breast feeding {your/her} child at least 1 month?/not breast feeding all of {your/her} children at least 1 month?}"
+  ],
+  [
+   "",
+   "RHQ240C",
+   "Reason not breastfed - child's phys/med What were {your/SP's} reasons for {not breast feeding {your/her} child at least 1 month?/not breast feeding all of {your/her} children at least 1 month?}"
+  ],
+  [
+   "",
+   "RHQ240D",
+   "Reason not breastfed - preferred bottle What were {your/SP's} reasons for {not breast feeding {your/her} child at least 1 month?/not breast feeding all of {your/her} children at least 1 month?}"
+  ],
+  [
+   "",
+   "RHQ240E",
+   "Reason not breastfed - didn't know how What were {your/SP's} reasons for {not breast feeding {your/her} child at least 1 month?/not breast feeding all of {your/her} children at least 1 month?}"
+  ],
+  [
+   "",
+   "RHQ240F",
+   "Reason not breastfed - other What were {your/SP's} reasons for {not breast feeding {your/her} child at least 1 month?/not breast feeding all of {your/her} children at least 1 month?}"
+  ],
+  [
+   "",
+   "RHQ250",
+   "Any child weight <5.5 lbs at birth? {Did {your child/SP's child/Did any of {your/SP's} children} weigh less than 5 1/2 pounds (2,500g) at birth?"
+  ],
+  [
+   "",
+   "RHQ260",
+   "# children weighing <5.5 lbs at birth? How many of {your/her} children weighed less than 5 1/2 pounds (2500g) at birth?"
+  ],
+  [
+   "mcde-c07",
+   "RHD280",
+   "Had a hysterectomy? {Have you/Has SP} had a hysterectomy including a partial hysterectomy, that is, surgery to remove {your/her} uterus or womb?"
+  ],
+  [
+   "mcde-c07a",
+   "RHQ290",
+   "Age when had hysterectomy How old {were you/was SP} when {you/she} had {your/her} (hysterectomy/uterus removed/womb removed)?"
+  ],
+  [
+   "mcde-c08",
+   "RHQ300",
+   "Had at least one ovary removed? {Have you/Has SP} had at least one of {your/her} ovaries removed (either when {you/she} had {your/her} uterus removed or at another time)?"
+  ],
+  [
+   "mcde-c08",
+   "RHQ310",
+   "Were both ovaries removed or only one? Were both ovaries removed or only one?"
+  ],
+  [
+   "mcde-c08",
+   "RHQ320",
+   "Both ovaries removed at same time? Were both of {your/SP's} ovaries removed at the same time or at different times?"
+  ],
+  [
+   "mcde-c08a",
+   "RHQ330",
+   "Age when first/both ovaries removed How old {were you/was SP} when {you/she} had {your/her} {ovary/ovaries} removed?"
+  ],
+  [
+   "mcde-k03",
+   "RHQ330",
+   "Age when first/both ovaries removed How old {were you/was SP} when {you/she} had {your/her} {ovary/ovaries} removed?"
+  ],
+  [
+   "mcde-c08a",
+   "RHQ340",
+   "Age when second ovary removed How old {were you/was SP} when {you/she} had the second ovary removed?"
+  ],
+  [
+   "mcde-k03",
+   "RHQ340",
+   "Age when second ovary removed How old {were you/was SP} when {you/she} had the second ovary removed?"
+  ],
+  [
+   "",
+   "RHD350",
+   "Fallopian tubes ever cut/tied/removed {Have you/Has SP} ever had both of {your/her} (Fallopian) tubes tied, cut, or removed? This procedure is often called a tubal ligation."
+  ],
+  [
+   "",
+   "RHQ360",
+   "Told by doctor had endometriosis? Has a doctor or other health professional ever told {you/SP} that {you/she} had endometriosis? (Endometriosis is a disease in which the tissue that forms the lining of the uterus/womb attaches to other places, such as the ovaries, fallopian tubes, or"
+  ],
+  [
+   "",
+   "RHQ370",
+   "Age when first told had endometriosis How old {were you/was SP} when {you were/she was} first told {you/she} had endometriosis?"
+  ],
+  [
+   "",
+   "RHQ380",
+   "Told by doctor had uterine fibroids? Has a doctor or other health professional ever told {you/SP} that {you/she} had uterine fibroids? (Uterine fibroids are benign (not cancerous) tumors growing in various locations on or within the uterus/womb.)"
+  ],
+  [
+   "",
+   "RHQ390",
+   "Age when first told had uterine fibroids How old {were you/was SP} when {you were/she was} first told {you/she} had uterine fibroids?"
+  ],
+  [
+   "",
+   "RHQ420",
+   "Ever taken birth control pills? Now I am going to ask you about {your/SP's} birth control history. {Have you/Has SP} ever taken birth control pills for any reason?"
+  ],
+  [
+   "",
+   "RHQ430",
+   "Age when started taking birth pills How old {were you/was SP} when {you/she} began using birth control pills?"
+  ],
+  [
+   "",
+   "RHD440",
+   "Taking birth control pills now? {Are you/Is SP} taking birth control pills now?"
+  ],
+  [
+   "",
+   "RHQ450",
+   "Age when stopped taking birth pills How old {were you/was SP} when {you/she} stopped taking birth control pills?"
+  ],
+  [
+   "",
+   "RHQ460Q",
+   "How long taking birth control pills Not counting any time when {you/SP} stopped taking them, for how long altogether {have you taken/did you take/has she taken/did she take} birth control pills?"
+  ],
+  [
+   "",
+   "RHQ460U",
+   "Unit of measure: months, years UNIT OF MEASURE."
+  ],
+  [
+   "",
+   "RHD470",
+   "Brand name of contraceptives Please look at this chart and show me the brand of pills that {you/SP} {currently use/uses}/{were using/was using} when {you/she} stopped taking birth control pills."
+  ],
+  [
+   "",
+   "RHQ510",
+   "Used DepoProvera or injectables? {Have you/Has SP} ever used Depo-Provera or injectables to prevent pregnancy?"
+  ],
+  [
+   "",
+   "RHQ520",
+   "Now use DepoProvera or injectables? {Are you/Is SP} now using Depo-Provera or injectables to prevent pregnancy?"
+  ],
+  [
+   "mcde-c09",
+   "RHQ540",
+   "Ever use female hormones? {Have you/Has SP} ever used female hormones such as estrogen and progesterone? Please include any forms of female hormones, such as pills, cream, patch, and injectables, but do not include birth control methods or use for infertility."
+  ],
+  [
+   "mcde-c10",
+   "RHQ541A",
+   "Hormone pills used Which forms of female hormones {have you/has SP} used."
+  ],
+  [
+   "mcde-c10",
+   "RHQ541B",
+   "Hormone patches used Which forms of female hormones {have you/has SP} used."
+  ],
+  [
+   "mcde-c10",
+   "RHQ541C",
+   "Hormone cream/suppository/injection used Which forms of female hormones {have you/has SP} used."
+  ],
+  [
+   "",
+   "RHQ550",
+   "Having periods when start hormones At the time {you/SP} started using female hormones or hormone replacement therapy, {were you/was she} still having {your/her} periods or had {you/she} completely stopped having {your/her} periods?"
+  ],
+  [
+   "",
+   "RHQ551A",
+   "Used estr/progest for menopause What are {your/SP's} reasons for having used estrogen or progesterone?"
+  ],
+  [
+   "",
+   "RHQ551B",
+   "Used estr/progest for emotions What are {your/SP's} reasons for having used estrogen or progesterone?"
+  ],
+  [
+   "",
+   "RHQ551C",
+   "Used estr/progest for hysterct/oophorect What are {your/SP's} reasons for having used estrogen or progesterone?"
+  ],
+  [
+   "",
+   "RHQ551D",
+   "Used estr/progest for osteoporosis What are {your/SP's} reasons for having used estrogen or progesterone?"
+  ],
+  [
+   "",
+   "RHQ551E",
+   "Used estr/progest for cardiovascular dis What are {your/SP's} reasons for having used estrogen or progesterone?"
+  ],
+  [
+   "",
+   "RHQ551F",
+   "Used estr/progest for irregular periods What are {your/SP's} reasons for having used estrogen or progesterone?"
+  ],
+  [
+   "",
+   "RHQ551G",
+   "Used estr/progest for other reasons What are {your/SP's} reasons for having used estrogen or progesterone?"
+  ],
+  [
+   "mcde-c09",
+   "RHQ554",
+   "Use hormone pills w/estrogen only {Have you/Has SP} ever taken female hormone pills containing estrogen only (like Premarin)? (Do not include birth control pills.)"
+  ],
+  [
+   "",
+   "RHQ556",
+   "Age started estrogen-only pills How old {were you/was SP} when {you/she} first started taking pills containing estrogen only?"
+  ],
+  [
+   "mcde-c09",
+   "RHQ558",
+   "Taking estrogen only pills now? {Are you/Is SP} taking pills containing estrogen only now?"
+  ],
+  [
+   "",
+   "RHQ560Q",
+   "How long taking estrogen only pills Not counting any time when {you/SP} stopped taking them, for how long altogether {have you taken/did you take/has she taken/did she take} pills containing estrogen only?"
+  ],
+  [
+   "",
+   "RHQ560U",
+   "Unit of measure: months, years UNIT OF MEASURE."
+  ],
+  [
+   "mcde-c09",
+   "RHQ562",
+   "Used hormone pills w/progestin only {Have you/Has SP} taken female hormone pills containing progestin only (like Provera)? (Do not include birth control pills.)"
+  ],
+  [
+   "",
+   "RHQ564",
+   "Age started progestin only pills How old {were you/was SP} when {you/she} first started taking pills containing progestin only?"
+  ],
+  [
+   "mcde-c09",
+   "RHQ566",
+   "Taking progestin only pills now? {Are you/Is SP} taking pills containing progestin only now?"
+  ],
+  [
+   "",
+   "RHQ568Q",
+   "How long taking progestin only pills Not counting any time when {you/SP} stopped taking them, for how long altogether {have you taken/did you take/has she taken/did she take} pills containing progestin only?"
+  ],
+  [
+   "",
+   "RHQ568U",
+   "Unit of measure: months, years UNIT OF MEASURE."
+  ],
+  [
+   "mcde-c09",
+   "RHQ570",
+   "Used estrogen/progestin combo pills {Have you/Has SP} taken female hormone pills containing both estrogen and progestin (like Prempro, Premphase)? (Do not include birth control pills.)"
+  ],
+  [
+   "",
+   "RHQ572",
+   "Age started estrogen/progestin pills How old {were you/was SP} when {you/she} first started taking pills containing both estrogen and progestin?"
+  ],
+  [
+   "mcde-c09",
+   "RHQ574",
+   "Taking estrogen/progestin now? {Are you/Is SP} taking pills containing both estrogen and progestin now?"
+  ],
+  [
+   "",
+   "RHQ576Q",
+   "How long taking estrogen/progestin Not counting any time when {you/SP} stopped taking them, for how long altogether {{have you/has SP} taken/did {you/SP} take} pills containing both estrogen and progestin?"
+  ],
+  [
+   "",
+   "RHQ576U",
+   "Unit of measure: months, years UNIT OF MEASURE."
+  ],
+  [
+   "mcde-c09",
+   "RHQ580",
+   "Used estrogen-only patches? {Have you/Has SP} ever used female hormone patches containing estrogen only?"
+  ],
+  [
+   "",
+   "RHQ582",
+   "Age started estrogen-only patches How old {were you/was SP} when {you/she} first started using patches containing estrogen only?"
+  ],
+  [
+   "mcde-c09",
+   "RHQ584",
+   "Using estrogen-only patches now? {Are you/Is SP} using patches containing estrogen only now?"
+  ],
+  [
+   "",
+   "RHQ586Q",
+   "How long using estrogen only patch Not counting any time when {you/SP} stopped taking them, for how long altogether {have you used/did you use/has she used/did she use} patches containing estrogen only?"
+  ],
+  [
+   "",
+   "RHQ586U",
+   "Unit of measure: months, years UNIT OF MEASURE."
+  ],
+  [
+   "mcde-c09",
+   "RHQ596",
+   "Used estrogen/progestin combo patch {Have you/Has SP} used female hormone patches containing both estrogen and progestin?"
+  ],
+  [
+   "",
+   "RHQ598",
+   "Age started estrogen/progestin patch How old {were you/was SP} when {you/she} first started using patches containing both estrogen and progestin?"
+  ],
+  [
+   "mcde-c09",
+   "RHQ600",
+   "Use estrogen/progestin patch now? {Are you/Is SP} using patches containing both estrogen and progestin now?"
+  ],
+  [
+   "",
+   "RHQ602Q",
+   "How long use estrogen/progestin patch Not counting any time when {you/SP} stopped taking them, for how long altogether {have you used/did you use/has she used/did she use} patches containing both estrogen and progestin?"
+  ],
+  [
+   "",
+   "RHQ602U",
+   "Unit of measure: months, years UNIT OF MEASURE."
+  ],
+  [
+   "",
+   "RHQ141",
+   "Think that you are pregnant now? {Do you/Does SP} think {you are/he/she is} pregnant now?"
+  ],
+  [
+   "",
+   "RHQ151",
+   "What month of pregnancy are you in? {The next questions are about {your/SP's} pregnancy history.} Which month of pregnancy {are you/is she} in?"
+  ],
+  [
+   "",
+   "RHQ700",
+   "Used fem hygiene product in past month? During the past month, {have you/has SP} used any of the following products for feminine hygiene?"
+  ],
+  [
+   "",
+   "RHQ710A",
+   "Used tampons in past month? Which of these products did {you/SP} use?"
+  ],
+  [
+   "",
+   "RHQ710B",
+   "Used sanitary napkins in past month? Which of these products did {you/SP} use?"
+  ],
+  [
+   "",
+   "RHQ710C",
+   "Used vaginal douches in past month? Which of these products did {you/SP} use?"
+  ],
+  [
+   "",
+   "RHQ710D",
+   "Used feminine spray in past month? Which of these products did {you/SP} use?"
+  ],
+  [
+   "",
+   "RHQ710E",
+   "Used feminine powder in past month? Which of these products did {you/SP} use?"
+  ],
+  [
+   "",
+   "RHQ710F",
+   "Used feminine wipes/towlettes past month Which of these products did {you/SP} use?"
+  ],
+  [
+   "",
+   "RHQ710G",
+   "Used other fem hygiene products past mon Which of these products did {you/SP} use?"
+  ],
+  [
+   "",
+   "RHQ720",
+   "Did SP douche in past 6 months? During the past 6 months, did {you/SP} douche? By douching, we mean putting a substance into {your/her} vagina either for routine cleansing or for vaginal irritation or signs of infection?"
+  ],
+  [
+   "",
+   "RHQ730",
+   "Frequency SP douched in past 6 months During the past 6 months, how often did {you/SP} douche? Would you say ..."
+  ],
+  [
+   "",
+   "RHQ740",
+   "Vaginal problems during past month During the past month, did {you/SP} have any of the following problems: vaginal itching, an unpleasant vaginal odor, or an unusual vaginal discharge?"
+  ],
+  [
+   "",
+   "RHQ750A",
+   "Problem with vaginal itching Which of these problems did {you/SP} have?"
+  ],
+  [
+   "",
+   "RHQ750B",
+   "Problem with vaginal odor Which of these problems did {you/SP} have?"
+  ],
+  [
+   "",
+   "RHQ750C",
+   "Problem with vaginal discharge Which of these problems did {you/SP} have?"
+  ],
+  [
+   "mcde-c02",
+   "RHQ031",
+   "At least 1 period in past 12 months {Have you/Has SP} had at least one menstrual period in the past 12 months? (Please do not include bleedings caused by medical conditions, hormone therapy, or surgeries.)"
+  ],
+  [
+   "mcde-c06",
+   "RHD042",
+   "Reason didn't have period What is the reason that {you have/SP has} not had a period in the past 12 months?"
+  ],
+  [
+   "mcde-c03",
+   "RHQ051",
+   "When did you have your last period? When did {you/SP} have {your/her} last period? PROBE: How many months ago was {your/her} last period?"
+  ],
+  [
+   "",
+   "RHQ131",
+   "Ever been pregnant? The next questions are about {your/SP's} pregnancy history. {Have you/Has SP ever been pregnant? Please include (current pregnancy,) live births, miscarriages, stillbirths, tubal pregnancies and abortions."
+  ],
+  [
+   "",
+   "RHD143",
+   "Are you pregnant now? {Are you/Is SP} pregnant now?"
+  ],
+  [
+   "",
+   "RHD152",
+   "What month of pregnancy are you in? Which month of pregnancy {are you/is she} in?"
+  ],
+  [
+   "mcde-c07",
+   "RHD280",
+   "Had a hysterectomy? {Have you/Has SP} had a hysterectomy that is, surgery to remove {your/her} uterus or womb?"
+  ],
+  [
+   "mcde-c07a",
+   "RHQ291",
+   "Age when had hysterectomy How old {were you/was SP} when {you/she} had {your/her} (hysterectomy/uterus removed/womb removed)?"
+  ],
+  [
+   "",
+   "RHQ430",
+   "Age started taking birth control pills How old {were you/was SP} when {you/she} began using birth control pills?"
+  ],
+  [
+   "",
+   "RHD442",
+   "Taking birth control pills now? {Are you/Is SP} taking birth control pills now?"
+  ],
+  [
+   "",
+   "RHD451",
+   "Age stopped taking birth control pills How old {were you/was SP} when {you/she} stopped taking birth control pills?"
+  ],
+  [
+   "",
+   "RHQ166",
+   "How many vaginal deliveries? How many vaginal deliveries {have you/has SP} had? {Please count stillbirths as well as live births}"
+  ],
+  [
+   "",
+   "RHQ169",
+   "How many cesarean deliveries? How many cesarean deliveries {have you/has SP} had? (Cesarean deliveries are also known as C-sections.) (Please count stillbirths as well as live births.)"
+  ],
+  [
+   "",
+   "RHQ171",
+   "How many deliveries live birth result? How many of {your/her} deliveries resulted {Did {your/her} delivery result} in a live birth?"
+  ],
+  [
+   "",
+   "RHQ250",
+   "Any child weigh < 5.5 lbs at birth? {Did {your child/SP's child/Did any of {your/SP's} children} weigh less than 5 1/2 pounds (2,500g) at birth?"
+  ],
+  [
+   "",
+   "RHQ260",
+   "# children weighing < 5.5 lbs at birth How many of {your/her} children weighed less than 5 1/2 pounds (2500g) at birth?"
+  ],
+  [
+   "",
+   "RHQ360",
+   "Told by doctor had endometriosis Has a doctor or other health professional ever told {you/SP} that {you/she} had endometriosis? (Endometriosis is a disease in which the tissue that forms the lining of the uterus/womb attaches to other places, such as the ovaries, fallopian tubes, or abdo minal cavity)"
+  ],
+  [
+   "",
+   "RHQ395",
+   "Experience bulging in vaginal area? {Do you/Does SP} experience bulging or something falling out that {you/she} can see or feel in the vaginal area?"
+  ],
+  [
+   "",
+   "RHQ510",
+   "Used Depo-Provera or injectables? {Have you/Has SP} ever used Depo-Provera or injectables to prevent pregnancy?"
+  ],
+  [
+   "",
+   "RHQ520",
+   "Now using Depo-Provera or injectables? {Are you/Is SP} now using Depo-Provera or injectables to prevent pregnancy?"
+  ],
+  [
+   "",
+   "RHQ551A",
+   "Used estrogen/progesterone for menopause What are {your/SP's} reasons for having used estrogen or progesterone?"
+  ],
+  [
+   "",
+   "RHQ551B",
+   "Used estrogen/progesterone for emotions What are {your/SP's} reasons for having used estrogen or progesterone?"
+  ],
+  [
+   "mcde-c09",
+   "RHQ558",
+   "Taking estrogen-only pills now? {Are you/Is SP} taking pills containing estrogen only now?"
+  ],
+  [
+   "",
+   "RHQ560Q",
+   "How long taking estrogen-only pills? Not counting any time when {you/SP} stopped taking them, for how long altogether {have you taken/did you take/has she taken/did she take} pills containing estrogen only?"
+  ],
+  [
+   "",
+   "RHQ564",
+   "Age started progestin-only pills How old {were you/was SP} when {you/she} first started taking pills containing progestin only?"
+  ],
+  [
+   "mcde-c09",
+   "RHQ566",
+   "Taking progestin-only pills now? {Are you/Is SP} taking pills containing progestin only now?"
+  ],
+  [
+   "",
+   "RHQ568Q",
+   "How long taking progestin-only pills? Not counting any time when {you/SP} stopped taking them, for how long altogether {have you taken/did you take/has she taken/did she take} pills containing progestin only?"
+  ],
+  [
+   "",
+   "RHQ576Q",
+   "How long taking estrogen/progestin? Not counting any time when {you/SP} stopped taking them, for how long altogether {{have you/has SP} taken/did {you/SP} take} pills containing both estrogen and progestin?"
+  ],
+  [
+   "",
+   "RHQ586Q",
+   "How long using estrogen only patches? Not counting any time when {you/SP} stopped taking them, for how long altogether {have you used/did you use/has she used/did she use} patches containing estrogen only?"
+  ],
+  [
+   "mcde-c09",
+   "RHQ596",
+   "Used estrogen/progestin combo patches? {Have you/Has SP} used female hormone patches containing both estrogen and progestin?"
+  ],
+  [
+   "",
+   "RHQ598",
+   "Age started estrogen/progestin patches How old {were you/was SP} when {you/she} first started using patches containing both estrogen and progestin?"
+  ],
+  [
+   "mcde-c09",
+   "RHQ600",
+   "Using estrogen/progestin patches now? {Are you/Is SP} using patches containing both estrogen and progestin now?"
+  ],
+  [
+   "mcde-c02",
+   "RHQ031",
+   "Had regular periods in past 12 months {Have you/Has SP} had at least one menstrual period in the past 12 months? (Please do not include bleedings caused by medical conditions, hormone therapy, or surgeries.)"
+  ],
+  [
+   "mcde-c06",
+   "RHD042",
+   "Reason not having regular periods What is the reason that {you have/SP has} not had a period in the past 12 months?"
+  ],
+  [
+   "",
+   "RHQ162",
+   "During pregnancy, told you have diabetes During {any/your/SP's} pregnancy, {were you/was SP} ever told by a doctor or other health professional that {you/she} had diabetes, sugar diabetes or gestational diabetes? Please do not include diabetes that {you/SP} may have known about before the pregnancy."
+  ],
+  [
+   "",
+   "RHQ163",
+   "Age told you had diabetes while pregnant How old {were you/was SP} when {you were/she was} first told {you/she} had diabetes during a pregnancy?"
+  ],
+  [
+   "",
+   "RHQ172",
+   "Any babies weigh 9 lbs or more? {Did {your/SP's} delivery/Did any of {your/SP's} deliveries} result in a baby that weighed 9 pounds (4082 g) or more at birth? (Please count stillbirths as well as live births.)"
+  ],
+  [
+   "",
+   "RHD173",
+   "Age when delivered baby 9 lbs or more? How old {were you/was SP} when {you/she} delivered a baby that weighed 9 pounds or more? (Please count stillbirths as well as live births.)"
+  ],
+  [
+   "",
+   "RHD180",
+   "Age at first live birth How old {were you/was SP} at the time of {your/her} first live birth?"
+  ],
+  [
+   "",
+   "RHD190",
+   "Age at last live birth How old {were you/was SP} at the time of {your/her} last live birth?"
+  ],
+  [
+   "",
+   "RHQ197",
+   "How many months ago have baby? How many months ago did {you/SP} have {your/her} baby?"
+  ],
+  [
+   "",
+   "RHQ205",
+   "Breastfed any child at least 1 month? Did {you/SP} breast feed {{your/her} child/any of {your/her} children} for at least one month?"
+  ],
+  [
+   "mcde-c07",
+   "RHD280",
+   "Had a hysterectomy? {Have you/Has SP} had a hysterectomy, including a partial hysterectomy, that is, surgery to remove {your/her} uterus or womb?"
+  ],
+  [
+   "mcde-c08",
+   "RHQ305",
+   "Had both ovaries removed? {Have you/Has SP} had both of {your/her} ovaries removed (either when {you/she} had {your/her} uterus removed or at another time)?"
+  ],
+  [
+   "mcde-c08a",
+   "RHQ332",
+   "Age when both ovaries removed How old {were you/was SP} when {you/she} had {your/her} ovaries removed or last ovary removed if removed at different times?"
+  ],
+  [
+   "mcde-k03",
+   "RHQ332",
+   "Age when both ovaries removed How old {were you/was SP} when {you/she} had {your/her} ovaries removed or last ovary removed if removed at different times?"
+  ],
+  [
+   "mcde-c06",
+   "RHD043",
+   "Reason not having regular periods What is the reason that {you have/SP has} not had a period in the past 12 months?"
+  ],
+  [
+   "",
+   "RHQ074",
+   "Tried for a year to become pregnant? The next questions are about {your/SP's} pregnancy history. {Have you/Has SP} ever attempted to become pregnant over a period of at least a year without becoming pregnant?"
+  ],
+  [
+   "",
+   "RHQ076",
+   "Seen a DR b/c unable to become pregnant? {Have you/Has SP} ever been to a doctor or other medical provider because {you have/she has} been unable to become pregnant?"
+  ],
+  [
+   "",
+   "RHQ078",
+   "Ever treated for a pelvic infection/PID? {Have you/Has SP} ever been treated for an infection in {your/her} fallopian tubes, uterus or ovaries, also called a pelvic infection, pelvic inflammatory disease, or PID?"
+  ],
+  [
+   "mcde-c10",
+   "RHQ542A",
+   "Hormone pills used Which forms of female hormones {have you/has SP} used."
+  ],
+  [
+   "mcde-c10",
+   "RHQ542B",
+   "Hormone patches used Which forms of female hormones {have you/has SP} used."
+  ],
+  [
+   "mcde-c10",
+   "RHQ542C",
+   "Hormone cream/suppository/injection used Which forms of female hormones {have you/has SP} used."
+  ],
+  [
+   "mcde-c10",
+   "RHQ542D",
+   "Other form of female hormone used Which forms of female hormones {have you/has SP} used."
+  ],
+  [
+   "mcde-c07",
+   "RHQ291",
+   "Age when had hysterectomy How old {were you/was SP} when {you/she} had {your/her} (hysterectomy/uterus removed/womb removed)?"
+  ],
+  [
+   "mcde-c08",
+   "RHQ332",
+   "Age when both ovaries removed How old {were you/was SP} when {you/she} had {your/her} ovaries removed or last ovary removed if removed at different times?"
+  ],
+  [
+   "",
+   "RHD018",
+   "Estimated age in months at menarche Derived from RHQ018 - In what month did {you/SP} have {your/her} first menstrual period?"
+  ],
+  [
+   "",
+   "RHD167",
+   "Total number of deliveries How many deliveries {have you/has SP} had? (Please count all vaginal and Cesarean deliveries and count stillbirths as well as live births.)"
+  ],
+  [
+   "",
+   "RHD190",
+   "Age at last live birth How old were you at the time of your last live birth?"
+  ],
+  [
+   "mcde-k03",
+   "A89",
+   "AGE AT WHICH PERIODS STOPPED"
+  ],
+  [
+   "mcde-k03",
+   "B71",
+   "MENOPAUSE: AGE PERIOD STOPPED"
+  ],
+  [
+   "mcde-k03",
+   "C48",
+   "MENOPAUSE: AGE PERIOD STOPPED"
+  ],
+  [
+   "mcde-k03",
+   "D054",
+   "AGE WHEN PERIODS STOPPED (NOTE - \"AGE WHEN PERIODS STOPPED\" SHOULD BE TAKEN FROM 1ST EXAM AFTER PERIODS STOPPED.)"
+  ],
+  [
+   "mcde-k03",
+   "E274",
+   "AGE WHEN PERIODS STOPPED - FEMALE"
+  ],
+  [
+   "mcde-k03",
+   "F238",
+   "AGE WHEN PERIODS STOPPED (YEARS)"
+  ],
+  [
+   "mcde-k03",
+   "G078",
+   "YOUR AGE WHEN PERIODS STOPPED (IF PERIODS NEVER STOPPED, ENTER AGE WHEN HORMONES STARTED)"
+  ],
+  [
+   "mcde-k03",
+   "AM2",
+   "AGE AT WHICH PERIODS HAVE STOPPED FOR ONE YEAR OR MORE"
+  ],
+  [
+   "mcde-k03",
+   "G3A051",
+   "IF PERIODS STOPPED:AGE WHEN PERIODS STOPPED. IF PERIODS NOW INDUCED BY HORMONES CODE AGE WHEN PERIODS NATURALLY STOPPED"
+  ],
+  [
+   "mcde-k03",
+   "STOP_AGE",
+   "Age periods stopped"
+  ],
+  [
+   "mcde-k03",
+   "H043",
+   "IF PERIODS HAVE STOPPED, AGE WHEN PERIODS STOPPED (IF PERIODS NOW INDUCED BY HORMONES, CODE AGE WHEN PERIODS NATURALLY STOPPED)"
+  ],
+  [
+   "mcde-k03",
+   "g3b0081",
+   "Medical History - Female Reproductive History: Age when periods stopped"
+  ],
+  [
+   "mcde-k03",
+   "g3a051",
+   "If periods stopped: Age when periods stopped"
+  ],
+  [
+   "mcde-k03",
+   "G3C0234",
+   "Female Reproductive History - Menopause and Surgery: AGE when periods stopped"
+  ],
+  [
+   "mcde-k03",
+   "K0291",
+   "Female Reproduction History - Menopause: Age when periods stopped"
+  ],
+  [
+   "mcde-k03",
+   "agenatmenopausef",
+   "Age at natural menopause"
+  ],
+  [
+   "mcde-k03",
+   "agesrgmenopausef",
+   "Age at surgical menopause"
+  ],
+  [
+   "mcde-k03",
+   "rhxa08",
+   "Age when menopause began (visit 1)"
+  ],
+  [
+   "mcde-k03",
+   "PostmenoAge",
+   "How old were you when your periods stopped? (years)"
+  ],
+  [
+   "mcde-k03",
+   "MENO",
+   "Age at menopause"
+  ],
+  [
+   "mcde-k03",
+   "menoage1",
+   "AGE WENT THROUGH MENOPAUSE"
+  ],
+  [
+   "mcde-k03",
+   "menoagef",
+   "AGE OF MENOPAUSE"
+  ],
+  [
+   "mcde-k03",
+   "W_AGESTOP",
+   "Age stopped menstruating: reported at baseline"
+  ],
+  [
+   "mcde-k03",
+   "MENOSTAG",
+   "Age at and type of menopause: reported at baseline"
+  ],
+  [
+   "mcde-k03",
+   "age_when_periods_stopped",
+   "How Old Were You When Your Periods Stopped?"
+  ],
+  [
+   "mcde-k03",
+   "HHXB19",
+   "[Reproductive history]. At approximately what age did menopause begin? Q19 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "mcde-k03",
+   "RHXA08",
+   "[Menstrual history and pregnancies]. Age when menopause began. Q8 [Reproductive History Form, RHXA. Visit 3]"
+  ],
+  [
+   "mcde-k03",
+   "RHXB7",
+   "[Reproductive history]. At approximately what age did menopause begin? Q7 [Reproductive History Form, RHXB. Visit 3]"
+  ],
+  [
+   "mcde-k03",
+   "RHXC7",
+   "[Reproductive history]. At approximately what age did menopause begin? Q7 [Reproductive History Form, RHXC04. Visit 4]"
+  ],
+  [
+   "mcde-k03",
+   "AGENATMENOPAUSEF",
+   "Age (years) at natural menopause [Cohort Status Derived Variables. STATUS71. Visit 7]"
+  ],
+  [
+   "mcde-k03",
+   "AGESRGMENOPAUSEF",
+   "Age (years) at surgical menopause [Cohort Status Derived Variables. STATUS71. Visit 7]"
+  ],
+  [
+   "mcde-k03",
+   "AGENATMENOPAUSEF",
+   "Age (years) at natural menopause [Cohort Status Derived Variables. STATUS51. Visit 5]"
+  ],
+  [
+   "mcde-k03",
+   "AGESRGMENOPAUSEF",
+   "Age (years) at surgical menopause [Cohort Status Derived Variables. STATUS51. Visit 5]"
+  ],
+  [
+   "mcde-k03",
+   "AGENATMENOPAUSEF",
+   "Age (years) at natural menopause [Cohort Status Derived Variables. STATUS61. Visit 6]"
+  ],
+  [
+   "mcde-k03",
+   "AGESRGMENOPAUSEF",
+   "Age (years) at surgical menopause [Cohort Status Derived Variables. STATUS61. Visit 6]"
+  ],
+  [
+   "mcde-k03",
+   "AGENATMENOPAUSEF",
+   "Age (years) at natural menopause [Status Derived Dataset. STATUS81_NP. Visit 8]"
+  ],
+  [
+   "mcde-k03",
+   "AGESRGMENOPAUSEF",
+   "Age (years) at surgical menopause [Status Derived Dataset. STATUS81_NP. Visit 8]"
+  ],
+  [
+   "mcde-k03",
+   "esp_age_at_menopause",
+   "AGE IN YEARS AT MENOPAUSE"
+  ],
+  [
+   "mcde-k03",
+   "AGEMENP",
+   "Age at menopause (A)"
+  ],
+  [
+   "mcde-k03",
+   "F68STPAG",
+   "AGE PERIODS STOPPED, PAST 12 MONTHS. Q 10"
+  ],
+  [
+   "mcde-k03",
+   "MENOPS08",
+   "HOW OLD WERE YOU AT YOUR MENOPAUSE (99=UNKNOWN)"
+  ],
+  [
+   "mcde-k03",
+   "MENOPS",
+   "AGE AT MENOPAUSE"
+  ],
+  [
+   "mcde-k03",
+   "MENOPS58",
+   "HOW OLD WERE YOU AT YOUR MENOPAUSE"
+  ],
+  [
+   "mcde-k03",
+   "Age_menopause",
+   "Age at menopause"
+  ],
+  [
+   "mcde-k03",
+   "menopage",
+   "Age of menopause was reached"
+  ],
+  [
+   "mcde-k03",
+   "ESP_age_at_menopause",
+   "Age in years at menopause"
+  ],
+  [
+   "mcde-k03",
+   "ESP_age_at_menopause",
+   "AGE IN YEARS AT MENOPAUSE"
+  ],
+  [
+   "mcde-k03",
+   "MENO_C",
+   "Age at natural menopause (40-60 years)"
+  ],
+  [
+   "mcde-k03",
+   "MHEA32",
+   "Age Menopause Reached (MHEA32)"
+  ],
+  [
+   "mcde-k03",
+   "agemeno",
+   "Age at menopause"
+  ],
+  [
+   "mcde-k03",
+   "MENO_YR",
+   "In what year or how old were you when you reached menopause? - year"
+  ],
+  [
+   "mcde-k03",
+   "MENO_AGE",
+   "In what year or how old were you when you reached menopause? - age"
+  ],
+  [
+   "mcde-k03",
+   "MenopauseAge",
+   "Menopause approximate age of onset"
+  ],
+  [
+   "mcde-k03",
+   "age_fmp",
+   "Age at final menstrual period"
+  ],
+  [
+   "mcde-k03",
+   "age_nomen",
+   "How old were you when your periods stopped?-TEXT"
+  ],
+  [
+   "mcde-k03",
+   "menopause_age",
+   "Age of menopause"
+  ],
+  [
+   "mcde-k03",
+   "MP_STOP_AGE",
+   "(For females only) How old were you when your periods stopped permanently?"
+  ],
+  [
+   "mcde-k03",
+   "MP_STOP_AGE",
+   "(for females only) How old were you when your periods stopped permanently?"
+  ],
+  [
+   "mcde-k03",
+   "MENSES_END_AGE",
+   "How old were you when you had your last period before your periods stopped permanently for one year or more?"
+  ],
+  [
+   "mcde-k03",
+   "AGE_MENOPAUSE_IMF",
+   "Answer to Q: At what age did you reach menopause?"
+  ],
+  [
+   "mcde-k03",
+   "MENO_AGE_CAT_BC1",
+   "Age at Menopause 2 yrs prior to 1st breast cancer diagnosis"
+  ],
+  [
+   "mcde-k01",
+   "A88",
+   "PERIODS HAVE STOPPED 1 YEAR OR MORE"
+  ],
+  [
+   "mcde-k01",
+   "B70",
+   "MENOPAUSE: PERIODS STOPPED 1 YR OR MORE"
+  ],
+  [
+   "mcde-k01",
+   "C47",
+   "MENSTRUAL PERIODS HAVE STOPPED ONE YEAR OR MORE"
+  ],
+  [
+   "mcde-k01",
+   "D053",
+   "PERIODS STOPPED ONE YEAR OR MORE"
+  ],
+  [
+   "mcde-k01",
+   "E273",
+   "PERIODS STOPPED 1 YEAR OR MORE - FEMALE"
+  ],
+  [
+   "mcde-k01",
+   "F237",
+   "MENSTRUAL PERIODS HAVE STOPPED ONE YEAR OR MORE"
+  ],
+  [
+   "mcde-k01",
+   "G077",
+   "MENSTRUAL PERIODS HAVE STOPPED ONE YEAR OR MORE"
+  ],
+  [
+   "mcde-k01",
+   "G3A045",
+   "HAVE YOUR PERIODS STOPPED (FOR ONE YEAR OR MORE)? (HAVE YOU REACHED MENOPAUSE?)"
+  ],
+  [
+   "mcde-k01",
+   "H038",
+   "HAVE YOUR PERIODS STOPPED (FOR ONE YEAR OR MORE)? (HAVE YOU REACHED MENOPAUSE?)"
+  ],
+  [
+   "mcde-k01",
+   "j031",
+   "Medical History-Female Reproductive History, Part 1: Check if definitely menopausal (if definitely menopausal skip to Female History Part 3 page MD07"
+  ],
+  [
+   "mcde-k01",
+   "g3a045",
+   "Have your periods stopped (for one year or more)? (Have you reached menopause?)"
+  ],
+  [
+   "mcde-k01",
+   "G3C0228",
+   "Female Reproductive History - Menopause and Surgery: What is the best way to describe your periods? (Check the BEST answer)"
+  ],
+  [
+   "mcde-k01",
+   "K0285",
+   "Female Reproduction History - Menopause: What is the best way to describe your periods?"
+  ],
+  [
+   "mcde-k01",
+   "I1470",
+   "B10. Have you gone through menopause? (Participants with European ancestry). DIGS2"
+  ],
+  [
+   "mcde-k01",
+   "Menopausal",
+   "B 9. Menopausal, (Participants with European ancestry). DIGS3"
+  ],
+  [
+   "mcde-k01",
+   "V181",
+   "B10. Have you gone through menopause? (Participants with European ancestry). DIGS4"
+  ],
+  [
+   "mcde-k01",
+   "V181",
+   "B10 Menopause, (African American participants). DIGS4"
+  ],
+  [
+   "mcde-k01",
+   "menops01",
+   "Menopausal status at visit 1"
+  ],
+  [
+   "mcde-k01",
+   "menops21",
+   "Menopausal status variable at visit 2"
+  ],
+  [
+   "mcde-k01",
+   "menops31",
+   "Menopausal status variable at visit 3"
+  ],
+  [
+   "mcde-k01",
+   "menops41",
+   "Menopausal status at visit 4"
+  ],
+  [
+   "mcde-k01",
+   "pmh",
+   "Menopausal status and hormone use"
+  ],
+  [
+   "mcde-k01",
+   "Postmenopausal",
+   "Postmenopausal: women only"
+  ],
+  [
+   "mcde-k01",
+   "postmenopausal_slv",
+   "Postmenopausal since last visit"
+  ],
+  [
+   "mcde-k01",
+   "mnpause1",
+   "GONE THROUGH MENOPAUSE"
+  ],
+  [
+   "mcde-k01",
+   "menop1",
+   "CURRENTLY GOING THROUGH MENOPAUSE"
+  ],
+  [
+   "mcde-k01",
+   "mnpausef",
+   "MENOPAUSE"
+  ],
+  [
+   "mcde-k01",
+   "menopf",
+   "CURRENTLY GOING THROUGH MENOPAUSE"
+  ],
+  [
+   "mcde-k01",
+   "MENOPS01",
+   "Menopausal status [Cohort Visit Derived Variables. Visit 1]"
+  ],
+  [
+   "mcde-k01",
+   "MENOPS31",
+   "Menopause status variable for visit 3 [Cohort Visit Derived Variables. Visit 3]"
+  ],
+  [
+   "mcde-k01",
+   "HHXB18",
+   "[Reproductive history]. Have you ever reached menopause? Q18 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "mcde-k01",
+   "RHXA07",
+   "[Menstrual history and pregnancies]. Have you reached menopause? Q7 [Reproductive History Form, RHXA. Visit 3]"
+  ],
+  [
+   "mcde-k01",
+   "RHXB6",
+   "[Reproductive history]. Have you reached menopause? Q6 [Reproductive History Form, RHXB. Visit 3]"
+  ],
+  [
+   "mcde-k01",
+   "RHXC6",
+   "[Reproductive history]. Have you reached menopause? Q6 [Reproductive History Form, RHXC04. Visit 4]"
+  ],
+  [
+   "mcde-k01",
+   "MENOPS41",
+   "Menopausal Status At Visit 4 [Derived Variable Dataset. Visit 4]"
+  ],
+  [
+   "mcde-k01",
+   "MENOPS21",
+   "Menopause Status Variable For Visit 2 [Visit Derived Dataset, Visit 2]"
+  ],
+  [
+   "mcde-k01",
+   "esp_menopause_status_baseline",
+   "BASELINE MENOPAUSE STATUS"
+  ],
+  [
+   "mcde-k01",
+   "MENOPAUS",
+   "Have reached menopause (A)"
+  ],
+  [
+   "mcde-k01",
+   "pmp",
+   "Post-menopausal"
+  ],
+  [
+   "mcde-k01",
+   "PERSTOP",
+   "75 Have your periods stopped permanently?"
+  ],
+  [
+   "mcde-k01",
+   "D09MENOP",
+   "UNDERGONE MENOPAUSE? Q 1"
+  ],
+  [
+   "mcde-k01",
+   "E09MENOP",
+   "UNDERGONE MENOPAUSE? Q 1"
+  ],
+  [
+   "mcde-k01",
+   "F68MNPSE",
+   "GONE THROUGH MENOPAUSE, PAST 12 MONTHS. Q 8"
+  ],
+  [
+   "mcde-k01",
+   "RHXA8",
+   "Q8. A. Menstrual history and pregnancies. Have you reached menopause? [Visit 1] [Reproductive History Form, RHX]"
+  ],
+  [
+   "mcde-k01",
+   "menopause",
+   "Menopause Status"
+  ],
+  [
+   "mcde-k01",
+   "RHXB5",
+   "5. Have you reached menopause or the change of life?"
+  ],
+  [
+   "mcde-k01",
+   "rhxb8",
+   "8. Have you ever reached menopause or the change of life"
+  ],
+  [
+   "mcde-k01",
+   "MHX21",
+   "Have you reached menopause, that is, quit having menstrual periods?"
+  ],
+  [
+   "mcde-k01",
+   "Menopausal Status",
+   "Cessation of menses [Perimenopausal, Post Menopausal, Premenopausal, Unknown]"
+  ],
+  [
+   "mcde-k01",
+   "Menopause",
+   "Menopausal status"
+  ],
+  [
+   "mcde-k01",
+   "ESP_menopause_status_baseline",
+   "Baseline menopause status"
+  ],
+  [
+   "mcde-k01",
+   "ESP_menopause_status_baseline",
+   "BASELINE MENOPAUSE STATUS"
+  ],
+  [
+   "mcde-k01",
+   "ESP_fhs_meno_at_bmd",
+   "Menopause status at DEXA visit (only for FHS)"
+  ],
+  [
+   "mcde-k01",
+   "Menostat",
+   "Menopause status at time of sampling"
+  ],
+  [
+   "mcde-k01",
+   "Menostat2",
+   "Menopause status at time of second sampling"
+  ],
+  [
+   "mcde-k01",
+   "MENOPAUSAL2005",
+   "Menopausal status at 2005 survey"
+  ],
+  [
+   "mcde-k01",
+   "menopause_status",
+   "Menopausal status"
+  ],
+  [
+   "mcde-k01",
+   "Menopause",
+   "Menopause [Interval Medical History]"
+  ],
+  [
+   "mcde-k01",
+   "MHEA31",
+   "Menopause Reached (MHEA31)"
+  ],
+  [
+   "mcde-k01",
+   "MENOP",
+   "Menopausal status"
+  ],
+  [
+   "mcde-k01",
+   "MEN_MAM",
+   "Menopausal status at the time of Mammogram"
+  ],
+  [
+   "mcde-k01",
+   "pstm",
+   "Postmenopausal at index date"
+  ],
+  [
+   "mcde-k01",
+   "meno",
+   "Menopausal status"
+  ],
+  [
+   "mcde-k01",
+   "MENOPAUSE",
+   "Participant has reached menopause"
+  ],
+  [
+   "mcde-k01",
+   "MENOP",
+   "Have you reached menopause?"
+  ],
+  [
+   "mcde-k01",
+   "DisorderAPPatientMenopausal",
+   "Is the participant now menopausal"
+  ],
+  [
+   "mcde-k01",
+   "YR6MENOPAUS",
+   "Reached menopause?"
+  ],
+  [
+   "mcde-k01",
+   "MENO_STATUS",
+   "Indicate Participant menopausal status"
+  ],
+  [
+   "mcde-k01",
+   "Periodsstopped",
+   "Have your periods stopped"
+  ],
+  [
+   "mcde-k01",
+   "status0",
+   "Menopausal status at baseline"
+  ],
+  [
+   "mcde-k01",
+   "mstatus",
+   "Menopausal status at visit"
+  ],
+  [
+   "mcde-k01",
+   "Meno_Status",
+   "Menopause status"
+  ],
+  [
+   "mcde-k01",
+   "MENO",
+   "Menopausal Status"
+  ],
+  [
+   "mcde-k01",
+   "MP_STOP",
+   "(For females only) Have your menstrual periods stopped permanently, that is for 6 months or more, not due to contraceptives?"
+  ],
+  [
+   "mcde-k01",
+   "Q1_w_menotype",
+   "Menopausal status at baseline"
+  ],
+  [
+   "mcde-k01",
+   "Q1_W_menostag",
+   "Menopausal status (expanded); Ages at natural menopause, oophorectomy, other surgery"
+  ],
+  [
+   "mcde-k01",
+   "MP_STOP",
+   "(for females only) Have your menstrual periods stopped permanently or only temporarily due to pregnancy, breast-feeding, or other conditions?"
+  ],
+  [
+   "mcde-k01",
+   "MENSES_END",
+   "Have your menstrual periods stopped for one year or more? Please do not consider times when your periods stopped due to pregnancy, breast feeding, serious illness, or strenuous exercise."
+  ],
+  [
+   "mcde-k01",
+   "menostat_baseline",
+   "Menopausal status at baseline (administered 1995)"
+  ],
+  [
+   "mcde-k01",
+   "menostat_q5",
+   "Menopausal status at Q5 (administered 2012)"
+  ],
+  [
+   "mcde-k01",
+   "MENOPAUSAL_STATUS",
+   "Menopausal status"
+  ],
+  [
+   "mcde-k01",
+   "MENO_STATUS",
+   "Menopause status"
+  ],
+  [
+   "mcde-k01",
+   "menostat",
+   "Menopause status at enrollment"
+  ],
+  [
+   "mcde-k01",
+   "menopausal",
+   "Menopausal status"
+  ],
+  [
+   "mcde-k01",
+   "Menopausal_Status",
+   "Menopausal status"
+  ],
+  [
+   "mcde-k01",
+   "MENO_STATUS_BC1",
+   "Menopausal status 2 yr prior to 1st breast cancer diagnosis"
+  ],
+  [
+   "mcde-k01",
+   "MENOPAUSE",
+   "Menopausal status at diagnosis"
+  ],
+  [
+   "mcde-k01",
+   "StratMeno",
+   "Menopausal Status Stratification (reported during registration)"
+  ],
+  [
+   "mcde-k01",
+   "meno",
+   "Menopausal status at registration on PACCT-1 (reported on On-Study CRF)"
+  ],
+  [
+   "mcde-k01",
+   "menopause",
+   "Menopausal status at randomisation"
+  ],
+  [
+   "mcde-k01",
+   "menopausal_status",
+   "Menopausal status"
+  ],
+  [
+   "",
+   "SUBJECT_ID",
+   "De-identified ARIC subject ID  [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "VISIT",
+   "Visit [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXBFLAG",
+   "1 = if form is present [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXBCY",
+   "Contact year [4] [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB01A",
+   "[Medical care]. How long has it been since you last saw a doctor for any reason? Q1. Years [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB01B",
+   "[Medical care]. How long has it been since you last saw a doctor for any reason? Q1. Months [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB02",
+   "[Medical care]. How often do you have a routine physical examination, that is, not for a particular illness, but for a general check up? Q2 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB04",
+   "[Medical care]. When you want help with a health problem, where do you usually go? By a health problem I mean an illness, a question or concern, or a need for a test or treatment. Q4 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB04A",
+   "[Medical care]. When you want help with a health problem, where do you usually go? By a health problem I mean an illness, a question or concern, or a need for a test or treatment. If Other, specify. Q4A [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB05A",
+   "[Medical care]. Has a doctor ever said you had any of the following: (read each disease name and code N if No or never tested.) Q5 High blood pressure or hypertension (high blood). Q5A [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB05B",
+   "[Medical care]. Has a  doctor ever said you had Any of the following: (read each disease name and code N if No or Never Tested). Q5. High blood cholesterol. Q5B [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB05C",
+   "[Medical care]. Has a doctor ever said you had any of the following: (read each disease name and code N if No or Never Tested.). Q5. Heart attack. Q5C [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB05D",
+   "[Medical care]. Has a doctor ever said you had any of the following: (read each disease name and code N if No or Never Tested). Q5. Diabetes (sugar in the blood). Q5D [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB05E",
+   "[Medical care]. Has a doctor ever said you had any of the following: (read each disease name and code N if No or Never Tested). Q5. Chronic lung disease, such as chronic bronchitis, or emphysema. Q5E [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB05F",
+   "[Medical care]. Has a doctor ever said you had any of the following: (read each disease name and code N if No or Never Tested). Q5. Asthma. Q5F [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB05G",
+   "[Medical care]. Has a doctor ever said you had any of the following: (read each disease name and code N if No or Never Tested). Q5. Cancer. Q5G [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB05H",
+   "[Medical care]. Has a doctor ever said you had any of the following: (read each disease name and code N if No or never tested.) Q5. Can you tell me in what part of the body the cancer was located? Q5H [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB05J",
+   "[Medical care]. Has a doctor ever said you had any of the following: (read each disease name and code N if No or never tested.) Q5. Have you had another cancer? Q5J [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB05K",
+   "[Medical care]. Has a doctor ever said you had any of the following: (read each disease name and code N if No or never tested.) Q5. Can you tell me in what part of the body the cancer was located? Q5K [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB07",
+   "[Congestive heart failure]. Have you ever been awakened at night by trouble breathing? Q7 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB08",
+   "[Congestive heart failure]. Have you ever had swelling of your feet or ankles (excluding during pregnancy)? [Include parenthetical comment for females only.] Q8 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB09",
+   "[Congestive heart failure]. Did it tend to come on during the day and go down overnight? Q9 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB10",
+   "[Reproductive history]. Sex of participant. Q10 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB11",
+   "[Reproductive history]. Has this participant had a vasectomy at the time of visit 1? [See PIN sheet]. Q11 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB12",
+   "[Reproductive history]. Have you had a vasectomy (sperm tubes tied)? Q12 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB13",
+   "[Reproductive history]. At approximately what age did you have this operation? Q13 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB24",
+   "[Reproductive history]. Code 1. Q24 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB30A",
+   "[Reproductive history]. Name 2. Q30A [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB31",
+   "[Reproductive history]. Code 2. Q31 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB41",
+   "[Reproductive history]. How old were you when this operation was performed? Q41 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB43",
+   "[Reproductive history]. How old were you when this operation was performed? Q43 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB44",
+   "[Smoking]. Have you ever smoked cigarettes? [Code No if less than 400 cigarettes in a lifetime]. Q44 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB45",
+   "[Smoking]. Do you now smoke cigarettes? Q45 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB46",
+   "[Smoking]. When did you smoke your last cigarette? Q46 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB47",
+   "[Smoking]. Prior to quitting, how many cigarettes did you usually smoke per day? [Code 00 if less than one per day]. Q47 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB48",
+   "[Smoking]. How many cigarettes do you smoke per day now? [Code 00 if less than one per day]. Q48 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB49",
+   "[Smoking]. Do/did you inhale the cigarette smoke? Q49 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB50",
+   "[Smoking]. Do you now smoke a pipe? Q50 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB51",
+   "[Smoking]. How much pipe tobacco are you smoking now? [Record oz per week: a standard pouch of tobacco contains 1 1/2 oz. Code 00 if less than one oz. per week]. Q51 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB52",
+   "[Smoking]. Do you inhale the pipe smoke? Q52 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB53",
+   "[Smoking]. Do you now smoke cigars or cigarillos? Q53 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB54",
+   "[Smoking]. How many (cigars/cigarillos) do you smoke per week now? [Code 00 if less than one per week]. Q54 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB55",
+   "[Smoking]. Do you inhale the (cigar/cigarillo) smoke? Q55 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB56A",
+   "[Smoking]. Please tell me if you are currently using or have ever used chewing tobacco, snuff, or nicotine gum prescribed by a doctor; for example Nicorette. [If Yes, probe for current or past use] chewing tobacco. Q56A [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB56B",
+   "[Smoking]. Please tell me if you are currently using or have ever used chewing tobacco, snuff, or nicotine gum prescribed by a doctor; for example Nicorette. [If Yes, probe for current or past use] snuff. Q56B [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB56C",
+   "[Smoking]. Please tell me if you are currently using or have ever used chewing tobacco, snuff, or nicotine gum prescribed by a doctor; for example Nicorette. [If Yes, probe for current or past use]. Nicotine gum [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB57",
+   "[Smoking]. ASK NON-SMOKERS ONLY: during the past year, about how many hours per week on the average, were you in close contact with people when they were smoking? For example, in your home, in a car, at work, or other close quarter. Q57 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB58",
+   "[Alcohol]. Do you presently drink alcoholic beverages? Q58 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB59",
+   "[Alcohol]. Have you ever consumed alcoholic beverages? Q59 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB60",
+   "[Alcohol]. Approximately how many years ago did you stop drinking? Q60 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB61",
+   "[Alcohol]. For how many years did you drink alcoholic beverages? Q61 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB62A",
+   "[Alcohol]. In the past , which types of alcoholic beverages did you ordinarily drink? Q62. Wine [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB62B",
+   "[Alcohol]. In the past , which types of alcoholic beverages did you ordinarily drink? Q62. Beer [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB62C",
+   "[Alcohol]. Drank beverages - hard liquor. Q62c [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB62D",
+   "[Alcohol]. Drank beverages - other. Q62d [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB63",
+   "[Alcohol]. What was the usual number of drinks you had per week before you stopped drinking alcoholic beverages? One drink means 1 beer or 1 glass of wine or 1 shot of liquor or one mixed drink. [Record 00 if less than one drink per week]. Q63 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB64",
+   "[Alcohol]. How many glasses of wine do you usually have per week? [4 oz. glasses; round down]. Q64 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB65",
+   "[Alcohol]. How many bottles or cans of beer do you usually have per week? [12 oz. bottles or cans; round down]. Q65 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB66",
+   "[Alcohol]. How many drinks of hard liquor do you usually have per week? [1 1/2 oz. shots; round down]. Q66 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB67",
+   "[Alcohol]. During the past 24 hours, how many drinks have you had? [If 0 go to item 69]. Q67 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB68A",
+   "[Alcohol]. Wine drunk past 24 hours? Q68a [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB68B",
+   "[Alcohol]. Beer drunk past 24 hours? Q68b [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB68C",
+   "[Alcohol]. Liquor drunk past 24 hours? Q68c [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB69",
+   "[Occupation]. I would like you to Look at this card while I read it to you. Please tell me the letter of the response which best describes your CURRENT occupation. [Hand card to respondent and read each response category]. Q69 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB70",
+   "[Occupation].  Was this participant retired at visit 1? [See PIN sheet]. Q70 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB71",
+   "[Occupation]. Did you retire because of health reasons? Q71 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB73",
+   "[Handedness]. Are you right-handed or left-handed? Q73 [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB75",
+   "Method Of Data Collection[Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB76",
+   "Code Num Of Person Completing Form [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB74_FollowUpDays",
+   "Date Of Data Collection. Follow up days [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "HHXB74_year",
+   "Date Of Data Collection, year [Health/Medical History, HHXB. Visit 2]"
+  ],
+  [
+   "",
+   "SUBJECT_ID",
+   "De-identified ARIC subject ID  [Reproductive History Form, RHXA. Visit 3]"
+  ],
+  [
+   "",
+   "VISIT",
+   "Visit [Reproductive History Form, RHXA. Visit 3]"
+  ],
+  [
+   "",
+   "RHXAFLAG",
+   "RHXAFLAG  [Reproductive History Form, RHXA. Visit 3]"
+  ],
+  [
+   "",
+   "RHXACY",
+   "Contact year [1] [Reproductive History Form, RHXA. Visit 3]"
+  ],
+  [
+   "",
+   "RHXA11",
+   "[Birth control pills]. Ever taken birth control pills? Q11 [Reproductive History Form, RHXA. Visit 3]"
+  ],
+  [
+   "",
+   "RHXA12",
+   "[Birth control pills]. At what age did you start taking them for the first time? Q12 [Reproductive History Form, RHXA. Visit 3]"
+  ],
+  [
+   "",
+   "RHXA13",
+   "[Birth control pills]. Currently taking birth control pills? Q13 [Reproductive History Form, RHXA. Visit 3]"
+  ],
+  [
+   "",
+   "RHXA14",
+   "[Birth control pills]. At what age did you stop taking them? Q14 [Reproductive History Form, RHXA. Visit 3]"
+  ],
+  [
+   "",
+   "RHXA15",
+   "[Birth control pills]. Total years used birth control pills. Q15 [Reproductive History Form, RHXA. Visit 3]"
+  ],
+  [
+   "",
+   "RHXA51",
+   "Method of data collection [Reproductive History Form, RHXA. Visit 3]"
+  ],
+  [
+   "",
+   "RHXA52",
+   "[Administrative information]. Form coder. Q52 [Reproductive History Form, RHXA. Visit 3]"
+  ],
+  [
+   "",
+   "RHXA50_FollowUpDays",
+   "Date of data collection. Follow up days [Reproductive History Form, RHXA. Visit 3]"
+  ],
+  [
+   "",
+   "RHXA50_year",
+   "Date of data collection [Reproductive History Form, RHXA. Visit 3]"
+  ],
+  [
+   "",
+   "prvchd05",
+   "Prevalent coronary heart disease at baseline at baseline"
+  ],
+  [
+   "",
+   "racegrp",
+   "Race"
+  ],
+  [
+   "",
+   "gender",
+   "Sex"
+  ],
+  [
+   "",
+   "v1age01",
+   "Age at visit 1"
+  ],
+  [
+   "",
+   "cigt01",
+   "Cigarette smoking status at visit 1"
+  ],
+  [
+   "",
+   "cigtyr01",
+   "Cigarette years of smoking (average number of cigarettes per day, times the number of years smoked) at visit 1"
+  ],
+  [
+   "",
+   "bmi01",
+   "Body mass index in kg/(m*m) at visit 1"
+  ],
+  [
+   "",
+   "sit_ht01",
+   "Sitting height in cm at visit 1"
+  ],
+  [
+   "",
+   "mntrcp01",
+   "Mean triceps skinfold in mm at visit 1"
+  ],
+  [
+   "",
+   "mnsscp01",
+   "Mean subscapular skinfold in mm at visit 1"
+  ],
+  [
+   "",
+   "wsthpr01",
+   "Waist-to-hip ratio at visit 1"
+  ],
+  [
+   "",
+   "drnkr01",
+   "Drinker status at visit 1"
+  ],
+  [
+   "",
+   "ethanl03",
+   "Usual ethanol intake in grams/week at visit 1"
+  ],
+  [
+   "",
+   "hypert05",
+   "Hypertension, definition 5 at visit 1"
+  ],
+  [
+   "",
+   "fast0802",
+   "Fasting time of 8 hours or more at visit 1"
+  ],
+  [
+   "",
+   "fast1202",
+   "Fasting time of 12 hours or more at visit 1"
+  ],
+  [
+   "",
+   "glusiu01",
+   "Blood glucose level in mmol/L at visit 1"
+  ],
+  [
+   "",
+   "tchsiu01",
+   "Total cholesterol in mmol/L"
+  ],
+  [
+   "",
+   "apasiu01",
+   "Apolipoprotein AI in mg/L"
+  ],
+  [
+   "",
+   "apbsiu01",
+   "Apolipoprotein B in mg/L"
+  ],
+  [
+   "",
+   "trgsiu01",
+   "Total triglycerides in mmol/L"
+  ],
+  [
+   "",
+   "inssiu01",
+   "Insulin in pmol/L at visit 1"
+  ],
+  [
+   "",
+   "work_i02",
+   "Physical activity at work index, definition 2"
+  ],
+  [
+   "",
+   "sprt_i02",
+   "Sport physical activity index, definition 2"
+  ],
+  [
+   "",
+   "lisr_i01",
+   "Leisure physical activity index"
+  ],
+  [
+   "",
+   "diabts03",
+   "Diabetes with fasting glucose cut point 126mg/dL  at visit 1"
+  ],
+  [
+   "",
+   "hyptmd01",
+   "Hypertension lowering medication use; definition 1, at visit 1"
+  ],
+  [
+   "",
+   "cursmk01",
+   "Current cigarette smoker at visit 1"
+  ],
+  [
+   "",
+   "forsmk01",
+   "Former cigarette smoker at visit 1"
+  ],
+  [
+   "",
+   "evrsmk01",
+   "Ever smoked cigarettes at visit 1"
+  ],
+  [
+   "",
+   "hdlsiu02",
+   "Re-calibrated HDL cholesterol in mmol/L"
+  ],
+  [
+   "",
+   "hd3siu02",
+   "Re-calibrated HDL(3) cholesterol in mmol/L"
+  ],
+  [
+   "",
+   "hd2siu02",
+   "Re-calibrated HDL(2) cholesterol in mmol/L"
+  ],
+  [
+   "",
+   "ldlsiu02",
+   "Re-calibrated LDL cholesterol in mmol/L"
+  ],
+  [
+   "",
+   "hyptmdcode01",
+   "Hypertension lowering medication use within past 2 weeks at visit 1"
+  ],
+  [
+   "",
+   "cholmdcode01",
+   "Cholesterol-lowering medication within 2 weeks"
+  ],
+  [
+   "",
+   "cholmdcode02",
+   "Medications which secondarily affect cholesterol"
+  ],
+  [
+   "",
+   "momhistorychd",
+   "New maternal history of CHD [coronary heart disease]"
+  ],
+  [
+   "",
+   "dadhistorychd",
+   "New paternal history of CHD [coronary heart disease]"
+  ],
+  [
+   "",
+   "anta01",
+   "Standing height to nearest cm at visit 1"
+  ],
+  [
+   "",
+   "anta04",
+   "Weight to the nearest lb at visit 1"
+  ],
+  [
+   "",
+   "anta07a",
+   "Waist girth to nearest cm at visit 1"
+  ],
+  [
+   "",
+   "anta07b",
+   "Hip girth to nearest cm at visit 1"
+  ],
+  [
+   "",
+   "anta07c",
+   "Calf girth to nearest cm at visit 1"
+  ],
+  [
+   "",
+   "anta08",
+   "Wrist breadth to the nearest mm at visit 1"
+  ],
+  [
+   "",
+   "erha21",
+   "Heart rate per minute (visit 1)"
+  ],
+  [
+   "",
+   "hema09",
+   "Fibrinogen value at visit 1"
+  ],
+  [
+   "",
+   "hmta03",
+   "White blood count at visit 1"
+  ],
+  [
+   "",
+   "hom10d",
+   "Stroke ever diagnosed"
+  ],
+  [
+   "",
+   "mi04",
+   "MI [myocardial infarction, heart attack] by December 31, 2004"
+  ],
+  [
+   "",
+   "fatchd04",
+   "Fatal CHD [coronary heart disease] by December 31, 2004"
+  ],
+  [
+   "",
+   "inc_by04",
+   "MI  [myocardial infarction], heart attack]or fatal CHD [coronary heart disease] by December 31, 2004"
+  ],
+  [
+   "",
+   "in_by04p",
+   "MI [myocardial infarction, heart attack], fatal CHD [coronary heart disease], or revascularization procedure by December 31, 2004"
+  ],
+  [
+   "",
+   "in_04s",
+   "MI [myocardial infarction, heart attack], fatal CHD [coronary heart disease], or silent MI detected by ECG by December 31, 2004"
+  ],
+  [
+   "",
+   "in_04sp",
+   "MI [myocardial infarction, heart attack], fatal CHD [coronary heart disease], silent MI detected by ECG, or revascularization procedure by December 31, 2004"
+  ],
+  [
+   "",
+   "dead04",
+   "Death by December 31, 2004"
+  ],
+  [
+   "",
+   "futimed",
+   "Follow-up time for DEAD04 (death by December 31, 2004) and for FATCHD04 (fatal CHD [coronary heart disease] by December 31, 2004)"
+  ],
+  [
+   "",
+   "futime",
+   "Follow-up time for INC_BY04 (MI [myocardial infarction, heart attack] or fatal CHD [coronary heart disease] by December 31, 2004)"
+  ],
+  [
+   "",
+   "futimes",
+   "Follow-up time for IN_04S (MI [myocardial infarction, heart attack], fatal CHD [coronary heart disease], or silent MI detected by ECG by December 31, 2004)"
+  ],
+  [
+   "",
+   "futimea",
+   "Follow-up time for IN_04SP (MI [myocardial infarction, heart attack], fatal CHD [coronary heart disease], silent MI detected by ECG, or revascularization procedure by December 31, 2004)"
+  ],
+  [
+   "",
+   "futimep",
+   "Follow-up time for IN_BY04P (MI [myocardial infarction, heart attack], fatal CHD [coronary heart disease], or revascularization procedure by December 31, 2004)"
+  ],
+  [
+   "",
+   "in04dp",
+   "Definite or probable incident stroke by December 31, 2004"
+  ],
+  [
+   "",
+   "in04isc",
+   "Definite or probable ischemic incident stroke by December 31, 2004"
+  ],
+  [
+   "",
+   "in04hem",
+   "Definite or probable hemorrhagic incident stroke by December 31, 2004"
+  ],
+  [
+   "",
+   "in04chm",
+   "Definite or probable combined ischemic or hemorrhagic incident stroke by December 31, 2004"
+  ],
+  [
+   "",
+   "ft04dp",
+   "Follow-up time for IN04DP (definite or probable incident stroke by December 31, 2004)"
+  ],
+  [
+   "",
+   "ft04isc",
+   "Follow-up time for IN04ISC (definite or probable ischemic incident stroke by December 31, 2004)"
+  ],
+  [
+   "",
+   "ft04hem",
+   "Follow-up time for IN04HEM (definite or probable hemorrhagic incident stroke by December 31, 2004)"
+  ],
+  [
+   "",
+   "ft04chm",
+   "Follow-up time for IN04CHM (definite or probable combined ischemic or hemorrhagic incident stroke by December 31, 2004)"
+  ],
+  [
+   "",
+   "sbpa21",
+   "Systolic blood pressure (average of 2nd and 3rd readings) at visit 1"
+  ],
+  [
+   "",
+   "sbpa22",
+   "Diastolic blood pressure (average of 2nd and 3rd readings) at visit 1"
+  ],
+  [
+   "",
+   "tiab01",
+   "Told by physician had stroke/TIA [transient ischemic attack]"
+  ],
+  [
+   "",
+   "tcal",
+   "Daily energy intake (kcal)"
+  ],
+  [
+   "",
+   "prot",
+   "Protein (g) [daily nutrient intake]"
+  ],
+  [
+   "",
+   "carb",
+   "Carbohydrate (g), [daily nutrient intake]"
+  ],
+  [
+   "",
+   "dfib",
+   "Dietary fiber (g) [daily nutrient intake]"
+  ],
+  [
+   "",
+   "calc",
+   "Calcium (mg), [daily nutrient intake]"
+  ],
+  [
+   "",
+   "magn",
+   "Magnesium (mg)"
+  ],
+  [
+   "",
+   "pota",
+   "Potassium (mg) [daily nutrient intake]"
+  ],
+  [
+   "",
+   "sfat",
+   "Saturated fatty acid (g) [daily nutrient intake]"
+  ],
+  [
+   "",
+   "mfat",
+   "Monounsaturated fatty acid (g)"
+  ],
+  [
+   "",
+   "pfat",
+   "Polyunsaturated fatty acid (g) [daily nutrient intake]"
+  ],
+  [
+   "",
+   "tfat",
+   "Total fat (g)"
+  ],
+  [
+   "",
+   "p_tfat",
+   "Total fat (%kcal) [percentages of daily total energy intake from total fat]"
+  ],
+  [
+   "",
+   "p_prot",
+   "Protein (%kcal) [percentages of daily total energy intake from protein]"
+  ],
+  [
+   "",
+   "p_carb",
+   "Carbohydrate (%kcal) [percentages of daily total energy intake from carbohydrate]"
+  ],
+  [
+   "",
+   "p_sfat",
+   "Saturated fatty acid (%kcal) [percentages of daily total energy intake from saturated fat]"
+  ],
+  [
+   "",
+   "p_mfat",
+   "Monounsaturated fatty acid (%kcal) [percentages of daily total energy intake from monounsaturated fat]"
+  ],
+  [
+   "",
+   "p_pfat",
+   "Polyunsaturated fatty acid (%kcal) [percentages of daily total energy intake from polyunsaturated fat]"
+  ],
+  [
+   "",
+   "keys",
+   "Keys score"
+  ],
+  [
+   "",
+   "centerid",
+   "ARIC [The Atherosclerosis Risk in Communities] field center"
+  ],
+  [
+   "",
+   "futimemi",
+   "Follow-up time for MI04 (MI [myocardial infarction, heart attack] by December 31, 2004)"
+  ],
+  [
+   "",
+   "v1year",
+   "Visit 1, year visit took place"
+  ],
+  [
+   "",
+   "v1month",
+   "Visit 1 - month visit took place"
+  ],
+  [
+   "",
+   "dm_inc",
+   "Incident diabetes indicator"
+  ],
+  [
+   "",
+   "futimedm",
+   "Follow-up time for incident diabetes"
+  ],
+  [
+   "",
+   "dmleft",
+   "Time to last visit without diabetes"
+  ],
+  [
+   "",
+   "dmright",
+   "Time to first visit with diabetes"
+  ],
+  [
+   "",
+   "dmvisit",
+   "Visit at which diabetes ascertained"
+  ],
+  [
+   "",
+   "dm_class",
+   "Diabetes status classification of subject"
+  ],
+  [
+   "",
+   "anksbp13",
+   "Redefined supine ankle SBP [systolic blood pressure] at visit 1"
+  ],
+  [
+   "",
+   "armsbp13",
+   "Redefined supine brachial SBP [systolic blood pressure] at visit 1"
+  ],
+  [
+   "",
+   "abi04",
+   "Ankle-brachial index at visit 1, (Definition 4)"
+  ],
+  [
+   "",
+   "chma05",
+   "Sodium in mmol/L at visit 1"
+  ],
+  [
+   "",
+   "chma06",
+   "Potassium in mmol/L at visit 1"
+  ],
+  [
+   "",
+   "chma09",
+   "Creatinine in mg/dl at visit 1"
+  ],
+  [
+   "",
+   "chma10",
+   "Calcium in mg/dl at visit 1"
+  ],
+  [
+   "",
+   "chma11",
+   "Magnesium in meq/l at visit 1"
+  ],
+  [
+   "",
+   "chma12",
+   "Phosphorus in mg/dl at visit 1"
+  ],
+  [
+   "",
+   "chma15",
+   "Uric acid in mg/dl at visit 1"
+  ],
+  [
+   "",
+   "prevhf01",
+   "Prevalent heart failure at visit 1"
+  ],
+  [
+   "",
+   "nlvhsc01",
+   "Cornell voltage in mm (visit 1)"
+  ],
+  [
+   "",
+   "clvh01",
+   "LVH [left ventricular hypertrophy] present by Cornell definition (visit 1)"
+  ],
+  [
+   "",
+   "prevmi05",
+   "Prevalent MI [myocardial infarction, heart attack] (composite ECG [electroencephalogram]or medical history)"
+  ],
+  [
+   "",
+   "roseic03",
+   "Rose intermittent claudication at visit 1, Definition 3"
+  ],
+  [
+   "",
+   "plaque01",
+   "Plaque in any site (visit 1)"
+  ],
+  [
+   "",
+   "plaque03",
+   "Alt plaque in any site (visit 1)"
+  ],
+  [
+   "",
+   "ecgra274",
+   "P-R interval (visit 1) [electrocardiography related variable]"
+  ],
+  [
+   "",
+   "ecgra277",
+   "QRS interval (visit 1) [electrocardiography related variable]"
+  ],
+  [
+   "",
+   "erha18",
+   "QT interval duration in millisecond (visit 1)"
+  ],
+  [
+   "",
+   "erha20",
+   "R-R (M.M.) (visit 1)"
+  ],
+  [
+   "",
+   "hema07",
+   "Factor VIII: C value at visit 1"
+  ],
+  [
+   "",
+   "hema11",
+   "Factor VII value at visit 1"
+  ],
+  [
+   "",
+   "hema17",
+   "Von Willebrand's Factor value at visit 1"
+  ],
+  [
+   "",
+   "hmta01",
+   "Hematocrit at visit 1"
+  ],
+  [
+   "",
+   "hmta02",
+   "Hemoglobin at visit 1"
+  ],
+  [
+   "",
+   "hom10e",
+   "Diabetes ever diagnosed (visit 1)"
+  ],
+  [
+   "",
+   "hom29",
+   "Age 1st regularly smoked cigarettes (visit 1)"
+  ],
+  [
+   "",
+   "hom35",
+   "Overall number of cigarettes per day (visit 1)"
+  ],
+  [
+   "",
+   "mhxa33",
+   "Leg pain while walking at visit 1"
+  ],
+  [
+   "",
+   "mhxa34",
+   "Leg pain sitting still-standing at visit 1"
+  ],
+  [
+   "",
+   "rhxa02",
+   "Number of pregnancies (visit 1)"
+  ],
+  [
+   "",
+   "rhxa11",
+   "Ever taken birth control pills  (visit 1)"
+  ],
+  [
+   "",
+   "ubmd03",
+   "Reader ID"
+  ],
+  [
+   "",
+   "ubmd04",
+   "Sonographer ID"
+  ],
+  [
+   "",
+   "lopamx45",
+   "Maximum far wall width (L common carotid:  opt ang)"
+  ],
+  [
+   "",
+   "lanamx45",
+   "Maximum far wall width (L common carotid: anterior angle)"
+  ],
+  [
+   "",
+   "lpoamx45",
+   "Maximum far wall width (L common carotid: pst ang)"
+  ],
+  [
+   "",
+   "lbiamx45",
+   "Maximum far wall width (L bifurcation)"
+  ],
+  [
+   "",
+   "linamx45",
+   "Maximum far wall width (L internal carotid)"
+  ],
+  [
+   "",
+   "ropamx45",
+   "Maximum far wall width (R common carotid: opt ang)"
+  ],
+  [
+   "",
+   "ranamx45",
+   "Maximum far wall width (R common carotid: an ang)"
+  ],
+  [
+   "",
+   "rpoamx45",
+   "Maximum far wall width (R common carotid: pst ang)"
+  ],
+  [
+   "",
+   "rbiamx45",
+   "Maximum far wall width (R bifurcation)"
+  ],
+  [
+   "",
+   "rinamx45",
+   "Maximum far wall width (R internal carotid)"
+  ],
+  [
+   "",
+   "lopaav45",
+   "Average far wall width (L common carotid: opt ang)"
+  ],
+  [
+   "",
+   "lanaav45",
+   "Average far wall width (L common carotid: anterior angle)"
+  ],
+  [
+   "",
+   "lpoaav45",
+   "Average far wall width (L common carotid: pst ang)"
+  ],
+  [
+   "",
+   "lbiaav45",
+   "Average fall wall width (L bifurcation)"
+  ],
+  [
+   "",
+   "linaav45",
+   "Average far wall width (L internal carotid)"
+  ],
+  [
+   "",
+   "ropaav45",
+   "Average far wall width (R common carotid: opt ang)"
+  ],
+  [
+   "",
+   "ranaav45",
+   "Average far wall width (R common carotid: ant ang)"
+  ],
+  [
+   "",
+   "rpoaav45",
+   "Average far wall width (R common carotid: pst ang)"
+  ],
+  [
+   "",
+   "rbiaav45",
+   "Average far wall width (R bifurcation)"
+  ],
+  [
+   "",
+   "rinaav45",
+   "Average far wall width (R internal carotid)"
+  ],
+  [
+   "",
+   "lopada45",
+   "Derived average far wall thickness (L opt)"
+  ],
+  [
+   "",
+   "ropada45",
+   "Derived average far wall thickness (R opt)"
+  ],
+  [
+   "",
+   "lbiada45",
+   "Derived average far wall thickness (L bifurcation)"
+  ],
+  [
+   "",
+   "rbiada45",
+   "Derived average far wall thickness (R bifurcation)"
+  ],
+  [
+   "",
+   "linada45",
+   "Derived average far wall thickness (L internal carotid)"
+  ],
+  [
+   "",
+   "rinada45",
+   "Derived average far wall thickness (R internal carotid)"
+  ],
+  [
+   "",
+   "lopawa45",
+   "Weight for derived average far wall thickness (L opt)"
+  ],
+  [
+   "",
+   "ropawa45",
+   "Weight for derived average far wall thickness (R opt)"
+  ],
+  [
+   "",
+   "lbiawa45",
+   "Weight for derived average far wall thickness (L bifurcation) [LBIADA45]"
+  ],
+  [
+   "",
+   "rbiawa45",
+   "Weight for Derived average far wall thickness (R bifurcation)"
+  ],
+  [
+   "",
+   "linawa45",
+   "Weight for [LINADA45]"
+  ],
+  [
+   "",
+   "rinawa45",
+   "Weight for derived average far wall thickness (R internal carotid)"
+  ],
+  [
+   "",
+   "sum45_1",
+   "Mean of the DA45 variables"
+  ],
+  [
+   "",
+   "lopart45",
+   "Derived average far wall thickness (L opt)"
+  ],
+  [
+   "",
+   "ropart45",
+   "Derived average far wall thickness (R opt)"
+  ],
+  [
+   "",
+   "lbiart45",
+   "Derived average far wall thickness (L bifurcation)"
+  ],
+  [
+   "",
+   "rbiart45",
+   "Derived average far wall thickness (R bifurcation)"
+  ],
+  [
+   "",
+   "linart45",
+   "Derived average far wall thickness (L internal carotid)"
+  ],
+  [
+   "",
+   "rinart45",
+   "Derived average far wall thickness (R internal carotid)"
+  ],
+  [
+   "",
+   "lopawt45",
+   "Weight for derived average far wall thickness (L opt)"
+  ],
+  [
+   "",
+   "ropawt45",
+   "Weight for derived average far wall thickness (R opt)"
+  ],
+  [
+   "",
+   "lbiawt45",
+   "Weight for derived average far wall thickness (L bifurcation) [LBIART45]"
+  ],
+  [
+   "",
+   "rbiawt45",
+   "Weight for Derived average far wall thickness (R bifurcation)"
+  ],
+  [
+   "",
+   "linawt45",
+   "Weight for [LINART45]"
+  ],
+  [
+   "",
+   "rinawt45",
+   "Weight for derived average far wall thickness (R internal carotid)"
+  ],
+  [
+   "",
+   "mna45_1",
+   "Mean of the RT45 variables"
+  ],
+  [
+   "",
+   "chmb07",
+   "Glucose in mg/dl at visit 2 (Dec Pt Req Q7)"
+  ],
+  [
+   "",
+   "v2age22",
+   "Age at visit 2"
+  ],
+  [
+   "",
+   "diabts23",
+   "Diabts22 [diabetes - lower cut point 140 mg/dL, phd2067] using chmb07=126"
+  ],
+  [
+   "",
+   "fast0823",
+   "Fasting time of 8 hours or more, Definition 2, at visit 2"
+  ],
+  [
+   "",
+   "hhxb05d",
+   "Diabetes ever diagnosed (visit 2)"
+  ],
+  [
+   "",
+   "hmtb01",
+   "Hematocrit at visit 2"
+  ],
+  [
+   "",
+   "hmtb02",
+   "Hemoglobin at visit 2"
+  ],
+  [
+   "",
+   "hmtb13",
+   "Mean corpuscular volume (MCV) at visit 2"
+  ],
+  [
+   "",
+   "bpua02",
+   "Ankle systolic BP [blood pressure] at visit 3"
+  ],
+  [
+   "",
+   "armsbp33",
+   "Redefined supine brachial SBP [systolic blood pressure] at visit 3"
+  ],
+  [
+   "",
+   "abi34",
+   "Ankle-brachial index at visit 3, (Definition 4)"
+  ],
+  [
+   "",
+   "legsam13",
+   "Same leg-ankle blood pressure at visit 1 and visit 3"
+  ],
+  [
+   "",
+   "amha1a",
+   "Age where subject first told had diabetes [Q1A] at visit 3"
+  ],
+  [
+   "",
+   "v3age31",
+   "Age at visit 3"
+  ],
+  [
+   "",
+   "diabts34",
+   "Diabetes using lower cut point 126 mg/dL at visit 3"
+  ],
+  [
+   "",
+   "fast0834",
+   "Fasting time of 8 hours or more at visit 3"
+  ],
+  [
+   "",
+   "lipc4a",
+   "Glucose in mg/dl [Q4A] at visit 3"
+  ],
+  [
+   "",
+   "phxa8k",
+   "Diabetes ever diagnosed (visit 3)"
+  ],
+  [
+   "",
+   "bpub02",
+   "Ankle systolic BP [blood pressure] at visit 4"
+  ],
+  [
+   "",
+   "armsbp43",
+   "Redefined supine brachial SBP [systolic blood pressure] at visit 4"
+  ],
+  [
+   "",
+   "abi44",
+   "Ankle-brachial index at visit 4, (Definition 4)"
+  ],
+  [
+   "",
+   "legsam14",
+   "Same leg-ankle blood pressure at visit 1 and visit 4"
+  ],
+  [
+   "",
+   "legsam34",
+   "Same leg - ankle blood pressure at visit 3 and visit 4"
+  ],
+  [
+   "",
+   "ethanl41",
+   "Usual ethanol intake in g/week at visit 4"
+  ],
+  [
+   "",
+   "bmi41",
+   "Body mass index in kg/(m*m) at visit 4"
+  ],
+  [
+   "",
+   "fast0841",
+   "Fasting time of 8 hours or more at visit 4"
+  ],
+  [
+   "",
+   "diabts42",
+   "Diabetes using lower cut point 126 mg/dL at visit 4"
+  ],
+  [
+   "",
+   "v4age41",
+   "Age at visit 4"
+  ],
+  [
+   "",
+   "hyptmdcode41",
+   "Hypertension lowering medication within past 2 weeks at visit 4"
+  ],
+  [
+   "",
+   "lipd4a",
+   "Fasting glucose (value) [Q4A] at visit 4"
+  ],
+  [
+   "",
+   "lipd5a",
+   "Two-our glucose (value) [Q5A] at visit 4"
+  ],
+  [
+   "",
+   "lipd6a",
+   "Creatinine (value) [Q6A] at visit 4"
+  ],
+  [
+   "",
+   "lipd7a",
+   "Insulin (value) [Q7A] at visit 4"
+  ],
+  [
+   "",
+   "mhqa6a",
+   "Ever told had gout [Q6A] at visit 4"
+  ],
+  [
+   "",
+   "phxb6c",
+   "Diabetes ever diagnosed (visit 4)"
+  ],
+  [
+   "",
+   "sbpd19",
+   "1st and 2nd systolic blood pressure average [Q19] at visit 4"
+  ],
+  [
+   "",
+   "sbpd20",
+   "1st and 2nd diastolic blood pressure average [Q20] at visit 4"
+  ],
+  [
+   "",
+   "aspirincode01",
+   "Used aspirin-containing analgesics in last 2 weeks, based on 2004 Med Code, (visit 1)"
+  ],
+  [
+   "",
+   "statincode01",
+   "Used statin at visit 1 in last 2 weeks based on 2004 Med Code"
+  ],
+  [
+   "",
+   "afinc",
+   "Incidence of atrial fibrillation<"
+  ],
+  [
+   "",
+   "futimeaf",
+   "Definite time for incidence of AF [atrial fibrillation]"
+  ],
+  [
+   "",
+   "hscrp",
+   "HsCRP [high sensitivity C-reactive protein assay] in mg/L at visit 4"
+  ],
+  [
+   "",
+   "albfinal",
+   "Visit 4, urine albumin [Visit 4]"
+  ],
+  [
+   "",
+   "creafinal",
+   "Visit 4, urine creatinine"
+  ],
+  [
+   "",
+   "acrfinal",
+   "Visit 4, urine albumin to creatinine ratio"
+  ],
+  [
+   "",
+   "ubmd05days",
+   "Time from visit 1 to ultrasound scan in days"
+  ],
+  [
+   "",
+   "daysv1tov2",
+   "Time from visit 1 to visit 2 in days"
+  ],
+  [
+   "",
+   "daysv1tov3",
+   "Time from visit 1 to visit 3 in days"
+  ],
+  [
+   "",
+   "daysv1tov4",
+   "Time from visit 1 to visit 4 in days"
+  ],
+  [
+   "",
+   "v2year",
+   "Visit 2, year visit took place"
+  ],
+  [
+   "",
+   "v2month",
+   "Visit 2, month visit took place"
+  ],
+  [
+   "",
+   "v3year",
+   "Visit 3, year visit took place"
+  ],
+  [
+   "",
+   "v3month",
+   "Visit 3, month visit took place"
+  ],
+  [
+   "",
+   "v4year",
+   "Visit 4, year visit took place"
+  ],
+  [
+   "",
+   "v4month",
+   "Visit 4, month visit took place"
+  ],
+  [
+   "",
+   "centeridv2",
+   "Field Center at visit 2"
+  ],
+  [
+   "",
+   "centeridv3",
+   "Field Center at visit 3"
+  ],
+  [
+   "",
+   "centeridv4",
+   "Field Center at visit 4"
+  ],
+  [
+   "",
+   "db_ret",
+   "Diabetic retinopathy (visit 3)"
+  ],
+  [
+   "",
+   "prlf_db_ret",
+   "Proliferative diabetic retinopathy at visit 3 at visit 3"
+  ],
+  [
+   "",
+   "macula_edema",
+   "Macular edema in diabetics at visit 3"
+  ],
+  [
+   "",
+   "v1_db_med",
+   "Self-reported diabetic medicines at visit 1"
+  ],
+  [
+   "",
+   "v2_db_med",
+   "Self-reported diabetic medications at visit 2"
+  ],
+  [
+   "",
+   "v3_db_med",
+   "Self-reported diabetic medications at visit 3"
+  ],
+  [
+   "",
+   "v4_db_med",
+   "Self-reported diabetic medications at visit 4"
+  ],
+  [
+   "",
+   "v2cvdcrsweight",
+   "Visit 2, CVD [cardiovascular disease] cohort random sample stratum weight"
+  ],
+  [
+   "",
+   "v2cvdcrsstrata",
+   "Visit 2, CVD [cardiovascular disease] cohort random sample stratum"
+  ],
+  [
+   "",
+   "v2crp",
+   "HsCRP [high sensitivity C-reactive protein assay] in mg/L in visit 2 CVD [cardiovascular disease] cohort random sample"
+  ],
+  [
+   "",
+   "v2icam",
+   "SICAM-1 in ng/mL in visit 2, CVD [cardiovascular disease] cohort random sample"
+  ],
+  [
+   "",
+   "v2lppla2",
+   "OpPla2 in mg/L in visit 2, CVD [cardiovascular disease] cohort random sample"
+  ],
+  [
+   "",
+   "crsv2cvd",
+   "In visit 2 CVD [cardiovascular disease] cohort random sample (V2 CVD CRS)"
+  ],
+  [
+   "",
+   "crsv1dm",
+   "In visit 1 diabetes cohort random sample (V1 DM CRS)"
+  ],
+  [
+   "",
+   "v1dmcrsweight",
+   "Visit 1, Diabetes Mellitus cohort random sample stratum weight"
+  ],
+  [
+   "",
+   "v1il6",
+   "IL6 in pg/ml in visit 1, Diabetes Mellitus cohort random sample"
+  ],
+  [
+   "",
+   "v1dmcrsstrata",
+   "Visit 1, Diabetes Mellitus cohort random sample stratum"
+  ],
+  [
+   "",
+   "v1cvdcrsweight",
+   "Visit 1, CVD [cardiovascular disease] cohort random sample stratum weight"
+  ],
+  [
+   "",
+   "crsv1cvd",
+   "In visit 1 CVD [cardiovascular disease] cohort random sample (V1 CVD CRS)"
+  ],
+  [
+   "",
+   "v1cvdcrsstrata",
+   "Visit 1, CVD [cardiovascular disease] cohort random sample stratum"
+  ],
+  [
+   "",
+   "v1mcp1",
+   "MCP1 in visit 1 CVD [cardiovascular disease] cohort random sample"
+  ],
+  [
+   "",
+   "v1pselectin",
+   "P-Selectin in visit 1 CVD [cardiovascular disease] cohort random sample"
+  ],
+  [
+   "",
+   "v1crp",
+   "CRP [C-reactive protein] in visit 1 CVD [cardiovascular disease] cohort random sample"
+  ],
+  [
+   "",
+   "v1ddimer",
+   "D-dimer in visit 1,  CVD [cardiovascular disease] cohort random sample"
+  ],
+  [
+   "",
+   "v1pai1",
+   "PAI-1 in visit 1 CVD [cardiovascular disease] cohort random sample"
+  ],
+  [
+   "",
+   "v1fviia",
+   "Factor VIIa in visit 1 CVD [cardiovascular disease] cohort random sample"
+  ],
+  [
+   "",
+   "v1fviiag",
+   "Factor VIIag in visit 1 CVD [cardiovascular disease] cohort random sample"
+  ],
+  [
+   "",
+   "SUBJECT_ID",
+   "De-identified participant ID"
+  ],
+  [
+   "",
+   "work_i03",
+   "Physical activity at work index, definition 3"
+  ],
+  [
+   "",
+   "elevel01",
+   "Education level, definition 1, at visit 1"
+  ],
+  [
+   "",
+   "elevel02",
+   "Education level, definition 2, at visit 1"
+  ],
+  [
+   "",
+   "chma13",
+   "Albumin in gm/dl at visit 1"
+  ],
+  [
+   "",
+   "chma14",
+   "Total protein in gm/dl at visit 1"
+  ],
+  [
+   "",
+   "dtia39",
+   "Consumed chocolate bar or pieces [in the past year]"
+  ],
+  [
+   "",
+   "dtia61",
+   "Consumed coffee [in the past year]"
+  ],
+  [
+   "",
+   "dtia62",
+   "Consumed hot or iced tea [in the past year]"
+  ],
+  [
+   "",
+   "dtia63",
+   "Consumed low calorie soft drinks [in the past year]"
+  ],
+  [
+   "",
+   "dtia64",
+   "Consumed regular soft drinks [in the past year]"
+  ],
+  [
+   "",
+   "dtia65",
+   "Consumed fruit-flavored punch [in the past year]"
+  ],
+  [
+   "",
+   "dtia90",
+   "Drink alcoholic beverages"
+  ],
+  [
+   "",
+   "dtia91",
+   "Consumed alcoholic beverages"
+  ],
+  [
+   "",
+   "dtia92",
+   "Number of years stopped drinking"
+  ],
+  [
+   "",
+   "dtia93",
+   "Number of years that you drank"
+  ],
+  [
+   "",
+   "dtia94a",
+   "Drink wine?"
+  ],
+  [
+   "",
+   "dtia94b",
+   "Drink beer?"
+  ],
+  [
+   "",
+   "dtia94c",
+   "Drinks made from hard liquor?"
+  ],
+  [
+   "",
+   "dtia94d",
+   "Drink others"
+  ],
+  [
+   "",
+   "dtia94e",
+   "List other drinks (specify)"
+  ],
+  [
+   "",
+   "dtia95",
+   "Number of drinks per week consumed"
+  ],
+  [
+   "",
+   "dtia96",
+   "Number of glasses wine consumed per week"
+  ],
+  [
+   "",
+   "dtia97",
+   "Number of cans of beer consumed per week"
+  ],
+  [
+   "",
+   "dtia98",
+   "Number of hard liquor drinks per week"
+  ],
+  [
+   "",
+   "dtia99",
+   "Number of drinks in the past 24 hours"
+  ],
+  [
+   "",
+   "dtia100a",
+   "Drank wine in the past 24 hours"
+  ],
+  [
+   "",
+   "dtia100b",
+   "Drank beer in the past 24 hours"
+  ],
+  [
+   "",
+   "dtia100c",
+   "Drank liquor in the past 24 hours"
+  ],
+  [
+   "",
+   "dtia101",
+   "Weight at the age of 25"
+  ],
+  [
+   "",
+   "ecgra078",
+   "Heart rate per minute (visit 1) [electrocardiography related variable]"
+  ],
+  [
+   "",
+   "ecgra275",
+   "Q-T interval (visit 1) [electrocardiography related variable]"
+  ],
+  [
+   "",
+   "hom31",
+   "Age stopped smoking cigarettes (visit 1)"
+  ],
+  [
+   "",
+   "hom32",
+   "Number of cigarettes per day (visit 1)"
+  ],
+  [
+   "",
+   "bmi21",
+   "Body mass index in kg/(m*m) at visit 2"
+  ],
+  [
+   "",
+   "mntrcp21",
+   "Mean triceps skinfold in mm at visit 2"
+  ],
+  [
+   "",
+   "mnsscp21",
+   "Mean subscapular skinfold in mm at visit 2"
+  ],
+  [
+   "",
+   "wsthpr21",
+   "Waist-to-hip ratio at visit 2"
+  ],
+  [
+   "",
+   "antb01",
+   "Weight to the nearest lb at visit 2"
+  ],
+  [
+   "",
+   "antb04a",
+   "Waist girth to nearest cm at visit 2"
+  ],
+  [
+   "",
+   "antb04b",
+   "Hip girth to nearest cm at visit 2"
+  ],
+  [
+   "",
+   "chmb08",
+   "Creatinine in mg/dl at visit 2"
+  ],
+  [
+   "",
+   "hhxb44",
+   "Have you ever smoked cigarettes (visit 2)"
+  ],
+  [
+   "",
+   "hhxb45",
+   "Do you smoke cigarettes now (visit 2)"
+  ],
+  [
+   "",
+   "hhxb46",
+   "When smoked last cigarette (visit 2)"
+  ],
+  [
+   "",
+   "hhxb47",
+   "Prior quitting, number of cigarettes per day (visit 2)"
+  ],
+  [
+   "",
+   "hhxb48",
+   "Number of cigarettes smoked per day now (visit 2)"
+  ],
+  [
+   "",
+   "bmi32",
+   "Body mass index in kg/(m*m) at visit 3"
+  ],
+  [
+   "",
+   "wsthpr31",
+   "Waist-to-hip ratio at visit 3"
+  ],
+  [
+   "",
+   "antc1",
+   "Standing height to nearest cm at visit 3"
+  ],
+  [
+   "",
+   "antc2",
+   "Weight to the nearest lb at visit 3"
+  ],
+  [
+   "",
+   "antc3a",
+   "Waist girth to nearest cm at visit 3"
+  ],
+  [
+   "",
+   "antc3b",
+   "Hip girth to nearest cm at visit 3"
+  ],
+  [
+   "",
+   "phxa25",
+   "Ever smoke cigarettes (visit 3)"
+  ],
+  [
+   "",
+   "phxa27",
+   "Do you now smoke cigarettes (visit 3)"
+  ],
+  [
+   "",
+   "phxa28",
+   "When did you smoke last cigarette (visit 3)"
+  ],
+  [
+   "",
+   "phxa30",
+   "Cigarettes smoked per day now (visit 3)"
+  ],
+  [
+   "",
+   "phxa29",
+   "Prior to quitting, number of cigarettes per day (visit 3)"
+  ],
+  [
+   "",
+   "wsthpr41",
+   "Waist-to-hip ratio at visit 4"
+  ],
+  [
+   "",
+   "antd1",
+   "Standing height to nearest cm at visit 4"
+  ],
+  [
+   "",
+   "antd2",
+   "Weight to nearest lb at visit 4"
+  ],
+  [
+   "",
+   "antd3a",
+   "Waist girth to nearest cm at visit 4"
+  ],
+  [
+   "",
+   "antd3b",
+   "Hip girth to nearest cm at visit 4"
+  ],
+  [
+   "",
+   "phxb7",
+   "Ever smoked cigarettes (visit 4)"
+  ],
+  [
+   "",
+   "phxb8",
+   "Do you now smoke cigarettes (visit 4)"
+  ],
+  [
+   "",
+   "phxb9",
+   "When did you smoke last cigarette (visit 4)"
+  ],
+  [
+   "",
+   "phxb10",
+   "Prior to quitting, number of cigarettes per day (visit 4)"
+  ],
+  [
+   "",
+   "phxb11",
+   "Cigarettes smoked per day now (visit 4)"
+  ],
+  [
+   "",
+   "v1marital",
+   "Marital status at visit 1"
+  ],
+  [
+   "",
+   "warfv1",
+   "Warfarin use (visit 1)"
+  ],
+  [
+   "",
+   "warfv2",
+   "Warfarin use (visit 2)"
+  ],
+  [
+   "",
+   "warfv3",
+   "Warfarin use (visit 3)"
+  ],
+  [
+   "",
+   "warfv4",
+   "Warfarin use (visit 4)"
+  ],
+  [
+   "",
+   "afprev",
+   "Prevalent atrial fibrillation or missing ECG electroencephalogram information at baseline"
+  ],
+  [
+   "",
+   "legank_lr01",
+   "Leg for ankle BP [blood pressure] at visit 1"
+  ],
+  [
+   "",
+   "legank_lr31",
+   "Leg for ankle BP [blood pressure] at visit 3, Definition 1"
+  ],
+  [
+   "",
+   "legank_lr41",
+   "Leg for ankle BP [blood pressure] at visit 4, Definition 1"
+  ],
+  [
+   "",
+   "SUBJECT_ID",
+   "PARTICIPANT ID"
+  ],
+  [
+   "",
+   "visit",
+   "JHS Exam Visit Number"
+  ],
+  [
+   "",
+   "ageIneligible",
+   "Outside of Original Target Enrollment Age"
+  ],
+  [
+   "",
+   "FastHours",
+   "Fasting Time (in hours)"
+  ],
+  [
+   "",
+   "sex",
+   "Participant Sex"
+  ],
+  [
+   "",
+   "alc",
+   "Alcohol drinking in the past 12 months (Y/N)"
+  ],
+  [
+   "",
+   "alcw",
+   "Average number of drinks per week in the past 12 months"
+  ],
+  [
+   "",
+   "currentSmoker",
+   "Indication of participant's current cigarette smoking status"
+  ],
+  [
+   "",
+   "everSmoker",
+   "Indication of whether the participant has ever smoked cigarettes"
+  ],
+  [
+   "",
+   "weight",
+   "Weight (kg)"
+  ],
+  [
+   "",
+   "height",
+   "Height (cm)"
+  ],
+  [
+   "",
+   "waist",
+   "Waist Circumference (cm)"
+  ],
+  [
+   "",
+   "neck",
+   "Neck Circumference (cm)"
+  ],
+  [
+   "",
+   "BMI",
+   "Body Mass Index (kg/m^2)"
+  ],
+  [
+   "",
+   "bsa",
+   "Calculated Body Surface Area (m^2)"
+  ],
+  [
+   "",
+   "BPmeds",
+   "Blood Pressure Medication Status (Y/N)"
+  ],
+  [
+   "",
+   "DMmedsOral",
+   "Diabetic Oral Medication Status (Y/N)"
+  ],
+  [
+   "",
+   "DMmedsIns",
+   "Diabetic Insulin Medication Status (Y/N)"
+  ],
+  [
+   "",
+   "DMmeds",
+   "Diabetic Medication Status (Y/N)"
+  ],
+  [
+   "",
+   "statinMeds",
+   "Statin Medication Status (Y/N)"
+  ],
+  [
+   "",
+   "betaBlkMeds",
+   "Beta Blocker Medication Status (Y/N)"
+  ],
+  [
+   "",
+   "calBlkMeds",
+   "Calcium Channel Blocker Medication Status (Y/N)"
+  ],
+  [
+   "",
+   "diureticMeds",
+   "Diuretic Medication Status (Y/N)"
+  ],
+  [
+   "",
+   "antiArythMeds",
+   "Antiarrhythmic Medication Status (Y/N)"
+  ],
+  [
+   "",
+   "BPmedsSelf",
+   "Self-Reported BP Medication Status (Y/N)"
+  ],
+  [
+   "",
+   "dmMedsSelf",
+   "Self-Reported Diabetic Medication Status (Y/N)"
+  ],
+  [
+   "",
+   "statinMedsSelf",
+   "Self-Reported Statin Medication Status (Y/N)"
+  ],
+  [
+   "",
+   "antiArythMedsSelf",
+   "Self-Reported Antiarrhythmic Medication Status (Y/N)"
+  ],
+  [
+   "",
+   "sbp",
+   "Systolic Blood Pressure (mmHg)"
+  ],
+  [
+   "",
+   "dbp",
+   "Diastolic Blood Pressure (mmHg)"
+  ],
+  [
+   "",
+   "HTN",
+   "Hypertension Status"
+  ],
+  [
+   "",
+   "abi",
+   "Ankle Brachial Index"
+  ],
+  [
+   "",
+   "HbA1c",
+   "NGSP Hemoglobin A1c (%)"
+  ],
+  [
+   "",
+   "FPG",
+   "Fasting Plasma Glucose Level (mg/dL)"
+  ],
+  [
+   "",
+   "HbA1cIFCC",
+   "IFCC Hemoglobin A1c (mmol/mol)"
+  ],
+  [
+   "",
+   "fastingInsulin",
+   "Fasting Insulin (Plasma IU/mL)"
+  ],
+  [
+   "",
+   "Diabetes",
+   "Diabetes Status (ADA 2010)"
+  ],
+  [
+   "",
+   "HOMA_B",
+   "HOMA-B"
+  ],
+  [
+   "",
+   "HOMA_IR",
+   "HOMA-IR"
+  ],
+  [
+   "",
+   "ldl",
+   "Fasting LDL Cholesterol Level (mg/dL)"
+  ],
+  [
+   "",
+   "hdl",
+   "Fasting HDL Cholesterol Level (mg/dL)"
+  ],
+  [
+   "",
+   "trigs",
+   "Fasting Triglyceride Level (mg/dL)"
+  ],
+  [
+   "",
+   "totchol",
+   "Fasting Total Cholesterol (mg/dL)"
+  ],
+  [
+   "",
+   "LEPTIN",
+   "Concentration of Leptin (Plasma ng/mL)"
+  ],
+  [
+   "",
+   "HSCRP",
+   "High Sensitivity C-Reactive Protein (Plasma mg/dL)"
+  ],
+  [
+   "",
+   "ENDOTHELIN",
+   "Endothelin-1 (Plasma pg/mL)"
+  ],
+  [
+   "",
+   "ALDOSTERONE",
+   "Concentration of Aldosterone (Plasma ng/dL)"
+  ],
+  [
+   "",
+   "sCort",
+   "Concentration of Cortisol Levels (Plasma ug/dL)"
+  ],
+  [
+   "",
+   "reninRIA",
+   "Renin Activity RIA (Plasma ng/mL/hr)"
+  ],
+  [
+   "",
+   "reninIRMA",
+   "Renin Mass IRMA (pg/mL)"
+  ],
+  [
+   "",
+   "adiponectin",
+   "Concentration of adiponectin (Plasma ng/mL)"
+  ],
+  [
+   "",
+   "CreatinineU24hr",
+   "24-hour urine creatinine (g/24hr)"
+  ],
+  [
+   "",
+   "AlbuminU24hr",
+   "24-hour urine albumin (mg/24hr)"
+  ],
+  [
+   "",
+   "CreatinineUSpot",
+   "Random spot urine creatinine (mg/dL)"
+  ],
+  [
+   "",
+   "AlbuminUSpot",
+   "Random spot urine albumin (mg/dL)"
+  ],
+  [
+   "",
+   "SCrCC",
+   "CC Calibrated Serum Creatinine (mg/dL)"
+  ],
+  [
+   "",
+   "SCrIDMS",
+   "IDMS Traceable Serum Creatinine (mg/dL)"
+  ],
+  [
+   "",
+   "DialysisEver",
+   "Self-reported dialysis"
+  ],
+  [
+   "",
+   "DialysisDuration",
+   "Duration on dialysis (years)"
+  ],
+  [
+   "",
+   "CKDHx",
+   "Chronic Kidney Disease History"
+  ],
+  [
+   "",
+   "maneuvers",
+   "Successful Spirometry Maneuvers"
+  ],
+  [
+   "",
+   "FVC",
+   "Forced Vital Capacity (L)"
+  ],
+  [
+   "",
+   "FEV1",
+   "Forced Expiratory Volume in 1 Second (L)"
+  ],
+  [
+   "",
+   "FEV6",
+   "Forced Expiratory Volume in 6 Seconds (L)"
+  ],
+  [
+   "",
+   "EF",
+   "Ejection Fraction"
+  ],
+  [
+   "",
+   "DiastLVdia",
+   "Diastolic LV Diameter (mm)"
+  ],
+  [
+   "",
+   "SystLVdia",
+   "Systolic LV Diameter (mm)"
+  ],
+  [
+   "",
+   "LVMecho",
+   "Left Ventricular Mass (g) from Echo"
+  ],
+  [
+   "",
+   "LVMindex",
+   "Left Ventricular Mass Indexed by Height^2.7"
+  ],
+  [
+   "",
+   "RWT",
+   "Relative Wall Thickness"
+  ],
+  [
+   "",
+   "ecgHR",
+   "Heart Rate (bpm)"
+  ],
+  [
+   "",
+   "QRS",
+   "QRS Interval (msec)"
+  ],
+  [
+   "",
+   "QT",
+   "QT Interval (msec)"
+  ],
+  [
+   "",
+   "ConductionDefect",
+   "Conduction Defect"
+  ],
+  [
+   "",
+   "MIant",
+   "ECG determined Anterior MI"
+  ],
+  [
+   "",
+   "MIpost",
+   "ECG determined Posterior MI"
+  ],
+  [
+   "",
+   "MIAntLat",
+   "ECG determined Anterolateral MI"
+  ],
+  [
+   "",
+   "MIecg",
+   "ECG determined MI"
+  ],
+  [
+   "",
+   "Afib",
+   "Atrial Fibrillation"
+  ],
+  [
+   "",
+   "Aflutter",
+   "Atrial Flutter"
+  ],
+  [
+   "",
+   "QTcFram",
+   "Framingham Corrected QT Interval (msec)"
+  ],
+  [
+   "",
+   "QTcBaz",
+   "Bazett Corrected QT Interval (msec)"
+  ],
+  [
+   "",
+   "QTcHod",
+   "Hodge Corrected QT Interval (msec)"
+  ],
+  [
+   "",
+   "QTcFrid",
+   "Fridericia Corrected QT Interval (msec)"
+  ],
+  [
+   "",
+   "CV",
+   "Cornell Voltage (microvolts)"
+  ],
+  [
+   "",
+   "speechLossEver",
+   "History of Speech Loss"
+  ],
+  [
+   "",
+   "visionLossEver",
+   "History of Sudden Loss of Vision"
+  ],
+  [
+   "",
+   "doubleVisionEver",
+   "History of Double Vision"
+  ],
+  [
+   "",
+   "numbnessEver",
+   "History of Numbness"
+  ],
+  [
+   "",
+   "paralysisEver",
+   "History of Paralysis"
+  ],
+  [
+   "",
+   "dizzynessEver",
+   "History of Dizziness"
+  ],
+  [
+   "",
+   "strokeHx",
+   "History of Stroke"
+  ],
+  [
+   "",
+   "MIHx",
+   "Self-Reported History of MI"
+  ],
+  [
+   "",
+   "CardiacProcHx",
+   "Self-Reported history of Cardiac Procedures"
+  ],
+  [
+   "",
+   "CHDHx",
+   "Coronary Heart Disease Status/History"
+  ],
+  [
+   "",
+   "CarotidAngioHx",
+   "Self-Reported history of Carotid Angioplasty"
+  ],
+  [
+   "",
+   "CVDHx",
+   "Cardiovascular Disease History"
+  ],
+  [
+   "",
+   "PrivateIns",
+   "Private Insurance Status"
+  ],
+  [
+   "",
+   "MedicaidIns",
+   "Medicaid Insurance Status"
+  ],
+  [
+   "",
+   "MedicareIns",
+   "Medicare Insurance Status"
+  ],
+  [
+   "",
+   "VAIns",
+   "VA Insurance Status"
+  ],
+  [
+   "",
+   "Insured",
+   "Visit 1 Health Insurance Status"
+  ],
+  [
+   "",
+   "PublicIns",
+   "Public Insurance Status"
+  ],
+  [
+   "",
+   "dailyDiscr",
+   "Everyday Experiences: Score (1-7)"
+  ],
+  [
+   "",
+   "lifetimeDiscrm",
+   "Major Life Events: Score (0-9)"
+  ],
+  [
+   "",
+   "discrmBurden",
+   "Major Life Events: Burden Score (1-4)"
+  ],
+  [
+   "",
+   "perceivedStress",
+   "Total Global Stress Score"
+  ],
+  [
+   "",
+   "weeklyStress",
+   "Weekly Stress Inventory (WSI) Impact Score"
+  ],
+  [
+   "",
+   "idealHealthSMK",
+   "Indicator for Ideal Health via Smoking Status"
+  ],
+  [
+   "",
+   "idealHealthBMI",
+   "Indicator for Ideal Health via BMI Status"
+  ],
+  [
+   "",
+   "idealHealthPA",
+   "Indicator for Ideal Health via Physical Activity Status"
+  ],
+  [
+   "",
+   "idealHealthNutrition",
+   "Indicator for Ideal Health via Nutrition Status"
+  ],
+  [
+   "",
+   "idealHealthChol",
+   "Indicator for Ideal Health via Cholesterol Status"
+  ],
+  [
+   "",
+   "idealHealthBP",
+   "Indicator for Ideal Health via BP Status"
+  ],
+  [
+   "",
+   "idealHealthDM",
+   "Indicator for Ideal Health via Glucose Status"
+  ],
+  [
+   "",
+   "vitaminD2",
+   "25(OH) Vitamin D2 (ng/mL)"
+  ],
+  [
+   "",
+   "vitaminD3",
+   "25(OH) Vitamin D3 (ng/mL)"
+  ],
+  [
+   "",
+   "vitaminD3epimer",
+   "Ep-25(OH) Vitamin D3 (ng/mL)"
+  ],
+  [
+   "",
+   "nbpctpoverty",
+   "% Below Poverty in Census Tract"
+  ],
+  [
+   "",
+   "nbpctBlackNH",
+   "% Black Non-Hispanic in Census Tract"
+  ],
+  [
+   "",
+   "nbpctWhiteNH",
+   "% White Non-Hispanic in Census Tract"
+  ],
+  [
+   "",
+   "nbSESpc2score",
+   "Census Tract SES Score (PC2)"
+  ],
+  [
+   "",
+   "nbSESanascore",
+   "Census Tract SES Score (Diez-Roux 1990)"
+  ],
+  [
+   "",
+   "nbProblems",
+   "Neighborhood Problems (Age & Sex Adj.)"
+  ],
+  [
+   "",
+   "nbCohesion",
+   "Neighborhood Social Cohesion (Age & Sex Adj.)"
+  ],
+  [
+   "",
+   "nbViolence",
+   "Neighborhood Violence (Age & Sex Adj.)"
+  ],
+  [
+   "",
+   "nbK3FavorFoodstore",
+   "Favorable Food Stores (3 Mile Kernel)"
+  ],
+  [
+   "",
+   "nbK3paFacilities",
+   "Physical Activity Facilities (3 Mile Kernel)"
+  ],
+  [
+   "",
+   "nbpctResiden1mi",
+   "Percent Residential Land Use per Square Mile"
+  ],
+  [
+   "",
+   "nbPopDensity1mi",
+   "Population Density per Square Mile"
+  ],
+  [
+   "",
+   "sportIndex",
+   "Sport Index"
+  ],
+  [
+   "",
+   "hyIndex",
+   "Home/Yard Index"
+  ],
+  [
+   "",
+   "activeIndex",
+   "Active Living Index"
+  ],
+  [
+   "",
+   "ARIC",
+   "Shared-ARIC / JHS-Only"
+  ],
+  [
+   "",
+   "recruit",
+   "JHS Recruitment Type"
+  ],
+  [
+   "",
+   "age",
+   "Age in Years"
+  ],
+  [
+   "",
+   "male",
+   "Male Indicator"
+  ],
+  [
+   "",
+   "OBESITY3cat",
+   "AHA BMI Categorization"
+  ],
+  [
+   "",
+   "medAcct",
+   "Medication Accountability"
+  ],
+  [
+   "",
+   "DMMedType",
+   "Type of Diabetic Medication"
+  ],
+  [
+   "",
+   "BPjnc7",
+   "JNC 7 BP Classification"
+  ],
+  [
+   "",
+   "FPG3cat",
+   "Fasting Plasma Glucose Categorization"
+  ],
+  [
+   "",
+   "HbA1c3cat",
+   "NGSP Hemoglobin A1c (%) Categorization"
+  ],
+  [
+   "",
+   "HbA1cIFCC3cat",
+   "IFCC Hemoglobin A1c (mmol/mol) Categorization"
+  ],
+  [
+   "",
+   "diab3cat",
+   "Diabetes Categorization"
+  ],
+  [
+   "",
+   "ldl5cat",
+   "Fasting LDL Categorization"
+  ],
+  [
+   "",
+   "hdl3cat",
+   "Fasting HDL Categorization"
+  ],
+  [
+   "",
+   "trigs4cat",
+   "Fasting Triglyceride Categorization"
+  ],
+  [
+   "",
+   "eGFRmdrd",
+   "EGFR MDRD"
+  ],
+  [
+   "",
+   "eGFRckdepi",
+   "EGFR CKD-Epi"
+  ],
+  [
+   "",
+   "asthma",
+   "Physician-Diagnosed Asthma"
+  ],
+  [
+   "",
+   "FEV1PP",
+   "FEV1 % Predicted"
+  ],
+  [
+   "",
+   "FVCPP",
+   "FVC % Predicted"
+  ],
+  [
+   "",
+   "LVH",
+   "Left Ventricular Hypertrophy"
+  ],
+  [
+   "",
+   "EF3cat",
+   "Ejection Fraction Categorization"
+  ],
+  [
+   "",
+   "FS",
+   "Fractional Shortening"
+  ],
+  [
+   "",
+   "MajorScarAnt",
+   "ECG determined Anterior Major Scar"
+  ],
+  [
+   "",
+   "MinorScarAnt",
+   "ECG determined Anterior Minor Scar"
+  ],
+  [
+   "",
+   "RepolarAnt",
+   "ECG determined Anterior Repolarization"
+  ],
+  [
+   "",
+   "MajorScarPost",
+   "ECG determined Posterior Major Scar"
+  ],
+  [
+   "",
+   "MinorScarPost",
+   "ECG determined Posterior Minor Scar"
+  ],
+  [
+   "",
+   "RepolarPost",
+   "ECG determined Posterior Repolarization"
+  ],
+  [
+   "",
+   "MajorScarAntLat",
+   "ECG determined Anterolateral Major Scar"
+  ],
+  [
+   "",
+   "MinorScarAntLat",
+   "ECG determined Anterolateral Minor Scar"
+  ],
+  [
+   "",
+   "RepolarAntLat",
+   "ECG determined Anterolateral Repolarization"
+  ],
+  [
+   "",
+   "LVHcv",
+   "Cornell Voltage Criteria"
+  ],
+  [
+   "",
+   "InsuranceType",
+   "Type of Health Insurance"
+  ],
+  [
+   "",
+   "PublicInsType",
+   "Public Insurance Type"
+  ],
+  [
+   "",
+   "PrivatePublicIns",
+   "Public or Private Insurance"
+  ],
+  [
+   "",
+   "fmlyinc",
+   "Family Income Classification"
+  ],
+  [
+   "",
+   "Income",
+   "Income Status"
+  ],
+  [
+   "",
+   "occupation",
+   "Occupational Status"
+  ],
+  [
+   "",
+   "edu3cat",
+   "Education Attainment Categorization"
+  ],
+  [
+   "",
+   "HSgrad",
+   "High School Graduate"
+  ],
+  [
+   "",
+   "PA3cat",
+   "AHA Physical Activity Categorization"
+  ],
+  [
+   "",
+   "nutrition3cat",
+   "AHA Nutrition Categorization"
+  ],
+  [
+   "",
+   "SMK3cat",
+   "AHA Smoking Categorization"
+  ],
+  [
+   "",
+   "BMI3cat",
+   "AHA BMI Categorization"
+  ],
+  [
+   "",
+   "totChol3cat",
+   "AHA Total Cholesterol Categorization"
+  ],
+  [
+   "",
+   "BP3cat",
+   "AHA BP Categorization"
+  ],
+  [
+   "",
+   "glucose3cat",
+   "AHA Glucose Categorization"
+  ],
+  [
+   "",
+   "darkgrnVeg",
+   "Daily Serving of Dark-green Vegetables"
+  ],
+  [
+   "",
+   "eggs",
+   "Daily Serving of Eggs"
+  ],
+  [
+   "",
+   "fish",
+   "Daily Serving of Fish"
+  ],
+  [
+   "",
+   "frs_chdtenyrrisk",
+   "Framingham Risk Score-Coronary Heart Disease"
+  ],
+  [
+   "",
+   "frs_cvdtenyrrisk",
+   "Framingham Risk Score-Cardiovascular Disease"
+  ],
+  [
+   "",
+   "frs_atpiii_tenyrrisk",
+   "Framingham Risk Score-Adult Treatment Panel (III) - Coronary Heart Disease"
+  ],
+  [
+   "",
+   "rrs_tenyrrisk",
+   "Reynolds Risk Score-Coronary Heart Disease"
+  ],
+  [
+   "",
+   "ascvd_tenyrrisk",
+   "American College of Cardiology - American Heart Association - Atherosclerotic Cardiovascular Disease Risk Score"
+  ],
+  [
+   "",
+   "VISITDATE",
+   "Date of Visit"
+  ],
+  [
+   "",
+   "MCQ010",
+   "Ever been told you have asthma The following questions are about different medical conditions. Has a doctor or other health professional ever told {you/SP} that {you have/s/he/SP has} asthma (az-ma)?"
+  ],
+  [
+   "",
+   "MCQ025",
+   "Age when first had asthma How old {were you/was SP} when {you were/s/he was} first told {you/he/she} had asthma (az-ma)?"
+  ],
+  [
+   "",
+   "MCQ035",
+   "Still have asthma {Do you/Does SP} still have asthma (az-ma)?"
+  ],
+  [
+   "",
+   "MCQ040",
+   "Had asthma attack in past year During the past 12 months, {have you/has SP} had an episode of asthma (az-ma) or an asthma attack?"
+  ],
+  [
+   "",
+   "AGQ030",
+   "Did SP have episode of hay fever/past yr During the past 12 months, {have you/has SP} had an episode of hay fever?"
+  ],
+  [
+   "",
+   "MCQ053",
+   "Taking treatment for anemia/past 3 mos During the past 3 months, {have you/has SP} been on treatment for anemia (a-nee-me-a), sometimes called \"tired blood\" or \"low blood\"? [Include diet, iron pills, iron shots, transfusions as treatment.]"
+  ],
+  [
+   "",
+   "MCQ080",
+   "Doctor ever said you were overweight Has a doctor or other health professional ever told {you/SP} that {you were/s/he/SP was} overweight?"
+  ],
+  [
+   "",
+   "MCQ092",
+   "Ever receive blood transfusion {Have you/Has SP} ever received a blood transfusion?"
+  ],
+  [
+   "",
+   "MCD093",
+   "Year receive blood transfusion In what year did {you/SP} receive {your/his/her} first transfusion?"
+  ],
+  [
+   "",
+   "MCQ160a",
+   "Doctor ever said you had arthritis Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had arthritis (ar-thry-tis)?"
+  ],
+  [
+   "",
+   "MCD180a",
+   "Age when told you had arthritis How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . . had arthritis?"
+  ],
+  [
+   "",
+   "MCQ195",
+   "Which type of arthritis was it? Which type of arthritis was it?"
+  ],
+  [
+   "",
+   "MCQ160n",
+   "Doctor ever told you that you had gout? Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had gout?"
+  ],
+  [
+   "",
+   "MCD180n",
+   "Age when told you had gout How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . .had gout?"
+  ],
+  [
+   "",
+   "MCQ160b",
+   "Ever told had congestive heart failure Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had congestive heart failure?"
+  ],
+  [
+   "",
+   "MCD180b",
+   "Age when told you had heart failure How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . .had congestive heart failure?"
+  ],
+  [
+   "",
+   "MCQ160c",
+   "Ever told you had coronary heart disease Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had coronary (kor-o-nare-ee) heart disease?"
+  ],
+  [
+   "",
+   "MCD180c",
+   "Age when told had coronary heart disease How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . .had coronary heart disease?"
+  ],
+  [
+   "",
+   "MCQ160d",
+   "Ever told you had angina/angina pectoris Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had angina (an-gi-na), also called angina pectoris?"
+  ],
+  [
+   "",
+   "MCD180d",
+   "Age when told you had angina pectoris How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . .had angina, also called angina pectoris?"
+  ],
+  [
+   "",
+   "MCQ160e",
+   "Ever told you had heart attack Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had a heart attack (also called myocardial infarction (my-o-car-dee-al in-fark-shun))?"
+  ],
+  [
+   "",
+   "MCD180e",
+   "Age when told you had heart attack How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . .had a heart attack (also called myocardial infarction)?"
+  ],
+  [
+   "",
+   "MCQ160f",
+   "Ever told you had a stroke Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had a stroke?"
+  ],
+  [
+   "",
+   "MCD180f",
+   "Age when told you had a stroke How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . .had a stroke?"
+  ],
+  [
+   "",
+   "MCQ160m",
+   "Ever told you had thyroid problem Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had another thyroid (thigh-roid) problem?"
+  ],
+  [
+   "",
+   "MCQ170m",
+   "Do you still have thyroid problem {Do you/Does SP} still . . . have another thyroid problem?"
+  ],
+  [
+   "",
+   "MCD180m",
+   "Age when told you had thyroid problem How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . .had another thyroid problem?"
+  ],
+  [
+   "",
+   "MCQ160g",
+   "Ever told you had emphysema Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had emphysema (emph-phi-see-ma)?"
+  ],
+  [
+   "",
+   "MCD180g",
+   "Age when told you had emphysema How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . .had emphysema?"
+  ],
+  [
+   "",
+   "MCQ160k",
+   "Ever told you had chronic bronchitis Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had chronic bronchitis?"
+  ],
+  [
+   "",
+   "MCQ170k",
+   "Do you still have chronic bronchitis {Do you/Does SP} still . . . have chronic bronchitis?"
+  ],
+  [
+   "",
+   "MCD180k",
+   "Age when told you had chronic bronchitis How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . .had chronic bronchitis?"
+  ],
+  [
+   "",
+   "MCQ160o",
+   "Ever told you had COPD? Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had COPD?"
+  ],
+  [
+   "",
+   "MCQ160l",
+   "Ever told you had any liver condition Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had any kind of liver condition?"
+  ],
+  [
+   "",
+   "MCQ170l",
+   "Do you still have a liver condition {Do you/Does SP} still . . . have any kind of liver condition?"
+  ],
+  [
+   "",
+   "MCD180l",
+   "Age when told you had a liver condition How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . .had any kind of liver condition?"
+  ],
+  [
+   "",
+   "MCQ500",
+   "Ever told you had any liver condition Has a doctor or other health professional ever told {you/SP} that {you/s/he} ever had any kind of liver condition?"
+  ],
+  [
+   "",
+   "MCQ510a",
+   "Liver condition: Fatty liver Which type of liver condition was it . . ."
+  ],
+  [
+   "",
+   "MCQ510b",
+   "Liver condition: Liver fibrosis Which type of liver condition was it . . ."
+  ],
+  [
+   "",
+   "MCQ510c",
+   "Liver condition: Liver cirrhosis Which type of liver condition was it . . ."
+  ],
+  [
+   "",
+   "MCQ510d",
+   "Liver condition: Viral hepatitis Which type of liver condition was it . . ."
+  ],
+  [
+   "",
+   "MCQ510e",
+   "Liver condition: Autoimmune hepatitis Which type of liver condition was it . . ."
+  ],
+  [
+   "",
+   "MCQ510f",
+   "Liver condition: Other liver disease Which type of liver condition was it . . ."
+  ],
+  [
+   "",
+   "MCQ520",
+   "Abdominal pain during past 12 months? During the past 12 months {have you/has s/he} had pain in the abdominal area shaded on the diagram?"
+  ],
+  [
+   "",
+   "MCQ530",
+   "Where was the most uncomfortable pain Sometimes people have more than one type of pain. I am going to ask you a few questions about the pain that has been the most uncomfortable in the past 12 months. For the pain that was most uncomfortable please show me where the pain was located."
+  ],
+  [
+   "",
+   "MCQ540",
+   "Ever seen a DR about this pain {Have you/has s/he} ever seen a doctor about this pain?"
+  ],
+  [
+   "",
+   "MCQ550",
+   "Has DR ever said you have gallstones Has a doctor or other health professional ever told {you/SP} that {you/s/he} had gallstones?"
+  ],
+  [
+   "",
+   "MCQ203",
+   "Ever been told you have jaundice? Has anyone ever told {you/SP} that {you/she/he/SP} had yellow skin, yellow eyes or jaundice? Please do not include infant jaundice, which is common during the first weeks after birth."
+  ],
+  [
+   "",
+   "MCQ206",
+   "Age when told you have jaundice? How old {were you/was SP} when {you were/s/he was} first told {you/s/he} had yellow skin, yellow eyes or jaundice?"
+  ],
+  [
+   "",
+   "MCQ220",
+   "Ever told you had cancer or malignancy {Have you/Has SP} ever been told by a doctor or other health professional that {you/s/he} had cancer or a malignancy (ma-lig-nan-see) of any kind?"
+  ],
+  [
+   "",
+   "MCQ230a",
+   "1st cancer - what kind was it? 1st cancer - what kind was it?"
+  ],
+  [
+   "",
+   "MCD240a",
+   "Age 1st cancer (MCQ230a) diagnosed How old {were you/was SP} when {cancer in MCQ230a} was first diagnosed?"
+  ],
+  [
+   "",
+   "MCQ230b",
+   "2nd cancer - what kind was it? 2nd cancer - what kind was it?"
+  ],
+  [
+   "",
+   "MCD240b",
+   "Age 2nd cancer (MCQ230b) diagnosed How old {were you/was SP} when {cancer in MCQ230b} was first diagnosed?"
+  ],
+  [
+   "",
+   "MCQ230c",
+   "3rd cancer - what kind was it? 3rd cancer - what kind was it?"
+  ],
+  [
+   "",
+   "MCD240c",
+   "Age 3rd cancer (MCQ230c) diagnosed How old {were you/was SP} when {cancer in MCQ230c} was first diagnosed?"
+  ],
+  [
+   "",
+   "MCQ230d",
+   "More than 3 kinds of cancer More than 3 kinds of cancer."
+  ],
+  [
+   "",
+   "MCQ300b",
+   "Close relative had asthma? Including living and deceased, were any of {SP's/your} close biological that is, blood relatives including father, mother, sisters or brothers, ever told by a health professional that they had asthma (az-ma)?"
+  ],
+  [
+   "",
+   "MCQ300c",
+   "Close relative had diabetes? Including living and deceased, were any of {SP's/your} close biological that is, blood relatives including father, mother, sisters or brothers, ever told by a health professional that they had diabetes?"
+  ],
+  [
+   "",
+   "MCQ300a",
+   "Close relative had heart attack? Including living and deceased, were any of {SP's/your} close biological that is, blood relatives including father, mother, sisters or brothers, ever told by a health professional that they had a heart attack or angina (an-gi-na) before the age of 50?"
+  ],
+  [
+   "",
+   "MCQ366a",
+   "Doctor told you to control/lose weight During the past 12 months {have you/has s/he} ever been told by a doctor or health professional to: control {your/his/her} weight or lose weight?"
+  ],
+  [
+   "",
+   "MCQ366b",
+   "Doctor told you to exercise During the past 12 months {have you/has s/he} ever been told by a doctor or health professional to:increase {your/his/her} physical activity or exercise?"
+  ],
+  [
+   "",
+   "MCQ366c",
+   "Doctor told you to reduce salt in diet During the past 12 months {have you/has s/he} ever been told by a doctor or health professional to:watch or reduce the amount of sodium or salt in {your/his/her} diet?"
+  ],
+  [
+   "",
+   "MCQ366d",
+   "Doctor told you to reduce fat/calories During the past 12 months {have you/has s/he} ever been told by a doctor or health professional to: watch or reduce the amount of fat or calories in {your/his/her} diet?"
+  ],
+  [
+   "",
+   "MCQ371a",
+   "Are you now controlling or losing weight {Are you/Is s/he} now doing any of the following:controlling {your/his/her} weight or losing weight?"
+  ],
+  [
+   "",
+   "MCQ371b",
+   "Are you now increasing exercise {Are you/Is s/he} now doing any of the following: increasing {your/his/her} physical activity or exercise?"
+  ],
+  [
+   "",
+   "MCQ371c",
+   "Are you now reducing salt in diet {Are you/Is s/he} now doing any of the following: watching or reducing the amount of sodium or salt in {your/his/her} diet?"
+  ],
+  [
+   "",
+   "MCQ371d",
+   "Are you now reducing fat in diet {Are you/Is s/he} now doing any of the following: watching or reducing the amount of fat or calories in {your/his/her} diet?"
+  ],
+  [
+   "",
+   "OSQ230",
+   "Any metal objects inside your body? The following question is about metal objects you may have inside your body. Do you have any artificial joints, pins, plates, metal suture material, or other types of metal objects in your body? Some common examples are on the hand card."
+  ],
+  [
+   "mcde-c02",
+   "",
+   "Have you had a menstrual period within the last year?"
+  ],
+  [
+   "mcde-c02",
+   "",
+   "Have your menstrual periods stopped permanently?"
+  ],
+  [
+   "mcde-c06",
+   "",
+   "Cause of Menopause:"
+  ],
+  [
+   "mcde-k03",
+   "",
+   "How old were you when your periods stopped?"
+  ]
+ ]
+}

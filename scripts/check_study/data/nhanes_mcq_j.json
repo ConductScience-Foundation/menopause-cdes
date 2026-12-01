@@ -1,0 +1,2698 @@
+{
+ "cycle": "2017-2018",
+ "file": "MCQ_J",
+ "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm",
+ "retrieved": "2026-11-30",
+ "sha256": "46e21d2184592135585af1999e603ce47b5685abbeb828858bb429fbe6f8ae44",
+ "variables": [
+  {
+   "name": "SEQN",
+   "label": "Respondent sequence number",
+   "text": "Respondent sequence number.",
+   "instructions": "",
+   "target": [
+    "Both males and females 1 YEARS - 150 YEARS"
+   ],
+   "values": []
+  },
+  {
+   "name": "MCQ010",
+   "label": "Ever been told you have asthma",
+   "text": "The following questions are about different medical conditions. Has a doctor or other health professional ever told {you/SP} that {you have/s/he/SP has} asthma (az-ma)?",
+   "instructions": "",
+   "target": [
+    "Both males and females 1 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ025",
+   "label": "Age when first had asthma",
+   "text": "How old {were you/was SP} when {you were/s/he was} first told {you/he/she} had asthma (az-ma)?",
+   "instructions": "",
+   "target": [
+    "Both males and females 1 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1 to 79",
+     "label": "Range of Values"
+    },
+    {
+     "code": "80",
+     "label": "80 years or older"
+    },
+    {
+     "code": "77777",
+     "label": "Refused"
+    },
+    {
+     "code": "99999",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ035",
+   "label": "Still have asthma",
+   "text": "{Do you/Does SP} still have asthma (az-ma)?",
+   "instructions": "",
+   "target": [
+    "Both males and females 1 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ040",
+   "label": "Had asthma attack in past year",
+   "text": "During the past 12 months, {have you/has SP} had an episode of asthma (az-ma) or an asthma attack?",
+   "instructions": "",
+   "target": [
+    "Both males and females 1 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ050",
+   "label": "Emergency care visit for asthma/past yr",
+   "text": "[During the past 12 months], {have you/has SP} had to visit an emergency room or urgent care center because of asthma (az-ma)?",
+   "instructions": "",
+   "target": [
+    "Both males and females 1 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "AGQ030",
+   "label": "Did SP have episode of hay fever/past yr",
+   "text": "During the past 12 months, {have you/has SP} had an episode of hay fever?",
+   "instructions": "",
+   "target": [
+    "Both males and females 1 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ053",
+   "label": "Taking treatment for anemia/past 3 mos",
+   "text": "During the past 3 months, {have you/has SP} been on treatment for anemia (a-nee-me-a), sometimes called \"tired blood\" or \"low blood\"? [Include diet, iron pills, iron shots, transfusions as treatment.]",
+   "instructions": "",
+   "target": [
+    "Both males and females 1 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ080",
+   "label": "Doctor ever said you were overweight",
+   "text": "Has a doctor or other health professional ever told {you/SP} that {you were/s/he/SP was} overweight?",
+   "instructions": "",
+   "target": [
+    "Both males and females 16 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ092",
+   "label": "Ever receive blood transfusion",
+   "text": "{Have you/Has SP} ever received a blood transfusion?",
+   "instructions": "",
+   "target": [
+    "Both males and females 6 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCD093",
+   "label": "Year receive blood transfusion",
+   "text": "In what year did {you/SP} receive {your/his/her} first transfusion?",
+   "instructions": "",
+   "target": [
+    "Both males and females 6 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Before 1972"
+    },
+    {
+     "code": "2",
+     "label": "1972 - 1991"
+    },
+    {
+     "code": "3",
+     "label": "1992 to present"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ149",
+   "label": "Menstrual periods started yet?",
+   "text": "Have {SP's} periods or menstrual (men-stral) cycles started yet?",
+   "instructions": "",
+   "target": [
+    "Females only 8 YEARS - 11 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ151",
+   "label": "Age in years at first menstrual period",
+   "text": "How old was {SP} when she had {her} first menstrual period?",
+   "instructions": "",
+   "target": [
+    "Females only 8 YEARS - 11 YEARS"
+   ],
+   "values": [
+    {
+     "code": "7 to 11",
+     "label": "Range of Values"
+    },
+    {
+     "code": "77",
+     "label": "Refused"
+    },
+    {
+     "code": "99",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "RHD018",
+   "label": "Estimated age in months at menarche",
+   "text": "Derived from RHQ018 - In what month did {SP} have her first menstrual period?",
+   "instructions": "",
+   "target": [
+    "Females only 8 YEARS - 11 YEARS"
+   ],
+   "values": [
+    {
+     "code": "86 to 142",
+     "label": "Range of Values"
+    },
+    {
+     "code": "7777",
+     "label": "Refused"
+    },
+    {
+     "code": "9999",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ160a",
+   "label": "Doctor ever said you had arthritis",
+   "text": "Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had arthritis (ar-thry-tis)?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCD180a",
+   "label": "Age when told you had arthritis",
+   "text": "How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . . had arthritis?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "17 to 79",
+     "label": "Range of Values"
+    },
+    {
+     "code": "16",
+     "label": "16 years or younger"
+    },
+    {
+     "code": "80",
+     "label": "80 years or older"
+    },
+    {
+     "code": "77777",
+     "label": "Refused"
+    },
+    {
+     "code": "99999",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ195",
+   "label": "Which type of arthritis was it?",
+   "text": "Which type of arthritis was it?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Osteoarthritis or degenerative arthritis"
+    },
+    {
+     "code": "2",
+     "label": "Rheumatoid arthritis"
+    },
+    {
+     "code": "3",
+     "label": "Psoriatic arthritis"
+    },
+    {
+     "code": "4",
+     "label": "Other"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ160n",
+   "label": "Doctor ever told you that you had gout?",
+   "text": "Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had gout?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCD180n",
+   "label": "Age when told you had gout",
+   "text": "How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . .had gout?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "17 to 79",
+     "label": "Range of Values"
+    },
+    {
+     "code": "16",
+     "label": "16 years or younger"
+    },
+    {
+     "code": "80",
+     "label": "80 years or older"
+    },
+    {
+     "code": "77777",
+     "label": "Refused"
+    },
+    {
+     "code": "99999",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ160b",
+   "label": "Ever told had congestive heart failure",
+   "text": "Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had congestive heart failure?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCD180b",
+   "label": "Age when told you had heart failure",
+   "text": "How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . .had congestive heart failure?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "18 to 79",
+     "label": "Range of Values"
+    },
+    {
+     "code": "16",
+     "label": "16 years or younger"
+    },
+    {
+     "code": "80",
+     "label": "80 years or older"
+    },
+    {
+     "code": "77777",
+     "label": "Refused"
+    },
+    {
+     "code": "99999",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ160c",
+   "label": "Ever told you had coronary heart disease",
+   "text": "Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had coronary (kor-o-nare-ee) heart disease?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCD180c",
+   "label": "Age when told had coronary heart disease",
+   "text": "How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . .had coronary heart disease?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "20 to 79",
+     "label": "Range of Values"
+    },
+    {
+     "code": "16",
+     "label": "16 years or younger"
+    },
+    {
+     "code": "80",
+     "label": "80 years or older"
+    },
+    {
+     "code": "77777",
+     "label": "Refused"
+    },
+    {
+     "code": "99999",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ160d",
+   "label": "Ever told you had angina/angina pectoris",
+   "text": "Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had angina (an-gi-na), also called angina pectoris?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCD180d",
+   "label": "Age when told you had angina pectoris",
+   "text": "How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . .had angina, also called angina pectoris?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "20 to 78",
+     "label": "Range of Values"
+    },
+    {
+     "code": "16",
+     "label": "16 years or younger"
+    },
+    {
+     "code": "80",
+     "label": "80 years or older"
+    },
+    {
+     "code": "77777",
+     "label": "Refused"
+    },
+    {
+     "code": "99999",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ160e",
+   "label": "Ever told you had heart attack",
+   "text": "Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had a heart attack (also called myocardial infarction (my-o-car-dee-al in-fark-shun))?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCD180e",
+   "label": "Age when told you had heart attack",
+   "text": "How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . .had a heart attack (also called myocardial infarction)?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "19 to 79",
+     "label": "Range of Values"
+    },
+    {
+     "code": "16",
+     "label": "16 years or younger"
+    },
+    {
+     "code": "80",
+     "label": "80 years or older"
+    },
+    {
+     "code": "77777",
+     "label": "Refused"
+    },
+    {
+     "code": "99999",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ160f",
+   "label": "Ever told you had a stroke",
+   "text": "Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had a stroke?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCD180f",
+   "label": "Age when told you had a stroke",
+   "text": "How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . .had a stroke?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "17 to 79",
+     "label": "Range of Values"
+    },
+    {
+     "code": "16",
+     "label": "16 years or younger"
+    },
+    {
+     "code": "80",
+     "label": "80 years or older"
+    },
+    {
+     "code": "77777",
+     "label": "Refused"
+    },
+    {
+     "code": "99999",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ160m",
+   "label": "Ever told you had thyroid problem",
+   "text": "Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had another thyroid (thigh-roid) problem?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ170m",
+   "label": "Do you still have thyroid problem",
+   "text": "{Do you/Does SP} still . . . have another thyroid problem?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCD180m",
+   "label": "Age when told you had thyroid problem",
+   "text": "How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . .had another thyroid problem?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "17 to 79",
+     "label": "Range of Values"
+    },
+    {
+     "code": "16",
+     "label": "16 years or younger"
+    },
+    {
+     "code": "80",
+     "label": "80 years or older"
+    },
+    {
+     "code": "77777",
+     "label": "Refused"
+    },
+    {
+     "code": "99999",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ160g",
+   "label": "Ever told you had emphysema",
+   "text": "Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had emphysema (emph-phi-see-ma)?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCD180g",
+   "label": "Age when told you had emphysema",
+   "text": "How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . .had emphysema?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "26 to 76",
+     "label": "Range of Values"
+    },
+    {
+     "code": "16",
+     "label": "16 years or younger"
+    },
+    {
+     "code": "80",
+     "label": "80 years or older"
+    },
+    {
+     "code": "77777",
+     "label": "Refused"
+    },
+    {
+     "code": "99999",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ160k",
+   "label": "Ever told you had chronic bronchitis",
+   "text": "Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had chronic bronchitis?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ170k",
+   "label": "Do you still have chronic bronchitis",
+   "text": "{Do you/Does SP} still . . . have chronic bronchitis?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCD180k",
+   "label": "Age when told you had chronic bronchitis",
+   "text": "How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . .had chronic bronchitis?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "17 to 79",
+     "label": "Range of Values"
+    },
+    {
+     "code": "16",
+     "label": "16 years or younger"
+    },
+    {
+     "code": "80",
+     "label": "80 years or older"
+    },
+    {
+     "code": "77777",
+     "label": "Refused"
+    },
+    {
+     "code": "99999",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ160o",
+   "label": "Ever told you had COPD?",
+   "text": "Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had COPD?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ160l",
+   "label": "Ever told you had any liver condition",
+   "text": "Has a doctor or other health professional ever told {you/SP} that {you/s/he} . . .had any kind of liver condition?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ170l",
+   "label": "Do you still have a liver condition",
+   "text": "{Do you/Does SP} still . . . have any kind of liver condition?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCD180l",
+   "label": "Age when told you had a liver condition",
+   "text": "How old {were you/was SP} when {you were/s/he was} first told {you/s/he} . . .had any kind of liver condition?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "17 to 79",
+     "label": "Range of Values"
+    },
+    {
+     "code": "16",
+     "label": "16 years or younger"
+    },
+    {
+     "code": "80",
+     "label": "80 years or older"
+    },
+    {
+     "code": "77777",
+     "label": "Refused"
+    },
+    {
+     "code": "99999",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ500",
+   "label": "Ever told you had any liver condition",
+   "text": "Has a doctor or other health professional ever told {you/SP} that {you/s/he} ever had any kind of liver condition?",
+   "instructions": "",
+   "target": [
+    "Both males and females 12 YEARS - 19 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ510a",
+   "label": "Liver condition: Fatty liver",
+   "text": "Which type of liver condition was it . . .",
+   "instructions": "",
+   "target": [
+    "Both males and females 12 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Fatty liver"
+    },
+    {
+     "code": "77",
+     "label": "Refused"
+    },
+    {
+     "code": "99",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ510b",
+   "label": "Liver condition: Liver fibrosis",
+   "text": "Which type of liver condition was it . . .",
+   "instructions": "",
+   "target": [
+    "Both males and females 12 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "2",
+     "label": "Liver fibrosis"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ510c",
+   "label": "Liver condition: Liver cirrhosis",
+   "text": "Which type of liver condition was it . . .",
+   "instructions": "",
+   "target": [
+    "Both males and females 12 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "3",
+     "label": "Liver cirrhosis"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ510d",
+   "label": "Liver condition: Viral hepatitis",
+   "text": "Which type of liver condition was it . . .",
+   "instructions": "",
+   "target": [
+    "Both males and females 12 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "4",
+     "label": "Viral hepatitis"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ510e",
+   "label": "Liver condition: Autoimmune hepatitis",
+   "text": "Which type of liver condition was it . . .",
+   "instructions": "",
+   "target": [
+    "Both males and females 12 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "5",
+     "label": "Autoimmune hepatitis"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ510f",
+   "label": "Liver condition: Other liver disease",
+   "text": "Which type of liver condition was it . . .",
+   "instructions": "",
+   "target": [
+    "Both males and females 12 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "6",
+     "label": "Other liver disease"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ515",
+   "label": "",
+   "text": "",
+   "instructions": "",
+   "target": [
+    "Both males and females 1 YEARS - 150 YEARS"
+   ],
+   "values": []
+  },
+  {
+   "name": "MCQ520",
+   "label": "Abdominal pain during past 12 months?",
+   "text": "During the past 12 months {have you/has s/he} had pain in the abdominal area shaded on the diagram?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ530",
+   "label": "Where was the most uncomfortable pain",
+   "text": "Sometimes people have more than one type of pain. I am going to ask you a few questions about the pain that has been the most uncomfortable in the past 12 months. For the pain that was most uncomfortable please show me where the pain was located.",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Right upper abdomen"
+    },
+    {
+     "code": "2",
+     "label": "Mid upper abdomen"
+    },
+    {
+     "code": "3",
+     "label": "Left upper abdomen"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ540",
+   "label": "Ever seen a DR about this pain",
+   "text": "{Have you/has s/he} ever seen a doctor about this pain?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ550",
+   "label": "Has DR ever said you have gallstones",
+   "text": "Has a doctor or other health professional ever told {you/SP} that {you/s/he} had gallstones?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ560",
+   "label": "Ever had gallbladder surgery?",
+   "text": "Have {you/s/he} ever had gallbladder surgery?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ570",
+   "label": "Age when 1st had gallbladder surgery?",
+   "text": "How old {were you/was SP} when {you /s/he} first had gallbladder surgery?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "15 to 79",
+     "label": "Range of Values"
+    },
+    {
+     "code": "80",
+     "label": "80 years or older"
+    },
+    {
+     "code": "77777",
+     "label": "Refused"
+    },
+    {
+     "code": "99999",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ203",
+   "label": "Ever been told you have jaundice?",
+   "text": "Has anyone ever told {you/SP} that {you/she/he/SP} had yellow skin, yellow eyes or jaundice? Please do not include infant jaundice, which is common during the first weeks after birth.",
+   "instructions": "",
+   "target": [
+    "Both males and females 6 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ206",
+   "label": "Age when told you have jaundice?",
+   "text": "How old {were you/was SP} when {you were/s/he was} first told {you/s/he} had yellow skin, yellow eyes or jaundice?",
+   "instructions": "",
+   "target": [
+    "Both males and females 6 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1 to 76",
+     "label": "Range of Values"
+    },
+    {
+     "code": "80",
+     "label": "80 years or older"
+    },
+    {
+     "code": "77777",
+     "label": "Refused"
+    },
+    {
+     "code": "99999",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ220",
+   "label": "Ever told you had cancer or malignancy",
+   "text": "{Have you/Has SP} ever been told by a doctor or other health professional that {you/s/he} had cancer or a malignancy (ma-lig-nan-see) of any kind?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ230a",
+   "label": "1st cancer - what kind was it?",
+   "text": "1st cancer - what kind was it?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "10",
+     "label": "Bladder"
+    },
+    {
+     "code": "11",
+     "label": "Blood"
+    },
+    {
+     "code": "12",
+     "label": "Bone"
+    },
+    {
+     "code": "13",
+     "label": "Brain"
+    },
+    {
+     "code": "14",
+     "label": "Breast"
+    },
+    {
+     "code": "15",
+     "label": "Cervix (cervical)"
+    },
+    {
+     "code": "16",
+     "label": "Colon"
+    },
+    {
+     "code": "17",
+     "label": "Esophagus (esophageal)"
+    },
+    {
+     "code": "18",
+     "label": "Gallbladder"
+    },
+    {
+     "code": "19",
+     "label": "Kidney"
+    },
+    {
+     "code": "20",
+     "label": "Larynx/ windpipe"
+    },
+    {
+     "code": "21",
+     "label": "Leukemia"
+    },
+    {
+     "code": "22",
+     "label": "Liver"
+    },
+    {
+     "code": "23",
+     "label": "Lung"
+    },
+    {
+     "code": "24",
+     "label": "Lymphoma/ Hodgkin's disease"
+    },
+    {
+     "code": "25",
+     "label": "Melanoma"
+    },
+    {
+     "code": "26",
+     "label": "Mouth/tongue/lip"
+    },
+    {
+     "code": "27",
+     "label": "Nervous system"
+    },
+    {
+     "code": "28",
+     "label": "Ovary (ovarian)"
+    },
+    {
+     "code": "29",
+     "label": "Pancreas (pancreatic)"
+    },
+    {
+     "code": "30",
+     "label": "Prostate"
+    },
+    {
+     "code": "31",
+     "label": "Rectum (rectal)"
+    },
+    {
+     "code": "32",
+     "label": "Skin (non-melanoma)"
+    },
+    {
+     "code": "33",
+     "label": "Skin (don't know what kind)"
+    },
+    {
+     "code": "34",
+     "label": "Soft tissue (muscle or fat)"
+    },
+    {
+     "code": "35",
+     "label": "Stomach"
+    },
+    {
+     "code": "36",
+     "label": "Testis (testicular)"
+    },
+    {
+     "code": "37",
+     "label": "Thyroid"
+    },
+    {
+     "code": "38",
+     "label": "Uterus (uterine)"
+    },
+    {
+     "code": "39",
+     "label": "Other"
+    },
+    {
+     "code": "66",
+     "label": "More than 3 kinds"
+    },
+    {
+     "code": "77",
+     "label": "Refused"
+    },
+    {
+     "code": "99",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCD240a",
+   "label": "Age 1st cancer (MCQ230a) diagnosed",
+   "text": "How old {were you/was SP} when {cancer in MCQ230a} was first diagnosed?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "17 to 79",
+     "label": "Range of Values"
+    },
+    {
+     "code": "16",
+     "label": "16 years or younger"
+    },
+    {
+     "code": "80",
+     "label": "80 years or older"
+    },
+    {
+     "code": "77777",
+     "label": "Refused"
+    },
+    {
+     "code": "99999",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ230b",
+   "label": "2nd cancer - what kind was it?",
+   "text": "2nd cancer - what kind was it?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "10",
+     "label": "Bladder"
+    },
+    {
+     "code": "11",
+     "label": "Blood"
+    },
+    {
+     "code": "12",
+     "label": "Bone"
+    },
+    {
+     "code": "13",
+     "label": "Brain"
+    },
+    {
+     "code": "14",
+     "label": "Breast"
+    },
+    {
+     "code": "15",
+     "label": "Cervix (cervical)"
+    },
+    {
+     "code": "16",
+     "label": "Colon"
+    },
+    {
+     "code": "17",
+     "label": "Esophagus (esophageal)"
+    },
+    {
+     "code": "18",
+     "label": "Gallbladder"
+    },
+    {
+     "code": "19",
+     "label": "Kidney"
+    },
+    {
+     "code": "20",
+     "label": "Larynx/ windpipe"
+    },
+    {
+     "code": "21",
+     "label": "Leukemia"
+    },
+    {
+     "code": "22",
+     "label": "Liver"
+    },
+    {
+     "code": "23",
+     "label": "Lung"
+    },
+    {
+     "code": "24",
+     "label": "Lymphoma/ Hodgkins disease"
+    },
+    {
+     "code": "25",
+     "label": "Melanoma"
+    },
+    {
+     "code": "26",
+     "label": "Mouth/tongue/lip"
+    },
+    {
+     "code": "27",
+     "label": "Nervous system"
+    },
+    {
+     "code": "28",
+     "label": "Ovary (ovarian)"
+    },
+    {
+     "code": "29",
+     "label": "Pancreas (pancreatic)"
+    },
+    {
+     "code": "30",
+     "label": "Prostate"
+    },
+    {
+     "code": "31",
+     "label": "Rectum (rectal)"
+    },
+    {
+     "code": "32",
+     "label": "Skin (non-melanoma)"
+    },
+    {
+     "code": "33",
+     "label": "Skin (don't know what kind)"
+    },
+    {
+     "code": "34",
+     "label": "Soft tissue (muscle or fat)"
+    },
+    {
+     "code": "35",
+     "label": "Stomach"
+    },
+    {
+     "code": "36",
+     "label": "Testis (testicular)"
+    },
+    {
+     "code": "37",
+     "label": "Thyroid"
+    },
+    {
+     "code": "38",
+     "label": "Uterus (uterine)"
+    },
+    {
+     "code": "39",
+     "label": "Other"
+    },
+    {
+     "code": "66",
+     "label": "More than 3 kinds"
+    },
+    {
+     "code": "77",
+     "label": "Refused"
+    },
+    {
+     "code": "99",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCD240b",
+   "label": "Age 2nd cancer (MCQ230b) diagnosed",
+   "text": "How old {were you/was SP} when {cancer in MCQ230b} was first diagnosed?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "18 to 79",
+     "label": "Range of Values"
+    },
+    {
+     "code": "16",
+     "label": "16 years or younger"
+    },
+    {
+     "code": "80",
+     "label": "80 years or older"
+    },
+    {
+     "code": "77777",
+     "label": "Refused"
+    },
+    {
+     "code": "99999",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ230c",
+   "label": "3rd cancer - what kind was it?",
+   "text": "3rd cancer - what kind was it?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "10",
+     "label": "Bladder"
+    },
+    {
+     "code": "11",
+     "label": "Blood"
+    },
+    {
+     "code": "12",
+     "label": "Bone"
+    },
+    {
+     "code": "13",
+     "label": "Brain"
+    },
+    {
+     "code": "14",
+     "label": "Breast"
+    },
+    {
+     "code": "15",
+     "label": "Cervix (cervical)"
+    },
+    {
+     "code": "16",
+     "label": "Colon"
+    },
+    {
+     "code": "17",
+     "label": "Esophagus (esophageal)"
+    },
+    {
+     "code": "18",
+     "label": "Gallbladder"
+    },
+    {
+     "code": "19",
+     "label": "Kidney"
+    },
+    {
+     "code": "20",
+     "label": "Larynx/ windpipe"
+    },
+    {
+     "code": "21",
+     "label": "Leukemia"
+    },
+    {
+     "code": "22",
+     "label": "Liver"
+    },
+    {
+     "code": "23",
+     "label": "Lung"
+    },
+    {
+     "code": "24",
+     "label": "Lymphoma/ Hodgkins disease"
+    },
+    {
+     "code": "25",
+     "label": "Melanoma"
+    },
+    {
+     "code": "26",
+     "label": "Mouth/tongue/lip"
+    },
+    {
+     "code": "27",
+     "label": "Nervous system"
+    },
+    {
+     "code": "28",
+     "label": "Ovary (ovarian)"
+    },
+    {
+     "code": "29",
+     "label": "Pancreas (pancreatic)"
+    },
+    {
+     "code": "30",
+     "label": "Prostate"
+    },
+    {
+     "code": "31",
+     "label": "Rectum (rectal)"
+    },
+    {
+     "code": "32",
+     "label": "Skin (non-melanoma)"
+    },
+    {
+     "code": "33",
+     "label": "Skin (don't know what kind)"
+    },
+    {
+     "code": "34",
+     "label": "Soft tissue (muscle or fat)"
+    },
+    {
+     "code": "35",
+     "label": "Stomach"
+    },
+    {
+     "code": "36",
+     "label": "Testis (testicular)"
+    },
+    {
+     "code": "37",
+     "label": "Thyroid"
+    },
+    {
+     "code": "38",
+     "label": "Uterus (uterine)"
+    },
+    {
+     "code": "39",
+     "label": "Other"
+    },
+    {
+     "code": "66",
+     "label": "More than 3 kinds"
+    },
+    {
+     "code": "77",
+     "label": "Refused"
+    },
+    {
+     "code": "99",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCD240c",
+   "label": "Age 3rd cancer (MCQ230c) diagnosed",
+   "text": "How old {were you/was SP} when {cancer in MCQ230c} was first diagnosed?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "33 to 76",
+     "label": "Range of Values"
+    },
+    {
+     "code": "16",
+     "label": "16 years or younger"
+    },
+    {
+     "code": "80",
+     "label": "80 years or older"
+    },
+    {
+     "code": "77777",
+     "label": "Refused"
+    },
+    {
+     "code": "99999",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ230d",
+   "label": "More than 3 kinds of cancer",
+   "text": "More than 3 kinds of cancer.",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "66",
+     "label": "More than 3 kinds"
+    },
+    {
+     "code": "77",
+     "label": "Refused"
+    },
+    {
+     "code": "99",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ300b",
+   "label": "Close relative had asthma?",
+   "text": "Including living and deceased, were any of {SP's/your} close biological that is, blood relatives including father, mother, sisters or brothers, ever told by a health professional that they had asthma (az-ma)?",
+   "instructions": "",
+   "target": [
+    "Both males and females 6 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ300c",
+   "label": "Close relative had diabetes?",
+   "text": "Including living and deceased, were any of {SP's/your} close biological that is, blood relatives including father, mother, sisters or brothers, ever told by a health professional that they had diabetes?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ300a",
+   "label": "Close relative had heart attack?",
+   "text": "Including living and deceased, were any of {SP's/your} close biological that is, blood relatives including father, mother, sisters or brothers, ever told by a health professional that they had a heart attack or angina (an-gi-na) before the age of 50?",
+   "instructions": "",
+   "target": [
+    "Both males and females 20 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ366a",
+   "label": "Doctor told you to control/lose weight",
+   "text": "During the past 12 months {have you/has s/he} ever been told by a doctor or health professional to: control {your/his/her} weight or lose weight?",
+   "instructions": "",
+   "target": [
+    "Both males and females 16 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ366b",
+   "label": "Doctor told you to exercise",
+   "text": "During the past 12 months {have you/has s/he} ever been told by a doctor or health professional to:increase {your/his/her} physical activity or exercise?",
+   "instructions": "",
+   "target": [
+    "Both males and females 16 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ366c",
+   "label": "Doctor told you to reduce salt in diet",
+   "text": "During the past 12 months {have you/has s/he} ever been told by a doctor or health professional to:watch or reduce the amount of sodium or salt in {your/his/her} diet?",
+   "instructions": "",
+   "target": [
+    "Both males and females 16 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ366d",
+   "label": "Doctor told you to reduce fat/calories",
+   "text": "During the past 12 months {have you/has s/he} ever been told by a doctor or health professional to: watch or reduce the amount of fat or calories in {your/his/her} diet?",
+   "instructions": "",
+   "target": [
+    "Both males and females 16 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ371a",
+   "label": "Are you now controlling or losing weight",
+   "text": "{Are you/Is s/he} now doing any of the following:controlling {your/his/her} weight or losing weight?",
+   "instructions": "",
+   "target": [
+    "Both males and females 16 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ371b",
+   "label": "Are you now increasing exercise",
+   "text": "{Are you/Is s/he} now doing any of the following: increasing {your/his/her} physical activity or exercise?",
+   "instructions": "",
+   "target": [
+    "Both males and females 16 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ371c",
+   "label": "Are you now reducing salt in diet",
+   "text": "{Are you/Is s/he} now doing any of the following: watching or reducing the amount of sodium or salt in {your/his/her} diet?",
+   "instructions": "",
+   "target": [
+    "Both males and females 16 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "MCQ371d",
+   "label": "Are you now reducing fat in diet",
+   "text": "{Are you/Is s/he} now doing any of the following: watching or reducing the amount of fat or calories in {your/his/her} diet?",
+   "instructions": "",
+   "target": [
+    "Both males and females 16 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  },
+  {
+   "name": "OSQ230",
+   "label": "Any metal objects inside your body?",
+   "text": "The following question is about metal objects you may have inside your body. Do you have any artificial joints, pins, plates, metal suture material, or other types of metal objects in your body? Some common examples are on the hand card.",
+   "instructions": "",
+   "target": [
+    "Both males and females 40 YEARS - 150 YEARS"
+   ],
+   "values": [
+    {
+     "code": "1",
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "label": "No"
+    },
+    {
+     "code": "7",
+     "label": "Refused"
+    },
+    {
+     "code": "9",
+     "label": "Don't Know"
+    },
+    {
+     "code": ".",
+     "label": "Missing"
+    }
+   ]
+  }
+ ]
+}
