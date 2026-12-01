@@ -2,7 +2,7 @@
   "resourceType": "Questionnaire",
   "id": "menopause-cdes-core",
   "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/Questionnaire/menopause-cdes-core",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "name": "MenopauseCdesCore",
   "title": "Open menopause data elements: core",
   "status": "draft",
