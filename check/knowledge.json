@@ -3,9 +3,9 @@
  "params": {
   "nameBonus": 0.3,
   "unknown": 0.5,
-  "boost": 3,
+  "boost": 4,
   "offTopic": 0.5,
-  "threshold": 0.44,
+  "threshold": 0.48,
   "margin": -0.1,
   "weakFloor": 0.25
  },
