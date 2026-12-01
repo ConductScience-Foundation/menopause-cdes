@@ -32,7 +32,7 @@
 <main id="main" class="page">
 <h1>Menopause stage calculator</h1>
 <p class="lede">Answer the core questions to see the STRAW+10 stage they give, or why bleeding cannot be used for
-  staging. It uses the same code that computes elements mcde-k01 to mcde-k04.</p>
+  staging. It uses the same code that computes elements mcde-k01 to mcde-k04 and mcde-k07.</p>
 <div class="note"><p>For research and teaching. This is not medical advice and not for clinical use. Nothing you enter
   leaves this page.</p></div>
 <div class="calc">
@@ -49,12 +49,24 @@
     in cycle length is the early transition (-2); 60 days or more without a period is the late transition (-1).</li>
   <li>The final period is the last one before 12 months with none. Time since it gives +1b (1 to 2 years), +1c (2 to
     5 years), and +2 (later). From 5 to 8 years the result is "+1c or +2", because STRAW+10 lets +1c last 3 to 6 years.</li>
-  <li>Removal of both ovaries gives surgical menopause, with no STRAW+10 substage.</li>
-  <li>After a hysterectomy, endometrial ablation, hormonal birth control or IUD, hormone therapy, medicines that stop
-    periods, chemotherapy or radiation, or during pregnancy or breastfeeding, bleeding cannot be used, and the
-    result says which reason applies. STRAW+10 then relies on supportive criteria such as FSH, AMH and antral
-    follicle count, which this calculator does
-    not use.</li>
+  <li>Order of events: removal of both ovaries, a hysterectomy or the start of hormone therapy that came 12 months or
+    more after the last period did not end or hide it, so that period is the final period. Ages are in whole years,
+    so the calculator counts an event only when its earliest possible month is 12 months or more after the last
+    period.</li>
+  <li>Removal of both ovaries before that gives surgical menopause at the age of surgery, with no STRAW+10
+    substage.</li>
+  <li>After a hysterectomy with ovaries kept, endometrial ablation, hormonal birth control or IUD (bleeding on these is
+    not a period, so they count whatever the bleeding pattern), hormone therapy begun before the periods stopped,
+    medicines that stop periods, chemotherapy or radiation, or during pregnancy or breastfeeding, bleeding cannot be
+    used, and the result says which reason applies. STRAW+10 then relies on supportive criteria such as FSH, AMH
+    and antral follicle count, which this calculator does not use.</li>
+  <li>Periods that stop after chemotherapy, radiation or medicines are not counted as menopause and get no age at
+    menopause: STRAW+10 notes that after cancer treatment periods can return even after 12 months without one.</li>
+  <li>A reason of "Other" or "Don't know" is not taken as natural.</li>
+  <li>After a hysterectomy with ovaries kept, or when no reason is given, the result also shows the Nurses' Health
+    Study age convention, kept apart from the STRAW+10 stage: postmenopausal from age 56, or 54 for current
+    smokers (Cho E and others, Br J Cancer, 2010;
+    <a href="https://pubmed.ncbi.nlm.nih.gov/20051955/">PubMed 20051955</a>). The calculator uses 56.</li>
 </ul>
 <noscript><div class="note"><p>The calculator needs JavaScript.</p></div></noscript>
 </main>
