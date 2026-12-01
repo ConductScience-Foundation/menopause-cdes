@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.4.0, 2026-12-01
+
+- NIH topics (`coverage/notice-concepts.json`, `site/coverage.html`): all 234 concepts named in NOT-OD-26-111's
+  Information Requested, word for word, each mapped to elements (202), to the response (30) or left out with a reason
+  (2). `scripts/check.py` fails if a concept is unmapped.
+- 25 new elements (199 in all: 31 core, 141 supplemental, 27 exploratory), for concepts the notice names that had none,
+  including compounded hormone therapy, free testosterone, occupation and exposures, body image, joint pain, chronic
+  stress and military sexual trauma. `mcde-s11` is relabeled to the notice's term, polyendocrine metabolic ovarian
+  syndrome (formerly polycystic ovary syndrome).
+- NHIS 2025: the menopause items NHIS asked in 2025 are a new module (`mcde-s139` to `mcde-s141`); `mcde-c02`, `c06`,
+  `c07`, `c08` and `c09` cite their NHIS counterparts. `mcde-c02` is word for word NHIS item MNPPD12M_A.
+- Daily check-in follows FDA's hot flash diary (January 2003 draft guidance, public domain): mild, moderate and severe
+  counts (`mcde-x01a` to `x01c`, FDA's definitions as help), moderate plus severe (`x01d`) and the daily severity score
+  (`x01e`). `mcde-x01` (total) and `mcde-x02` (worst) are now computed from the counts. Field names changed.
+- Codes: 52 added after UMLS lookup; every element without a code says what was searched.
+- Reading level: each question shows its Flesch-Kincaid grade; the core set's highest is 9.3, its median 5.4.
+- New downloads: answer lists as FHIR ValueSets, and a short survey module (`mcde-c02`, `c03`, `c07`, `c08`, `c09`,
+  `c13`) for national surveys.
+
 ## 0.3.0, 2026-11-30
 
 - Check a study (`site/check/`): drop in a REDCap data dictionary, a dbGaP variable list or a CSV of variables, and see

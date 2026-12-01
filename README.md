@@ -3,7 +3,7 @@
 A working first draft of menopause common data elements: standard questions with fixed allowed answers, so studies,
 clinics and health systems record menopause the same way and their data can be combined.
 
-Version 0.3.0. Status: working draft for comment. Nothing here is validated for clinical use.
+Version 0.4.0. Status: working draft for comment. Nothing here is validated for clinical use.
 
 Browse it: https://conductscience-foundation.github.io/menopause-cdes/
 
@@ -12,6 +12,7 @@ Browse it: https://conductscience-foundation.github.io/menopause-cdes/
 | Folder | Holds |
 | --- | --- |
 | `elements/` | One file per data element: question, allowed answers, codes, tier, how often to collect, source and license |
+| `coverage/` | Every concept NIH's notice names, mapped to the elements that answer it |
 | `exports/` | The elements as a REDCap data dictionary, a FHIR R4 Questionnaire, CSV and JSON |
 | `evidence/` | How often menopause questionnaires appear in papers and trials, how public studies record the same facts, where midlife women live relative to research and health centers, and 12 NHANES cycles pooled onto the core set |
 | `site/` | The browser for all of the above, and Check a study, which maps a study's data dictionary to the core set in the browser |
