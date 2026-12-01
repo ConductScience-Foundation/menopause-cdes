@@ -12,6 +12,7 @@ const TYPE = { single: "One answer", multiple: "Any number of answers", integer:
 const link = (id, byId) => `<a href="element.html?id=${esc(id)}">${esc(id)}</a>${byId[id] ? " (" + esc(byId[id].label) + ")" : ""}`;
 const pubmed = (r) => `${esc(r.cite)}, <a href="https://pubmed.ncbi.nlm.nih.gov/${esc(r.pmid)}/">PubMed ${esc(r.pmid)}</a>`;
 const checked = (v) => (v ? `${esc(v.source)}, ${esc(v.date)}` : "");
+const MATCH = { same: "Same question and answers", close: "Close: same concept, different wording, answers or time frame", related: "Related concept" };
 
 function condition(c, byId) {
   const t = byId[c.q];
@@ -29,8 +30,8 @@ function showIf(s, byId) {
 
 function codesTable(codes) {
   return `<div class="table-wrap"><table><thead><tr><th scope="col">System</th><th scope="col">Code</th>
-    <th scope="col">Name</th><th scope="col">Checked in</th></tr></thead><tbody>${codes.map((c) => `<tr><td>${esc(c.system)}</td>
-    <td class="n">${esc(c.code)}</td><td>${esc(c.display)}</td><td>${checked(c.verified_in)}</td></tr>`).join("")}</tbody></table></div>`;
+    <th scope="col">Name</th><th scope="col">LOINC status</th><th scope="col">Checked in</th></tr></thead><tbody>${codes.map((c) => `<tr><td>${esc(c.system)}</td>
+    <td class="n">${esc(c.code)}</td><td>${esc(c.display)}</td><td>${c.status ? esc(c.status.value) : ""}</td><td>${checked(c.verified_in)}</td></tr>`).join("")}</tbody></table></div>`;
 }
 
 function crosswalk(rows) {
@@ -54,7 +55,8 @@ function render(d, e) {
   const s = e.source;
   let body = `<p class="label"><a href="browse.html?module=${esc(e.module)}">${esc(mod?.title)}</a></p>
     <h1>${esc(e.label)}</h1>
-    <p>${tierTag(e.tier)} <span class="muted">${esc(e.id)} · ${esc(d.domains[e.domain])}</span></p>`;
+    <p>${tierTag(e.tier)} <span class="muted">${esc(e.id)} · version ${esc(e.version)} (<a href="downloads.html#versions">how versions change</a>) · ${esc(d.domains[e.domain])}</span></p>
+    <p>${esc(e.definition)}</p>`;
 
   if (e.type === "reference") {
     const ins = e.instrument;
@@ -69,7 +71,7 @@ function render(d, e) {
     if (e.group) body += `<p class="muted">${esc(e.group.stem)}</p>`;
     body += `<p class="lede">${esc(e.question)}</p>${e.help ? `<p class="muted">${esc(e.help)}</p>` : ""}`;
     if (e.answers) {
-      body += `<h3>Answers</h3><ul class="answers">${e.answers.map((a) => `<li><span class="v">${esc(a.value)}</span> ${esc(a.label)}${a.exclusive ? ' <span class="muted small">(only answer)</span>' : ""}${(a.codes || []).map((c) => ` <span class="muted small">${esc(c.system)} ${esc(c.code)}</span>`).join("")}</li>`).join("")}</ul>`;
+      body += `<h3>Answers</h3><ul class="answers">${e.answers.map((a) => `<li><span class="v">${esc(a.value)}</span> ${esc(a.label)}${a.exclusive ? ' <span class="muted small">(only answer)</span>' : ""}${(a.codes || []).map((c) => ` <span class="muted small">${esc(c.system)} ${esc(c.code)}</span>`).join("")}${a.definition ? `<br><span class="muted small">${esc(a.definition)}</span>` : ""}</li>`).join("")}</ul>`;
     }
     body += `<div id="spanish"></div>`;
   }
@@ -87,6 +89,11 @@ function render(d, e) {
   </dl>`;
 
   body += `<h2>Codes</h2>${e.codes.length ? codesTable(e.codes) : ""}${e.codes_note ? `<p class="muted">${esc(e.codes_note)}</p>` : ""}`;
+
+  if (e.cde_repository?.length) {
+    body += `<h2>NIH CDE Repository</h2><p class="small muted">Elements in the NIH Common Data Elements Repository that record the same or a similar thing, matched by hand.</p>
+      <ul>${e.cde_repository.map((x) => `<li><a href="https://cde.nlm.nih.gov/deView?tinyId=${esc(x.tiny_id)}">${esc(x.name)}</a> <span class="muted">(${esc(x.steward)}, ${esc(x.tiny_id)})</span>: ${esc(MATCH[x.match])}</li>`).join("")}</ul>`;
+  }
 
   body += `<h2>Source and license</h2><dl class="kv">
     <dt>Wording</dt><dd>${esc(WORDING[s.wording])}</dd>
