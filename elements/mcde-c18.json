@@ -4,7 +4,7 @@
   "module": "core",
   "domain": "outcomes",
   "label": "Self-rated general health",
-  "question": "Would you say that in general your health is?",
+  "question": "Would you say that in general your health is:",
   "type": "single",
   "answers": [
     {
@@ -43,7 +43,7 @@
       "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
       "read_on": "2026-11-30"
     },
-    "note": "Ending dash changed to a question mark for self-completion."
+    "note": "Ending dash changed to a colon for self-completion."
   },
   "rfi_topics": [
     "priority-domains",

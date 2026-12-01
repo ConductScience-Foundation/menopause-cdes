@@ -30,6 +30,26 @@ DOMAINS = {
     "contextual-factors": "Contextual factors",
 }
 COLLECT = {"once": "Once", "each-visit": "Each visit", "yearly": "Yearly", "daily": "Daily"}
+MODULES = {
+    "core": "Core",
+    "reproductive-history": "Reproductive history",
+    "menstrual-detail": "Menstrual detail",
+    "symptom-detail": "Symptoms in detail",
+    "symptom-instruments": "Symptom and quality of life instruments",
+    "sexual-health-instruments": "Sexual health instruments",
+    "mental-health": "Mental health",
+    "body-heart-bone": "Body, heart and bone",
+    "hormone-tests": "Hormone tests",
+    "breast-cancer-risk": "Breast cancer risk",
+    "treatment-detail": "Treatment detail",
+    "lifestyle": "Lifestyle",
+    "care-access": "Access to care",
+    "background": "Background",
+    "daily-check-in": "Daily check-in",
+    "devices": "Devices and apps",
+    "cognition": "Cognition tasks",
+    "emerging-biomarkers": "Emerging biomarkers",
+}
 
 
 def sort_key(element_id):

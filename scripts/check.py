@@ -137,6 +137,7 @@ def main():
         ("elements: schema, ids, branching, codes", lambda: check_elements(elements)),
         ("no licensed item wording", lambda: check_licensed_text(elements)),
         ("exports regenerate byte-identical", check_exports),
+        ("FHIR R4 Questionnaire, structural (not HL7-validated)", lambda: run([sys.executable, "scripts/check_fhir.py"])),
         ("stage calculator tests", lambda: run(["node", "--test", "scripts/test/"])),
         ("PubMed IDs and cites", lambda: run([sys.executable, "scripts/check_pmids.py"])),
     ]
