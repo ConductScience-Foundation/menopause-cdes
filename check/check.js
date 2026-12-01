@@ -15,7 +15,7 @@ const get = (url, as = "json") => fetch(url).then((r) => {
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const pct = (x) => Math.round(x * 100) + "%";
-const STATUS = { same: ["Same answers", "st-same"], different: ["Different answers", "st-different"], missing: ["Not collected", "st-missing"] };
+const STATUS = { same: ["Same answer codes", "st-same"], different: ["Different answer codes", "st-different"], missing: ["Not collected", "st-missing"] };
 
 const ready = Promise.all([get(FILES.elements), get(FILES.knowledge), get(FILES.accuracy), get(FILES.redcap, "text")]);
 const indexes = {};
@@ -39,7 +39,7 @@ function show(html) { $("out").innerHTML = html; }
 get(new URL("cohorts.json", import.meta.url)).then((c) => {
   $("cohort-rows").innerHTML = c.cohorts.map((x) => `<tr><td>${esc(x.name)}</td><td><a href="${esc(x.url)}">${esc(x.study)}</a></td>
     <td class="n">${x.variables.toLocaleString("en-US")}</td><td class="n">${x.core.found} of ${x.core.total}</td>
-    <td class="n">${x.core.confirmed_by_hand.length}</td></tr>`).join("");
+    <td class="n">${x.spot_check ? `${x.spot_check.right} of ${x.spot_check.checked}` : ""}</td></tr>`).join("");
   $("cohort-notes").textContent = [...c.cohorts.filter((x) => x.note).map((x) => x.note), ...c.not_on_dbgap].join(" ") +
     " Full results: cohorts.json.";
 }).catch((err) => { $("cohort-rows").innerHTML = `<tr><td colspan="5">${esc(err.message)}</td></tr>`; });
@@ -65,7 +65,7 @@ function matchLine(m) {
     <div class="table-wrap"><table><thead><tr><th>Code</th><th>Your answer</th><th>Element value</th><th>Element answer</th></tr></thead>
     <tbody>${m.recode.map((r) => `<tr><td class="n">${esc(r.from)}</td><td>${esc(r.fromLabel)}</td><td class="n">${esc(r.to || "")}</td><td>${esc(r.toLabel)}</td></tr>`).join("")}</tbody></table></div></details>` : "";
   return `<li><p class="var"><span class="mono">${esc(m.variable.name)}</span> ${esc(m.variable.label)}
-    <span class="muted small">(${m.matchType}, ${m.confidence.toFixed(2)}${weak}; ${m.result === "same" ? "same answers" : m.recode.length ? "different answers" : "different form, recode by hand"})</span></p>${recode}</li>`;
+    <span class="muted small">(${m.matchType}, ${m.confidence.toFixed(2)}${weak}; ${m.result === "same" ? "same answer codes" : m.recode.length ? "different answer codes" : "different form, recode by hand"})</span></p>${recode}</li>`;
 }
 
 function elementItem(e, status, list) {
@@ -98,7 +98,7 @@ function render(res, { name, format, n, redcap, all, weak }) {
     <p class="muted">${esc(format)}: ${n} variables read, ${res.matches.length} matched to an element.</p>
     <div class="summary card tinted">
       <p class="num">${res.coverage.found} of ${res.coverage.total}</p>
-      <p>core questions found: ${count("same")} with the same answers, ${count("different")} with different answers.
+      <p>core questions found: ${count("same")} with the same answer codes, ${count("different")} with different answer codes.
         ${res.coverage.total - res.coverage.found} not collected.</p>
     </div>
     <div class="btn-row">
