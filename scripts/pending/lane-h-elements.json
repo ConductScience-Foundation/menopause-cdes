@@ -1,0 +1,646 @@
+{
+ "_note": "Lane I changes for element files lane H owns. scripts/mcde.py applies them at load time until lane H merges; then they are written into the element files and this file is deleted.",
+ "elements": {
+  "mcde-c04": {
+   "version": "1.0.0",
+   "definition": "Whether the length of the person's menstrual cycle, from the start of one period to the start of the next, changed by 7 days or more more than once in the past 12 months. A STRAW+10 marker of the early menopausal transition.",
+   "cde_repository": [
+    {
+     "tiny_id": "7J6eeO9j3je",
+     "name": "Menstrual cycle typical days PhenX",
+     "steward": "LOINC",
+     "match": "related",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "Q1l4ZDKT68",
+     "name": "Menstrual period regularity type",
+     "steward": "NINDS",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  "mcde-c05": {
+   "version": "1.0.0",
+   "definition": "Whether the person went 60 days or more without a menstrual period at any time in the past 12 months. A STRAW+10 marker of the late menopausal transition.",
+   "cde_repository": [
+    {
+     "tiny_id": "Xytge_5j3jg",
+     "name": "No menstrual period 3 or more Mos PhenX",
+     "steward": "LOINC",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  "mcde-c06": {
+   "version": "1.0.0",
+   "definition": "The reasons the person gives for their periods stopping or changing, such as natural menopause, surgery, cancer treatment, medicines, hormones or pregnancy. More than one reason can be recorded.",
+   "answers": {
+    "1": {
+     "definition": "Periods stopped or changed with age, with no other cause given."
+    },
+    "4": {
+     "definition": "A procedure that removes or destroys the lining of the uterus to reduce bleeding."
+    },
+    "6": {
+     "definition": "Medicines that suppress the ovaries or the lining of the uterus, used for example for endometriosis, fibroids or breast cancer."
+    },
+    "7": {
+     "definition": "Birth control pills, patch, ring, shot, implant or a hormonal IUD."
+    },
+    "2": {
+     "codes_add": [
+      {
+       "system": "ICD-10-CM",
+       "code": "Z90.71",
+       "display": "Acquired absence of cervix and uterus",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    },
+    "3": {
+     "codes_add": [
+      {
+       "system": "ICD-10-CM",
+       "code": "Z90.722",
+       "display": "Acquired absence of ovaries, bilateral",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    }
+   },
+   "cde_repository": [
+    {
+     "tiny_id": "QkXMO9s3og",
+     "name": "Cause of menopause PhenX",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "71Nz_5o2ol",
+     "name": "Cause of menopause if other",
+     "steward": "LOINC",
+     "match": "related",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "cw7bCMmA8p5",
+     "name": "Post-menopausal cause type",
+     "steward": "NINDS",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  "mcde-c07": {
+   "version": "1.0.0",
+   "definition": "Whether the person has had a hysterectomy, that is, surgery to remove the uterus.",
+   "answers": {
+    "1": {
+     "codes_add": [
+      {
+       "system": "ICD-10-CM",
+       "code": "Z90.71",
+       "display": "Acquired absence of cervix and uterus",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    }
+   },
+   "cde_repository": [
+    {
+     "tiny_id": "7JNbXDcj2jx",
+     "name": "Have you had a hysterectomy (womb removed)?",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
+   "loinc_status": {
+    "64633-1": {
+     "value": "TRIAL",
+     "source": "LOINC 2.83 on tx.fhir.org",
+     "date": "2026-12-01"
+    }
+   }
+  },
+  "mcde-c07a": {
+   "version": "1.0.0",
+   "definition": "The person's age, in whole years, when the uterus was removed."
+  },
+  "mcde-c08": {
+   "version": "1.0.0",
+   "definition": "Whether the person has had no ovary, one ovary or both ovaries removed, at any time and for any reason.",
+   "answers": {
+    "1": {
+     "codes_add": [
+      {
+       "system": "ICD-10-CM",
+       "code": "Z90.721",
+       "display": "Acquired absence of ovaries, unilateral",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    },
+    "2": {
+     "codes_add": [
+      {
+       "system": "ICD-10-CM",
+       "code": "Z90.722",
+       "display": "Acquired absence of ovaries, bilateral",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    }
+   },
+   "cde_repository": [
+    {
+     "tiny_id": "Rn48GR5Ee",
+     "name": "Had both ovaries removed",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  "mcde-c08a": {
+   "version": "1.0.0",
+   "definition": "The person's age, in whole years, when the ovaries were removed, or when the last remaining ovary was removed if they were removed at different times.",
+   "cde_repository": [
+    {
+     "tiny_id": "AxG3THRRwKZ",
+     "name": "Post-menopausal surgery date",
+     "steward": "NINDS",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  "mcde-c09": {
+   "version": "1.0.0",
+   "definition": "Whether the person now uses hormone therapy for menopause or its symptoms, and which kind: estrogen alone, estrogen with a progestogen, or another hormone.",
+   "answers": {
+    "1": {
+     "definition": "An estrogen without a progestogen."
+    },
+    "2": {
+     "definition": "An estrogen together with a progestogen, in one product or in separate products."
+    },
+    "3": {
+     "definition": "A hormone other than an estrogen or progestogen, used for menopause, such as testosterone, tibolone or DHEA (prasterone)."
+    },
+    "4": {
+     "definition": "Uses hormone therapy but does not know which kind."
+    }
+   },
+   "cde_repository": [
+    {
+     "tiny_id": "OmRUOMpBoE",
+     "name": "Menopause treatment type",
+     "steward": "NINDS",
+     "match": "related",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "Q1wmvci3se",
+     "name": "Ever estrogen CTS",
+     "steward": "LOINC",
+     "match": "related",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "71El7Pqs3ie",
+     "name": "Ever progesterone progestin CTS",
+     "steward": "LOINC",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  "mcde-c10": {
+   "version": "1.0.0",
+   "definition": "How the person takes their current menopausal hormone therapy: by mouth, through the skin, in the vagina, by injection or by implant. More than one route can be recorded.",
+   "answers": {
+    "6": {
+     "definition": "A small implant or pellet placed under the skin that releases hormone over weeks or months."
+    },
+    "3": {
+     "codes_remove": [
+      "45890007"
+     ]
+    }
+   },
+   "codes_note": "No code for this question was found in UMLS 2026AA; answers carry SNOMED CT route codes. Injection has none, since it may be into muscle or under the skin. Gel, cream or spray on the skin has none: it may act through the skin (SNOMED CT 45890007 Transdermal route, used for the patch) or on the skin, so no single route fits.",
+   "cde_repository": [
+    {
+     "tiny_id": "DjePDd_mYF",
+     "name": "Medication hormone replacement therapy route type",
+     "steward": "NINDS",
+     "match": "close",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "myyxQPqsnil",
+     "name": "Estrogen admin method CTS",
+     "steward": "LOINC",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  "mcde-c11": {
+   "version": "1.0.0",
+   "definition": "Which non-hormonal treatments the person used for menopause symptoms in the past month, including prescription medicines, vaginal products and supplements.",
+   "answers": {
+    "1": {
+     "definition": "A selective serotonin reuptake inhibitor (SSRI) or serotonin-norepinephrine reuptake inhibitor (SNRI) antidepressant."
+    },
+    "3": {
+     "definition": "A neurokinin 3 receptor antagonist such as fezolinetant, or a neurokinin 1 and 3 receptor antagonist such as elinzanetant."
+    },
+    "6": {
+     "definition": "A non-hormonal product used in the vagina to relieve dryness or to ease sex."
+    },
+    "2": {
+     "codes_add": [
+      {
+       "system": "RxNorm",
+       "code": "25480",
+       "display": "gabapentin",
+       "verified_in": {
+        "source": "RxNav",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    },
+    "4": {
+     "codes_add": [
+      {
+       "system": "RxNorm",
+       "code": "2599",
+       "display": "clonidine",
+       "verified_in": {
+        "source": "RxNav",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    },
+    "5": {
+     "codes_add": [
+      {
+       "system": "RxNorm",
+       "code": "32675",
+       "display": "oxybutynin",
+       "verified_in": {
+        "source": "RxNav",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    }
+   },
+   "codes_note": "No code for this question was found in UMLS 2026AA; answers carry a SNOMED CT substance code and an RxNorm ingredient code where the answer names one medicine. Answers that name a class of medicines have none."
+  },
+  "mcde-c12": {
+   "version": "1.0.0",
+   "definition": "The number of hot flashes or night sweats the person has on a typical day, recalled over the past 2 weeks.",
+   "codes_remove": [
+    "198436008",
+    "42984000",
+    "C0600142"
+   ],
+   "codes_note": "No LOINC or SNOMED CT code for the number of hot flashes or night sweats per day was found in UMLS 2026AA (searched hot flash, hot flush, flushing, night sweats and vasomotor on 2026-12-01). SNOMED CT 198436008 Menopausal flushing and 42984000 Night sweats name the symptoms, not a count, so they are not used here.",
+   "cde_repository": [
+    {
+     "tiny_id": "7ylsSPKaTU",
+     "name": "Hot flash 6 month status",
+     "steward": "NINDS",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  "mcde-c13": {
+   "version": "1.0.0",
+   "definition": "How much hot flashes or night sweats bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
+   "codes_remove": [
+    "198436008",
+    "C0600142"
+   ],
+   "codes_note": "No LOINC or SNOMED CT code for bother from hot flashes or night sweats was found in UMLS 2026AA (searched hot flash, hot flush, flushing, night sweats and vasomotor on 2026-12-01). SNOMED CT 198436008 Menopausal flushing names the symptom, not how much it bothers the person, so it is not used here.",
+   "cde_repository": [
+    {
+     "tiny_id": "7ylsSPKaTU",
+     "name": "Hot flash 6 month status",
+     "steward": "NINDS",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  "mcde-k01": {
+   "version": "1.0.0",
+   "definition": "The person's menopause stage under the STRAW+10 bleeding criteria, worked out from the answers on periods, surgery and treatments. It also records when bleeding cannot be used for staging and when answers needed for staging are missing.",
+   "answers": {
+    "8": {
+     "definition": "No period in the past 12 months, but the month of the last period was not given."
+    },
+    "9": {
+     "definition": "Both ovaries removed. STRAW+10 stages natural reproductive aging, so no substage is given.",
+     "codes_add": [
+      {
+       "system": "ICD-10-CM",
+       "code": "E89.4",
+       "display": "Postprocedural ovarian failure",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    },
+    "10": {
+     "definition": "Bleeding cannot be used for staging because of surgery, ablation, hormones, other treatment or pregnancy; mcde-k01a records why."
+    },
+    "11": {
+     "definition": "Answers needed for staging are missing."
+    }
+   },
+   "cde_repository": [
+    {
+     "tiny_id": "mH5BwACy5F8",
+     "name": "Post-menopausal indicator",
+     "steward": "NINDS",
+     "match": "related",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "tvvUXe3Cced",
+     "name": "Menopause indicator",
+     "steward": "NINDS",
+     "match": "related",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "7TcJuEYR6hp",
+     "name": "Gonadal female status",
+     "steward": "NINDS",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  "mcde-k01a": {
+   "version": "1.0.0",
+   "definition": "The reasons the person's bleeding pattern cannot be used to assign a STRAW+10 stage, such as a hysterectomy with the ovaries kept, endometrial ablation or hormone use.",
+   "answers": {
+    "8": {
+     "definition": "The reported month of the last period disagrees with the answer about periods in the past 12 months."
+    }
+   }
+  },
+  "mcde-k02": {
+   "version": "1.0.0",
+   "definition": "Whether the person's menopause was natural, surgical (both ovaries removed) or medical (after chemotherapy, radiation or medicines), cannot be determined, or has not yet happened. Worked out from the answers.",
+   "answers": {
+    "1": {
+     "definition": "Twelve months without a period, with no surgical or medical cause."
+    },
+    "3": {
+     "definition": "Periods stopped after chemotherapy, radiation or medicines that stop periods."
+    },
+    "4": {
+     "definition": "The type cannot be worked out, for example after a hysterectomy with the ovaries kept or while using hormones."
+    },
+    "5": {
+     "definition": "The person has not reached menopause."
+    },
+    "2": {
+     "codes_add": [
+      {
+       "system": "ICD-10-CM",
+       "code": "E89.4",
+       "display": "Postprocedural ovarian failure",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    }
+   },
+   "cde_repository": [
+    {
+     "tiny_id": "cw7bCMmA8p5",
+     "name": "Post-menopausal cause type",
+     "steward": "NINDS",
+     "match": "close",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "QkXMO9s3og",
+     "name": "Cause of menopause PhenX",
+     "steward": "LOINC",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ],
+   "loinc_status": {
+    "63891-6": {
+     "value": "TRIAL",
+     "source": "LOINC 2.83 on tx.fhir.org",
+     "date": "2026-12-01"
+    }
+   }
+  },
+  "mcde-k03": {
+   "version": "1.0.0",
+   "definition": "The person's age at menopause in whole years: age at the final menstrual period for natural or medical menopause, or age when both ovaries were removed for surgical menopause. Worked out from the answers.",
+   "computed": {
+    "fhirpath": "iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '2', %resource.repeat(item).where(linkId='mcde_c08a').answer.value, iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '1' or %resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '3', ((%resource.repeat(item).where(linkId='mcde_c03_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c03_month').answer.value) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12, {}))"
+   },
+   "cde_repository": [
+    {
+     "tiny_id": "QkKlFkdc0qm",
+     "name": "Menopause begin age value",
+     "steward": "NINDS",
+     "match": "close",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "mJxWO5insg",
+     "name": "How old were you when your periods stopped [PhenX]",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "71fMu5snol",
+     "name": "Age at last menstrual period",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
+   "loinc_status": {
+    "42802-9": {
+     "value": "ACTIVE",
+     "source": "LOINC 2.83 on tx.fhir.org",
+     "date": "2026-12-01"
+    }
+   }
+  },
+  "mcde-k04": {
+   "version": "1.0.0",
+   "definition": "Whole years from menopause (the final menstrual period, or removal of both ovaries) to the visit. Worked out from the answers.",
+   "computed": {
+    "fhirpath": "iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '2', iif((((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12) - %resource.repeat(item).where(linkId='mcde_c08a').answer.value < 0, 0, (((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12) - %resource.repeat(item).where(linkId='mcde_c08a').answer.value), iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '1' or %resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '3', ((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c03_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c03_month').answer.value)) div 12, {}))"
+   }
+  },
+  "mcde-k05": {
+   "version": "1.0.0",
+   "definition": "The PHQ-2 depression screening score: the sum of the two PHQ-2 items, from 0 to 6.",
+   "computed": {
+    "fhirpath": "%resource.repeat(item).where(linkId='mcde_c19a').answer.value.code.toInteger() + %resource.repeat(item).where(linkId='mcde_c19b').answer.value.code.toInteger()"
+   },
+   "cde_repository": [
+    {
+     "tiny_id": "mJQDICeqYf",
+     "name": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+     "steward": "NLM",
+     "match": "same",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "CehsJrhZu",
+     "name": "PHQ 2 total score",
+     "steward": "NINR",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
+   "loinc_status": {
+    "55758-7": {
+     "value": "ACTIVE",
+     "source": "LOINC 2.83 on tx.fhir.org",
+     "date": "2026-12-01"
+    }
+   }
+  },
+  "mcde-k06": {
+   "version": "1.0.0",
+   "definition": "The GAD-2 anxiety screening score: the sum of the two GAD-2 items, from 0 to 6.",
+   "computed": {
+    "fhirpath": "%resource.repeat(item).where(linkId='mcde_c19c').answer.value.code.toInteger() + %resource.repeat(item).where(linkId='mcde_c19d').answer.value.code.toInteger()"
+   }
+  },
+  "mcde-s130": {
+   "version": "1.0.0",
+   "definition": "How often in the past 30 days the person felt stress: tense, restless, nervous or anxious, or unable to sleep at night because the mind was troubled.",
+   "cde_repository": [
+    {
+     "tiny_id": "myxwL0eqtM",
+     "name": "Do you feel stress - tense, restless, nervous, or anxious, or unable to sleep at night because your mind is troubled all the time - these days [OSQ]",
+     "steward": "NLM",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ]
+  },
+  "mcde-s16": {
+   "version": "1.0.0",
+   "definition": "How many days a typical period lasted in the past 12 months, in bands."
+  },
+  "mcde-s17": {
+   "version": "1.0.0",
+   "definition": "The person's description of their usual menstrual flow in the past 12 months, from light to very heavy."
+  },
+  "mcde-s48": {
+   "version": "1.0.0",
+   "definition": "The person's body height in centimeters, measured at the visit.",
+   "cde_repository": [
+    {
+     "tiny_id": "myBxWsqs3og",
+     "name": "Body height",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
+   "loinc_status": {
+    "8302-2": {
+     "value": "ACTIVE",
+     "source": "LOINC 2.83 on tx.fhir.org",
+     "date": "2026-12-01"
+    }
+   }
+  },
+  "mcde-s49": {
+   "version": "1.0.0",
+   "definition": "The person's body weight in kilograms, measured at the visit.",
+   "cde_repository": [
+    {
+     "tiny_id": "XyYetL9ohse",
+     "name": "Body weight",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
+   "loinc_status": {
+    "29463-7": {
+     "value": "ACTIVE",
+     "source": "LOINC 2.83 on tx.fhir.org",
+     "date": "2026-12-01"
+    }
+   }
+  },
+  "mcde-s50": {
+   "version": "1.0.0",
+   "definition": "Body mass index: weight in kilograms divided by the square of height in meters, computed from the measured height and weight.",
+   "computed": {
+    "fhirpath": "(%resource.repeat(item).where(linkId='mcde_s49').answer.value / (%resource.repeat(item).where(linkId='mcde_s48').answer.value / 100).power(2)).round(1)"
+   },
+   "cde_repository": [
+    {
+     "tiny_id": "mkQeSXg7J1e",
+     "name": "Person Body Mass Index Value",
+     "steward": "NCI",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
+   "loinc_status": {
+    "39156-5": {
+     "value": "ACTIVE",
+     "source": "LOINC 2.83 on tx.fhir.org",
+     "date": "2026-12-01"
+    }
+   }
+  },
+  "mcde-s93": {
+   "version": "1.0.0",
+   "definition": "The total number of years the person has used menopausal hormone therapy."
+  }
+ }
+}

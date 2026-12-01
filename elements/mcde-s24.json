@@ -1,9 +1,11 @@
 {
   "id": "mcde-s24",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-detail",
   "domain": "symptoms",
   "label": "Bother from irritability",
+  "definition": "How much feeling irritable bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
   "question": "In the past 2 weeks, how much has feeling irritable bothered you?",
   "type": "single",
   "answers": [

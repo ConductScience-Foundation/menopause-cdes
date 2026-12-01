@@ -1,9 +1,11 @@
 {
   "id": "mcde-x12",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "devices",
   "domain": "treatments",
   "label": "Light therapy device",
+  "definition": "Whether the person used a light therapy device in the past 2 weeks.",
   "question": "In the past 2 weeks, have you used a light therapy device?",
   "type": "single",
   "answers": [

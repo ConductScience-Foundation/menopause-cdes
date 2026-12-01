@@ -1,9 +1,11 @@
 {
   "id": "mcde-s136",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "body-heart-bone",
   "domain": "physiological-changes",
   "label": "Six-minute walk distance",
+  "definition": "The distance in meters the person walks in 6 minutes on a flat course (six-minute walk test).",
   "question": "Distance walked in 6 minutes on a flat course (six-minute walk test)",
   "type": "integer",
   "unit": {

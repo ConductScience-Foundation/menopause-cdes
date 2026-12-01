@@ -1,9 +1,11 @@
 {
   "id": "mcde-x07",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "devices",
   "domain": "physiological-changes",
   "label": "Night skin temperature change from baseline (wearable)",
+  "definition": "The difference between the person's nightly skin temperature and their personal baseline, in degrees Celsius, from a wearable device.",
   "question": "Nightly skin temperature difference from personal baseline",
   "type": "decimal",
   "unit": {

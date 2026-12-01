@@ -1,9 +1,11 @@
 {
   "id": "mcde-s47",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "mental-health",
   "domain": "outcomes",
   "label": "Days of poor mental health, past 30 days",
+  "definition": "The number of days in the past 30 on which the person's mental health, including stress, depression and problems with emotions, was not good.",
   "question": "Now thinking about your mental health, which includes stress, depression, and problems with emotions, for how many days during the past 30 days was your mental health not good?",
   "type": "integer",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "66578-6",
       "display": "Now thinking about your mental health, which includes stress, depression, and problems with emotions, for how many days during the past 30 days was your mental health not good [HRQOL]",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

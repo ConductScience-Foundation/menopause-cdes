@@ -1,9 +1,11 @@
 {
   "id": "mcde-s32",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-detail",
   "domain": "symptoms",
   "label": "Bother from heavy or irregular bleeding",
+  "definition": "How much heavy or irregular vaginal bleeding bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
   "question": "In the past 2 weeks, how much has heavy or irregular vaginal bleeding bothered you?",
   "type": "single",
   "answers": [

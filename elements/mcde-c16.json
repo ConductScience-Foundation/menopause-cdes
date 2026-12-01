@@ -1,9 +1,11 @@
 {
   "id": "mcde-c16",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "symptoms",
   "label": "Bother from pain with sexual activity",
+  "definition": "How much pain during sexual activity bothered the person in the past 2 weeks, on a five-point scale from not at all to very much. Separate answers record no sexual activity in that time and a choice not to answer.",
   "question": "In the past 2 weeks, how much has pain during sexual activity bothered you?",
   "type": "single",
   "answers": [
@@ -29,11 +31,13 @@
     },
     {
       "value": 98,
-      "label": "I have not been sexually active in the past 2 weeks"
+      "label": "I have not been sexually active in the past 2 weeks",
+      "definition": "Not sexually active in the past 2 weeks, so bother from pain was not rated."
     },
     {
       "value": 97,
-      "label": "Prefer not to answer"
+      "label": "Prefer not to answer",
+      "definition": "The person chose not to answer."
     }
   ],
   "collect": "each-visit",

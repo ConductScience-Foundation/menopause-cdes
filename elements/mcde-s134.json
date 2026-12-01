@@ -1,9 +1,11 @@
 {
   "id": "mcde-s134",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "lifestyle",
   "domain": "contextual-factors",
   "label": "Muscle-strengthening exercise",
+  "definition": "How many times per week, in the past month, the person did physical activities or exercises to strengthen their muscles.",
   "question": "During the past month, how many times per week did you do physical activities or exercises to strengthen your muscles?",
   "help": "Do not count aerobic activities like walking, running, or bicycling. Count activities using your own body weight like yoga, sit-ups or push-ups and those using weight machines, free weights, or elastic bands. Enter 0 if never.",
   "type": "integer",

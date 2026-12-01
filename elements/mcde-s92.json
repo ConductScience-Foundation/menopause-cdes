@@ -1,9 +1,11 @@
 {
   "id": "mcde-s92",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "treatment-detail",
   "domain": "treatments",
   "label": "Compounded hormone therapy",
+  "definition": "Whether the person's menopausal hormone therapy is a compounded product, prepared by a pharmacy for that person.",
   "question": "Is your menopausal hormone therapy a compounded product, mixed by a pharmacy just for you?",
   "type": "single",
   "answers": [

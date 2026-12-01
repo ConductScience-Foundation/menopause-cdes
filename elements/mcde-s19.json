@@ -1,9 +1,11 @@
 {
   "id": "mcde-s19",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "menstrual-detail",
   "domain": "menstrual-history",
   "label": "Hormones used to control or stop periods",
+  "definition": "Whether the person used hormones to control or stop their periods in the past 12 months, such as birth control pills taken without a break or a hormonal IUD.",
   "question": "In the past 12 months, have you used hormones to control or stop your periods, such as birth control pills taken without a break or a hormonal IUD?",
   "type": "single",
   "answers": [

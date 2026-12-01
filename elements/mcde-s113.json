@@ -1,9 +1,11 @@
 {
   "id": "mcde-s113",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "background",
   "domain": "contextual-factors",
   "label": "Employment status",
+  "definition": "The person's current employment status.",
   "question": "Are you currently...?",
   "type": "single",
   "answers": [
@@ -46,6 +48,11 @@
       "system": "LOINC",
       "code": "67875-5",
       "display": "Employment status - current",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -81,5 +88,14 @@
     "standards",
     "populations"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "iGFUTXpqQ",
+      "name": "Employment status - current",
+      "steward": "LOINC",
+      "match": "close",
+      "checked": "2026-12-01"
+    }
+  ]
 }

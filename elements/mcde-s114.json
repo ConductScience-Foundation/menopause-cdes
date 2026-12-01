@@ -1,9 +1,11 @@
 {
   "id": "mcde-s114",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "background",
   "domain": "contextual-factors",
   "label": "Ever served on active duty",
+  "definition": "Whether the person has ever served on active duty in the US Armed Forces, including the National Guard or a reserve unit.",
   "question": "Have you ever served on active duty in the United States Armed Forces, either in the regular military or in a National Guard or military reserve unit?",
   "help": "Active duty does not include training for the Reserves or National Guard, but does include activation, for example, for the Persian Gulf War.",
   "type": "single",
@@ -27,6 +29,11 @@
       "system": "LOINC",
       "code": "68507-3",
       "display": "Did you ever serve on active duty in the armed forces of the U.S. [SAMHSA]",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

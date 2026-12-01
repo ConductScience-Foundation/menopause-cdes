@@ -1,9 +1,11 @@
 {
   "id": "mcde-s95",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "treatment-detail",
   "domain": "treatments",
   "label": "Weight loss medicine",
+  "definition": "Whether the person is now taking a prescription medicine for weight loss, such as semaglutide or tirzepatide.",
   "question": "Are you now taking a prescription medicine for weight loss, such as semaglutide or tirzepatide?",
   "type": "single",
   "answers": [

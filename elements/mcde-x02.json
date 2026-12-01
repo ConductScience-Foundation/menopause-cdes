@@ -1,9 +1,11 @@
 {
   "id": "mcde-x02",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "daily-check-in",
   "domain": "symptoms",
   "label": "Worst hot flash, past 24 hours",
+  "definition": "The most severe level of hot flash or night sweat the person had in the past 24 hours, or none.",
   "question": "Most severe hot flash or night sweat in the past 24 hours",
   "type": "computed",
   "result": "single",

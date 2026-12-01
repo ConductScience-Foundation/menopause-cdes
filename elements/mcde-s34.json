@@ -1,9 +1,11 @@
 {
   "id": "mcde-s34",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-detail",
   "domain": "symptoms",
   "label": "Not feeling like yourself",
+  "definition": "How much not feeling like themselves bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
   "question": "In the past 2 weeks, how much has not feeling like yourself bothered you?",
   "type": "single",
   "answers": [

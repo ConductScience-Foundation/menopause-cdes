@@ -1,9 +1,11 @@
 {
   "id": "mcde-s98",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "treatment-detail",
   "domain": "treatments",
   "label": "Side effects from menopause treatment",
+  "definition": "Whether the person had side effects from any treatment for menopause symptoms in the past 2 weeks.",
   "question": "In the past 2 weeks, have you had side effects from any treatment for menopause symptoms?",
   "type": "single",
   "answers": [

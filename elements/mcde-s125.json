@@ -1,9 +1,11 @@
 {
   "id": "mcde-s125",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "background",
   "domain": "contextual-factors",
   "label": "Annual household income",
+  "definition": "The person's annual household income from all sources, in bands.",
   "question": "What is your annual household income from all sources?",
   "type": "single",
   "answers": [
@@ -88,5 +90,14 @@
     "standards",
     "populations"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "_N_myh18QM",
+      "name": "Annual Household Income Range",
+      "steward": "NIMHD",
+      "match": "close",
+      "checked": "2026-12-01"
+    }
+  ]
 }

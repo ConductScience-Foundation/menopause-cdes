@@ -1,9 +1,11 @@
 {
   "id": "mcde-s44",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "sexual-health-instruments",
   "domain": "patient-reported-outcomes",
   "label": "DIVA",
+  "definition": "Names the Day-to-Day Impact of Vaginal Aging questionnaire (DIVA), which measures how vaginal symptoms affect daily functioning and well-being after menopause. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
   "type": "reference",
   "collect": "each-visit",
   "instrument": {

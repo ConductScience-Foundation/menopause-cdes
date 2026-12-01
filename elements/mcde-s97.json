@@ -1,9 +1,11 @@
 {
   "id": "mcde-s97",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "treatment-detail",
   "domain": "treatments",
   "label": "Satisfaction with menopause treatment",
+  "definition": "How satisfied the person is with their current treatment for menopause symptoms, from very satisfied to very dissatisfied, or that they use no treatment.",
   "question": "How satisfied are you with your current treatment for menopause symptoms?",
   "type": "single",
   "answers": [

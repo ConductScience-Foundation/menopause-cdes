@@ -1,9 +1,11 @@
 {
   "id": "mcde-x10",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "devices",
   "domain": "physiological-changes",
   "label": "Weight from a connected scale",
+  "definition": "The person's body weight in kilograms, from a connected scale.",
   "question": "Body weight from a connected scale",
   "type": "decimal",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "29463-7",
       "display": "Body weight",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

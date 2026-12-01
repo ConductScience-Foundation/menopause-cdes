@@ -1,9 +1,11 @@
 {
   "id": "mcde-x01e",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "daily-check-in",
   "domain": "symptoms",
   "label": "Hot flash severity score, past 24 hours",
+  "definition": "The mean severity of the person's hot flashes or night sweats in the past 24 hours, from 1 (mild) to 3 (severe). Blank on a day with none.",
   "question": "Mean severity of hot flashes or night sweats in the past 24 hours (1 mild to 3 severe)",
   "type": "computed",
   "result": "decimal",
@@ -16,7 +18,8 @@
       "mcde-x01c"
     ],
     "method": "(mild x 1 + moderate x 2 + severe x 3) / (mild + moderate + severe). Blank on a day with none.",
-    "redcap_calc": "if(([mcde_x01a] + [mcde_x01b] + [mcde_x01c]) > 0, ([mcde_x01a] * 1 + [mcde_x01b] * 2 + [mcde_x01c] * 3) / ([mcde_x01a] + [mcde_x01b] + [mcde_x01c]), '')"
+    "redcap_calc": "if(([mcde_x01a] + [mcde_x01b] + [mcde_x01c]) > 0, ([mcde_x01a] * 1 + [mcde_x01b] * 2 + [mcde_x01c] * 3) / ([mcde_x01a] + [mcde_x01b] + [mcde_x01c]), '')",
+    "fhirpath": "iif((%resource.repeat(item).where(linkId='mcde_x01a').answer.value + %resource.repeat(item).where(linkId='mcde_x01b').answer.value + %resource.repeat(item).where(linkId='mcde_x01c').answer.value) > 0, (%resource.repeat(item).where(linkId='mcde_x01a').answer.value + 2 * %resource.repeat(item).where(linkId='mcde_x01b').answer.value + 3 * %resource.repeat(item).where(linkId='mcde_x01c').answer.value) / (%resource.repeat(item).where(linkId='mcde_x01a').answer.value + %resource.repeat(item).where(linkId='mcde_x01b').answer.value + %resource.repeat(item).where(linkId='mcde_x01c').answer.value), {})"
   },
   "collect": "daily",
   "codes": [],

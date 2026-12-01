@@ -1,9 +1,11 @@
 {
   "id": "mcde-s01",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "reproductive-history",
   "domain": "reproductive-history",
   "label": "Age at first menstrual period",
+  "definition": "The person's age, in whole years, at their first menstrual period (menarche).",
   "question": "How old were you when you had your first menstrual period?",
   "type": "integer",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "42798-9",
       "display": "Age at menarche",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -61,5 +68,28 @@
     "data-tiering",
     "standards"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "mJlzO5i3sg",
+      "name": "Age at first menstrual period",
+      "steward": "LOINC",
+      "match": "same",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "QypT1d9057",
+      "name": "Menarche begin age value",
+      "steward": "NINDS",
+      "match": "same",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "7yxHw5o3sl",
+      "name": "How old were you when your menstrual periods began [PhenX]",
+      "steward": "LOINC",
+      "match": "close",
+      "checked": "2026-12-01"
+    }
+  ]
 }

@@ -1,9 +1,11 @@
 {
   "id": "mcde-x01d",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "daily-check-in",
   "domain": "symptoms",
   "label": "Moderate to severe hot flashes, past 24 hours",
+  "definition": "The number of moderate and severe hot flashes or night sweats in the past 24 hours: the daily frequency FDA's main endpoints for vasomotor symptom trials use.",
   "question": "Moderate and severe hot flashes or night sweats in the past 24 hours",
   "type": "computed",
   "result": "integer",
@@ -19,7 +21,8 @@
       "mcde-x01c"
     ],
     "method": "Sum of the moderate and severe counts: the daily frequency FDA's main endpoints use.",
-    "redcap_calc": "[mcde_x01b] + [mcde_x01c]"
+    "redcap_calc": "[mcde_x01b] + [mcde_x01c]",
+    "fhirpath": "%resource.repeat(item).where(linkId='mcde_x01b').answer.value + %resource.repeat(item).where(linkId='mcde_x01c').answer.value"
   },
   "collect": "daily",
   "codes": [],

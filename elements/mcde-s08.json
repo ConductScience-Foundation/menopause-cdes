@@ -1,9 +1,11 @@
 {
   "id": "mcde-s08",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "reproductive-history",
   "domain": "reproductive-history",
   "label": "Fertility treatment",
+  "definition": "Whether the person has ever had treatment to help them get pregnant, such as fertility medicines, IVF or insemination.",
   "question": "Have you ever had treatment to help you get pregnant, such as fertility medicines, IVF or insemination?",
   "type": "single",
   "answers": [

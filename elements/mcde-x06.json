@@ -1,9 +1,11 @@
 {
   "id": "mcde-x06",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "daily-check-in",
   "domain": "menstrual-history",
   "label": "Bleeding today",
+  "definition": "Whether the person had vaginal bleeding or spotting today.",
   "question": "Did you have any vaginal bleeding or spotting today?",
   "type": "single",
   "answers": [
@@ -13,11 +15,13 @@
     },
     {
       "value": 1,
-      "label": "Spotting"
+      "label": "Spotting",
+      "definition": "A few drops of blood, not enough to need a pad, tampon or cup."
     },
     {
       "value": 2,
-      "label": "Bleeding"
+      "label": "Bleeding",
+      "definition": "Enough blood to need a pad, tampon or cup."
     }
   ],
   "collect": "daily",

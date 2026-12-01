@@ -1,9 +1,11 @@
 {
   "id": "mcde-c14",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "symptoms",
   "label": "Sleep disturbed by menopause symptoms",
+  "definition": "How much menopause symptoms such as hot flashes or night sweats disturbed the person's sleep in the past 2 weeks, on a five-point scale from not at all to very much.",
   "question": "In the past 2 weeks, how much did menopause symptoms, such as hot flashes or night sweats, disturb your sleep?",
   "type": "single",
   "answers": [
@@ -72,5 +74,14 @@
       "cite": "Lensen S, Menopause, 2024"
     }
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "XkReS35snoe",
+      "name": "Has your difficulty with sleeping occurred or worsened during any of the following conditions ...menopause? (ask for women over 35)",
+      "steward": "LOINC",
+      "match": "related",
+      "checked": "2026-12-01"
+    }
+  ]
 }

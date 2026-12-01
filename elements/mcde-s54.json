@@ -1,9 +1,11 @@
 {
   "id": "mcde-s54",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "body-heart-bone",
   "domain": "outcomes",
   "label": "Ever told high blood pressure",
+  "definition": "Whether a health professional has ever told the person that they had hypertension (high blood pressure).",
   "question": "Have you ever been told by a doctor or other health professional that you had hypertension, also called high blood pressure?",
   "type": "single",
   "answers": [
@@ -60,5 +62,14 @@
     "data-tiering",
     "standards"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "7yfxtL5jnix",
+      "name": "Ever told by doctor or nurse that you have high blood pressure",
+      "steward": "LOINC",
+      "match": "close",
+      "checked": "2026-12-01"
+    }
+  ]
 }

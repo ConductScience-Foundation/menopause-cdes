@@ -1,9 +1,11 @@
 {
   "id": "mcde-s86",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "breast-cancer-risk",
   "domain": "breast-cancer-risk",
   "label": "First-degree relatives with breast cancer",
+  "definition": "The number of the person's first-degree female relatives (mother, sisters, daughters) who have had breast cancer.",
   "question": "How many of your first-degree relatives (mother, sisters, daughters) have had breast cancer?",
   "type": "integer",
   "unit": {

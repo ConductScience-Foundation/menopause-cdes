@@ -1,9 +1,11 @@
 {
   "id": "mcde-s74",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "hormone-tests",
   "domain": "biomarkers",
   "label": "Progesterone",
+  "definition": "Progesterone concentration in serum or plasma, in ng/mL.",
   "question": "Progesterone in serum or plasma",
   "type": "decimal",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "2839-9",
       "display": "Progesterone [Mass/volume] in Serum or Plasma",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

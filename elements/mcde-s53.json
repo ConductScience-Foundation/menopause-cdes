@@ -1,9 +1,11 @@
 {
   "id": "mcde-s53",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "body-heart-bone",
   "domain": "outcomes",
   "label": "Diastolic blood pressure",
+  "definition": "The person's diastolic blood pressure in mmHg, measured at the visit.",
   "question": "Diastolic blood pressure",
   "type": "integer",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "8462-4",
       "display": "Diastolic blood pressure",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

@@ -1,9 +1,11 @@
 {
   "id": "mcde-s21",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-detail",
   "domain": "symptoms",
   "label": "Bother from joint or muscle pain",
+  "definition": "How much joint or muscle pain bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
   "question": "In the past 2 weeks, how much has joint or muscle pain bothered you?",
   "type": "single",
   "answers": [

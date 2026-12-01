@@ -1,9 +1,11 @@
 {
   "id": "mcde-s58",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "body-heart-bone",
   "domain": "outcomes",
   "label": "LDL cholesterol",
+  "definition": "LDL cholesterol concentration in serum or plasma, in mg/dL, measured directly or calculated.",
   "question": "LDL cholesterol in serum or plasma",
   "type": "decimal",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "13457-7",
       "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -27,6 +34,11 @@
       "system": "LOINC",
       "code": "18262-6",
       "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

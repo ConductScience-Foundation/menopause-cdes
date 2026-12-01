@@ -1,9 +1,11 @@
 {
   "id": "mcde-s110",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "care-access",
   "domain": "contextual-factors",
   "label": "Barriers to menopause care",
+  "definition": "What kept the person from getting the menopause care they wanted, such as cost, distance, appointments or not being taken seriously.",
   "question": "What got in the way? Choose all that apply.",
   "type": "multiple",
   "answers": [

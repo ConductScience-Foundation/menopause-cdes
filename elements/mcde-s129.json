@@ -1,9 +1,11 @@
 {
   "id": "mcde-s129",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "mental-health",
   "domain": "outcomes",
   "label": "Ever told had a depressive disorder",
+  "definition": "Whether a health professional has ever told the person that they had a depressive disorder, including depression, major depression, dysthymia or minor depression.",
   "question": "Has a doctor, nurse, or other health professional ever told you that you had a depressive disorder, including depression, major depression, dysthymia, or minor depression?",
   "type": "single",
   "answers": [

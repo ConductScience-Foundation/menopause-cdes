@@ -1,9 +1,11 @@
 {
   "id": "mcde-s70",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "body-heart-bone",
   "domain": "physiological-changes",
   "label": "Bone mineral density, femoral neck T-score",
+  "definition": "The femoral neck bone mineral density T-score measured by dual-energy x-ray absorptiometry (DXA).",
   "question": "Femoral neck bone mineral density T-score by DXA",
   "type": "decimal",
   "unit": {

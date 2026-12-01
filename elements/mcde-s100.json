@@ -1,9 +1,11 @@
 {
   "id": "mcde-s100",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "lifestyle",
   "domain": "contextual-factors",
   "label": "IPAQ-SF",
+  "definition": "Names the International Physical Activity Questionnaire, short form (IPAQ-SF), which measures vigorous and moderate activity, walking and sitting. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
   "type": "reference",
   "collect": "each-visit",
   "instrument": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "77582-5",
       "display": "International Physical Activity Questionnaire Self-Administered Short Form [IPAQ]",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

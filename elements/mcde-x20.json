@@ -1,9 +1,11 @@
 {
   "id": "mcde-x20",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "emerging-biomarkers",
   "domain": "biomarkers",
   "label": "Procollagen type 1 N-terminal propeptide (P1NP)",
+  "definition": "Procollagen type 1 N-terminal propeptide (P1NP) in serum, a marker of bone formation, in ng/mL.",
   "question": "Procollagen type 1 N-terminal propeptide (P1NP) in serum, a bone formation marker",
   "type": "decimal",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "47255-5",
       "display": "Procollagen type I.N-terminal propeptide [Mass/volume] in Serum or Plasma",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

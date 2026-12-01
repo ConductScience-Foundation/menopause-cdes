@@ -1,9 +1,11 @@
 {
   "id": "mcde-s02",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "reproductive-history",
   "domain": "reproductive-history",
   "label": "Ever pregnant",
+  "definition": "Whether the person has ever been pregnant, counting a current pregnancy, live births, miscarriages, stillbirths, tubal pregnancies and abortions.",
   "question": "Have you ever been pregnant? Please include current pregnancy, live births, miscarriages, stillbirths, tubal pregnancies and abortions.",
   "type": "single",
   "answers": [
@@ -26,6 +28,11 @@
       "system": "LOINC",
       "code": "63892-4",
       "display": "Have you ever been pregnant [PhenX]",
+      "status": {
+        "value": "TRIAL",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

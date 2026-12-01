@@ -1,9 +1,11 @@
 {
   "id": "mcde-s30",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-detail",
   "domain": "symptoms",
   "label": "Times up at night to urinate",
+  "definition": "The number of times the person got up to urinate on a typical night in the past 2 weeks.",
   "question": "In the past 2 weeks, on a typical night, how many times did you get up to urinate?",
   "type": "integer",
   "unit": {

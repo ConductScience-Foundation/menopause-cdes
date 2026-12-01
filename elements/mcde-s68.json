@@ -1,9 +1,11 @@
 {
   "id": "mcde-s68",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "body-heart-bone",
   "domain": "outcomes",
   "label": "Coronary artery calcium score",
+  "definition": "The coronary artery calcium score from a CT scan, in Agatston units.",
   "question": "Coronary artery calcium (CAC) score, Agatston units, from CT",
   "type": "integer",
   "unit": {

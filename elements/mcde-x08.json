@@ -1,9 +1,11 @@
 {
   "id": "mcde-x08",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "devices",
   "domain": "physiological-changes",
   "label": "Sleep duration (wearable)",
+  "definition": "The person's total sleep time last night, in minutes, from a wearable device.",
   "question": "Total sleep time last night, from a wearable",
   "type": "integer",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "93832-4",
       "display": "Sleep duration",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

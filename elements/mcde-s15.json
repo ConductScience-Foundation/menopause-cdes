@@ -1,9 +1,11 @@
 {
   "id": "mcde-s15",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "reproductive-history",
   "domain": "reproductive-history",
   "label": "Years of hormonal birth control",
+  "definition": "The total number of years the person has used hormonal birth control.",
   "question": "For how many years in total have you used hormonal birth control?",
   "help": "Round to the nearest year. Enter 0 if less than a year.",
   "type": "integer",

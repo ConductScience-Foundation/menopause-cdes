@@ -1,9 +1,11 @@
 {
   "id": "mcde-s40",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-instruments",
   "domain": "patient-reported-outcomes",
   "label": "HFRDIS",
+  "definition": "Names the Hot Flash Related Daily Interference Scale (HFRDIS), which measures how much hot flashes interfere with daily life. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
   "type": "reference",
   "collect": "each-visit",
   "instrument": {

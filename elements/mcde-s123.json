@@ -1,9 +1,11 @@
 {
   "id": "mcde-s123",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "background",
   "domain": "contextual-factors",
   "label": "Occupation",
+  "definition": "The kind of work the person does now, or did in their most recent job, in their own words.",
   "question": "What kind of work are you doing? If you are not working now, what kind of work did you do in your most recent job?",
   "help": "For example: registered nurse, personnel manager, supervisor of order department, secretary, accountant.",
   "type": "text",
@@ -13,6 +15,11 @@
       "system": "LOINC",
       "code": "85658-3",
       "display": "Occupation [Type]",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -39,5 +46,14 @@
     "standards",
     "populations"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "7JkWQo5s2jl",
+      "name": "Job occupation NHANES",
+      "steward": "LOINC",
+      "match": "close",
+      "checked": "2026-12-01"
+    }
+  ]
 }

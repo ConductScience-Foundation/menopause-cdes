@@ -1,9 +1,11 @@
 {
   "id": "mcde-s13",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "reproductive-history",
   "domain": "reproductive-history",
   "label": "Mother's age at menopause",
+  "definition": "The age, in whole years, at which the person's mother's periods stopped for good, as the person reports it.",
   "question": "How old was your mother when her periods stopped for good?",
   "help": "Leave blank if you do not know.",
   "type": "integer",

@@ -1,9 +1,11 @@
 {
   "id": "mcde-s51",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "body-heart-bone",
   "domain": "physiological-changes",
   "label": "Waist circumference",
+  "definition": "The person's waist circumference in centimeters, measured at the visit.",
   "question": "Waist circumference",
   "type": "decimal",
   "unit": {
@@ -46,5 +48,14 @@
     "data-tiering",
     "standards"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "QkXW0O9onoe",
+      "name": "Circumf by NHANES",
+      "steward": "LOINC",
+      "match": "close",
+      "checked": "2026-12-01"
+    }
+  ]
 }

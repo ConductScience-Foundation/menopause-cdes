@@ -1,9 +1,11 @@
 {
   "id": "mcde-s117",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "background",
   "domain": "contextual-factors",
   "label": "Deaf or serious difficulty hearing",
+  "definition": "Whether the person is deaf or has serious difficulty hearing.",
   "question": "Are you deaf or do you have serious difficulty hearing?",
   "type": "single",
   "answers": [
@@ -26,6 +28,11 @@
       "system": "LOINC",
       "code": "69856-3",
       "display": "Are you deaf, or do you have serious difficulty hearing",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -61,5 +68,14 @@
     "standards",
     "populations"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "cObBbq_0KP",
+      "name": "Are you deaf, or do you have serious difficulty hearing?",
+      "steward": "RADx-UP",
+      "match": "same",
+      "checked": "2026-12-01"
+    }
+  ]
 }

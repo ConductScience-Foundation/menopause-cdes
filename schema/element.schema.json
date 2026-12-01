@@ -2,15 +2,20 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://conductscience-foundation.github.io/menopause-cdes/schema/element.schema.json",
   "title": "Menopause common data element",
-  "description": "One data element: a question with its allowed answers, codes, tier, how often to collect it, where its wording comes from and which parts of NIH RFI NOT-OD-26-111 it answers. Schema version 0.2.0.",
+  "description": "One data element: a question with its allowed answers, codes, tier, how often to collect it, where its wording comes from and which parts of NIH RFI NOT-OD-26-111 it answers. Schema version 0.3.0.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "tier", "module", "domain", "label", "type", "collect", "source", "rfi_topics", "codes"],
+  "required": ["id", "version", "tier", "module", "domain", "label", "definition", "type", "collect", "source", "rfi_topics", "codes"],
   "properties": {
     "id": {
       "description": "mcde- plus a letter and a number, never reused. c = core question, k = core computed, s = supplemental, x = exploratory. A trailing letter marks a follow-up that belongs with the element before it.",
       "type": "string",
       "pattern": "^mcde-[cksx][0-9]{2,3}[a-z]?$"
+    },
+    "version": {
+      "description": "The element's own version, MAJOR.MINOR.PATCH, by the rule in GOVERNANCE.md. MAJOR: what is recorded changes (question meaning, time frame, answer values or their meaning, unit, type or computing method), so data under two versions need a rule to pool. MINOR: earlier data stay valid (an answer added without changing others, a code added, removed or corrected, a branching change). PATCH: wording, help, definitions or links that do not change meaning.",
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)[.](0|[1-9][0-9]*)[.](0|[1-9][0-9]*)$"
     },
     "tier": { "enum": ["core", "supplemental", "exploratory"] },
     "module": {
@@ -35,6 +40,7 @@
       ]
     },
     "label": { "type": "string", "minLength": 3, "maxLength": 90 },
+    "definition": { "type": "string", "minLength": 20, "description": "What the data element records, in plain words, separate from the question text." },
     "question": { "type": "string", "minLength": 3 },
     "help": { "type": "string" },
     "group": {
@@ -76,6 +82,7 @@
         "properties": {
           "value": { "type": "integer", "minimum": 0, "maximum": 999 },
           "label": { "type": "string", "minLength": 1 },
+          "definition": { "type": "string", "description": "What the answer means, where the label alone does not make it clear." },
           "exclusive": { "type": "boolean", "description": "For multiple choice: this answer cannot be combined with others." },
           "codes": { "type": "array", "items": { "$ref": "#/$defs/code" } }
         }
@@ -95,7 +102,8 @@
       "properties": {
         "from": { "type": "array", "items": { "type": "string", "pattern": "^mcde-[cksx][0-9]{2,3}[a-z]?$" }, "minItems": 1 },
         "method": { "type": "string" },
-        "redcap_calc": { "type": "string", "description": "A REDCap calculation that gives the same result, when REDCap can express it." }
+        "redcap_calc": { "type": "string", "description": "A REDCap calculation that gives the same result, when REDCap can express it." },
+        "fhirpath": { "type": "string", "description": "A FHIRPath expression over the QuestionnaireResponse that gives the same result, exported as an SDC calculatedExpression." }
       }
     },
     "collect": { "enum": ["once", "each-visit", "yearly", "daily"] },
@@ -177,6 +185,22 @@
       "description": "Filled by the evidence workstream: how public studies record the same fact.",
       "type": ["array", "null"]
     },
+    "cde_repository": {
+      "description": "Data elements in the NIH CDE Repository (https://cde.nlm.nih.gov) that record the same or a nearby fact. same: same question, with answers that map one to one; close: same concept with different wording, time frame, answers or precision; related: an overlapping concept that needs a rule to convert.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["tiny_id", "name", "steward", "match", "checked"],
+        "properties": {
+          "tiny_id": { "type": "string", "pattern": "^[A-Za-z0-9_-]+$" },
+          "name": { "type": "string" },
+          "steward": { "type": "string" },
+          "match": { "enum": ["same", "close", "related"] },
+          "checked": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
+        }
+      }
+    },
     "survey_module": {
       "description": "In the short survey module: a few core questions for national surveys, exported on their own.",
       "type": "boolean"
@@ -211,15 +235,26 @@
       "additionalProperties": false,
       "required": ["system", "code", "display", "verified_in"],
       "properties": {
-        "system": { "enum": ["LOINC", "SNOMED CT", "UMLS"] },
-        "code": { "type": "string", "pattern": "^[A-Za-z0-9-]+$" },
+        "system": { "enum": ["LOINC", "SNOMED CT", "UMLS", "RxNorm", "ICD-10-CM", "CDC Race and Ethnicity"] },
+        "code": { "type": "string", "pattern": "^[A-Za-z0-9.-]+$" },
         "display": { "type": "string" },
+        "status": {
+          "description": "LOINC only: the term's status in LOINC, and where and when it was read. LOINC answer codes (LA...) have no status.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["value", "source", "date"],
+          "properties": {
+            "value": { "enum": ["ACTIVE", "TRIAL", "DISCOURAGED", "DEPRECATED"] },
+            "source": { "type": "string" },
+            "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
+          }
+        },
         "verified_in": {
           "type": "object",
           "additionalProperties": false,
           "required": ["source", "date"],
           "properties": {
-            "source": { "enum": ["UMLS 2026AA", "loinc.org", "SNOMED CT browser"] },
+            "source": { "enum": ["UMLS 2026AA", "loinc.org", "SNOMED CT browser", "RxNav", "tx.fhir.org"] },
             "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
           }
         }

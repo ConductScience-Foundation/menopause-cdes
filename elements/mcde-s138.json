@@ -1,9 +1,11 @@
 {
   "id": "mcde-s138",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "breast-cancer-risk",
   "domain": "breast-cancer-risk",
   "label": "Relative with breast cancer before age 50",
+  "definition": "Whether any of the person's first-degree relatives with breast cancer was diagnosed before age 50.",
   "question": "Was any of them diagnosed with breast cancer before age 50?",
   "type": "single",
   "answers": [

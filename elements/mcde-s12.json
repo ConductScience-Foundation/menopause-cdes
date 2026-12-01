@@ -1,15 +1,28 @@
 {
   "id": "mcde-s12",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "reproductive-history",
   "domain": "reproductive-history",
   "label": "Told had adenomyosis",
+  "definition": "Whether a health professional has ever told the person that they had adenomyosis.",
   "question": "Has a doctor or other health professional ever told you that you had adenomyosis?",
   "type": "single",
   "answers": [
     {
       "value": 1,
-      "label": "Yes"
+      "label": "Yes",
+      "codes": [
+        {
+          "system": "ICD-10-CM",
+          "code": "N80.03",
+          "display": "Adenomyosis of the uterus",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
     },
     {
       "value": 0,

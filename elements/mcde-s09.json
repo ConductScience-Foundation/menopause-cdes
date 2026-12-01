@@ -1,15 +1,28 @@
 {
   "id": "mcde-s09",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "reproductive-history",
   "domain": "reproductive-history",
   "label": "Told had endometriosis",
+  "definition": "Whether a health professional has ever told the person that they had endometriosis.",
   "question": "Has a doctor or other health professional ever told you that you had endometriosis?",
   "type": "single",
   "answers": [
     {
       "value": 1,
-      "label": "Yes"
+      "label": "Yes",
+      "codes": [
+        {
+          "system": "ICD-10-CM",
+          "code": "N80.9",
+          "display": "Endometriosis, unspecified",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
     },
     {
       "value": 0,
@@ -53,5 +66,14 @@
     "priority-domains",
     "data-tiering"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "q4kTZb7Ls",
+      "name": "Has a doctor or other medical care provider ever told you you had endometriosis [PhenX]",
+      "steward": "LOINC",
+      "match": "same",
+      "checked": "2026-12-01"
+    }
+  ]
 }

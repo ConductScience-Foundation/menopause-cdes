@@ -1,9 +1,11 @@
 {
   "id": "mcde-x14",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "cognition",
   "domain": "outcomes",
   "label": "Working memory: n-back accuracy",
+  "definition": "The percentage of correct responses on a 2-back working memory task.",
   "question": "Percent correct on a 2-back working memory task",
   "type": "decimal",
   "unit": {

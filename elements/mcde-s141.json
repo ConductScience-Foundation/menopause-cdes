@@ -1,9 +1,11 @@
 {
   "id": "mcde-s141",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "nhis-menopause",
   "domain": "menstrual-history",
   "label": "Periods stopped by treatment for irregular bleeding",
+  "definition": "Whether the person's menstrual periods stopped because of medical treatment for irregular vaginal bleeding, such as an IUD, uterine ablation, birth control pills or other hormones.",
   "question": "Has your menstrual period stopped because you received medical treatment for irregular vaginal bleeding, such as an IUD, uterine ablation, birth control pills, or other hormone treatment?",
   "help": "NHIS asks this only when the answer to mcde-c02 (any period in the past 12 months) is No.",
   "type": "single",

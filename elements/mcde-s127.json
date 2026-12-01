@@ -1,9 +1,11 @@
 {
   "id": "mcde-s127",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "background",
   "domain": "contextual-factors",
   "label": "Military sexual trauma: unwanted sexual attention",
+  "definition": "Whether the person received threatening unwanted sexual attention while in the military. The first of two military sexual trauma screening items.",
   "question": "When you were in the military, did you ever receive unwanted sexual attention you found threatening (for example, touching, cornering, pressure for sexual favors, sexual texts or online messages, or inappropriate verbal remarks, etc.)?",
   "type": "single",
   "answers": [

@@ -1,9 +1,11 @@
 {
   "id": "mcde-x11",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "devices",
   "domain": "contextual-factors",
   "label": "Tracks periods or symptoms in an app",
+  "definition": "Whether the person tracks their periods or menopause symptoms in a phone app or on a device.",
   "question": "Do you track your periods or menopause symptoms in a phone app or on a device?",
   "type": "single",
   "answers": [

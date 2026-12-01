@@ -1,9 +1,11 @@
 {
   "id": "mcde-s03",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "reproductive-history",
   "domain": "reproductive-history",
   "label": "Number of pregnancies",
+  "definition": "The total number of times the person has been pregnant, counting every outcome.",
   "question": "How many times have you been pregnant?",
   "type": "integer",
   "unit": {
@@ -23,6 +25,11 @@
       "system": "LOINC",
       "code": "11996-6",
       "display": "[#] Pregnancies",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -50,5 +57,21 @@
     "priority-domains",
     "data-tiering"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "P2Q_lo94F",
+      "name": "Including live births, stillbirths, miscarriages, abortions, and tubal and other ectopic pregnancies, how many times have you been pregnant [PhenX]",
+      "steward": "LOINC",
+      "match": "same",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "QyXFYBcbHU",
+      "name": "[#] Pregnancies",
+      "steward": "NLM",
+      "match": "same",
+      "checked": "2026-12-01"
+    }
+  ]
 }

@@ -1,9 +1,11 @@
 {
   "id": "mcde-s35",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-detail",
   "domain": "patient-reported-outcomes",
   "label": "Interference with work, home life or relationships",
+  "definition": "How much menopause symptoms got in the way of the person's work, home life or relationships in the past 2 weeks, on a five-point scale from not at all to very much.",
   "question": "In the past 2 weeks, how much have menopause symptoms got in the way of your work, home life or relationships?",
   "type": "single",
   "answers": [

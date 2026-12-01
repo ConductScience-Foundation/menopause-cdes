@@ -1,9 +1,11 @@
 {
   "id": "mcde-s139",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "nhis-menopause",
   "domain": "symptoms",
   "label": "Any menopause symptoms in the past 12 months",
+  "definition": "Whether the person had any symptoms commonly associated with menopause in the past 12 months, such as hot flashes, night sweats, sleep problems, irregular bleeding or vaginal dryness.",
   "question": "The next questions are about menopause. Symptoms commonly associated with menopause include hot flashes, night sweats, insomnia or sleep disturbances, irregular vaginal bleeding or menstrual cycles, and vaginal dryness. In the past 12 months, have you experienced any of these symptoms associated with menopause?",
   "type": "single",
   "answers": [

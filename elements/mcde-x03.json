@@ -1,9 +1,11 @@
 {
   "id": "mcde-x03",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "daily-check-in",
   "domain": "symptoms",
   "label": "Bother from hot flashes today",
+  "definition": "How much hot flashes or night sweats bothered the person today, on a five-point scale from not at all to very much.",
   "question": "Today, how much did hot flashes or night sweats bother you?",
   "type": "single",
   "answers": [

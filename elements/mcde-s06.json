@@ -1,9 +1,11 @@
 {
   "id": "mcde-s06",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "reproductive-history",
   "domain": "reproductive-history",
   "label": "Age at first birth",
+  "definition": "The person's age, in whole years, when they first gave birth.",
   "question": "How old were you when you first gave birth?",
   "type": "integer",
   "unit": {

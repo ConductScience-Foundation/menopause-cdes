@@ -1,9 +1,11 @@
 {
   "id": "mcde-s20",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-detail",
   "domain": "symptoms",
   "label": "Bother from trouble sleeping",
+  "definition": "How much trouble falling asleep or staying asleep bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
   "question": "In the past 2 weeks, how much has trouble falling asleep or staying asleep bothered you?",
   "type": "single",
   "answers": [

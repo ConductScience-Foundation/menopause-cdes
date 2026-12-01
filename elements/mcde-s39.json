@@ -1,9 +1,11 @@
 {
   "id": "mcde-s39",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-instruments",
   "domain": "symptoms",
   "label": "Greene Climacteric Scale",
+  "definition": "Names the Greene Climacteric Scale, which measures climacteric symptoms in psychological, somatic, vasomotor and sexual domains. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
   "type": "reference",
   "collect": "each-visit",
   "instrument": {

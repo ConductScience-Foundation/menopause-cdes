@@ -1,9 +1,11 @@
 {
   "id": "mcde-c03",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "menstrual-history",
   "label": "Month and year of last menstrual period",
+  "definition": "The month and year in which the person's most recent menstrual period started.",
   "question": "In what month and year did your last menstrual period start?",
   "help": "If you are not sure, give your best estimate.",
   "type": "date-month",
@@ -13,6 +15,11 @@
       "system": "LOINC",
       "code": "8665-2",
       "display": "Last menstrual period start date",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -43,5 +50,21 @@
     "data-tiering",
     "standards"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "myxgh_cjhsg",
+      "name": "LMP Start date",
+      "steward": "LOINC",
+      "match": "close",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "bAEg65B8teb",
+      "name": "Menstrual period last date",
+      "steward": "NINDS",
+      "match": "close",
+      "checked": "2026-12-01"
+    }
+  ]
 }

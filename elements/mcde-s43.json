@@ -1,9 +1,11 @@
 {
   "id": "mcde-s43",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "sexual-health-instruments",
   "domain": "patient-reported-outcomes",
   "label": "FSDS-R",
+  "definition": "Names the Female Sexual Distress Scale-Revised (FSDS-R), which measures distress about sexual function. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
   "type": "reference",
   "collect": "each-visit",
   "instrument": {

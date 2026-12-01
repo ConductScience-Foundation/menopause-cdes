@@ -1,15 +1,28 @@
 {
   "id": "mcde-s87",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "breast-cancer-risk",
   "domain": "breast-cancer-risk",
   "label": "Family history of ovarian cancer",
+  "definition": "Whether the person's mother, a sister or a daughter has had ovarian cancer.",
   "question": "Has your mother, a sister or a daughter had ovarian cancer?",
   "type": "single",
   "answers": [
     {
       "value": 1,
-      "label": "Yes"
+      "label": "Yes",
+      "codes": [
+        {
+          "system": "ICD-10-CM",
+          "code": "Z80.41",
+          "display": "Family history of malignant neoplasm of ovary",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
     },
     {
       "value": 0,

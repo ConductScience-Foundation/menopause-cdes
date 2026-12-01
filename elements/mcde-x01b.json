@@ -1,9 +1,11 @@
 {
   "id": "mcde-x01b",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "daily-check-in",
   "domain": "symptoms",
   "label": "Moderate hot flashes, past 24 hours",
+  "definition": "The number of moderate hot flashes or night sweats the person had in the past 24 hours.",
   "question": "In the past 24 hours, how many moderate hot flashes or night sweats did you have?",
   "help": "Moderate: sensation of heat with sweating, able to continue activity. Enter 0 if none.",
   "type": "integer",

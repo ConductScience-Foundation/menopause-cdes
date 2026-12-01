@@ -1,9 +1,11 @@
 {
   "id": "mcde-s96",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "treatment-detail",
   "domain": "treatments",
   "label": "Treatment for heavy or irregular periods",
+  "definition": "Which treatments the person had for heavy or irregular periods in the past 12 months, from medicines to surgery.",
   "question": "In the past 12 months, have you had any of these for heavy or irregular periods? Choose all that apply.",
   "type": "multiple",
   "answers": [
@@ -23,6 +25,15 @@
           "verified_in": {
             "source": "UMLS 2026AA",
             "date": "2026-11-30"
+          }
+        },
+        {
+          "system": "RxNorm",
+          "code": "10691",
+          "display": "tranexamic acid",
+          "verified_in": {
+            "source": "RxNav",
+            "date": "2026-12-01"
           }
         }
       ]
@@ -76,7 +87,7 @@
   ],
   "collect": "yearly",
   "codes": [],
-  "codes_note": "No code for this question was found in UMLS 2026AA; answers carry a code where one fits the answer exactly.",
+  "codes_note": "No code for this question was found in UMLS 2026AA; answers carry a code where one fits the answer exactly, and an RxNorm ingredient code where the answer names one medicine.",
   "source": {
     "wording": "ours",
     "name": "Written for this project",
