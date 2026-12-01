@@ -3,7 +3,7 @@
 A working first draft of menopause common data elements: standard questions with fixed allowed answers, so studies,
 clinics and health systems record menopause the same way and their data can be combined.
 
-Version 0.1.0. Status: working draft for comment. Nothing here is validated for clinical use.
+Version 0.2.0. Status: working draft for comment. Nothing here is validated for clinical use.
 
 Browse it: https://conductscience-foundation.github.io/menopause-cdes/
 
@@ -19,6 +19,12 @@ Browse it: https://conductscience-foundation.github.io/menopause-cdes/
 The elements come in three tiers, following NIH's Request for Information NOT-OD-26-111
 (https://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-111.html): core (always collected), supplemental (by study
 aim) and exploratory (new technology and emerging measures).
+
+## Computed elements
+
+Menopause stage (STRAW+10), menopause type, age at menopause and years since menopause (`mcde-k01` to `mcde-k04`)
+are worked out from the answers by `site/js/stage.js`, which the site's calculator runs. The REDCap data dictionary
+lists them as hidden read-only fields; a tool that imports it carries the questions and leaves these out.
 
 ## Wording and codes
 

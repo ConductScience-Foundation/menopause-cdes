@@ -106,9 +106,23 @@ def redcap_rows(elements):
             if "max" in e:
                 r["Text Validation Max"] = num(e["max"])
         elif k == "date-month":
-            r["Field Type"] = "text"
-            r["Text Validation Type OR Show Slider Number"] = "date_ymd"
-            notes.append("Month and year: enter the 1st as the day.")
+            # Two fields, month and year, so no day-level date is ever collected (REDCap has no month-year type).
+            months = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
+                      "October", "November", "December"]
+            r["Field Type"] = "dropdown"
+            r["Variable / Field Name"] += "_month"
+            r["Field Label"] = e["question"]
+            r["Choices, Calculations, OR Slider Labels"] = " | ".join("%d, %s" % (i + 1, m) for i, m in enumerate(months))
+            if e.get("show_if"):
+                r["Branching Logic (Show field only if...)"] = redcap_logic(e["show_if"], by_id)
+            r["Field Note"] = " ".join(notes)
+            r["Field Annotation"] = " ".join(tags)
+            rows.append(r)
+            r = dict(r, **{"Variable / Field Name": mcde.var(e["id"]) + "_year", "Field Label": "Year",
+                           "Field Type": "text", "Choices, Calculations, OR Slider Labels": "",
+                           "Text Validation Type OR Show Slider Number": "integer",
+                           "Text Validation Min": "1900", "Field Note": ""})
+            notes = []
         elif k == "file":
             r["Field Type"] = "file"
         else:

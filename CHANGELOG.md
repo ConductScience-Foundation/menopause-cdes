@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0, 2026-11-30
+
+- REDCap: each month-and-year question (`mcde-c01` birth, `mcde-c03` last period) is now two fields, `_month` (a list
+  of months) and `_year` (a whole number), so no day-level date is collected. Field names changed from 0.1.0.
+- README: the computed elements (`mcde-k01` to `mcde-k04`) come from `site/js/stage.js`; REDCap and other tools that
+  import the data dictionary carry the questions and leave these out.
+
 ## 0.1.0, 2026-11-30
 
 - 174 draft data elements: 31 core (19 questions and 6 computed values, among them menopause stage by STRAW+10), 122
