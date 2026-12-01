@@ -1,7 +1,8 @@
 import { data, esc, fail } from "./site.js";
 import { stage } from "./stage.js";
 
-const IDS = ["mcde-c01", "mcde-c02", "mcde-c03", "mcde-c04", "mcde-c05", "mcde-c06", "mcde-c07", "mcde-c08", "mcde-c08a", "mcde-c09"];
+const IDS = ["mcde-c01", "mcde-c02", "mcde-c03", "mcde-c04", "mcde-c05", "mcde-c06", "mcde-c07", "mcde-c07a", "mcde-c08",
+  "mcde-c08a", "mcde-c09", "mcde-c20", "mcde-c21"];
 const form = document.getElementById("calc");
 const out = document.getElementById("result");
 const now = new Date();
@@ -83,6 +84,7 @@ data()
       if (r.type) facts.push(`<dt>Menopause type</dt><dd>${esc(r.type.label)}</dd>`);
       if (r.ageAtMenopause !== null) facts.push(`<dt>Age at menopause</dt><dd>${r.ageAtMenopause}</dd>`);
       if (r.yearsSinceMenopause !== null) facts.push(`<dt>Years since menopause</dt><dd>${r.yearsSinceMenopause}</dd>`);
+      if (r.convention) facts.push(`<dt>Postmenopausal by age convention (not STRAW+10)</dt><dd>${esc(r.convention.label)}</dd>`);
       out.innerHTML = `<p class="stage">${esc(r.stage.label)}</p>
         ${r.reasons.length ? `<div class="note"><p>Bleeding cannot be used for staging because of: ${r.reasons.map((x) => esc(x.label.toLowerCase())).join("; ")}.</p></div>` : ""}
         ${facts.length ? `<dl class="kv">${facts.join("")}</dl>` : ""}
