@@ -1,0 +1,2522 @@
+{
+ "about": "Run 4: Check a study on whole dbGaP dictionaries of four fresh cohorts, before and after its tuning. Written by scripts/check_study/fresh_cohorts.mjs; key in scripts/check_study/data/fresh-cohorts-key.json.",
+ "before": {
+  "date": "2026-12-01",
+  "matcher": "0.2.0",
+  "total": {
+   "files": 61,
+   "variables": 10147,
+   "elements_in_key": 46,
+   "elements_found": 19,
+   "suggestions": 121,
+   "right": 54,
+   "related": 48,
+   "wrong": 19,
+   "recall": 0.413,
+   "precision": 0.4463,
+   "wrong_rate": 0.157
+  },
+  "cohorts": [
+   {
+    "id": "chs",
+    "name": "Cardiovascular Health Study (CHS)",
+    "study": "phs000287.v7.p1",
+    "files": 11,
+    "variables": 5103,
+    "knowledge_left_out": 3,
+    "elements_in_key": 13,
+    "elements_found": 8,
+    "missed": [
+     "mcde-c19b",
+     "mcde-k02",
+     "mcde-s48",
+     "mcde-s49",
+     "mcde-s50"
+    ],
+    "suggestions": 70,
+    "right": 31,
+    "related": 38,
+    "wrong": 1,
+    "precision": 0.4429,
+    "wrong_rate": 0.0143,
+    "weak": {
+     "suggestions": 97,
+     "right": 19,
+     "related": 2,
+     "wrong": 76
+    },
+    "suggested": [
+     {
+      "dataset": "pht001450",
+      "variable": "HEALT01",
+      "label": "GENERAL HEALTH",
+      "element": "mcde-c18",
+      "confidence": 0.51,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "MENOPS08",
+      "label": "HOW OLD WERE YOU AT YOUR MENOPAUSE  (99=UNKNOWN)",
+      "element": "mcde-k03",
+      "confidence": 0.95,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "HYSTR08",
+      "label": "HAVE YOU EVER HAD A HYSTERECTOMY",
+      "element": "mcde-c07",
+      "confidence": 0.85,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "OVARY08",
+      "label": "HAVE YOU EVER HAD A OVARY REMOVED",
+      "element": "mcde-c08",
+      "confidence": 0.72,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "NOVARY08",
+      "label": "HOW MANY OVARIES WERE REMOVED",
+      "element": "mcde-c08",
+      "confidence": 0.72,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "PREMAR08",
+      "label": "HAVE YOU EVER TAKEN PREMARIN",
+      "element": "mcde-c09",
+      "confidence": 0.58,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "HEALT01",
+      "label": "GENERAL HEALTH",
+      "element": "mcde-c18",
+      "confidence": 0.51,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "MENOPS",
+      "label": "AGE AT MENOPAUSE",
+      "element": "mcde-k03",
+      "confidence": 1,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "HYSTR",
+      "label": "HYSTERECTOMY",
+      "element": "mcde-c07",
+      "confidence": 0.86,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "SURGER",
+      "label": "HYSTERECTOMY AGE",
+      "element": "mcde-c07a",
+      "confidence": 0.86,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "OVARY",
+      "label": "OVARY REMOVED",
+      "element": "mcde-c08",
+      "confidence": 0.73,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "NOVARY",
+      "label": "NUMBER OVARIES REMOVED",
+      "element": "mcde-c08",
+      "confidence": 0.72,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "AGEOVA",
+      "label": "AGE OVARY REMOVED",
+      "element": "mcde-c08a",
+      "confidence": 0.83,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "ESTBL",
+      "label": "Calculated estrogen use at bl",
+      "element": "mcde-c09",
+      "confidence": 0.56,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001475",
+      "variable": "HLTH159",
+      "label": "YOUR HEALTH IN GENERAL",
+      "element": "mcde-c18",
+      "confidence": 0.51,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001475",
+      "variable": "ESTROC59",
+      "label": "CURRENTLY TAKING ESTROGEN",
+      "element": "mcde-c09",
+      "confidence": 0.62,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001475",
+      "variable": "ECHOTF59",
+      "label": "TAKING ESTROGEN TO PREVENT HOT FLASHES",
+      "element": "mcde-c09",
+      "confidence": 0.53,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001475",
+      "variable": "ECSX59",
+      "label": "TAKING ESTROGEN TO PREVENT OTHER SYMPTOM",
+      "element": "mcde-c09",
+      "confidence": 0.54,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001475",
+      "variable": "ECOSTE59",
+      "label": "TAKING ESTROGEN TO PREVENT OSTEOPOROSIS",
+      "element": "mcde-c09",
+      "confidence": 0.55,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001475",
+      "variable": "ECCHD59",
+      "label": "TAKING ESTROGEN TO PREVENT CHD",
+      "element": "mcde-c09",
+      "confidence": 0.56,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001475",
+      "variable": "PROGC59",
+      "label": "CURRENTLY TAKING PROGESTIN",
+      "element": "mcde-c09",
+      "confidence": 0.66,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001476",
+      "variable": "GNHLTH32",
+      "label": "GENERAL HEALTH",
+      "element": "mcde-c18",
+      "confidence": 0.51,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001488",
+      "variable": "HLTH137",
+      "label": "YOUR HEALTH IN GENERAL",
+      "element": "mcde-c18",
+      "confidence": 0.51,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001488",
+      "variable": "PREMAR38",
+      "label": "TAKE PREMARIN FOR HOT FLASHES",
+      "element": "mcde-c09",
+      "confidence": 0.54,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001488",
+      "variable": "ESTROG38",
+      "label": "TAKE ESTROGENS OR OTHER FEMALE HORMONES",
+      "element": "mcde-c09",
+      "confidence": 0.65,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001489",
+      "variable": "ESTROC39",
+      "label": "CURRENTLY TAKING ESTROGEN",
+      "element": "mcde-c09",
+      "confidence": 0.62,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001489",
+      "variable": "ECHOTF39",
+      "label": "TAKING ESTROGEN TO PREVENT HOT FLASHES",
+      "element": "mcde-c09",
+      "confidence": 0.53,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001489",
+      "variable": "ECSX39",
+      "label": "TAKING ESTROGEN TO PREVENT OTHER SYMPTOM",
+      "element": "mcde-c09",
+      "confidence": 0.54,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001489",
+      "variable": "ECOSTE39",
+      "label": "TAKING ESTROGEN TO PREVENT OSTEOPOROSIS",
+      "element": "mcde-c09",
+      "confidence": 0.55,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001489",
+      "variable": "ECCHD39",
+      "label": "TAKING ESTROGEN TO PREVENT CHD",
+      "element": "mcde-c09",
+      "confidence": 0.56,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001489",
+      "variable": "ECOSPC39",
+      "label": "TAKING ESTROGEN REASONS, SPECIFY",
+      "element": "mcde-c09",
+      "confidence": 0.56,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001489",
+      "variable": "ESTROP39",
+      "label": "TOOK ESTROGEN IN THE PAST",
+      "element": "mcde-c09",
+      "confidence": 0.58,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001489",
+      "variable": "EPHOTF39",
+      "label": "TOOK ESTROGEN TO PREVENT HOT FLASHES",
+      "element": "mcde-c09",
+      "confidence": 0.53,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001489",
+      "variable": "EPSX39",
+      "label": "TOOK ESTROGEN TO PREVENT OTHER SYMPTOMS",
+      "element": "mcde-c09",
+      "confidence": 0.54,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001489",
+      "variable": "EPOSTE39",
+      "label": "TOOK ESTROGEN TO PREVENT OSTEOPOROSIS",
+      "element": "mcde-c09",
+      "confidence": 0.55,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001489",
+      "variable": "EPCHD39",
+      "label": "TOOK ESTROGEN TO PREVENT CHD",
+      "element": "mcde-c09",
+      "confidence": 0.56,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001489",
+      "variable": "EPOSPC39",
+      "label": "TOOK ESTROGEN REASONS, SPECIFY",
+      "element": "mcde-c09",
+      "confidence": 0.56,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001489",
+      "variable": "PROGC39",
+      "label": "CURRENTLY TAKING PROGESTIN",
+      "element": "mcde-c09",
+      "confidence": 0.66,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001489",
+      "variable": "PROGP39",
+      "label": "TOOK PROGESTIN IN THE PAST",
+      "element": "mcde-c09",
+      "confidence": 0.64,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "HEALT01",
+      "label": "GENERAL HEALTH",
+      "element": "mcde-c18",
+      "confidence": 0.51,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "ESTROC58",
+      "label": "CURRENTLY TAKING ESTROGEN",
+      "element": "mcde-c09",
+      "confidence": 0.62,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "ECMO58",
+      "label": "MONTHS CURRENTLY TAKING ESTROGEN",
+      "element": "mcde-c09",
+      "confidence": 0.6,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "ECHOTF58",
+      "label": "TAKING ESTROGEN TO PREVENT HOT FLASHES",
+      "element": "mcde-c09",
+      "confidence": 0.53,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "ECSX58",
+      "label": "TAKING ESTROGEN TO PREVENT OTHER SYMPTOM",
+      "element": "mcde-c09",
+      "confidence": 0.54,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "ECOSTE58",
+      "label": "TAKING ESTROGEN TO PREVENT OSTEOPOROSIS",
+      "element": "mcde-c09",
+      "confidence": 0.55,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "ECCHD58",
+      "label": "TAKING ESTROGEN TO PREVENT CHD",
+      "element": "mcde-c09",
+      "confidence": 0.56,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "ECOSPC58",
+      "label": "TAKING ESTROGEN REASONS, SPECIFY",
+      "element": "mcde-c09",
+      "confidence": 0.56,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "ESTROP58",
+      "label": "TOOK ESTROGEN IN THE PAST",
+      "element": "mcde-c09",
+      "confidence": 0.58,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "EPMO58",
+      "label": "MONTHS TOOK ESTROGEN IN PAST",
+      "element": "mcde-c09",
+      "confidence": 0.56,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "EPHOTF58",
+      "label": "TOOK ESTROGEN TO PREVENT HOT FLASHES",
+      "element": "mcde-c09",
+      "confidence": 0.53,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "EPSX58",
+      "label": "TOOK ESTROGEN TO PREVENT OTHER SYMPTOMS",
+      "element": "mcde-c09",
+      "confidence": 0.54,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "EPOSTE58",
+      "label": "TOOK ESTROGEN TO PREVENT OSTEOPOROSIS",
+      "element": "mcde-c09",
+      "confidence": 0.55,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "EPCHD58",
+      "label": "TOOK ESTROGEN TO PREVENT CHD",
+      "element": "mcde-c09",
+      "confidence": 0.56,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "EPOSPC58",
+      "label": "TOOK ESTROGEN REASONS, SPECIFY",
+      "element": "mcde-c09",
+      "confidence": 0.56,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "PROGC58",
+      "label": "CURRENTLY TAKING PROGESTIN",
+      "element": "mcde-c09",
+      "confidence": 0.66,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "PCDAY58",
+      "label": "CURRENT PROGESTIN DAYS/MONTH",
+      "element": "mcde-c09",
+      "confidence": 0.59,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "PCYR58",
+      "label": "YRS CURRENT PROGESTIN",
+      "element": "mcde-c09",
+      "confidence": 0.61,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "PROGP58",
+      "label": "TOOK PROGESTIN IN THE PAST",
+      "element": "mcde-c09",
+      "confidence": 0.64,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "PPDAY58",
+      "label": "PAST USE OF PROGESTIN DAYS/MONTH",
+      "element": "mcde-c09",
+      "confidence": 0.61,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "PYR58",
+      "label": "YEAR STOPPED TAKING PROGESTIN",
+      "element": "mcde-c09",
+      "confidence": 0.61,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "PAGE58",
+      "label": "AGE STOPPED TAKING PROGESTIN",
+      "element": "mcde-c09",
+      "confidence": 0.62,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "PPYR58",
+      "label": "YEARS TOOK PROGESTIN IN PAST",
+      "element": "mcde-c09",
+      "confidence": 0.62,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "PPMO58",
+      "label": "MONTHS TOOK PROGESTIN IN PAST",
+      "element": "mcde-c09",
+      "confidence": 0.62,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "MENOPS58",
+      "label": "HOW OLD WERE YOU AT YOUR MENOPAUSE",
+      "element": "mcde-k03",
+      "confidence": 1,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "HYSTR58",
+      "label": "HAVE YOU EVER HAD A HYSTERECTOMY",
+      "element": "mcde-c07",
+      "confidence": 0.85,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "OVARY58",
+      "label": "HAVE YOU EVER HAD A OVARY REMOVED",
+      "element": "mcde-c08",
+      "confidence": 0.72,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "NOVARY58",
+      "label": "HOW MANY OVARIES WERE REMOVED",
+      "element": "mcde-c08",
+      "confidence": 0.72,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht002536",
+      "variable": "ESP_menopause_status_baseline",
+      "label": "BASELINE MENOPAUSE STATUS",
+      "element": "mcde-k01",
+      "confidence": 1,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht002536",
+      "variable": "ESP_age_at_menopause",
+      "label": "AGE IN YEARS AT MENOPAUSE",
+      "element": "mcde-k03",
+      "confidence": 1,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht002536",
+      "variable": "ESP_surgical_menopause",
+      "label": "Indicator (0/1) for surgically induced menopause",
+      "element": "mcde-k01",
+      "confidence": 0.63,
+      "verdict": "wrong"
+     }
+    ],
+    "weak_suggested": [
+     {
+      "dataset": "pht001450",
+      "variable": "HRTSUR07",
+      "label": "OTHER HEART SURGERY",
+      "element": "mcde-c10",
+      "confidence": 0.42,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "BTH108",
+      "label": "YEAR OF BIRTH FOR NAME1 BROTHER/SISTER",
+      "element": "mcde-c01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "BTH208",
+      "label": "YEAR OF BIRTH FOR NAME2 BROTHER/SISTER",
+      "element": "mcde-c01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "BTH308",
+      "label": "YEAR OF BIRTH FOR NAME3 BROTHER/SISTER",
+      "element": "mcde-c01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "BTH408",
+      "label": "YEAR OF BIRTH FOR NAME4 BROTHER/SISTER",
+      "element": "mcde-c01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "BTH508",
+      "label": "YEAR OF BIRTH FOR NAME5 BROTHER/SISTER",
+      "element": "mcde-c01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "BTH608",
+      "label": "YEAR OF BIRTH FOR NAME6 BROTHER/SISTER",
+      "element": "mcde-c01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "BTH708",
+      "label": "YEAR OF BIRTH FOR NAME7 BROTHER/SISTER",
+      "element": "mcde-c01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "BTH808",
+      "label": "YEAR OF BIRTH FOR NAME8 BROTHER/SISTER",
+      "element": "mcde-c01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "BTH908",
+      "label": "YEAR OF BIRTH FOR NAME9 BROTHER/SISTER",
+      "element": "mcde-c01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "BTH1008",
+      "label": "YEAR OF BIRTH FOR NAME10 BROTHER/SISTER",
+      "element": "mcde-c01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "GRDN04",
+      "label": "GARDENING IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.39,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "HIKE04",
+      "label": "HIKING IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.39,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "JOG04",
+      "label": "JOGGING IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.39,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "BIKE04",
+      "label": "BIKING IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.39,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "DANC04",
+      "label": "DANCING IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.39,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "RBAL04",
+      "label": "RACQUETBALL IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.39,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "PREMAR06",
+      "label": "Premarin  (conjugated estrogens)",
+      "element": "mcde-c09",
+      "confidence": 0.39,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "HRTFLR07",
+      "label": "CONGESTIVE HEART FAILURE",
+      "element": "mcde-c10",
+      "confidence": 0.38,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "PROGST06",
+      "label": "Progestins",
+      "element": "mcde-c09",
+      "confidence": 0.37,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "MOW04",
+      "label": "MOWING LAWN IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.35,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "RAKE04",
+      "label": "RAKING LAWN IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.35,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "JOGFR04",
+      "label": "FREQUENCY IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.35,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "TENN04",
+      "label": "TENNIS  (SINGLES) PAST 2 WEEK",
+      "element": "mcde-c15",
+      "confidence": 0.35,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "ESTROG08",
+      "label": "HAVE YOU EVER TAKEN OTHER ESTROGENS",
+      "element": "mcde-c09",
+      "confidence": 0.35,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "AERO04",
+      "label": "AEROBICS/AEROBIC DANCE IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.34,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "ESTRGN06",
+      "label": "Estrogens,  excluding vaginal creams",
+      "element": "mcde-c09",
+      "confidence": 0.33,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "DANCFR04",
+      "label": "FREQUENCY IN PAST 2 WEEKS -DANCING",
+      "element": "mcde-c15",
+      "confidence": 0.32,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "BOWLFR04",
+      "label": "FREQUENCY IN PAST 2 WEEKS - BOWLING",
+      "element": "mcde-c15",
+      "confidence": 0.32,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "TNNS04",
+      "label": "TENNIS  (DOUBLES) IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.32,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "RBALFR04",
+      "label": "FREQUENCY IN PAST 2 WEEKS - RACQUETBALL",
+      "element": "mcde-c15",
+      "confidence": 0.32,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "EXCY04",
+      "label": "EXERCISE CYCLE IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.31,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "TENNFR04",
+      "label": "FREQUENCY IN PAST 2 WEEKS-SINGLE TENNIS",
+      "element": "mcde-c15",
+      "confidence": 0.3,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001450",
+      "variable": "TNNSFR04",
+      "label": "FREQUENCY IN PAST 2 WEEKS-DOUBLE TENNIS",
+      "element": "mcde-c15",
+      "confidence": 0.28,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "HRTSUR",
+      "label": "OTHER HEART SURGERY",
+      "element": "mcde-c10",
+      "confidence": 0.42,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "PREMAR06",
+      "label": "Premarin (conjugated estrogens)",
+      "element": "mcde-c09",
+      "confidence": 0.39,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "PROGST06",
+      "label": "Progestins",
+      "element": "mcde-c09",
+      "confidence": 0.37,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "ESTBLNC",
+      "label": "Estrogen at baseline,  no creams",
+      "element": "mcde-c09",
+      "confidence": 0.35,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "ESTRGN06",
+      "label": "Estrogens,  excluding vaginal creams",
+      "element": "mcde-c09",
+      "confidence": 0.33,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001475",
+      "variable": "PREMAR06",
+      "label": "Premarin (conjugated estrogens)",
+      "element": "mcde-c09",
+      "confidence": 0.39,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001475",
+      "variable": "PROGST06",
+      "label": "Progestins",
+      "element": "mcde-c09",
+      "confidence": 0.37,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001475",
+      "variable": "SEVER59",
+      "label": "PAIN INCREASE IN SEVERITY PAST 2 WEEKS",
+      "element": "mcde-c16",
+      "confidence": 0.35,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001475",
+      "variable": "PENT234",
+      "label": "DRAWING PENTAGON 2 3MSE Score Component",
+      "element": "mcde-k05",
+      "confidence": 0.33,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001475",
+      "variable": "ESTRGN06",
+      "label": "Estrogens,  excluding vaginal creams",
+      "element": "mcde-c09",
+      "confidence": 0.33,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001488",
+      "variable": "PREMAR06",
+      "label": "Premarin (conjugated estrogens)",
+      "element": "mcde-c09",
+      "confidence": 0.39,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001488",
+      "variable": "PROGST06",
+      "label": "Progestins",
+      "element": "mcde-c09",
+      "confidence": 0.37,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001488",
+      "variable": "PENT234",
+      "label": "DRAWING PENTAGON 2 3MSE Score Component",
+      "element": "mcde-k05",
+      "confidence": 0.33,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001488",
+      "variable": "STOP137",
+      "label": "STOPPED WITHIN THE LAST 30 DAYS",
+      "element": "mcde-s130",
+      "confidence": 0.33,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001488",
+      "variable": "STOP237",
+      "label": "STOPPED WITHIN THE LAST 30 DAYS",
+      "element": "mcde-s130",
+      "confidence": 0.33,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001488",
+      "variable": "ESTRGN06",
+      "label": "Estrogens, excluding vaginal creams",
+      "element": "mcde-c09",
+      "confidence": 0.33,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001489",
+      "variable": "PCDAY39",
+      "label": "CURRENT PROGESTIN DAYS/MONTH",
+      "element": "mcde-c09",
+      "confidence": 0.42,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001489",
+      "variable": "PREMAR06",
+      "label": "Premarin (conjugated estrogens)",
+      "element": "mcde-c09",
+      "confidence": 0.39,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001489",
+      "variable": "PROGST06",
+      "label": "Progestins",
+      "element": "mcde-c09",
+      "confidence": 0.37,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001489",
+      "variable": "PENT234",
+      "label": "DRAWING PENTAGON 2 3MSE Score Component",
+      "element": "mcde-k05",
+      "confidence": 0.33,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001489",
+      "variable": "ESTRGN06",
+      "label": "Estrogens, excluding vaginal creams",
+      "element": "mcde-c09",
+      "confidence": 0.33,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "HRTSUR57",
+      "label": "OTHER HEART SURGERY",
+      "element": "mcde-c10",
+      "confidence": 0.42,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "ALCLN525",
+      "label": "HOW LONG DID THESE PERIODS OF TIME LAST",
+      "element": "mcde-k01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "BTH158",
+      "label": "YEAR OF BIRTH FOR NAME1 BROTHER/SISTER",
+      "element": "mcde-c01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "BTH258",
+      "label": "YEAR OF BIRTH FOR NAME2 BROTHER/SISTER",
+      "element": "mcde-c01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "BTH358",
+      "label": "YEAR OF BIRTH FOR NAME3 BROTHER/SISTER",
+      "element": "mcde-c01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "BTH458",
+      "label": "YEAR OF BIRTH FOR NAME4 BROTHER/SISTER",
+      "element": "mcde-c01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "BTH558",
+      "label": "YEAR OF BIRTH FOR NAME5 BROTHER/SISTER",
+      "element": "mcde-c01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "BTH658",
+      "label": "YEAR OF BIRTH FOR NAME6 BROTHER/SISTER",
+      "element": "mcde-c01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "BTH758",
+      "label": "YEAR OF BIRTH FOR NAME7 BROTHER/SISTER",
+      "element": "mcde-c01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "BTH858",
+      "label": "YEAR OF BIRTH FOR NAME8 BROTHER/SISTER",
+      "element": "mcde-c01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "BTH958",
+      "label": "YEAR OF BIRTH FOR NAME9 BROTHER/SISTER",
+      "element": "mcde-c01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "BTH1058",
+      "label": "YEAR OF BIRTH FOR NAME10 BROTHER/SISTER",
+      "element": "mcde-c01",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "GRDN04",
+      "label": "GARDENING IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.39,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "HIKE04",
+      "label": "HIKING IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.39,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "JOG04",
+      "label": "JOGGING IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.39,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "BIKE04",
+      "label": "BIKING IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.39,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "DANC04",
+      "label": "DANCING IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.39,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "PREMAR06",
+      "label": "Premarin (conjugated estrogens)",
+      "element": "mcde-c09",
+      "confidence": 0.39,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "PROGST06",
+      "label": "Progestins",
+      "element": "mcde-c09",
+      "confidence": 0.37,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "MOW04",
+      "label": "MOWING LAWN IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.35,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "RAKE04",
+      "label": "RAKING LAWN IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.35,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "JOGFR04",
+      "label": "FREQUENCY IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.35,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "SEVER57",
+      "label": "PAIN INCREASE IN SEVERITY PAST 2 WEEKS",
+      "element": "mcde-c16",
+      "confidence": 0.35,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "AERO04",
+      "label": "AEROBICS/AEROBIC DANCE IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.34,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "PENT234",
+      "label": "DRAWING PENTAGON 2 3MSE Score Component",
+      "element": "mcde-k05",
+      "confidence": 0.33,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "ALCP525",
+      "label": "HOW MANY PERIODS WHEN YOU DRANK 5/DAY",
+      "element": "mcde-k01",
+      "confidence": 0.33,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "STOP157",
+      "label": "STOPPED WITHIN THE LAST 30 DAYS",
+      "element": "mcde-s130",
+      "confidence": 0.33,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "STOP257",
+      "label": "STOPPED WITHIN THE LAST 30 DAYS",
+      "element": "mcde-s130",
+      "confidence": 0.33,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "ESTRGN06",
+      "label": "Estrogens, excluding vaginal creams",
+      "element": "mcde-c09",
+      "confidence": 0.33,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "MOWFR04",
+      "label": "FREQUENCY IN PAST 2 WEEKS - MOW",
+      "element": "mcde-c15",
+      "confidence": 0.32,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "HIKEFR04",
+      "label": "FREQUENCY IN PAST 2 WEEKS - HIKING",
+      "element": "mcde-c15",
+      "confidence": 0.32,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "BIKEFR04",
+      "label": "FREQUENCY IN PAST 2 WEEKS - BIKING",
+      "element": "mcde-c15",
+      "confidence": 0.32,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "DANCFR04",
+      "label": "FREQUENCY IN PAST 2 WEEKS -DANCING",
+      "element": "mcde-c15",
+      "confidence": 0.32,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "AEROFR04",
+      "label": "FREQUENCY IN PAST 2 WEEKS - AEROBICS",
+      "element": "mcde-c15",
+      "confidence": 0.32,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "BOWLFR04",
+      "label": "FREQUENCY IN PAST 2 WEEKS - BOWLING",
+      "element": "mcde-c15",
+      "confidence": 0.32,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "GOLFFR04",
+      "label": "FREQUENCY IN PAST 2 WEEKS - GOLF",
+      "element": "mcde-c15",
+      "confidence": 0.32,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "SWIMFR04",
+      "label": "FREQUENCY IN PAST 2 WEEKS - SWIMMING",
+      "element": "mcde-c15",
+      "confidence": 0.32,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "EXCY04",
+      "label": "EXERCISE CYCLE IN PAST 2 WEEKS",
+      "element": "mcde-c15",
+      "confidence": 0.31,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "OTH2FR04",
+      "label": "FREQUENCY IN PAST 2 WEEKS - OTHER (2)",
+      "element": "mcde-c15",
+      "confidence": 0.31,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "RAKEFR04",
+      "label": "FREQUENCY IN PAST 2 WEEKS - RAKE LAWN",
+      "element": "mcde-c15",
+      "confidence": 0.3,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "CURSMOK",
+      "label": "SMOKED IN PAST 30 DAYS",
+      "element": "mcde-s130",
+      "confidence": 0.26,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht002536",
+      "variable": "ESP_hormone_replacement_baseline",
+      "label": "Indicator (0/1) for current use of hormone replacement therapy",
+      "element": "mcde-c10",
+      "confidence": 0.48,
+      "verdict": "wrong"
+     }
+    ]
+   },
+   {
+    "id": "genoa",
+    "name": "Genetic Epidemiology Network of Arteriopathy (GENOA)",
+    "study": "phs001238.v2.p1",
+    "files": 40,
+    "variables": 1122,
+    "knowledge_left_out": 3,
+    "elements_in_key": 9,
+    "elements_found": 2,
+    "missed": [
+     "mcde-c03",
+     "mcde-c06",
+     "mcde-c09",
+     "mcde-c21",
+     "mcde-k02",
+     "mcde-s48",
+     "mcde-s49"
+    ],
+    "suggestions": 23,
+    "right": 10,
+    "related": 5,
+    "wrong": 8,
+    "precision": 0.4348,
+    "wrong_rate": 0.3478,
+    "weak": {
+     "suggestions": 34,
+     "right": 5,
+     "related": 0,
+     "wrong": 29
+    },
+    "suggested": [
+     {
+      "dataset": "pht006038",
+      "variable": "MENOP",
+      "label": "Have you reached menopause?",
+      "element": "mcde-k01",
+      "confidence": 1,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht006038",
+      "variable": "MENO_YR",
+      "label": "In what year or how old were you when you reached menopause? - year",
+      "element": "mcde-k03",
+      "confidence": 0.8,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht006038",
+      "variable": "MENO_AGE",
+      "label": "In what year or how old were you when you reached menopause? - age",
+      "element": "mcde-k03",
+      "confidence": 0.96,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht006040",
+      "variable": "DYROB",
+      "label": "What was his year of birth or what is his current age? - year",
+      "element": "mcde-c01",
+      "confidence": 0.49,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006040",
+      "variable": "DADAGE",
+      "label": "What was his year of birth or what is his current age? - age",
+      "element": "mcde-c01",
+      "confidence": 0.51,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006040",
+      "variable": "MYROB",
+      "label": "What was her year of birth or what is her current age - year",
+      "element": "mcde-c01",
+      "confidence": 0.49,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006040",
+      "variable": "MOMAGE",
+      "label": "What was her year of birth or what is her current age - age",
+      "element": "mcde-c01",
+      "confidence": 0.51,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006043",
+      "variable": "MENOP",
+      "label": "Have you reached menopause?",
+      "element": "mcde-k01",
+      "confidence": 1,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht006043",
+      "variable": "MENO_YR",
+      "label": "In what year or how old were you when you reached menopause? - year",
+      "element": "mcde-k03",
+      "confidence": 0.8,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht006043",
+      "variable": "MENO_AGE",
+      "label": "In what year or how old were you when you reached menopause? - age",
+      "element": "mcde-k03",
+      "confidence": 0.96,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht006050",
+      "variable": "MENOP",
+      "label": "Have you reached menopause?",
+      "element": "mcde-k01",
+      "confidence": 1,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht006050",
+      "variable": "MENO_YR",
+      "label": "In what year or how old were you when you reached menopause? - year",
+      "element": "mcde-k03",
+      "confidence": 0.8,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht006050",
+      "variable": "MENO_AGE",
+      "label": "In what year or how old were you when you reached menopause? - age",
+      "element": "mcde-k03",
+      "confidence": 0.96,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht006654",
+      "variable": "DYROB",
+      "label": "What was his year of birth or what is his current age? - year",
+      "element": "mcde-c01",
+      "confidence": 0.49,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006654",
+      "variable": "DADAGE",
+      "label": "What was his year of birth or what is his current age? - age",
+      "element": "mcde-c01",
+      "confidence": 0.51,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006654",
+      "variable": "MYROB",
+      "label": "What was her year of birth or what is her current age - year",
+      "element": "mcde-c01",
+      "confidence": 0.49,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006654",
+      "variable": "MOMAGE",
+      "label": "What was her year of birth or what is her current age - age",
+      "element": "mcde-c01",
+      "confidence": 0.51,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006657",
+      "variable": "MENOP",
+      "label": "Have you reached menopause?",
+      "element": "mcde-k01",
+      "confidence": 1,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht006657",
+      "variable": "MENO_YR",
+      "label": "In what year or how old were you when you reached menopause? - year",
+      "element": "mcde-k03",
+      "confidence": 0.8,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht006657",
+      "variable": "MENO_AGE",
+      "label": "In what year or how old were you when you reached menopause? - age",
+      "element": "mcde-k03",
+      "confidence": 0.96,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht006663",
+      "variable": "MENOP",
+      "label": "Have you reached menopause?",
+      "element": "mcde-k01",
+      "confidence": 1,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht006663",
+      "variable": "MENO_YR",
+      "label": "In what year or how old were you when you reached menopause? - year",
+      "element": "mcde-k03",
+      "confidence": 0.8,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht006663",
+      "variable": "MENO_AGE",
+      "label": "In what year or how old were you when you reached menopause? - age",
+      "element": "mcde-k03",
+      "confidence": 0.96,
+      "verdict": "right"
+     }
+    ],
+    "weak_suggested": [
+     {
+      "dataset": "pht006035",
+      "variable": "DADAGE",
+      "label": "What was his year of birth (if deceased or living) or what is his current age (if living)? - age",
+      "element": "mcde-c01",
+      "confidence": 0.37,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006035",
+      "variable": "MOMAGE",
+      "label": "What was her year of birth (if deceased or living) or what is her current age (if living)? - age",
+      "element": "mcde-c01",
+      "confidence": 0.37,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006035",
+      "variable": "DYROB",
+      "label": "What was his year of birth (if deceased or living) or what is his current age (if living)? - year",
+      "element": "mcde-c01",
+      "confidence": 0.36,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006035",
+      "variable": "MYROB",
+      "label": "What was her year of birth (if deceased or living) or what is her current age (if living)? - year",
+      "element": "mcde-c01",
+      "confidence": 0.36,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006038",
+      "variable": "MENO_OTHER",
+      "label": "Was your menopause natural/or the result of surgery/radiation/or chemotherapy? - other",
+      "element": "mcde-k01",
+      "confidence": 0.46,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006038",
+      "variable": "HOR_EST",
+      "label": "In the last month have you taken or used any pills/skin patches/or shots for hormone or estrogen therapy?",
+      "element": "mcde-c09",
+      "confidence": 0.46,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht006038",
+      "variable": "MENONAT",
+      "label": "Was your menopause natural/or the result of surgery/radiation/or chemotherapy? - natural",
+      "element": "mcde-k01",
+      "confidence": 0.45,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006038",
+      "variable": "MENOSURG",
+      "label": "Was your menopause natural/or the result of surgery/radiation/or chemotherapy? - surgery",
+      "element": "mcde-k01",
+      "confidence": 0.45,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006038",
+      "variable": "MENORAD",
+      "label": "Was your menopause natural/or the result of surgery/radiation/or chemotherapy? - radiation",
+      "element": "mcde-k01",
+      "confidence": 0.45,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006038",
+      "variable": "MENOCHEMO",
+      "label": "Was your menopause natural/or the result of surgery/radiation/or chemotherapy? - chemotherapy",
+      "element": "mcde-k01",
+      "confidence": 0.45,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006043",
+      "variable": "NSR",
+      "label": "Was your menopause natural; or the result of surgery or radiation?",
+      "element": "mcde-k01",
+      "confidence": 0.46,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006043",
+      "variable": "HOR_EST",
+      "label": "In the last month have you taken or used any pills/skin patches/shots for hormone/estrogen replacement therapy?",
+      "element": "mcde-c09",
+      "confidence": 0.45,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht006047",
+      "variable": "DADAGE",
+      "label": "What was his year of birth (if deceased or living) or what is his current age (if living)? - age",
+      "element": "mcde-c01",
+      "confidence": 0.37,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006047",
+      "variable": "MOMAGE",
+      "label": "What was her year of birth (if deceased or living) or what is her current age (if living)? - age",
+      "element": "mcde-c01",
+      "confidence": 0.37,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006047",
+      "variable": "DYROB",
+      "label": "What was his year of birth (if deceased or living) or what is his current age (if living)? - year",
+      "element": "mcde-c01",
+      "confidence": 0.36,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006047",
+      "variable": "MYROB",
+      "label": "What was her year of birth (if deceased or living) or what is her current age (if living)? - year",
+      "element": "mcde-c01",
+      "confidence": 0.36,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006050",
+      "variable": "MENO_OTHER",
+      "label": "Was your menopause natural/or the result of surgery/radiation/or chemotherapy? - other",
+      "element": "mcde-k01",
+      "confidence": 0.46,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006050",
+      "variable": "HOR_EST",
+      "label": "In the last month have you taken or used any pills/skin patches/or shots for hormone or estrogen therapy?",
+      "element": "mcde-c09",
+      "confidence": 0.46,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht006050",
+      "variable": "MENONAT",
+      "label": "Was your menopause natural/or the result of surgery/radiation/or chemotherapy? - natural",
+      "element": "mcde-k01",
+      "confidence": 0.45,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006050",
+      "variable": "MENOSURG",
+      "label": "Was your menopause natural/or the result of surgery/radiation/or chemotherapy? - surgery",
+      "element": "mcde-k01",
+      "confidence": 0.45,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006050",
+      "variable": "MENORAD",
+      "label": "Was your menopause natural/or the result of surgery/radiation/or chemotherapy? - radiation",
+      "element": "mcde-k01",
+      "confidence": 0.45,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006050",
+      "variable": "MENOCHEMO",
+      "label": "Was your menopause natural/or the result of surgery/radiation/or chemotherapy? - chemotherapy",
+      "element": "mcde-k01",
+      "confidence": 0.45,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006657",
+      "variable": "NSR",
+      "label": "Was your menopause natural; or the result of surgery or radiation?",
+      "element": "mcde-k01",
+      "confidence": 0.46,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006657",
+      "variable": "HOR_EST",
+      "label": "In the last month have you taken or used any pills/skin patches/shots for hormone/estrogen replacement therapy?",
+      "element": "mcde-c09",
+      "confidence": 0.45,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht006660",
+      "variable": "DADAGE",
+      "label": "What was his year of birth (if deceased or living) or what is his current age (if living)? - age",
+      "element": "mcde-c01",
+      "confidence": 0.37,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006660",
+      "variable": "MOMAGE",
+      "label": "What was her year of birth (if deceased or living) or what is her current age (if living)? - age",
+      "element": "mcde-c01",
+      "confidence": 0.37,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006660",
+      "variable": "DYROB",
+      "label": "What was his year of birth (if deceased or living) or what is his current age (if living)? - year",
+      "element": "mcde-c01",
+      "confidence": 0.36,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006660",
+      "variable": "MYROB",
+      "label": "What was her year of birth (if deceased or living) or what is her current age (if living)? - year",
+      "element": "mcde-c01",
+      "confidence": 0.36,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006663",
+      "variable": "MENO_OTHER",
+      "label": "Was your menopause natural/or the result of surgery/radiation/or chemotherapy? - other",
+      "element": "mcde-k01",
+      "confidence": 0.46,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006663",
+      "variable": "HOR_EST",
+      "label": "In the last month have you taken or used any pills/skin patches/or shots for hormone or estrogen therapy?",
+      "element": "mcde-c09",
+      "confidence": 0.46,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht006663",
+      "variable": "MENONAT",
+      "label": "Was your menopause natural/or the result of surgery/radiation/or chemotherapy? - natural",
+      "element": "mcde-k01",
+      "confidence": 0.45,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006663",
+      "variable": "MENOSURG",
+      "label": "Was your menopause natural/or the result of surgery/radiation/or chemotherapy? - surgery",
+      "element": "mcde-k01",
+      "confidence": 0.45,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006663",
+      "variable": "MENORAD",
+      "label": "Was your menopause natural/or the result of surgery/radiation/or chemotherapy? - radiation",
+      "element": "mcde-k01",
+      "confidence": 0.45,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht006663",
+      "variable": "MENOCHEMO",
+      "label": "Was your menopause natural/or the result of surgery/radiation/or chemotherapy? - chemotherapy",
+      "element": "mcde-k01",
+      "confidence": 0.45,
+      "verdict": "wrong"
+     }
+    ]
+   },
+   {
+    "id": "sol",
+    "name": "Hispanic Community Health Study / Study of Latinos (HCHS/SOL)",
+    "study": "phs000810.v2.p2",
+    "files": 5,
+    "variables": 1583,
+    "knowledge_left_out": 3,
+    "elements_in_key": 11,
+    "elements_found": 5,
+    "missed": [
+     "mcde-c09",
+     "mcde-c19b",
+     "mcde-c21",
+     "mcde-s48",
+     "mcde-s49",
+     "mcde-s50"
+    ],
+    "suggestions": 7,
+    "right": 6,
+    "related": 0,
+    "wrong": 1,
+    "precision": 0.8571,
+    "wrong_rate": 0.1429,
+    "weak": {
+     "suggestions": 12,
+     "right": 3,
+     "related": 0,
+     "wrong": 9
+    },
+    "suggested": [
+     {
+      "dataset": "pht004715",
+      "variable": "MENO_C",
+      "label": "Age at natural menopause (40-60 years)",
+      "element": "mcde-k03",
+      "confidence": 0.93,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MHEA27",
+      "label": "Age Menses Began (MHEA27)",
+      "element": "mcde-k03",
+      "confidence": 0.78,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MHEA28",
+      "label": "Currently Have Menstrual Periods (MHEA28)",
+      "element": "mcde-c02",
+      "confidence": 0.52,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MHEA29",
+      "label": "Ever Had Hysterectomy (MHEA29)",
+      "element": "mcde-c07",
+      "confidence": 0.85,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MHEA30",
+      "label": "Age at hysterectomy Surgery (MHEA30)",
+      "element": "mcde-c07a",
+      "confidence": 0.98,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MHEA31",
+      "label": "Menopause Reached (MHEA31)",
+      "element": "mcde-k01",
+      "confidence": 1,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MHEA32",
+      "label": "Age Menopause Reached (MHEA32)",
+      "element": "mcde-k03",
+      "confidence": 1,
+      "verdict": "right"
+     }
+    ],
+    "weak_suggested": [
+     {
+      "dataset": "pht004715",
+      "variable": "MED_CURRENT_HRT",
+      "label": "Any Hormone Repl. Therapy",
+      "element": "mcde-c10",
+      "confidence": 0.42,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MED_ESTROGENS",
+      "label": "Estrogens",
+      "element": "mcde-c09",
+      "confidence": 0.41,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "OHEA3B",
+      "label": "Bleeding gums in past 12 months (OHEA3b)",
+      "element": "mcde-c02",
+      "confidence": 0.4,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MED_ESTROGEN_COMBO",
+      "label": "Estrogens - Combinations Only",
+      "element": "mcde-c09",
+      "confidence": 0.39,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MED_PROGESTINS",
+      "label": "Progestins",
+      "element": "mcde-c09",
+      "confidence": 0.37,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "ALEA6",
+      "label": "5 or more (4 females) per two hour period - weekly (ALEA6)",
+      "element": "mcde-k01",
+      "confidence": 0.37,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "OHEA11A",
+      "label": "Bleeding gum (OHEA11a)",
+      "element": "mcde-k01a",
+      "confidence": 0.37,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MED_SERM",
+      "label": "Selective Estrogen Receptor Modulators",
+      "element": "mcde-c09",
+      "confidence": 0.36,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "ECGA88",
+      "label": "Novacode 0.6; Ventricular or dual-chamber pacemaker, by software (ECGA88)",
+      "element": "mcde-k05",
+      "confidence": 0.34,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "ECGA99",
+      "label": "Novacode 0.6; Ventricular or dual-chamber pacemaker, by visual flag (ECGA99)",
+      "element": "mcde-k05",
+      "confidence": 0.32,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "RSEA16",
+      "label": "Wheezy: More than once a week (RSEA16)",
+      "element": "mcde-c04",
+      "confidence": 0.3,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "HHEA34",
+      "label": "Earphone Use - in last 7 days (HHEA34)",
+      "element": "mcde-c13",
+      "confidence": 0.27,
+      "verdict": "wrong"
+     }
+    ]
+   },
+   {
+    "id": "cfs",
+    "name": "Cleveland Family Study (CFS)",
+    "study": "phs000284.v2.p1",
+    "files": 5,
+    "variables": 2339,
+    "knowledge_left_out": 4,
+    "elements_in_key": 13,
+    "elements_found": 4,
+    "missed": [
+     "mcde-c06",
+     "mcde-c07",
+     "mcde-c10",
+     "mcde-c18",
+     "mcde-c21",
+     "mcde-k02",
+     "mcde-s48",
+     "mcde-s49",
+     "mcde-s50"
+    ],
+    "suggestions": 21,
+    "right": 7,
+    "related": 5,
+    "wrong": 9,
+    "precision": 0.3333,
+    "wrong_rate": 0.4286,
+    "weak": {
+     "suggestions": 31,
+     "right": 5,
+     "related": 7,
+     "wrong": 19
+    },
+    "suggested": [
+     {
+      "dataset": "pht001902",
+      "variable": "PROG",
+      "label": "Ever take progesterone/hormones etc (A)",
+      "element": "mcde-c09",
+      "confidence": 0.54,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "PROGNOW",
+      "label": "Still take progesterone/hormones etc (A)",
+      "element": "mcde-c09",
+      "confidence": 0.53,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "LSTMENS",
+      "label": "Time of last period (A)",
+      "element": "mcde-c03",
+      "confidence": 0.61,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "MENOPAUS",
+      "label": "Have reached menopause (A)",
+      "element": "mcde-k01",
+      "confidence": 1,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "AGEMENP",
+      "label": "Age at menopause (A)",
+      "element": "mcde-k03",
+      "confidence": 1,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "OTHHPILL",
+      "label": "Meds: Other hormones or birth control pills?",
+      "element": "mcde-c21",
+      "confidence": 0.55,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "OTHPILSP",
+      "label": "Meds: specify other hormones or birth control pills",
+      "element": "mcde-c21",
+      "confidence": 0.53,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "pmp",
+      "label": "Post-menopausal",
+      "element": "mcde-k01",
+      "confidence": 0.7,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "PERSTART",
+      "label": "75 At what age did your menstrual periods begin?",
+      "element": "mcde-k03",
+      "confidence": 0.77,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "PERSTOP",
+      "label": "75 Have your periods stopped permanently?",
+      "element": "mcde-k01",
+      "confidence": 0.91,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "SURGERY",
+      "label": "75 Periods stop due to surgery",
+      "element": "mcde-k01",
+      "confidence": 0.87,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "OVARIES",
+      "label": "75 If surgery, were ovaries removed?",
+      "element": "mcde-c08",
+      "confidence": 0.7,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "RADCHEMO",
+      "label": "75 Periods stop due to chemotherapy",
+      "element": "mcde-k01",
+      "confidence": 0.87,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "NATURAL",
+      "label": "75  Natural periods stop",
+      "element": "mcde-k01",
+      "confidence": 0.62,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "NATSURNO",
+      "label": "75 No surgery to remove ovaries/uterus after natural menopause",
+      "element": "mcde-k01",
+      "confidence": 0.51,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "N1OVREM",
+      "label": "75 Surgery to remove one ovary after natural menopause",
+      "element": "mcde-c08",
+      "confidence": 0.5,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "N2OVREM",
+      "label": "75 Surgery to remove two ovaries after natural menopause",
+      "element": "mcde-k01",
+      "confidence": 0.56,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "HORMONES",
+      "label": "76 Ever use prescription female hormones?",
+      "element": "mcde-c10",
+      "confidence": 0.7,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "PROCYCMP",
+      "label": "76 Ever use -  Provera/Cycrin/MPA",
+      "element": "mcde-c09",
+      "confidence": 0.6,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "MENSNOW",
+      "label": "Nurses notes: Menstruating at time of lab visit",
+      "element": "mcde-k01",
+      "confidence": 0.58,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "birthyr_interval",
+      "label": "Birth year - interval",
+      "element": "mcde-c01",
+      "confidence": 0.55,
+      "verdict": "related"
+     }
+    ],
+    "weak_suggested": [
+     {
+      "dataset": "pht001902",
+      "variable": "AGESTOP",
+      "label": "75 At what age did your natural periods cease?",
+      "element": "mcde-k03",
+      "confidence": 0.45,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "UTERGONE",
+      "label": "75 Surgery to remove uterus after natural menopause",
+      "element": "mcde-c08",
+      "confidence": 0.44,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "LASTMENS",
+      "label": "Time of last menstrual cycle (A)",
+      "element": "mcde-c03",
+      "confidence": 0.43,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "TOTHRSLP",
+      "label": "45 How many total hrs in a 24 hour period (L)",
+      "element": "mcde-k01",
+      "confidence": 0.42,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "SPECEST",
+      "label": "76 Ever use -  Specify hormone",
+      "element": "mcde-c10",
+      "confidence": 0.42,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "HRTATTK",
+      "label": "Heart attack (A)",
+      "element": "mcde-c10",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "OVARCANC",
+      "label": "83 Any biological relative had Ovarian Cancer",
+      "element": "mcde-c08",
+      "confidence": 0.41,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "HRTPIL",
+      "label": "Ever take heart pills (A)",
+      "element": "mcde-c10",
+      "confidence": 0.4,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "HRTPLNOW",
+      "label": "Still take heart pill (A)",
+      "element": "mcde-c10",
+      "confidence": 0.4,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "HRTFAIL",
+      "label": "Heart failure (A)",
+      "element": "mcde-c10",
+      "confidence": 0.4,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "PREMARIN",
+      "label": "Meds: Premarin",
+      "element": "mcde-c09",
+      "confidence": 0.39,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "ESTRACE",
+      "label": "Meds: Estrace",
+      "element": "mcde-c09",
+      "confidence": 0.39,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "HRTDIAG",
+      "label": "Heart attack diagnosed by doctor (A)",
+      "element": "mcde-c10",
+      "confidence": 0.38,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "ESTRATE",
+      "label": "Meds: Estratest",
+      "element": "mcde-c09",
+      "confidence": 0.38,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "BIRTHWGT",
+      "label": "58 How much did you weight at birth? (L)",
+      "element": "mcde-s49",
+      "confidence": 0.38,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "HRTPLYR",
+      "label": "73 Heart pills in last yr (L)",
+      "element": "mcde-c10",
+      "confidence": 0.36,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "HRTPL3DY",
+      "label": "73 Heart pills in last 3 days (L)",
+      "element": "mcde-c10",
+      "confidence": 0.35,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "DAYCYCL",
+      "label": "Number of days between periods (A)",
+      "element": "mcde-k01",
+      "confidence": 0.34,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "VAGESTRO",
+      "label": "76 Ever use -  vaginal estrogen",
+      "element": "mcde-c09",
+      "confidence": 0.34,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "OTHESTRO",
+      "label": "76 Ever use -  Other Estrogen",
+      "element": "mcde-c09",
+      "confidence": 0.34,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "PATCHEST",
+      "label": "76 Ever use -  patch estrogen",
+      "element": "mcde-c09",
+      "confidence": 0.33,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "SPECPROG",
+      "label": "76 Ever use -  specify progesterone",
+      "element": "mcde-c09",
+      "confidence": 0.31,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "DAYMID_time",
+      "label": "Calculated mid-point of sleep period during weekday",
+      "element": "mcde-k01",
+      "confidence": 0.3,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "ENDMID_time",
+      "label": "Calculated mid-point of sleep period during weekend",
+      "element": "mcde-k01",
+      "confidence": 0.3,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "PROGYR",
+      "label": "73 Progesterone  in last yr (L)",
+      "element": "mcde-c09",
+      "confidence": 0.3,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "OTHPROG",
+      "label": "76 Ever use -  Other Progesterone",
+      "element": "mcde-c09",
+      "confidence": 0.3,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "DEPRSLP",
+      "label": "Lie awake feeling depressed, etc. (A)",
+      "element": "mcde-c19b",
+      "confidence": 0.29,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "HRTAGE",
+      "label": "Age when heart attack noted (A)",
+      "element": "mcde-c20",
+      "confidence": 0.29,
+      "verdict": "wrong"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "ghraw",
+      "label": "CHQ-PF50 raw - general health",
+      "element": "mcde-c18",
+      "confidence": 0.29,
+      "verdict": "related"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "PROG3DY",
+      "label": "73 Progesterone in last 3 days (L)",
+      "element": "mcde-c09",
+      "confidence": 0.28,
+      "verdict": "right"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "fosq_sexual",
+      "label": "FOSQ Sexual Activity",
+      "element": "mcde-c16",
+      "confidence": 0.27,
+      "verdict": "wrong"
+     }
+    ]
+   }
+  ]
+ },
+ "after": null
+}
