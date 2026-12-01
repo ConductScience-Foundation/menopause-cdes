@@ -1,0 +1,120 @@
+{
+ "scope": "3,222 counties and county equivalents of the 50 states, the District of Columbia and Puerto Rico, as the ACS 2020-2024 5-year estimates give them (Connecticut as its nine planning regions)",
+ "women_45_64_total": 42506668,
+ "projects": {
+  "core_projects_found": 779,
+  "outside_us": 5,
+  "us_not_placed": 30,
+  "us_placed_outside_table": 0,
+  "placed_in_table": 744,
+  "zip_cross_check": {
+   "checked": 673,
+   "agree": 648
+  }
+ },
+ "no_project_counties": {
+  "definition": "Counties with no NIH core project that mentions menopause in its title or abstract, fiscal years 2022 to 2026, at an organization in the county",
+  "counties": 3087,
+  "women_45_64": 27877638,
+  "share_of_women_45_64_pct": 65.6,
+  "top_by_women_45_64": [
+   {
+    "fips": "36081",
+    "county": "Queens County",
+    "state": "New York",
+    "women_45_64": 315805,
+    "health_center_sites": 45,
+    "nonmetro": false
+   },
+   {
+    "fips": "32003",
+    "county": "Clark County",
+    "state": "Nevada",
+    "women_45_64": 289759,
+    "health_center_sites": 45,
+    "nonmetro": false
+   },
+   {
+    "fips": "12011",
+    "county": "Broward County",
+    "state": "Florida",
+    "women_45_64": 271133,
+    "health_center_sites": 30,
+    "nonmetro": false
+   },
+   {
+    "fips": "06071",
+    "county": "San Bernardino County",
+    "state": "California",
+    "women_45_64": 258502,
+    "health_center_sites": 76,
+    "nonmetro": false
+   },
+   {
+    "fips": "25017",
+    "county": "Middlesex County",
+    "state": "Massachusetts",
+    "women_45_64": 210522,
+    "health_center_sites": 13,
+    "nonmetro": false
+   },
+   {
+    "fips": "12099",
+    "county": "Palm Beach County",
+    "state": "Florida",
+    "women_45_64": 200137,
+    "health_center_sites": 34,
+    "nonmetro": false
+   },
+   {
+    "fips": "06067",
+    "county": "Sacramento County",
+    "state": "California",
+    "women_45_64": 195106,
+    "health_center_sites": 91,
+    "nonmetro": false
+   },
+   {
+    "fips": "36059",
+    "county": "Nassau County",
+    "state": "New York",
+    "women_45_64": 193052,
+    "health_center_sites": 16,
+    "nonmetro": false
+   },
+   {
+    "fips": "26125",
+    "county": "Oakland County",
+    "state": "Michigan",
+    "women_45_64": 175845,
+    "health_center_sites": 27,
+    "nonmetro": false
+   },
+   {
+    "fips": "06013",
+    "county": "Contra Costa County",
+    "state": "California",
+    "women_45_64": 156755,
+    "health_center_sites": 50,
+    "nonmetro": false
+   }
+  ]
+ },
+ "nonmetro": {
+  "definition": "Nonmetro counties are USDA ERS 2023 Rural-Urban Continuum Codes 4 to 9; shares are of all women aged 45 to 64 in the table and of all projects placed in the table",
+  "counties": 1970,
+  "share_of_women_45_64_pct": 13.7,
+  "share_of_projects_pct": 1.1,
+  "projects": 8,
+  "counties_with_a_project": 7
+ },
+ "health_centers_where_no_project": {
+  "definition": "HRSA health center service delivery and look-alike sites in counties with no project",
+  "sites": 12188,
+  "share_of_placed_sites_pct": 67.8,
+  "placed_sites": 17967,
+  "sites_in_file": 18356,
+  "sites_without_county": 344,
+  "sites_outside_table": 45
+ }
+}

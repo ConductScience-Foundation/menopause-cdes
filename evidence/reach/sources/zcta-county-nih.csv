@@ -1,0 +1,190 @@
+zcta,county_fips,county_name,land_share
+01035,25015,Hampshire County,1.0
+01063,25015,Hampshire County,1.0
+02021,25021,Norfolk County,1.0
+02111,25025,Suffolk County,1.0
+02114,25025,Suffolk County,1.0
+02115,25025,Suffolk County,1.0
+02118,25025,Suffolk County,1.0
+02120,25025,Suffolk County,1.0
+02129,25025,Suffolk County,1.0
+02215,25025,Suffolk County,0.950387
+02903,44007,Providence County,1.0
+02906,44007,Providence County,1.0
+03755,33009,Grafton County,1.0
+04005,23031,York County,1.0
+04102,23005,Cumberland County,1.0
+05405,50007,Chittenden County,1.0
+07103,34013,Essex County,1.0
+07107,34013,Essex County,1.0
+08028,34015,Gloucester County,1.0
+08540,34021,Mercer County,0.626201
+10016,36061,New York County,1.0
+10021,36061,New York County,1.0
+10029,36061,New York County,1.0
+10032,36061,New York County,1.0
+10036,36061,New York County,1.0
+10065,36061,New York County,1.0
+10458,36005,Bronx County,1.0
+10461,36005,Bronx County,1.0
+10468,36005,Bronx County,1.0
+10580,36119,Westchester County,1.0
+11210,36047,Kings County,1.0
+11794,36103,Suffolk County,1.0
+12208,36001,Albany County,1.0
+13699,36089,St. Lawrence County,1.0
+13902,36007,Broome County,1.0
+14228,36029,Erie County,1.0
+14611,36055,Monroe County,1.0
+15213,42003,Allegheny County,1.0
+16802,42027,Centre County,1.0
+17033,42043,Dauphin County,0.876415
+19104,42101,Philadelphia County,1.0
+19122,42101,Philadelphia County,1.0
+19146,42101,Philadelphia County,1.0
+19464,42091,Montgomery County,0.992024
+19713,10003,New Castle County,1.0
+20052,11001,District of Columbia,1.0
+20057,11001,District of Columbia,1.0
+20418,11001,District of Columbia,1.0
+20742,24033,Prince George's County,1.0
+20852,24031,Montgomery County,1.0
+20910,24031,Montgomery County,1.0
+21201,24510,Baltimore city,1.0
+21218,24510,Baltimore city,1.0
+22904,51003,Albemarle County,0.907421
+23298,51760,Richmond city,1.0
+24061,51121,Montgomery County,1.0
+26506,54061,Monongalia County,1.0
+27599,37135,Orange County,1.0
+27705,37063,Durham County,0.531059
+27858,37147,Pitt County,1.0
+28223,37119,Mecklenburg County,1.0
+29208,45079,Richland County,1.0
+29405,45019,Charleston County,1.0
+29407,45019,Charleston County,1.0
+29634,45077,Pickens County,0.988222
+30033,13089,DeKalb County,1.0
+30097,13121,Fulton County,0.496644
+30309,13121,Fulton County,1.0
+30310,13121,Fulton County,1.0
+30314,13121,Fulton County,1.0
+30322,13089,DeKalb County,1.0
+30912,13245,Richmond County,1.0
+32224,12031,Duval County,0.916056
+32306,12073,Leon County,1.0
+32803,12095,Orange County,1.0
+32826,12095,Orange County,1.0
+33146,12086,Miami-Dade County,1.0
+33612,12057,Hillsborough County,1.0
+35233,01073,Jefferson County,1.0
+35244,01117,Shelby County,0.536429
+37203,47037,Davidson County,1.0
+37232,47037,Davidson County,1.0
+37614,47179,Washington County,1.0
+38103,47157,Shelby County,1.0
+39216,28049,Hinds County,1.0
+40526,21067,Fayette County,1.0
+43210,39049,Franklin County,1.0
+43614,39095,Lucas County,1.0
+44106,39035,Cuyahoga County,1.0
+44272,39133,Portage County,1.0
+45056,39017,Butler County,1.0
+45229,39061,Hamilton County,1.0
+45435,39057,Greene County,1.0
+45701,39009,Athens County,1.0
+46202,18097,Marion County,1.0
+47401,18105,Monroe County,0.968101
+47906,18157,Tippecanoe County,0.926901
+48108,26161,Washtenaw County,1.0
+48202,26163,Wayne County,1.0
+48824,26065,Ingham County,1.0
+49503,26081,Kent County,1.0
+52242,19103,Johnson County,1.0
+53226,55079,Milwaukee County,1.0
+53233,55079,Milwaukee County,1.0
+53705,55025,Dane County,1.0
+53715,55025,Dane County,1.0
+55455,27053,Hennepin County,1.0
+55905,27109,Olmsted County,1.0
+59405,30013,Cascade County,0.988481
+60064,17097,Lake County,1.0
+60089,17097,Lake County,0.784245
+60153,17031,Cook County,1.0
+60208,17031,Cook County,1.0
+60608,17031,Cook County,1.0
+60611,17031,Cook County,1.0
+60612,17031,Cook County,1.0
+61820,17019,Champaign County,1.0
+63103,29510,St. Louis city,1.0
+63130,29189,St. Louis County,0.980232
+64110,29095,Jackson County,1.0
+64128,29095,Jackson County,1.0
+66045,20045,Douglas County,1.0
+66160,20209,Wyandotte County,1.0
+67260,20173,Sedgwick County,1.0
+68105,31055,Douglas County,1.0
+68178,31055,Douglas County,1.0
+70112,22071,Orleans Parish,1.0
+70118,22071,Orleans Parish,1.0
+70119,22071,Orleans Parish,1.0
+70808,22033,East Baton Rouge Parish,1.0
+72202,05119,Pulaski County,1.0
+72205,05119,Pulaski County,1.0
+73104,40109,Oklahoma County,1.0
+74078,40119,Payne County,1.0
+75080,48113,Dallas County,0.708715
+75390,48113,Dallas County,1.0
+76107,48439,Tarrant County,1.0
+76798,48309,McLennan County,1.0
+77005,48201,Harris County,1.0
+77030,48201,Harris County,1.0
+77204,48201,Harris County,1.0
+77555,48167,Galveston County,1.0
+77845,48041,Brazos County,1.0
+78229,48029,Bexar County,1.0
+78712,48453,Travis County,1.0
+80045,08001,Adams County,1.0
+80206,08031,Denver County,1.0
+80303,08013,Boulder County,1.0
+80524,08069,Larimer County,0.756325
+84112,49035,Salt Lake County,1.0
+85257,04013,Maricopa County,1.0
+85259,04013,Maricopa County,1.0
+85721,04019,Pima County,1.0
+85747,04019,Pima County,1.0
+87106,35001,Bernalillo County,1.0
+89557,32031,Washoe County,1.0
+90048,06037,Los Angeles County,1.0
+90073,06037,Los Angeles County,1.0
+90089,06037,Los Angeles County,1.0
+90095,06037,Los Angeles County,1.0
+90232,06037,Los Angeles County,1.0
+91010,06037,Los Angeles County,1.0
+92037,06073,San Diego County,1.0
+92093,06073,San Diego County,1.0
+92116,06073,San Diego County,1.0
+92161,06073,San Diego County,1.0
+92521,06065,Riverside County,1.0
+92617,06059,Orange County,1.0
+92697,06059,Orange County,1.0
+93101,06083,Santa Barbara County,1.0
+93106,06083,Santa Barbara County,1.0
+94025,06081,San Mateo County,1.0
+94040,06085,Santa Clara County,1.0
+94063,06081,San Mateo County,1.0
+94080,06081,San Mateo County,1.0
+94121,06075,San Francisco County,1.0
+94134,06075,San Francisco County,1.0
+94158,06075,San Francisco County,1.0
+94305,06085,Santa Clara County,1.0
+94611,06001,Alameda County,0.949597
+94612,06001,Alameda County,1.0
+94706,06001,Alameda County,0.997097
+94945,06041,Marin County,1.0
+95618,06113,Yolo County,0.773133
+96822,15003,Honolulu County,1.0
+97239,41051,Multnomah County,1.0
+98004,53033,King County,1.0
+98109,53033,King County,1.0
+98195,53033,King County,1.0
