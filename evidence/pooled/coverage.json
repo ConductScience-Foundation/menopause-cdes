@@ -1,0 +1,1091 @@
+{
+ "cycles": [
+  "1999-2000",
+  "2001-2002",
+  "2003-2004",
+  "2005-2006",
+  "2007-2008",
+  "2009-2010",
+  "2011-2012",
+  "2013-2014",
+  "2015-2016",
+  "2017-2018",
+  "2017-March 2020 (pre-pandemic)",
+  "August 2021-August 2023"
+ ],
+ "elements": [
+  "mcde-c01",
+  "mcde-c02",
+  "mcde-c03",
+  "mcde-c04",
+  "mcde-c05",
+  "mcde-c06",
+  "mcde-c07",
+  "mcde-c07a",
+  "mcde-c08",
+  "mcde-c08a",
+  "mcde-c09",
+  "mcde-c10",
+  "mcde-c11",
+  "mcde-k01",
+  "mcde-k02",
+  "mcde-k03",
+  "mcde-k04"
+ ],
+ "coverage": {
+  "mcde-c01": {
+   "1999-2000": {
+    "status": "recoded",
+    "note": "Age in whole years only (top-coded at 85, from 2007-2008 at 80); no month or year of birth. The calculator takes the middle of the year of age.",
+    "variables": "RIDAGEYR"
+   },
+   "2001-2002": {
+    "status": "recoded",
+    "note": "Age in whole years only (top-coded at 85, from 2007-2008 at 80); no month or year of birth. The calculator takes the middle of the year of age.",
+    "variables": "RIDAGEYR"
+   },
+   "2003-2004": {
+    "status": "recoded",
+    "note": "Age in whole years only (top-coded at 85, from 2007-2008 at 80); no month or year of birth. The calculator takes the middle of the year of age.",
+    "variables": "RIDAGEYR"
+   },
+   "2005-2006": {
+    "status": "recoded",
+    "note": "Age in whole years only (top-coded at 85, from 2007-2008 at 80); no month or year of birth. The calculator takes the middle of the year of age.",
+    "variables": "RIDAGEYR"
+   },
+   "2007-2008": {
+    "status": "recoded",
+    "note": "Age in whole years only (top-coded at 85, from 2007-2008 at 80); no month or year of birth. The calculator takes the middle of the year of age.",
+    "variables": "RIDAGEYR"
+   },
+   "2009-2010": {
+    "status": "recoded",
+    "note": "Age in whole years only (top-coded at 85, from 2007-2008 at 80); no month or year of birth. The calculator takes the middle of the year of age.",
+    "variables": "RIDAGEYR"
+   },
+   "2011-2012": {
+    "status": "recoded",
+    "note": "Age in whole years only (top-coded at 85, from 2007-2008 at 80); no month or year of birth. The calculator takes the middle of the year of age.",
+    "variables": "RIDAGEYR"
+   },
+   "2013-2014": {
+    "status": "recoded",
+    "note": "Age in whole years only (top-coded at 85, from 2007-2008 at 80); no month or year of birth. The calculator takes the middle of the year of age.",
+    "variables": "RIDAGEYR"
+   },
+   "2015-2016": {
+    "status": "recoded",
+    "note": "Age in whole years only (top-coded at 85, from 2007-2008 at 80); no month or year of birth. The calculator takes the middle of the year of age.",
+    "variables": "RIDAGEYR"
+   },
+   "2017-2018": {
+    "status": "recoded",
+    "note": "Age in whole years only (top-coded at 85, from 2007-2008 at 80); no month or year of birth. The calculator takes the middle of the year of age.",
+    "variables": "RIDAGEYR"
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "recoded",
+    "note": "Age in whole years only (top-coded at 85, from 2007-2008 at 80); no month or year of birth. The calculator takes the middle of the year of age.",
+    "variables": "RIDAGEYR"
+   },
+   "August 2021-August 2023": {
+    "status": "recoded",
+    "note": "Age in whole years only (top-coded at 85, from 2007-2008 at 80); no month or year of birth. The calculator takes the middle of the year of age.",
+    "variables": "RIDAGEYR"
+   }
+  },
+  "mcde-c02": {
+   "1999-2000": {
+    "status": "recoded",
+    "note": "Asks about regular periods; a period in the past year is read from when the last period was.",
+    "variables": "RHQ030, RHQ050"
+   },
+   "2001-2002": {
+    "status": "recoded",
+    "note": "Asks about regular periods; a period in the past year is read from when the last period was.",
+    "variables": "RHQ030, RHQ050"
+   },
+   "2003-2004": {
+    "status": "same",
+    "note": "At least one period in the past 12 months.",
+    "variables": "RHQ031"
+   },
+   "2005-2006": {
+    "status": "same",
+    "note": "At least one period in the past 12 months.",
+    "variables": "RHQ031"
+   },
+   "2007-2008": {
+    "status": "same",
+    "note": "At least one period in the past 12 months.",
+    "variables": "RHQ031"
+   },
+   "2009-2010": {
+    "status": "same",
+    "note": "At least one period in the past 12 months.",
+    "variables": "RHQ031"
+   },
+   "2011-2012": {
+    "status": "same",
+    "note": "At least one period in the past 12 months.",
+    "variables": "RHQ031"
+   },
+   "2013-2014": {
+    "status": "same",
+    "note": "At least one period in the past 12 months.",
+    "variables": "RHQ031"
+   },
+   "2015-2016": {
+    "status": "same",
+    "note": "At least one period in the past 12 months.",
+    "variables": "RHQ031"
+   },
+   "2017-2018": {
+    "status": "same",
+    "note": "At least one period in the past 12 months.",
+    "variables": "RHQ031"
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "same",
+    "note": "At least one period in the past 12 months.",
+    "variables": "RHQ031"
+   },
+   "August 2021-August 2023": {
+    "status": "same",
+    "note": "At least one period in the past 12 months.",
+    "variables": "RHQ031"
+   }
+  },
+  "mcde-c03": {
+   "1999-2000": {
+    "status": "recoded",
+    "note": "No month or year of the last period: days since it for periods in the past 2 months, and age at the last period, in whole years, for women without one in the past year.",
+    "variables": "RHD080, RHQ060"
+   },
+   "2001-2002": {
+    "status": "recoded",
+    "note": "No month or year of the last period: days since it for periods in the past 2 months, and age at the last period, in whole years, for women without one in the past year.",
+    "variables": "RHD080, RHQ060"
+   },
+   "2003-2004": {
+    "status": "recoded",
+    "note": "No month or year of the last period: days since it for periods in the past 2 months, and age at the last period, in whole years, for women without one in the past year.",
+    "variables": "RHD080, RHQ060"
+   },
+   "2005-2006": {
+    "status": "recoded",
+    "note": "No month or year of the last period: days since it for periods in the past 2 months, and age at the last period, in whole years, for women without one in the past year.",
+    "variables": "RHD080, RHQ060"
+   },
+   "2007-2008": {
+    "status": "recoded",
+    "note": "No month or year of the last period. Women without a period in the past year give their age at the last period, in whole years.",
+    "variables": "RHQ060"
+   },
+   "2009-2010": {
+    "status": "recoded",
+    "note": "No month or year of the last period. Women without a period in the past year give their age at the last period, in whole years.",
+    "variables": "RHQ060"
+   },
+   "2011-2012": {
+    "status": "recoded",
+    "note": "No month or year of the last period. Women without a period in the past year give their age at the last period, in whole years.",
+    "variables": "RHQ060"
+   },
+   "2013-2014": {
+    "status": "recoded",
+    "note": "No month or year of the last period. Women without a period in the past year give their age at the last period, in whole years.",
+    "variables": "RHQ060"
+   },
+   "2015-2016": {
+    "status": "recoded",
+    "note": "No month or year of the last period. Women without a period in the past year give their age at the last period, in whole years.",
+    "variables": "RHQ060"
+   },
+   "2017-2018": {
+    "status": "recoded",
+    "note": "No month or year of the last period. Women without a period in the past year give their age at the last period, in whole years.",
+    "variables": "RHQ060"
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "recoded",
+    "note": "No month or year of the last period. Women without a period in the past year give their age at the last period, in whole years.",
+    "variables": "RHQ060"
+   },
+   "August 2021-August 2023": {
+    "status": "recoded",
+    "note": "No month or year of the last period. Women without a period in the past year give their age at the last period, in whole years.",
+    "variables": "RHQ060"
+   }
+  },
+  "mcde-c04": {
+   "1999-2000": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2001-2002": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2003-2004": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2005-2006": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2007-2008": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2009-2010": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2011-2012": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2013-2014": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2015-2016": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2017-2018": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "August 2021-August 2023": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   }
+  },
+  "mcde-c05": {
+   "1999-2000": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2001-2002": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2003-2004": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2005-2006": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2007-2008": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2009-2010": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2011-2012": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2013-2014": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2015-2016": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2017-2018": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "August 2021-August 2023": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   }
+  },
+  "mcde-c11": {
+   "1999-2000": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2001-2002": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2003-2004": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2005-2006": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2007-2008": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2009-2010": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2011-2012": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2013-2014": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2015-2016": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2017-2018": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   },
+   "August 2021-August 2023": {
+    "status": "missing",
+    "note": "Never asked.",
+    "variables": ""
+   }
+  },
+  "mcde-c06": {
+   "1999-2000": {
+    "status": "recoded",
+    "note": "One reason only, and no hysterectomy answer; \"periods usually irregular\" and \"medical conditions or treatments\" become Other.",
+    "variables": "RHQ040"
+   },
+   "2001-2002": {
+    "status": "recoded",
+    "note": "One reason only, and no hysterectomy answer; \"periods usually irregular\" and \"medical conditions or treatments\" become Other.",
+    "variables": "RHQ040"
+   },
+   "2003-2004": {
+    "status": "recoded",
+    "note": "One reason only; menopause and hysterectomy share one answer, split here by the hysterectomy question. \"Medical conditions or treatments\" becomes Other.",
+    "variables": "RHD042"
+   },
+   "2005-2006": {
+    "status": "recoded",
+    "note": "One reason only; menopause and hysterectomy share one answer, split here by the hysterectomy question. \"Medical conditions or treatments\" becomes Other.",
+    "variables": "RHD042"
+   },
+   "2007-2008": {
+    "status": "recoded",
+    "note": "One reason only; menopause and hysterectomy share one answer, split here by the hysterectomy question. \"Medical conditions or treatments\" becomes Other.",
+    "variables": "RHD042"
+   },
+   "2009-2010": {
+    "status": "recoded",
+    "note": "One reason only; menopause and hysterectomy share one answer, split here by the hysterectomy question. \"Medical conditions or treatments\" becomes Other.",
+    "variables": "RHD042"
+   },
+   "2011-2012": {
+    "status": "recoded",
+    "note": "One reason only; menopause and hysterectomy share one answer, split here by the hysterectomy question. \"Medical conditions or treatments\" becomes Other.",
+    "variables": "RHD042"
+   },
+   "2013-2014": {
+    "status": "recoded",
+    "note": "One reason only, from pregnancy, breastfeeding, hysterectomy, menopause or other.",
+    "variables": "RHD043"
+   },
+   "2015-2016": {
+    "status": "recoded",
+    "note": "One reason only, from pregnancy, breastfeeding, hysterectomy, menopause or other.",
+    "variables": "RHD043"
+   },
+   "2017-2018": {
+    "status": "recoded",
+    "note": "One reason only, from pregnancy, breastfeeding, hysterectomy, menopause or other.",
+    "variables": "RHD043"
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "recoded",
+    "note": "One reason only, from pregnancy, breastfeeding, hysterectomy, menopause or other.",
+    "variables": "RHD043"
+   },
+   "August 2021-August 2023": {
+    "status": "recoded",
+    "note": "One reason only, from pregnancy, breastfeeding, hysterectomy, menopause or other.",
+    "variables": "RHD043"
+   }
+  },
+  "mcde-c07": {
+   "1999-2000": {
+    "status": "same",
+    "note": "Same question; whether a partial hysterectomy counts changes between cycles.",
+    "variables": "RHD280"
+   },
+   "2001-2002": {
+    "status": "same",
+    "note": "Same question; whether a partial hysterectomy counts changes between cycles.",
+    "variables": "RHD280"
+   },
+   "2003-2004": {
+    "status": "same",
+    "note": "Same question; whether a partial hysterectomy counts changes between cycles.",
+    "variables": "RHD280"
+   },
+   "2005-2006": {
+    "status": "same",
+    "note": "Same question; whether a partial hysterectomy counts changes between cycles.",
+    "variables": "RHD280"
+   },
+   "2007-2008": {
+    "status": "same",
+    "note": "Same question; whether a partial hysterectomy counts changes between cycles.",
+    "variables": "RHD280"
+   },
+   "2009-2010": {
+    "status": "same",
+    "note": "Same question; whether a partial hysterectomy counts changes between cycles.",
+    "variables": "RHD280"
+   },
+   "2011-2012": {
+    "status": "same",
+    "note": "Same question; whether a partial hysterectomy counts changes between cycles.",
+    "variables": "RHD280"
+   },
+   "2013-2014": {
+    "status": "same",
+    "note": "Same question; whether a partial hysterectomy counts changes between cycles.",
+    "variables": "RHD280"
+   },
+   "2015-2016": {
+    "status": "same",
+    "note": "Same question; whether a partial hysterectomy counts changes between cycles.",
+    "variables": "RHD280"
+   },
+   "2017-2018": {
+    "status": "same",
+    "note": "Same question; whether a partial hysterectomy counts changes between cycles.",
+    "variables": "RHD280"
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "same",
+    "note": "Same question; whether a partial hysterectomy counts changes between cycles.",
+    "variables": "RHD280"
+   },
+   "August 2021-August 2023": {
+    "status": "same",
+    "note": "Same question; whether a partial hysterectomy counts changes between cycles.",
+    "variables": "RHD280"
+   }
+  },
+  "mcde-c07a": {
+   "1999-2000": {
+    "status": "same",
+    "note": "Age in years.",
+    "variables": "RHQ290, RHQ291"
+   },
+   "2001-2002": {
+    "status": "same",
+    "note": "Age in years.",
+    "variables": "RHQ290, RHQ291"
+   },
+   "2003-2004": {
+    "status": "same",
+    "note": "Age in years.",
+    "variables": "RHQ290, RHQ291"
+   },
+   "2005-2006": {
+    "status": "same",
+    "note": "Age in years.",
+    "variables": "RHQ290, RHQ291"
+   },
+   "2007-2008": {
+    "status": "same",
+    "note": "Age in years.",
+    "variables": "RHQ290, RHQ291"
+   },
+   "2009-2010": {
+    "status": "same",
+    "note": "Age in years.",
+    "variables": "RHQ290, RHQ291"
+   },
+   "2011-2012": {
+    "status": "same",
+    "note": "Age in years.",
+    "variables": "RHQ290, RHQ291"
+   },
+   "2013-2014": {
+    "status": "same",
+    "note": "Age in years.",
+    "variables": "RHQ290, RHQ291"
+   },
+   "2015-2016": {
+    "status": "recoded",
+    "note": "Top-coded: 19 or under, 60 or older.",
+    "variables": "RHQ291"
+   },
+   "2017-2018": {
+    "status": "recoded",
+    "note": "Top-coded: 19 or under, 60 or older.",
+    "variables": "RHQ291"
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "missing",
+    "note": "Not in the public file.",
+    "variables": ""
+   },
+   "August 2021-August 2023": {
+    "status": "missing",
+    "note": "Not in the public file.",
+    "variables": ""
+   }
+  },
+  "mcde-c08": {
+   "1999-2000": {
+    "status": "same",
+    "note": "None, one or both, from two questions.",
+    "variables": "RHQ300, RHQ310"
+   },
+   "2001-2002": {
+    "status": "same",
+    "note": "None, one or both, from two questions.",
+    "variables": "RHQ300, RHQ310"
+   },
+   "2003-2004": {
+    "status": "same",
+    "note": "None, one or both, from two questions.",
+    "variables": "RHQ300, RHQ310"
+   },
+   "2005-2006": {
+    "status": "same",
+    "note": "None, one or both, from two questions.",
+    "variables": "RHQ300, RHQ310"
+   },
+   "2007-2008": {
+    "status": "recoded",
+    "note": "Asks only about both ovaries; one ovary removed is recorded as none.",
+    "variables": "RHQ305"
+   },
+   "2009-2010": {
+    "status": "recoded",
+    "note": "Asks only about both ovaries; one ovary removed is recorded as none.",
+    "variables": "RHQ305"
+   },
+   "2011-2012": {
+    "status": "recoded",
+    "note": "Asks only about both ovaries; one ovary removed is recorded as none.",
+    "variables": "RHQ305"
+   },
+   "2013-2014": {
+    "status": "recoded",
+    "note": "Asks only about both ovaries; one ovary removed is recorded as none.",
+    "variables": "RHQ305"
+   },
+   "2015-2016": {
+    "status": "recoded",
+    "note": "Asks only about both ovaries; one ovary removed is recorded as none.",
+    "variables": "RHQ305"
+   },
+   "2017-2018": {
+    "status": "recoded",
+    "note": "Asks only about both ovaries; one ovary removed is recorded as none.",
+    "variables": "RHQ305"
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "recoded",
+    "note": "Asks only about both ovaries; one ovary removed is recorded as none.",
+    "variables": "RHQ305"
+   },
+   "August 2021-August 2023": {
+    "status": "recoded",
+    "note": "Asks only about both ovaries; one ovary removed is recorded as none.",
+    "variables": "RHQ305"
+   }
+  },
+  "mcde-c08a": {
+   "1999-2000": {
+    "status": "same",
+    "note": "Age when both, or the second, were removed.",
+    "variables": "RHQ320, RHQ330, RHQ340"
+   },
+   "2001-2002": {
+    "status": "same",
+    "note": "Age when both, or the second, were removed.",
+    "variables": "RHQ320, RHQ330, RHQ340"
+   },
+   "2003-2004": {
+    "status": "same",
+    "note": "Age when both, or the second, were removed.",
+    "variables": "RHQ320, RHQ330, RHQ340"
+   },
+   "2005-2006": {
+    "status": "same",
+    "note": "Age when both, or the second, were removed.",
+    "variables": "RHQ320, RHQ330, RHQ340"
+   },
+   "2007-2008": {
+    "status": "same",
+    "note": "Age when both, or the last, were removed.",
+    "variables": "RHQ332"
+   },
+   "2009-2010": {
+    "status": "same",
+    "note": "Age when both, or the last, were removed.",
+    "variables": "RHQ332"
+   },
+   "2011-2012": {
+    "status": "same",
+    "note": "Age when both, or the last, were removed.",
+    "variables": "RHQ332"
+   },
+   "2013-2014": {
+    "status": "same",
+    "note": "Age when both, or the last, were removed.",
+    "variables": "RHQ332"
+   },
+   "2015-2016": {
+    "status": "recoded",
+    "note": "Top-coded: 19 or under, 60 or older.",
+    "variables": "RHQ332"
+   },
+   "2017-2018": {
+    "status": "recoded",
+    "note": "Top-coded: 19 or under, 60 or older.",
+    "variables": "RHQ332"
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "recoded",
+    "note": "Top-coded: 19 or under, 60 or older.",
+    "variables": "RHQ332"
+   },
+   "August 2021-August 2023": {
+    "status": "recoded",
+    "note": "Top-coded: 19 or under, 60 or older.",
+    "variables": "RHQ332"
+   }
+  },
+  "mcde-c09": {
+   "1999-2000": {
+    "status": "recoded",
+    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections.",
+    "variables": "RHQ540, RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
+   },
+   "2001-2002": {
+    "status": "recoded",
+    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections.",
+    "variables": "RHQ540, RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
+   },
+   "2003-2004": {
+    "status": "recoded",
+    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections.",
+    "variables": "RHQ540, RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
+   },
+   "2005-2006": {
+    "status": "recoded",
+    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections.",
+    "variables": "RHQ540, RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
+   },
+   "2007-2008": {
+    "status": "recoded",
+    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections.",
+    "variables": "RHQ540, RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
+   },
+   "2009-2010": {
+    "status": "recoded",
+    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections.",
+    "variables": "RHQ540, RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
+   },
+   "2011-2012": {
+    "status": "recoded",
+    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections.",
+    "variables": "RHQ540, RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
+   },
+   "2013-2014": {
+    "status": "missing",
+    "note": "Only ever use is asked.",
+    "variables": "RHQ540"
+   },
+   "2015-2016": {
+    "status": "missing",
+    "note": "Only ever use is asked.",
+    "variables": "RHQ540"
+   },
+   "2017-2018": {
+    "status": "missing",
+    "note": "Only ever use is asked.",
+    "variables": "RHQ540"
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "missing",
+    "note": "Only ever use is asked.",
+    "variables": "RHQ540"
+   },
+   "August 2021-August 2023": {
+    "status": "missing",
+    "note": "No hormone therapy questions.",
+    "variables": ""
+   }
+  },
+  "mcde-c10": {
+   "1999-2000": {
+    "status": "recoded",
+    "note": "Pill or patch, from the current-use questions.",
+    "variables": "RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
+   },
+   "2001-2002": {
+    "status": "recoded",
+    "note": "Pill or patch, from the current-use questions.",
+    "variables": "RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
+   },
+   "2003-2004": {
+    "status": "recoded",
+    "note": "Pill or patch, from the current-use questions.",
+    "variables": "RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
+   },
+   "2005-2006": {
+    "status": "recoded",
+    "note": "Pill or patch, from the current-use questions.",
+    "variables": "RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
+   },
+   "2007-2008": {
+    "status": "recoded",
+    "note": "Pill or patch, from the current-use questions.",
+    "variables": "RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
+   },
+   "2009-2010": {
+    "status": "recoded",
+    "note": "Pill or patch, from the current-use questions.",
+    "variables": "RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
+   },
+   "2011-2012": {
+    "status": "recoded",
+    "note": "Pill or patch, from the current-use questions.",
+    "variables": "RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
+   },
+   "2013-2014": {
+    "status": "missing",
+    "note": "Not asked about current use.",
+    "variables": ""
+   },
+   "2015-2016": {
+    "status": "missing",
+    "note": "Not asked about current use.",
+    "variables": ""
+   },
+   "2017-2018": {
+    "status": "missing",
+    "note": "Not asked about current use.",
+    "variables": ""
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "missing",
+    "note": "Not asked about current use.",
+    "variables": ""
+   },
+   "August 2021-August 2023": {
+    "status": "missing",
+    "note": "Not asked about current use.",
+    "variables": ""
+   }
+  },
+  "mcde-k01": {
+   "1999-2000": {
+    "status": "recoded",
+    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked.",
+    "variables": ""
+   },
+   "2001-2002": {
+    "status": "recoded",
+    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked.",
+    "variables": ""
+   },
+   "2003-2004": {
+    "status": "recoded",
+    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked.",
+    "variables": ""
+   },
+   "2005-2006": {
+    "status": "recoded",
+    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked.",
+    "variables": ""
+   },
+   "2007-2008": {
+    "status": "recoded",
+    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked.",
+    "variables": ""
+   },
+   "2009-2010": {
+    "status": "recoded",
+    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked.",
+    "variables": ""
+   },
+   "2011-2012": {
+    "status": "recoded",
+    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked.",
+    "variables": ""
+   },
+   "2013-2014": {
+    "status": "recoded",
+    "note": "As before, and current hormone therapy is not asked, so women using it are staged as if their bleeding were natural.",
+    "variables": ""
+   },
+   "2015-2016": {
+    "status": "recoded",
+    "note": "As before, and current hormone therapy is not asked, so women using it are staged as if their bleeding were natural.",
+    "variables": ""
+   },
+   "2017-2018": {
+    "status": "recoded",
+    "note": "As before, and current hormone therapy is not asked, so women using it are staged as if their bleeding were natural.",
+    "variables": ""
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "recoded",
+    "note": "As before, and current hormone therapy is not asked, so women using it are staged as if their bleeding were natural.",
+    "variables": ""
+   },
+   "August 2021-August 2023": {
+    "status": "recoded",
+    "note": "As before, and current hormone therapy is not asked, so women using it are staged as if their bleeding were natural.",
+    "variables": ""
+   }
+  },
+  "mcde-k02": {
+   "1999-2000": {
+    "status": "recoded",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "variables": ""
+   },
+   "2001-2002": {
+    "status": "recoded",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "variables": ""
+   },
+   "2003-2004": {
+    "status": "recoded",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "variables": ""
+   },
+   "2005-2006": {
+    "status": "recoded",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "variables": ""
+   },
+   "2007-2008": {
+    "status": "recoded",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "variables": ""
+   },
+   "2009-2010": {
+    "status": "recoded",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "variables": ""
+   },
+   "2011-2012": {
+    "status": "recoded",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "variables": ""
+   },
+   "2013-2014": {
+    "status": "recoded",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "variables": ""
+   },
+   "2015-2016": {
+    "status": "recoded",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "variables": ""
+   },
+   "2017-2018": {
+    "status": "recoded",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "variables": ""
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "recoded",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "variables": ""
+   },
+   "August 2021-August 2023": {
+    "status": "recoded",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "variables": ""
+   }
+  },
+  "mcde-k03": {
+   "1999-2000": {
+    "status": "recoded",
+    "note": "Age at the last period, or at removal of both ovaries, in whole years.",
+    "variables": ""
+   },
+   "2001-2002": {
+    "status": "recoded",
+    "note": "Age at the last period, or at removal of both ovaries, in whole years.",
+    "variables": ""
+   },
+   "2003-2004": {
+    "status": "recoded",
+    "note": "Age at the last period, or at removal of both ovaries, in whole years.",
+    "variables": ""
+   },
+   "2005-2006": {
+    "status": "recoded",
+    "note": "Age at the last period, or at removal of both ovaries, in whole years.",
+    "variables": ""
+   },
+   "2007-2008": {
+    "status": "recoded",
+    "note": "Age at the last period, or at removal of both ovaries, in whole years.",
+    "variables": ""
+   },
+   "2009-2010": {
+    "status": "recoded",
+    "note": "Age at the last period, or at removal of both ovaries, in whole years.",
+    "variables": ""
+   },
+   "2011-2012": {
+    "status": "recoded",
+    "note": "Age at the last period, or at removal of both ovaries, in whole years.",
+    "variables": ""
+   },
+   "2013-2014": {
+    "status": "recoded",
+    "note": "Age at the last period, or at removal of both ovaries, in whole years.",
+    "variables": ""
+   },
+   "2015-2016": {
+    "status": "recoded",
+    "note": "Age at the last period, or at removal of both ovaries, in whole years.",
+    "variables": ""
+   },
+   "2017-2018": {
+    "status": "recoded",
+    "note": "Age at the last period, or at removal of both ovaries, in whole years.",
+    "variables": ""
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "recoded",
+    "note": "Age at the last period, or at removal of both ovaries, in whole years.",
+    "variables": ""
+   },
+   "August 2021-August 2023": {
+    "status": "recoded",
+    "note": "Age at the last period, or at removal of both ovaries, in whole years.",
+    "variables": ""
+   }
+  },
+  "mcde-k04": {
+   "1999-2000": {
+    "status": "recoded",
+    "note": "Age now minus age at menopause, in whole years.",
+    "variables": ""
+   },
+   "2001-2002": {
+    "status": "recoded",
+    "note": "Age now minus age at menopause, in whole years.",
+    "variables": ""
+   },
+   "2003-2004": {
+    "status": "recoded",
+    "note": "Age now minus age at menopause, in whole years.",
+    "variables": ""
+   },
+   "2005-2006": {
+    "status": "recoded",
+    "note": "Age now minus age at menopause, in whole years.",
+    "variables": ""
+   },
+   "2007-2008": {
+    "status": "recoded",
+    "note": "Age now minus age at menopause, in whole years.",
+    "variables": ""
+   },
+   "2009-2010": {
+    "status": "recoded",
+    "note": "Age now minus age at menopause, in whole years.",
+    "variables": ""
+   },
+   "2011-2012": {
+    "status": "recoded",
+    "note": "Age now minus age at menopause, in whole years.",
+    "variables": ""
+   },
+   "2013-2014": {
+    "status": "recoded",
+    "note": "Age now minus age at menopause, in whole years.",
+    "variables": ""
+   },
+   "2015-2016": {
+    "status": "recoded",
+    "note": "Age now minus age at menopause, in whole years.",
+    "variables": ""
+   },
+   "2017-2018": {
+    "status": "recoded",
+    "note": "Age now minus age at menopause, in whole years.",
+    "variables": ""
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "recoded",
+    "note": "Age now minus age at menopause, in whole years.",
+    "variables": ""
+   },
+   "August 2021-August 2023": {
+    "status": "recoded",
+    "note": "Age now minus age at menopause, in whole years.",
+    "variables": ""
+   }
+  }
+ }
+}

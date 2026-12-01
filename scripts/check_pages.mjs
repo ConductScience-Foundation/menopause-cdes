@@ -20,7 +20,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = path.join(ROOT, "site");
 const BASE = "/menopause-cdes/";
 const WIDTHS = [375, 768, 1440];
-const OPTIONAL = ["evidence/", "reach/"]; // built by other workstreams; checked when present
+const OPTIONAL = ["evidence/", "reach/", "pooled/"]; // built by other workstreams; checked when present
 const shots = process.argv.includes("--shots") ? process.argv[process.argv.indexOf("--shots") + 1] : null;
 const TYPES = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".mjs": "text/javascript",
   ".json": "application/json", ".csv": "text/csv", ".svg": "image/svg+xml", ".png": "image/png", ".md": "text/plain" };
