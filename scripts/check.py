@@ -140,6 +140,7 @@ def main():
         ("FHIR R4 Questionnaire, structural (not HL7-validated)", lambda: run([sys.executable, "scripts/check_fhir.py"])),
         ("stage calculator tests", lambda: run(["node", "--test", "scripts/test/"])),
         ("PubMed IDs and cites", lambda: run([sys.executable, "scripts/check_pmids.py"])),
+        ("pooled NHANES harmonizer tests", lambda: run([sys.executable, "scripts/pooled/test_harmonize.py"])),
     ]
     if "--no-pages" not in args:
         checks.append(("pages at 375, 768 and 1440 px", lambda: run(["node", "scripts/check_pages.mjs"])))

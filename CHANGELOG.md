@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.3.0, 2026-11-30
+
+- Check a study (`site/check/`): drop in a REDCap data dictionary, a dbGaP variable list or a CSV of variables, and see
+  which of the 24 core questions it already collects, with the same or different answers, plus a mapping file and a
+  REDCap file of the missing core questions. The file is read in the browser and never sent anywhere. On a held-out
+  answer key it found 182 of 205 known matches (88.8%), with 7 of 189 suggestions wrong (3.7%); see
+  `site/check/accuracy.json`.
+- Pooled NHANES (`evidence/pooled/`, `site/pooled/`): 12 public NHANES cycles, 1999-2000 to August 2021-August 2023,
+  mapped onto the core set for 21,176 women aged 40 and over, with the stage from the same calculator. A grid shows
+  which core elements each cycle can fill. Survey-weighted hormone pill or patch use in women 50 to 64 falls from 39.8%
+  in 1999-2000 to 7.2% in 2007-2008; the series matches every published estimate in Sprague and colleagues, Obstet
+  Gynecol 2012 (PMID 22914469), within its 95% intervals.
+- Site navigation links both pages; `scripts/check.py` runs their tests.
+
 ## 0.2.0, 2026-11-30
 
 - REDCap: each month-and-year question (`mcde-c01` birth, `mcde-c03` last period) is now two fields, `_month` (a list
