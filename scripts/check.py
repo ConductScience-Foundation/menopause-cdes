@@ -101,6 +101,37 @@ def check_licensed_text(elements):
     return errors
 
 
+def check_coverage(elements):
+    """Every concept the notice names is its own words and maps to elements, a response box or a stated reason."""
+    cov = json.loads((ROOT / "coverage" / "notice-concepts.json").read_text(encoding="utf-8"))
+    flat = lambda t: re.sub(r"\s+", " ", t)  # noqa: E731
+    notice = flat((ROOT / cov["text"]).read_text(encoding="utf-8"))
+    ids = {e["id"] for e in elements}
+    errors, seen = [], set()
+    for i, c in enumerate(cov["concepts"]):
+        where = "coverage concept %d (%s)" % (i + 1, c.get("concept"))
+        kinds = [k for k in ("elements", "response", "left_out") if k in c]
+        if len(kinds) != 1:
+            errors.append("%s: needs exactly one of elements, response or left_out, has %s" % (where, kinds or "none"))
+        if c.get("topic") not in range(1, 7) or not c.get("list"):
+            errors.append("%s: topic must be 1 to 6 and list must be named" % where)
+        if flat(c.get("concept", "")) not in notice:
+            errors.append("%s: not word for word in %s" % (where, cov["text"]))
+        if (c.get("topic"), c.get("list"), c.get("concept")) in seen:
+            errors.append("%s: listed twice" % where)
+        seen.add((c.get("topic"), c.get("list"), c.get("concept")))
+        if "elements" in c and not c["elements"]:
+            errors.append("%s: elements is empty" % where)
+        for x in c.get("elements", []):
+            if x not in ids:
+                errors.append("%s: names %s, which does not exist" % (where, x))
+        if "response" in c and c["response"] not in cov["responses"]:
+            errors.append("%s: response box %r is not one of %s" % (where, c["response"], cov["responses"]))
+        if "left_out" in c and not re.fullmatch(r"[A-Z][^.]*(\.[^ .][^.]*)*\.", c["left_out"]):
+            errors.append("%s: left_out needs a one-sentence reason" % where)
+    return errors
+
+
 def check_exports():
     """Regenerate every export into a temporary folder and compare byte for byte."""
     build = ROOT / "scripts" / "build.py"
@@ -136,7 +167,9 @@ def main():
     checks = [
         ("elements: schema, ids, branching, codes", lambda: check_elements(elements)),
         ("no licensed item wording", lambda: check_licensed_text(elements)),
+        ("every notice concept mapped (coverage/notice-concepts.json)", lambda: check_coverage(elements)),
         ("exports regenerate byte-identical", check_exports),
+        ("reading level test", lambda: run([sys.executable, "scripts/test/test_reading_level.py"])),
         ("FHIR R4 Questionnaire, structural (not HL7-validated)", lambda: run([sys.executable, "scripts/check_fhir.py"])),
         ("stage calculator tests", lambda: run(["node", "--test", "scripts/test/"])),
         ("PubMed IDs and cites", lambda: run([sys.executable, "scripts/check_pmids.py"])),

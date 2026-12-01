@@ -1,0 +1,52 @@
+{
+  "id": "mcde-s127",
+  "tier": "supplemental",
+  "module": "background",
+  "domain": "contextual-factors",
+  "label": "Military sexual trauma: unwanted sexual attention",
+  "question": "When you were in the military, did you ever receive unwanted sexual attention you found threatening (for example, touching, cornering, pressure for sexual favors, sexual texts or online messages, or inappropriate verbal remarks, etc.)?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Yes"
+    },
+    {
+      "value": 0,
+      "label": "No"
+    },
+    {
+      "value": 97,
+      "label": "Prefer not to answer"
+    }
+  ],
+  "show_if": {
+    "q": "mcde-s114",
+    "op": "=",
+    "value": 1
+  },
+  "collect": "once",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "verbatim",
+    "name": "VA universal military sexual trauma screening questions, National Center for PTSD",
+    "item": "Question 1",
+    "url": "https://www.ptsd.va.gov/professional/treat/type/providing_care_mst.asp",
+    "read_on": "2026-11-30",
+    "note": "Wording from VA's universal MST screening program as given on this page (updated 2026-06-18). VHA Directive 1115(1) requires screening of all former Service members seen in VA medical facilities. Ask only where the study has a plan to offer support after a yes answer.",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://department.va.gov/copyright-policy/",
+      "quote": "Pursuant to federal law, government-produced materials appearing on this and other VA websites are not copyright protected.",
+      "read_on": "2026-11-30"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations"
+  ],
+  "crosswalk": null
+}

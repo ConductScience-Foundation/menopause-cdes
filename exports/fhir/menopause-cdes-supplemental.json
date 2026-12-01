@@ -669,6 +669,35 @@
               "type": "display"
             }
           ]
+        },
+        {
+          "linkId": "mcde_s137",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s137",
+          "text": "Has a doctor or other health professional ever told you that your periods stopped because of low body weight, a lot of exercise or not eating enough?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s137",
+                "code": "1",
+                "display": "Yes"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s137",
+                "code": "0",
+                "display": "No"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s137",
+                "code": "99",
+                "display": "Don't know"
+              }
+            }
+          ]
         }
       ]
     },
@@ -1778,6 +1807,49 @@
               }
             }
           ]
+        },
+        {
+          "linkId": "mcde_s132",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s132",
+          "text": "In the past 2 weeks, how much have feelings about how your body looks bothered you?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s132",
+                "code": "0",
+                "display": "Not at all"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s132",
+                "code": "1",
+                "display": "A little bit"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s132",
+                "code": "2",
+                "display": "Somewhat"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s132",
+                "code": "3",
+                "display": "Quite a bit"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s132",
+                "code": "4",
+                "display": "Very much"
+              }
+            }
+          ]
         }
       ]
     },
@@ -1819,6 +1891,85 @@
             {
               "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
               "valueInteger": 30
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_s129",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s129",
+          "text": "Has a doctor, nurse, or other health professional ever told you that you had a depressive disorder, including depression, major depression, dysthymia, or minor depression?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s129",
+                "code": "1",
+                "display": "Yes"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s129",
+                "code": "0",
+                "display": "No"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s129",
+                "code": "99",
+                "display": "Don't know"
+              }
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_s130",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s130",
+          "text": "Stress means a situation in which a person feels tense, restless, nervous or anxious or is unable to sleep at night because their mind is troubled all the time. Within the last 30 days, how often have you felt this kind of stress?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s130",
+                "code": "1",
+                "display": "Always"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s130",
+                "code": "2",
+                "display": "Usually"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s130",
+                "code": "3",
+                "display": "Sometimes"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s130",
+                "code": "4",
+                "display": "Rarely"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s130",
+                "code": "5",
+                "display": "Never"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s130",
+                "code": "99",
+                "display": "Don't know"
+              }
             }
           ]
         }
@@ -2682,6 +2833,54 @@
               "valueDecimal": 6
             }
           ]
+        },
+        {
+          "linkId": "mcde_s135",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s135",
+          "text": "Body fat as a percentage of body weight, by DXA or bioelectrical impedance",
+          "type": "decimal",
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
+              "valueCoding": {
+                "system": "http://unitsofmeasure.org",
+                "code": "%",
+                "display": "%"
+              }
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/minValue",
+              "valueDecimal": 0
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
+              "valueDecimal": 80
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_s136",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s136",
+          "text": "Distance walked in 6 minutes on a flat course (six-minute walk test)",
+          "type": "integer",
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
+              "valueCoding": {
+                "system": "http://unitsofmeasure.org",
+                "code": "m",
+                "display": "meters"
+              }
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/minValue",
+              "valueInteger": 0
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
+              "valueInteger": 1000
+            }
+          ]
         }
       ]
     },
@@ -3495,6 +3694,42 @@
               }
             }
           ]
+        },
+        {
+          "linkId": "mcde_s138",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s138",
+          "text": "Was any of them diagnosed with breast cancer before age 50?",
+          "type": "choice",
+          "enableWhen": [
+            {
+              "question": "mcde_s86",
+              "operator": ">=",
+              "answerInteger": 1
+            }
+          ],
+          "answerOption": [
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s138",
+                "code": "1",
+                "display": "Yes"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s138",
+                "code": "0",
+                "display": "No"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s138",
+                "code": "99",
+                "display": "Don't know"
+              }
+            }
+          ]
         }
       ]
     },
@@ -4077,6 +4312,87 @@
                 "code": "99",
                 "display": "Don't know"
               }
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_s133",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s133",
+          "text": "In general, how healthy is your overall diet?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s133",
+                "code": "1",
+                "display": "Excellent"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s133",
+                "code": "2",
+                "display": "Very good"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s133",
+                "code": "3",
+                "display": "Good"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s133",
+                "code": "4",
+                "display": "Fair"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s133",
+                "code": "5",
+                "display": "Poor"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s133",
+                "code": "99",
+                "display": "Don't know"
+              }
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_s134",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s134",
+          "text": "During the past month, how many times per week did you do physical activities or exercises to strengthen your muscles?",
+          "type": "integer",
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
+              "valueCoding": {
+                "system": "http://unitsofmeasure.org",
+                "code": "/wk",
+                "display": "times per week"
+              }
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/minValue",
+              "valueInteger": 0
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
+              "valueInteger": 50
+            }
+          ],
+          "item": [
+            {
+              "linkId": "mcde_s134_help",
+              "text": "Do not count aerobic activities like walking, running, or bicycling. Count activities using your own body weight like yoga, sit-ups or push-ups and those using weight machines, free weights, or elastic bands. Enter 0 if never.",
+              "type": "display"
             }
           ]
         }
@@ -4872,6 +5188,302 @@
                 "code": "99",
                 "display": "Don't know"
               }
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_s123",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s123",
+          "text": "What kind of work are you doing? If you are not working now, what kind of work did you do in your most recent job?",
+          "type": "string",
+          "item": [
+            {
+              "linkId": "mcde_s123_help",
+              "text": "For example: registered nurse, personnel manager, supervisor of order department, secretary, accountant.",
+              "type": "display"
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_s124",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s124",
+          "text": "At work or where you live, have you been regularly exposed to any of these? Choose all that apply.",
+          "type": "choice",
+          "repeats": true,
+          "answerOption": [
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s124",
+                "code": "0",
+                "display": "None of these"
+              },
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-optionExclusive",
+                  "valueBoolean": true
+                }
+              ]
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s124",
+                "code": "1",
+                "display": "Night or rotating shift work"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s124",
+                "code": "2",
+                "display": "Heavy lifting or hard physical work"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s124",
+                "code": "3",
+                "display": "Chemicals, solvents or pesticides"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s124",
+                "code": "4",
+                "display": "Dust, smoke or fumes"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s124",
+                "code": "5",
+                "display": "Extreme heat"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s124",
+                "code": "6",
+                "display": "Loud noise"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s124",
+                "code": "7",
+                "display": "Burn pits or other airborne hazards during military service"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s124",
+                "code": "8",
+                "display": "Other"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s124",
+                "code": "99",
+                "display": "Don't know"
+              },
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-optionExclusive",
+                  "valueBoolean": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_s125",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s125",
+          "text": "What is your annual household income from all sources?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s125",
+                "code": "1",
+                "display": "Less than $10,000"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s125",
+                "code": "2",
+                "display": "$10,000 to less than $15,000"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s125",
+                "code": "3",
+                "display": "$15,000 to less than $20,000"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s125",
+                "code": "4",
+                "display": "$20,000 to less than $25,000"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s125",
+                "code": "5",
+                "display": "$25,000 to less than $35,000"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s125",
+                "code": "6",
+                "display": "$35,000 to less than $50,000"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s125",
+                "code": "7",
+                "display": "$50,000 to less than $75,000"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s125",
+                "code": "8",
+                "display": "$75,000 to less than $100,000"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s125",
+                "code": "9",
+                "display": "$100,000 to less than $150,000"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s125",
+                "code": "10",
+                "display": "$150,000 to less than $200,000"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s125",
+                "code": "11",
+                "display": "$200,000 or more"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s125",
+                "code": "99",
+                "display": "Don't know"
+              }
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_s126",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s126",
+          "text": "What is the ZIP code where you live?",
+          "type": "string",
+          "item": [
+            {
+              "linkId": "mcde_s126_help",
+              "text": "Used to assign a rural or urban setting, for example a Rural-Urban Commuting Area code. In small areas a ZIP code can help identify a person, so store it apart from other answers.",
+              "type": "display"
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_s127",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s127",
+          "text": "When you were in the military, did you ever receive unwanted sexual attention you found threatening (for example, touching, cornering, pressure for sexual favors, sexual texts or online messages, or inappropriate verbal remarks, etc.)?",
+          "type": "choice",
+          "enableWhen": [
+            {
+              "question": "mcde_s114",
+              "operator": "=",
+              "answerCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s114",
+                "code": "1",
+                "display": "Yes"
+              }
+            }
+          ],
+          "answerOption": [
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s127",
+                "code": "1",
+                "display": "Yes"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s127",
+                "code": "0",
+                "display": "No"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s127",
+                "code": "97",
+                "display": "Prefer not to answer"
+              }
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_s128",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s128",
+          "text": "Did you have sexual contact against your will or when you were unable to say no (for example, after being forced or threatened or to avoid other consequences)?",
+          "type": "choice",
+          "enableWhen": [
+            {
+              "question": "mcde_s114",
+              "operator": "=",
+              "answerCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s114",
+                "code": "1",
+                "display": "Yes"
+              }
+            }
+          ],
+          "answerOption": [
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s128",
+                "code": "1",
+                "display": "Yes"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s128",
+                "code": "0",
+                "display": "No"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s128",
+                "code": "97",
+                "display": "Prefer not to answer"
+              }
+            }
+          ],
+          "item": [
+            {
+              "linkId": "mcde_s128_help",
+              "text": "Asked right after the question above, about time in the military.",
+              "type": "display"
             }
           ]
         }

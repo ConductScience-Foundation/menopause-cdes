@@ -1,0 +1,59 @@
+NIH Request for Information NOT-OD-26-111, Developing Menopause Common Data Elements.
+Office of Research on Women's Health. Released November 09, 2026; responses due December 18, 2026.
+Source: https://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-111.html (read 2026-11-30).
+Below is the notice's "Information Requested" list, topics 1 to 6, with markup removed and wording unchanged.
+A US government work. coverage/notice-concepts.json maps each concept named here to the data elements.
+
+The NIH Office of Research on Women's Health (ORWH) seeks feedback on any or all of the following topics:
+- Priority Domains and Concepts. ORWH seeks feedback on key topics and subcomponents that should be included in Menopause CDEs, including but not limited to:
+- Menstrual history: Last menstrual period, cycle regularity and frequency, bleeding heaviness, duration of flow, use of hormonal suppression methods (e.g., continuous oral contraceptives or hormonal intrauterine devices (IUDs) used for cycle control).
+- Menopausal Status: Stage (pre-menopausal, perimenopause, menopausal transition, postmenopausal, uncertain); age at final menstrual period, cause (e.g. natural, surgical [removal of ovaries], pharmacologic [side effect of chemotherapy]), age at natural, surgical or pharmacologic menopause, time since menopause.
+- Symptoms: Hot flashes, night sweats, sleep disturbances, insomnia, genitourinary issues, (urinary incontinence, nocturia, pain w sexual activity, recurrent urinary tract infection (UTI)), heavy vaginal bleeding or irregular menstrual cycles, vaginal dryness, changes in sexual health, (low libido, pain with intercourse), depressive symptoms, anxiety, irritability, mood lability, urinary incontinence, and nocturia. joint pain, cognitive issues (brain fog, difficulty concentrating), weight gain, fatigue, not feeling like myself.
+- Biomarkers: Estradiol, progesterone, testosterone, follicle-stimulating hormone (FSH), luteinizing hormone (LH), Anti-Müllerian hormone (AMH), inhibin-B, Antral follicle count, testosterone (total and free testosterone), measures of hormonal dysregulation and low-energy conditions, sex hormone-binding globulin (SHBG).
+- Physical, Mental and Well-being Outcomes: Blood pressure, lipid profile, bone mineral density, cognitive screening [working memory, executive functioning], anemia., Depression, anxiety and post-traumatic stress disorder screening measures, measures of adjustment to life-stage transitions, abdominal circumference, HgA1C, Coronary Artery Calcium (CAC) score, Atherosclerotic Cardiovascular Disease risk score, sleep apnea
+- Physiological Changes: Changes in waist diameter, bleeding pattern, bone loss, changes in weight and body composition, lipid profile and cardiovascular risk, and onset or worsening of musculoskeletal pain; functional performance metrics (e.g., endurance, recovery time).
+- Patient-Reported Outcomes: Menopause-specific quality of life QoL, sexual function, physical functioning, work productivity, daily life impacts, including relationships, body image, and hot flash interference; measures included in existing instruments such as MENQOL, the Greene Climacteric Scale, FSFI, FSDS, and Hot Flash Related Daily Interference Scale
+- Treatments: Hormone therapies (including route of administration: oral, transdermal, vaginal, pellet, personalized formulation), non-hormonal therapies (including but not limited to: off-label prescription therapies (e.g., serotonin-norepinephrine reuptake inhibitor, selective serotonin reuptake inhibitors, gabapentin), neurokinin-receptor therapies, or supplements), treatments targeting menstrual bleeding and menses-related conditions, behavioral/psychological therapies, lifestyle interventions, weight loss medications, complementary and integrative approaches, such as yoga, tai chi, and acupuncture.
+- Reproductive Health History: Age of menarche, number of pregnancies, number of live births, number of miscarriages, health complications during or after pregnancy, (gestational diabetes, hypertensive disorders, pre-eclampsia, preterm delivery, etc.), age at pregnancy, fertility treatments, endometriosis, fibroids, polyendocrine metabolic ovarian syndrome (formerly polycystic ovary syndrome), history of hysterectomy with or without unilateral and bilateral oophorectomy, maternal reproductive history, including age at menopause; adenomyosis; and contraceptive use and duration.
+- Breast cancer risk assessment: Personal history of breast cancer, history of breast biopsy (with pathology), breast density on imaging (heterogeneously or extremely dense breasts), family history of cancer (including details on age, type), history of genetic testing, lifetime risk if calculated (using Gail or Tyrer-Cusick Calculator)
+- Contextual Factors: Age, race and ethnicity, educational attainment, socioeconomic status, geographic location (including rural and urban settings), occupation, disability status, current or prior military service, occupational/environmental exposures, healthcare access/use including use of Veterans Affairs healthcare 
+2. Data Tiering. ORWH seeks feedback on how often data should be collected in and across research studies. Responses may highlight data elements, concepts, domains, or outcomes that are currently missing or underrepresented in menopause research.
+- Core CDEs. These are data that should always be collected. Examples can include:
+- Menstrual Cycle Characteristics: Last menstrual period, regular cycles, days of bleeding, menstrual flow (heaviness) and use of hormonal suppression methods (e.g., continuous oral contraceptives or hormonal IUDs used for cycle control).
+- Menopausal Status: Stage determined using standardized criteria, linked with symptom assessments using established instruments.
+- Menstrual Cessation: No period in the last 12 months (noting if cessation is natural, surgical, chemically induced, or secondary to ongoing hormonal suppression).
+- Current hormone treatment
+- Menopause Age: Age when menopause began (final menstrual period), Menopausal Status: Stage determined using standardized criteria, linked with symptom assessments using established instruments.
+- General Health Metrics: Age, Height, Weight, Body Mass Index (BMI), and body composition changes.
+- Behavioral Health Metrics: Anxiety, Depression, Stress, Post Traumatic Stress Disorder.
+- Supplemental CDEs: These are data that are recommended based on thematic aims. Examples can include:
+- Lifestyle Factors: Nutrition, sleep duration and quality, physical activity, (type [e.g. cardio, weight bearing] , frequency, and intensity), social engagement and support, functional status (e.g. Activities of Daily Living)
+- Substance Use: Specific agents, frequency and duration of use.
+- Life Experiences/Mental Health: Trauma history, (including Military Sexual Trauma [MST] or operational stress), chronic stress.
+- Healthcare Access: Access to primary care and menopause/reproductive health services, including barriers to obtaining care.
+- Exploratory CDEs: Emerging or research-use only. Examples can include:
+- Novel Technology: passive weight data, app-based symptom and menstrual tracking, wearables, light therapy devices.
+- Emerging Biomarkers: microbiome, continuous glucose monitoring,bone turnover markers (e.g., C-terminal telopeptide, N-terminal telopeptide). 
+3. Alignment With Existing Standards. ORWH seeks feedback on how Menopause CDEs can connect to widely used health standards and systems. These can include: 
+- Existing data standards, instruments, or CDEs that should be leveraged or harmonized with Menopause CDEs.
+- Lessons learned from maternal health or other life-course CDE initiatives that could inform menopause CDE development.
+- Opportunities to align or harmonize Menopause CDEs with existing symptom, quality-of-life, sexual health, and well-being instruments (e.g., MRS, MENQOL, GCS, HFRDIS/HFI, the DIVA sexual health subscale, FSFI, FSDS/FSDS-R, and Whole Health measures), and risk assessment tools (e.g., PREVENT, Tyrer-Cusick, and Gail).
+4. Population Considerations. ORWH seeks feedback on best ways to engage all populations of women. These can include: 
+- Strategies to ensure Menopause CDEs contain data from all women including individuals with low socioeconomic status, populations in rural or underserved geographic areas, with pre-existing mental health conditions, racial and ethnic minority populations, military and veteran populations, and people with disabilities, active-duty service members, and Veterans.
+- Considerations for capturing surgical menopause, premature or early menopause, and menopause in populations with chronic conditions or who have received gonadotoxic therapies, including those that have experienced chemotherapy for cancer or autoimmune conditions; those experiencing associated emotional and social impacts, such as grief and isolation from peers.
+5. Implementation and Burden. ORWH seeks feedback on how to ensure Menopause CDEs are usable in real-world settings. These can include: 
+- Recommendations for minimizing participant and study burden while maintaining scientific value.
+- Considerations for use across different study types (clinical trials, observational studies, electronic health record (EHR) based research, community-based research).
+- Desired characteristics of a Menopause CDE repository.
+- Use of validated short-form instruments and priorities for developing and validating abbreviated measures to reduce respondent burden.
+- Consensus-based identification of high-priority CDEs for EHR integration, including measures not routinely captured.
+- Standardized templates incorporating symptom and quality-of-life instruments and relevant calculators to track menopausal status, symptoms, and treatment response over time across health systems.
+- Adaptive branching logic in patient forms to skip questions that are not applicable.
+6. Engagement of Key Interested Parties. ORWH seeks feedback on which groups to engage in development and dissemination of Menopause CDEs. Examples include:
+- Department of War, Department of Veterans Affairs, HRSA's Federally Qualified Health Centers
+- professional societies, including The Menopause Society and ACOG
+- academic institutions, including Uniformed Services University of the Health Sciences [USU]
+- Medical and health-professional training programs (e.g., Family Medicine, Internal Medicine, and Obstetrics and Gynecology (OB/GYN) residency programs, midwifery programs, nursing, physician assistant programs, nurse practitioner programs, clinical psychology and clinical social work programs)
+- research networks
+- patient advocacy and support organizations
+ORWH also seeks comments on strategies for continued engagement of key interested parties throughout the development, implementation, and ongoing refinement of Menopause CDEs.

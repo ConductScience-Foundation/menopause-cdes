@@ -1,0 +1,39 @@
+{
+  "id": "mcde-s134",
+  "tier": "supplemental",
+  "module": "lifestyle",
+  "domain": "contextual-factors",
+  "label": "Muscle-strengthening exercise",
+  "question": "During the past month, how many times per week did you do physical activities or exercises to strengthen your muscles?",
+  "help": "Do not count aerobic activities like walking, running, or bicycling. Count activities using your own body weight like yoga, sit-ups or push-ups and those using weight machines, free weights, or elastic bands. Enter 0 if never.",
+  "type": "integer",
+  "unit": {
+    "ucum": "/wk",
+    "label": "times per week"
+  },
+  "min": 0,
+  "max": 50,
+  "collect": "yearly",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "adapted",
+    "name": "BRFSS 2023 Questionnaire, CDC",
+    "item": "Core Section 4, muscle strengthening",
+    "url": "https://www.cdc.gov/brfss/questionnaires/pdf-ques/2023-BRFSS-Questionnaire-508.pdf",
+    "read_on": "2026-11-30",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-11-30"
+    },
+    "note": "The source takes times per week or per month; here times per week only. Help is the interviewer note."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "crosswalk": null
+}

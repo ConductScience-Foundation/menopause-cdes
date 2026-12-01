@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://conductscience-foundation.github.io/menopause-cdes/schema/element.schema.json",
   "title": "Menopause common data element",
-  "description": "One data element: a question with its allowed answers, codes, tier, how often to collect it, where its wording comes from and which parts of NIH RFI NOT-OD-26-111 it answers. Schema version 0.1.0.",
+  "description": "One data element: a question with its allowed answers, codes, tier, how often to collect it, where its wording comes from and which parts of NIH RFI NOT-OD-26-111 it answers. Schema version 0.2.0.",
   "type": "object",
   "additionalProperties": false,
   "required": ["id", "tier", "module", "domain", "label", "type", "collect", "source", "rfi_topics", "codes"],
@@ -176,6 +176,14 @@
     "crosswalk": {
       "description": "Filled by the evidence workstream: how public studies record the same fact.",
       "type": ["array", "null"]
+    },
+    "survey_module": {
+      "description": "In the short survey module: a few core questions for national surveys, exported on their own.",
+      "type": "boolean"
+    },
+    "reading_grade": {
+      "description": "Filled by scripts/build.py in the exports, not in element files: Flesch-Kincaid grade level of the text the respondent reads (shared instruction and question).",
+      "type": ["number", "null"]
     }
   },
   "allOf": [

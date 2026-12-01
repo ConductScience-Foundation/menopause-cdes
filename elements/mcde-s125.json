@@ -1,0 +1,83 @@
+{
+  "id": "mcde-s125",
+  "tier": "supplemental",
+  "module": "background",
+  "domain": "contextual-factors",
+  "label": "Annual household income",
+  "question": "What is your annual household income from all sources?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Less than $10,000"
+    },
+    {
+      "value": 2,
+      "label": "$10,000 to less than $15,000"
+    },
+    {
+      "value": 3,
+      "label": "$15,000 to less than $20,000"
+    },
+    {
+      "value": 4,
+      "label": "$20,000 to less than $25,000"
+    },
+    {
+      "value": 5,
+      "label": "$25,000 to less than $35,000"
+    },
+    {
+      "value": 6,
+      "label": "$35,000 to less than $50,000"
+    },
+    {
+      "value": 7,
+      "label": "$50,000 to less than $75,000"
+    },
+    {
+      "value": 8,
+      "label": "$75,000 to less than $100,000"
+    },
+    {
+      "value": 9,
+      "label": "$100,000 to less than $150,000"
+    },
+    {
+      "value": 10,
+      "label": "$150,000 to less than $200,000"
+    },
+    {
+      "value": 11,
+      "label": "$200,000 or more"
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    }
+  ],
+  "collect": "yearly",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "adapted",
+    "name": "BRFSS 2025 Questionnaire, CDC",
+    "item": "Demographics section, annual household income",
+    "url": "https://www.cdc.gov/brfss/questionnaires/pdf-ques/2025-BRFSS-Questionnaire-508.pdf",
+    "read_on": "2026-11-30",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-11-30"
+    },
+    "note": "The source's lead-in 'Is your annual household income from all sources' turned into a direct question; answers are the ranges in brackets in the source; 'Don't know / Not sure' shown as Don't know."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations"
+  ],
+  "crosswalk": null
+}

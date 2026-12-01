@@ -132,7 +132,7 @@ const AUDIT = `(() => {
   return out;
 })()`;
 
-const pages = ["index.html", "browse.html", "browse.html?tier=core", "element.html?id=mcde-c02", "element.html?id=mcde-k01",
+const pages = ["index.html", "coverage.html", "browse.html", "browse.html?tier=core", "element.html?id=mcde-c02", "element.html?id=mcde-k01",
   "element.html?id=mcde-s37", "element.html?id=mcde-s50", "element.html?id=mcde-x13", "element.html?id=nope",
   "calculator.html", "downloads.html", "about.html"];
 const skipped = [];

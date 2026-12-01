@@ -1,0 +1,38 @@
+{
+  "id": "mcde-s131",
+  "tier": "supplemental",
+  "module": "symptom-instruments",
+  "domain": "patient-reported-outcomes",
+  "label": "VA Whole Health Personal Health Inventory",
+  "type": "reference",
+  "collect": "each-visit",
+  "instrument": {
+    "name": "Personal Health Inventory (short form)",
+    "full_name": "VA Whole Health Personal Health Inventory, short form (VA IB 10-930)",
+    "purpose": "Self-rated physical, mental and day-to-day well-being, what matters most, and where the person is and wants to be in each Circle of Health area",
+    "items": "3 well-being ratings from 1 to 5, a question on what matters most, and a now and wanted rating for each Circle of Health area",
+    "holder": "US Department of Veterans Affairs, Office of Patient Centered Care and Cultural Transformation"
+  },
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "none",
+    "name": "Named and cited only; items not reproduced",
+    "url": "https://www.va.gov/WHOLEHEALTH/docs/PHI_Jan2022_Final_508.pdf",
+    "read_on": "2026-11-30",
+    "note": "A VA form with no copyright notice, so its items could be added in a later release. VA's Well-Being Signs (three items) are a related Whole Health measure. The long-form inventory adapts content copyrighted by Duke Integrative Medicine, so it is not used here.",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://department.va.gov/copyright-policy/",
+      "quote": "Pursuant to federal law, government-produced materials appearing on this and other VA websites are not copyright protected.",
+      "read_on": "2026-11-30"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations"
+  ],
+  "crosswalk": null
+}

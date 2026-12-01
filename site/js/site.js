@@ -14,6 +14,7 @@ export const esc = (s) =>
 export const tierTag = (t) => `<span class="tag tag-${esc(t)}">${esc(t[0].toUpperCase() + t.slice(1))}</span>`;
 
 export function fail(el, err) {
+  console.error(err); // so the headless page check sees a page that could not render its data
   el.innerHTML = `<div class="note"><p>${esc(err.message)}. The files are also on the <a href="downloads.html">downloads page</a>.</p></div>`;
 }
 

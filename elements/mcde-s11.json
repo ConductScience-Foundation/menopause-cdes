@@ -3,7 +3,7 @@
   "tier": "supplemental",
   "module": "reproductive-history",
   "domain": "reproductive-history",
-  "label": "Told had polycystic ovary syndrome",
+  "label": "Told had polyendocrine metabolic ovarian syndrome (formerly polycystic ovary syndrome)",
   "question": "Has a doctor or other health professional ever told you that you had polycystic ovary syndrome (PCOS)?",
   "help": "PCOS is also called polyendocrine metabolic ovarian syndrome (PMOS).",
   "type": "single",

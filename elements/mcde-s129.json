@@ -1,0 +1,47 @@
+{
+  "id": "mcde-s129",
+  "tier": "supplemental",
+  "module": "mental-health",
+  "domain": "outcomes",
+  "label": "Ever told had a depressive disorder",
+  "question": "Has a doctor, nurse, or other health professional ever told you that you had a depressive disorder, including depression, major depression, dysthymia, or minor depression?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Yes"
+    },
+    {
+      "value": 0,
+      "label": "No"
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    }
+  ],
+  "collect": "once",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "adapted",
+    "name": "BRFSS 2025 Questionnaire, CDC",
+    "item": "Core Section 7, chronic health conditions: depressive disorder",
+    "url": "https://www.cdc.gov/brfss/questionnaires/pdf-ques/2025-BRFSS-Questionnaire-508.pdf",
+    "read_on": "2026-11-30",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-11-30"
+    },
+    "note": "Section lead-in and item joined into one question; 'Not sure' shown as Don't know."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations"
+  ],
+  "crosswalk": null
+}

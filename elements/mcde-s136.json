@@ -1,0 +1,32 @@
+{
+  "id": "mcde-s136",
+  "tier": "supplemental",
+  "module": "body-heart-bone",
+  "domain": "physiological-changes",
+  "label": "Six-minute walk distance",
+  "question": "Distance walked in 6 minutes on a flat course (six-minute walk test)",
+  "type": "integer",
+  "unit": {
+    "ucum": "m",
+    "label": "meters"
+  },
+  "min": 0,
+  "max": 1000,
+  "collect": "yearly",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "crosswalk": null
+}

@@ -19,7 +19,7 @@
    "id": "reproductive-history",
    "title": "Reproductive history",
    "tier": "supplemental",
-   "elements": 15
+   "elements": 16
   },
   {
    "id": "menstrual-detail",
@@ -31,13 +31,13 @@
    "id": "symptom-detail",
    "title": "Symptoms in detail",
    "tier": "supplemental",
-   "elements": 17
+   "elements": 18
   },
   {
    "id": "symptom-instruments",
    "title": "Symptom and quality of life instruments",
    "tier": "supplemental",
-   "elements": 5
+   "elements": 6
   },
   {
    "id": "sexual-health-instruments",
@@ -49,13 +49,13 @@
    "id": "mental-health",
    "title": "Mental health",
    "tier": "supplemental",
-   "elements": 3
+   "elements": 5
   },
   {
    "id": "body-heart-bone",
    "title": "Body, heart and bone",
    "tier": "supplemental",
-   "elements": 23
+   "elements": 25
   },
   {
    "id": "hormone-tests",
@@ -67,7 +67,7 @@
    "id": "breast-cancer-risk",
    "title": "Breast cancer risk",
    "tier": "supplemental",
-   "elements": 11
+   "elements": 12
   },
   {
    "id": "treatment-detail",
@@ -79,7 +79,7 @@
    "id": "lifestyle",
    "title": "Lifestyle",
    "tier": "supplemental",
-   "elements": 7
+   "elements": 9
   },
   {
    "id": "care-access",
@@ -91,7 +91,7 @@
    "id": "background",
    "title": "Background",
    "tier": "supplemental",
-   "elements": 12
+   "elements": 18
   },
   {
    "id": "daily-check-in",
@@ -115,7 +115,7 @@
    "id": "emerging-biomarkers",
    "title": "Emerging biomarkers",
    "tier": "exploratory",
-   "elements": 5
+   "elements": 6
   }
  ],
  "domains": {
@@ -197,7 +197,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 0.0
   },
   {
    "id": "mcde-c02",
@@ -257,6 +258,7 @@
     },
     "note": "Respondent fill {you/SP} resolved to the self-report form."
    },
+   "survey_module": true,
    "rfi_topics": [
     "priority-domains",
     "data-tiering",
@@ -446,7 +448,8 @@
      ],
      "availability": "This protocol is freely available; permission not required for use."
     }
-   ]
+   ],
+   "reading_grade": 4.0
   },
   {
    "id": "mcde-c03",
@@ -559,7 +562,8 @@
      "reviewed": false,
      "summary": null
     }
-   ]
+   ],
+   "reading_grade": 2.6
   },
   {
    "id": "mcde-c04",
@@ -654,7 +658,8 @@
      "availability": "This protocol is freely available; permission not required for use.",
      "note": "related, not the same: typical cycle length last year"
     }
-   ]
+   ],
+   "reading_grade": 8.3
   },
   {
    "id": "mcde-c05",
@@ -744,7 +749,8 @@
      "availability": "This protocol is freely available; permission not required for use.",
      "note": "related, not the same: 3 or more months, since age 18"
     }
-   ]
+   ],
+   "reading_grade": 5.2
   },
   {
    "id": "mcde-c06",
@@ -837,6 +843,7 @@
     },
     "note": "Categories of PhenX 70501 (natural; chemotherapy, medication induced; surgery on reproductive organs; other) and NHANES RHQ_L RHD043 (pregnancy; breast feeding; hysterectomy; menopause/change of life; other), split so each cause that changes bleeding can be told apart."
    },
+   "survey_module": true,
    "rfi_topics": [
     "priority-domains",
     "data-tiering",
@@ -1012,7 +1019,8 @@
      "reviewed": false,
      "summary": null
     }
-   ]
+   ],
+   "reading_grade": 1.5
   },
   {
    "id": "mcde-c07",
@@ -1251,7 +1259,8 @@
      "reviewed": false,
      "summary": null
     }
-   ]
+   ],
+   "reading_grade": 9.3
   },
   {
    "id": "mcde-c07a",
@@ -1288,7 +1297,8 @@
     "data-tiering",
     "populations"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 3.7
   },
   {
    "id": "mcde-c08",
@@ -1562,7 +1572,8 @@
      "reviewed": false,
      "summary": null
     }
-   ]
+   ],
+   "reading_grade": 8.9
   },
   {
    "id": "mcde-c08a",
@@ -1606,7 +1617,8 @@
     "standards",
     "populations"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 8.6
   },
   {
    "id": "mcde-c09",
@@ -1672,6 +1684,7 @@
      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    },
+   "survey_module": true,
    "rfi_topics": [
     "priority-domains",
     "data-tiering"
@@ -1923,7 +1936,8 @@
      "reviewed": false,
      "summary": null
     }
-   ]
+   ],
+   "reading_grade": 8.0
   },
   {
    "id": "mcde-c10",
@@ -2182,7 +2196,8 @@
       }
      ]
     }
-   ]
+   ],
+   "reading_grade": 2.6
   },
   {
    "id": "mcde-c11",
@@ -2251,7 +2266,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 3.0
   },
   {
    "id": "mcde-c12",
@@ -2306,6 +2322,7 @@
      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    },
+   "survey_module": true,
    "rfi_topics": [
     "priority-domains",
     "data-tiering",
@@ -2339,7 +2356,8 @@
      ]
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 6.1
   },
   {
    "id": "mcde-c13",
@@ -2405,6 +2423,7 @@
      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    },
+   "survey_module": true,
    "rfi_topics": [
     "priority-domains",
     "data-tiering",
@@ -2420,7 +2439,8 @@
      "cite": "Lensen S, Menopause, 2024"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 3.6
   },
   {
    "id": "mcde-c14",
@@ -2496,7 +2516,8 @@
      "cite": "Lensen S, Menopause, 2024"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 7.0
   },
   {
    "id": "mcde-c15",
@@ -2572,7 +2593,8 @@
      "cite": "Paramanandam VS, Menopause, 2024"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 4.8
   },
   {
    "id": "mcde-c16",
@@ -2656,7 +2678,8 @@
      "cite": "Paramanandam VS, Menopause, 2024"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 6.7
   },
   {
    "id": "mcde-c17",
@@ -2727,7 +2750,8 @@
      "cite": "Portman DJ, Menopause, 2014"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 5.4
   },
   {
    "id": "mcde-c18",
@@ -2843,7 +2867,8 @@
     "data-tiering",
     "standards"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 2.3
   },
   {
    "id": "mcde-c19a",
@@ -2965,7 +2990,8 @@
      "cite": "Kroenke K, Med Care, 2003"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 6.3
   },
   {
    "id": "mcde-c19b",
@@ -3087,7 +3113,8 @@
      "cite": "Kroenke K, Med Care, 2003"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 6.4
   },
   {
    "id": "mcde-c19c",
@@ -3232,7 +3259,8 @@
      ]
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 5.4
   },
   {
    "id": "mcde-c19d",
@@ -3377,7 +3405,8 @@
      ]
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 5.3
   },
   {
    "id": "mcde-k01",
@@ -4520,7 +4549,8 @@
     "data-tiering",
     "standards"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 2.6
   },
   {
    "id": "mcde-s02",
@@ -4583,7 +4613,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 9.2
   },
   {
    "id": "mcde-s03",
@@ -4637,7 +4668,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 2.3
   },
   {
    "id": "mcde-s04",
@@ -4692,7 +4724,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 3.7
   },
   {
    "id": "mcde-s05",
@@ -4747,7 +4780,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 6.3
   },
   {
    "id": "mcde-s06",
@@ -4789,7 +4823,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 0.0
   },
   {
    "id": "mcde-s07",
@@ -4852,7 +4887,8 @@
     "data-tiering",
     "populations"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 6.8
   },
   {
    "id": "mcde-s08",
@@ -4891,7 +4927,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 11.2
   },
   {
    "id": "mcde-s09",
@@ -4948,7 +4985,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 10.1
   },
   {
    "id": "mcde-s10",
@@ -5005,14 +5043,15 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 9.1
   },
   {
    "id": "mcde-s11",
    "tier": "supplemental",
    "module": "reproductive-history",
    "domain": "reproductive-history",
-   "label": "Told had polycystic ovary syndrome",
+   "label": "Told had polyendocrine metabolic ovarian syndrome (formerly polycystic ovary syndrome)",
    "question": "Has a doctor or other health professional ever told you that you had polycystic ovary syndrome (PCOS)?",
    "help": "PCOS is also called polyendocrine metabolic ovarian syndrome (PMOS).",
    "type": "single",
@@ -5063,7 +5102,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 11.2
   },
   {
    "id": "mcde-s12",
@@ -5120,7 +5160,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 10.1
   },
   {
    "id": "mcde-s13",
@@ -5152,7 +5193,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 2.6
   },
   {
    "id": "mcde-s14",
@@ -5191,7 +5233,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 7.8
   },
   {
    "id": "mcde-s15",
@@ -5228,7 +5271,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 5.8
   },
   {
    "id": "mcde-s16",
@@ -5297,7 +5341,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 5.8
   },
   {
    "id": "mcde-s17",
@@ -5348,7 +5393,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 4.9
   },
   {
    "id": "mcde-s18",
@@ -5397,7 +5443,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 3.7
   },
   {
    "id": "mcde-s19",
@@ -5436,7 +5483,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 10.9
   },
   {
    "id": "mcde-s20",
@@ -5501,7 +5549,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 6.1
   },
   {
    "id": "mcde-s21",
@@ -5575,7 +5624,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 3.4
   },
   {
    "id": "mcde-s22",
@@ -5640,7 +5690,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 5.9
   },
   {
    "id": "mcde-s23",
@@ -5737,7 +5788,8 @@
      ]
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 8.4
   },
   {
    "id": "mcde-s24",
@@ -5802,7 +5854,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 5.8
   },
   {
    "id": "mcde-s25",
@@ -5867,7 +5920,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 4.9
   },
   {
    "id": "mcde-s26",
@@ -5932,7 +5986,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 4.2
   },
   {
    "id": "mcde-s27",
@@ -6003,7 +6058,8 @@
      "cite": "Paramanandam VS, Menopause, 2024"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 9.1
   },
   {
    "id": "mcde-s28",
@@ -6074,7 +6130,8 @@
      "cite": "Paramanandam VS, Menopause, 2024"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 5.4
   },
   {
    "id": "mcde-s29",
@@ -6139,7 +6196,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 3.8
   },
   {
    "id": "mcde-s30",
@@ -6188,7 +6246,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 6.5
   },
   {
    "id": "mcde-s31",
@@ -6237,7 +6296,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 9.9
   },
   {
    "id": "mcde-s32",
@@ -6311,7 +6371,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 8.4
   },
   {
    "id": "mcde-s33",
@@ -6376,7 +6437,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 1.9
   },
   {
    "id": "mcde-s34",
@@ -6423,7 +6485,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 4.2
   },
   {
    "id": "mcde-s35",
@@ -6470,7 +6533,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 7.8
   },
   {
    "id": "mcde-s36",
@@ -6548,7 +6612,8 @@
      "cite": "Paramanandam VS, Menopause, 2024"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 2.3
   },
   {
    "id": "mcde-s37",
@@ -7063,7 +7128,8 @@
     "data-tiering",
     "standards"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 12.8
   },
   {
    "id": "mcde-s48",
@@ -7462,7 +7528,8 @@
     "data-tiering",
     "standards"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 10.6
   },
   {
    "id": "mcde-s55",
@@ -7513,7 +7580,8 @@
     "data-tiering",
     "standards"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 8.4
   },
   {
    "id": "mcde-s56",
@@ -7768,7 +7836,8 @@
     "data-tiering",
     "standards"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 10.7
   },
   {
    "id": "mcde-s61",
@@ -7882,7 +7951,8 @@
     "data-tiering",
     "standards"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 11.2
   },
   {
    "id": "mcde-s63",
@@ -8052,7 +8122,8 @@
     "data-tiering",
     "standards"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 5.9
   },
   {
    "id": "mcde-s66",
@@ -8124,7 +8195,8 @@
     "data-tiering",
     "standards"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 4.9
   },
   {
    "id": "mcde-s67",
@@ -8270,7 +8342,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 7.6
   },
   {
    "id": "mcde-s70",
@@ -8897,7 +8970,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 7.6
   },
   {
    "id": "mcde-s82",
@@ -8960,7 +9034,8 @@
      "cite": "Gail MH, J Natl Cancer Inst, 1989"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 2.3
   },
   {
    "id": "mcde-s83",
@@ -9002,7 +9077,8 @@
      "cite": "Gail MH, J Natl Cancer Inst, 1989"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 0.6
   },
   {
    "id": "mcde-s84",
@@ -9070,7 +9146,8 @@
      "cite": "Gail MH, J Natl Cancer Inst, 1989"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 12.4
   },
   {
    "id": "mcde-s85",
@@ -9183,7 +9260,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 8.0
   },
   {
    "id": "mcde-s86",
@@ -9242,7 +9320,8 @@
      "cite": "Tyrer J, Stat Med, 2004"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 8.4
   },
   {
    "id": "mcde-s87",
@@ -9305,7 +9384,8 @@
      "cite": "Tyrer J, Stat Med, 2004"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 6.9
   },
   {
    "id": "mcde-s88",
@@ -9344,7 +9424,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 8.4
   },
   {
    "id": "mcde-s89",
@@ -9392,7 +9473,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 2.6
   },
   {
    "id": "mcde-s90",
@@ -9492,7 +9574,8 @@
      "cite": "Tyrer J, Stat Med, 2004"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 5.2
   },
   {
    "id": "mcde-s92",
@@ -9535,7 +9618,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 10.7
   },
   {
    "id": "mcde-s93",
@@ -9582,7 +9666,8 @@
      ]
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 8.8
   },
   {
    "id": "mcde-s94",
@@ -9654,7 +9739,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 4.3
   },
   {
    "id": "mcde-s95",
@@ -9693,7 +9779,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 10.7
   },
   {
    "id": "mcde-s96",
@@ -9753,7 +9840,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 4.8
   },
   {
    "id": "mcde-s97",
@@ -9815,7 +9903,8 @@
      "cite": "Lensen S, Menopause, 2024"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 6.9
   },
   {
    "id": "mcde-s98",
@@ -9869,7 +9958,8 @@
      "cite": "Lensen S, Menopause, 2024"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 6.9
   },
   {
    "id": "mcde-s99",
@@ -9914,7 +10004,8 @@
     "data-tiering",
     "standards"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 17.2
   },
   {
    "id": "mcde-s100",
@@ -10032,7 +10123,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 2.9
   },
   {
    "id": "mcde-s102",
@@ -10081,7 +10173,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 5.9
   },
   {
    "id": "mcde-s103",
@@ -10112,7 +10205,8 @@
     "priority-domains",
     "data-tiering"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 7.6
   },
   {
    "id": "mcde-s104",
@@ -10170,7 +10264,8 @@
     "data-tiering",
     "standards"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 6.7
   },
   {
    "id": "mcde-s105",
@@ -10229,7 +10324,8 @@
     "standards",
     "populations"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 4.4
   },
   {
    "id": "mcde-s106",
@@ -10279,7 +10375,8 @@
     "standards",
     "populations"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 7.6
   },
   {
    "id": "mcde-s107",
@@ -10325,7 +10422,8 @@
     "standards",
     "populations"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 8.3
   },
   {
    "id": "mcde-s108",
@@ -10365,7 +10463,8 @@
     "data-tiering",
     "populations"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 9.1
   },
   {
    "id": "mcde-s109",
@@ -10405,7 +10504,8 @@
     "data-tiering",
     "populations"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 7.0
   },
   {
    "id": "mcde-s110",
@@ -10470,7 +10570,8 @@
     "data-tiering",
     "populations"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 0.0
   },
   {
    "id": "mcde-s111",
@@ -10532,7 +10633,8 @@
     "standards",
     "populations"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 3.7
   },
   {
    "id": "mcde-s112",
@@ -10608,7 +10710,8 @@
     "standards",
     "populations"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 3.7
   },
   {
    "id": "mcde-s113",
@@ -10693,7 +10796,8 @@
     "standards",
     "populations"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 5.2
   },
   {
    "id": "mcde-s114",
@@ -10759,7 +10863,8 @@
     "populations",
     "engagement"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 15.0
   },
   {
    "id": "mcde-s115",
@@ -10823,7 +10928,8 @@
     "populations",
     "engagement"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 4.0
   },
   {
    "id": "mcde-s116",
@@ -10869,7 +10975,8 @@
     "populations",
     "engagement"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 8.1
   },
   {
    "id": "mcde-s117",
@@ -10934,7 +11041,8 @@
     "standards",
     "populations"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 6.0
   },
   {
    "id": "mcde-s118",
@@ -10998,7 +11106,8 @@
     "standards",
     "populations"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 7.6
   },
   {
    "id": "mcde-s119",
@@ -11062,7 +11171,8 @@
     "standards",
     "populations"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 17.7
   },
   {
    "id": "mcde-s120",
@@ -11126,7 +11236,8 @@
     "standards",
     "populations"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 7.6
   },
   {
    "id": "mcde-s121",
@@ -11190,7 +11301,8 @@
     "standards",
     "populations"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 7.4
   },
   {
    "id": "mcde-s122",
@@ -11254,7 +11366,774 @@
     "standards",
     "populations"
    ],
+   "crosswalk": null,
+   "reading_grade": 14.9
+  },
+  {
+   "id": "mcde-s123",
+   "tier": "supplemental",
+   "module": "background",
+   "domain": "contextual-factors",
+   "label": "Occupation",
+   "question": "What kind of work are you doing? If you are not working now, what kind of work did you do in your most recent job?",
+   "help": "For example: registered nurse, personnel manager, supervisor of order department, secretary, accountant.",
+   "type": "text",
+   "collect": "yearly",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "adapted",
+    "name": "NHIS 2024 Adult Questionnaire, CDC",
+    "item": "EMDKIND1_A",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Survey_Questionnaires/NHIS/2024/EnglishQuest.pdf",
+    "read_on": "2026-11-30",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-11-30"
+    },
+    "note": "Fill are/were resolved to 'are'; the sentence on the most recent job added. Help is the item's read-if-necessary text."
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations"
+   ],
+   "crosswalk": null,
+   "reading_grade": 2.0
+  },
+  {
+   "id": "mcde-s124",
+   "tier": "supplemental",
+   "module": "background",
+   "domain": "contextual-factors",
+   "label": "Exposures at work or where you live",
+   "question": "At work or where you live, have you been regularly exposed to any of these? Choose all that apply.",
+   "type": "multiple",
+   "answers": [
+    {
+     "value": 0,
+     "label": "None of these",
+     "exclusive": true
+    },
+    {
+     "value": 1,
+     "label": "Night or rotating shift work"
+    },
+    {
+     "value": 2,
+     "label": "Heavy lifting or hard physical work"
+    },
+    {
+     "value": 3,
+     "label": "Chemicals, solvents or pesticides"
+    },
+    {
+     "value": 4,
+     "label": "Dust, smoke or fumes"
+    },
+    {
+     "value": 5,
+     "label": "Extreme heat"
+    },
+    {
+     "value": 6,
+     "label": "Loud noise"
+    },
+    {
+     "value": 7,
+     "label": "Burn pits or other airborne hazards during military service"
+    },
+    {
+     "value": 8,
+     "label": "Other"
+    },
+    {
+     "value": 99,
+     "label": "Don't know",
+     "exclusive": true
+    }
+   ],
+   "collect": "yearly",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+     "status": "cc-by-4.0",
+     "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "populations"
+   ],
+   "crosswalk": null,
+   "reading_grade": 3.6
+  },
+  {
+   "id": "mcde-s125",
+   "tier": "supplemental",
+   "module": "background",
+   "domain": "contextual-factors",
+   "label": "Annual household income",
+   "question": "What is your annual household income from all sources?",
+   "type": "single",
+   "answers": [
+    {
+     "value": 1,
+     "label": "Less than $10,000"
+    },
+    {
+     "value": 2,
+     "label": "$10,000 to less than $15,000"
+    },
+    {
+     "value": 3,
+     "label": "$15,000 to less than $20,000"
+    },
+    {
+     "value": 4,
+     "label": "$20,000 to less than $25,000"
+    },
+    {
+     "value": 5,
+     "label": "$25,000 to less than $35,000"
+    },
+    {
+     "value": 6,
+     "label": "$35,000 to less than $50,000"
+    },
+    {
+     "value": 7,
+     "label": "$50,000 to less than $75,000"
+    },
+    {
+     "value": 8,
+     "label": "$75,000 to less than $100,000"
+    },
+    {
+     "value": 9,
+     "label": "$100,000 to less than $150,000"
+    },
+    {
+     "value": 10,
+     "label": "$150,000 to less than $200,000"
+    },
+    {
+     "value": 11,
+     "label": "$200,000 or more"
+    },
+    {
+     "value": 99,
+     "label": "Don't know"
+    }
+   ],
+   "collect": "yearly",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "adapted",
+    "name": "BRFSS 2025 Questionnaire, CDC",
+    "item": "Demographics section, annual household income",
+    "url": "https://www.cdc.gov/brfss/questionnaires/pdf-ques/2025-BRFSS-Questionnaire-508.pdf",
+    "read_on": "2026-11-30",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-11-30"
+    },
+    "note": "The source's lead-in 'Is your annual household income from all sources' turned into a direct question; answers are the ranges in brackets in the source; 'Don't know / Not sure' shown as Don't know."
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations"
+   ],
+   "crosswalk": null,
+   "reading_grade": 6.3
+  },
+  {
+   "id": "mcde-s126",
+   "tier": "supplemental",
+   "module": "background",
+   "domain": "contextual-factors",
+   "label": "Home ZIP code",
+   "question": "What is the ZIP code where you live?",
+   "help": "Used to assign a rural or urban setting, for example a Rural-Urban Commuting Area code. In small areas a ZIP code can help identify a person, so store it apart from other answers.",
+   "type": "text",
+   "collect": "yearly",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+     "status": "cc-by-4.0",
+     "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "populations"
+   ],
+   "crosswalk": null,
+   "reading_grade": 0.0
+  },
+  {
+   "id": "mcde-s127",
+   "tier": "supplemental",
+   "module": "background",
+   "domain": "contextual-factors",
+   "label": "Military sexual trauma: unwanted sexual attention",
+   "question": "When you were in the military, did you ever receive unwanted sexual attention you found threatening (for example, touching, cornering, pressure for sexual favors, sexual texts or online messages, or inappropriate verbal remarks, etc.)?",
+   "type": "single",
+   "answers": [
+    {
+     "value": 1,
+     "label": "Yes"
+    },
+    {
+     "value": 0,
+     "label": "No"
+    },
+    {
+     "value": 97,
+     "label": "Prefer not to answer"
+    }
+   ],
+   "show_if": {
+    "q": "mcde-s114",
+    "op": "=",
+    "value": 1
+   },
+   "collect": "once",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "verbatim",
+    "name": "VA universal military sexual trauma screening questions, National Center for PTSD",
+    "item": "Question 1",
+    "url": "https://www.ptsd.va.gov/professional/treat/type/providing_care_mst.asp",
+    "read_on": "2026-11-30",
+    "note": "Wording from VA's universal MST screening program as given on this page (updated 2026-06-18). VHA Directive 1115(1) requires screening of all former Service members seen in VA medical facilities. Ask only where the study has a plan to offer support after a yes answer.",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://department.va.gov/copyright-policy/",
+     "quote": "Pursuant to federal law, government-produced materials appearing on this and other VA websites are not copyright protected.",
+     "read_on": "2026-11-30"
+    }
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations"
+   ],
+   "crosswalk": null,
+   "reading_grade": 19.5
+  },
+  {
+   "id": "mcde-s128",
+   "tier": "supplemental",
+   "module": "background",
+   "domain": "contextual-factors",
+   "label": "Military sexual trauma: sexual contact against your will",
+   "question": "Did you have sexual contact against your will or when you were unable to say no (for example, after being forced or threatened or to avoid other consequences)?",
+   "help": "Asked right after the question above, about time in the military.",
+   "type": "single",
+   "answers": [
+    {
+     "value": 1,
+     "label": "Yes"
+    },
+    {
+     "value": 0,
+     "label": "No"
+    },
+    {
+     "value": 97,
+     "label": "Prefer not to answer"
+    }
+   ],
+   "show_if": {
+    "q": "mcde-s114",
+    "op": "=",
+    "value": 1
+   },
+   "collect": "once",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "verbatim",
+    "name": "VA universal military sexual trauma screening questions, National Center for PTSD",
+    "item": "Question 2",
+    "url": "https://www.ptsd.va.gov/professional/treat/type/providing_care_mst.asp",
+    "read_on": "2026-11-30",
+    "note": "Wording from VA's universal MST screening program as given on this page (updated 2026-06-18). VHA Directive 1115(1) requires screening of all former Service members seen in VA medical facilities. Ask only where the study has a plan to offer support after a yes answer.",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://department.va.gov/copyright-policy/",
+     "quote": "Pursuant to federal law, government-produced materials appearing on this and other VA websites are not copyright protected.",
+     "read_on": "2026-11-30"
+    }
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations"
+   ],
+   "crosswalk": null,
+   "reading_grade": 13.0
+  },
+  {
+   "id": "mcde-s129",
+   "tier": "supplemental",
+   "module": "mental-health",
+   "domain": "outcomes",
+   "label": "Ever told had a depressive disorder",
+   "question": "Has a doctor, nurse, or other health professional ever told you that you had a depressive disorder, including depression, major depression, dysthymia, or minor depression?",
+   "type": "single",
+   "answers": [
+    {
+     "value": 1,
+     "label": "Yes"
+    },
+    {
+     "value": 0,
+     "label": "No"
+    },
+    {
+     "value": 99,
+     "label": "Don't know"
+    }
+   ],
+   "collect": "once",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "adapted",
+    "name": "BRFSS 2025 Questionnaire, CDC",
+    "item": "Core Section 7, chronic health conditions: depressive disorder",
+    "url": "https://www.cdc.gov/brfss/questionnaires/pdf-ques/2025-BRFSS-Questionnaire-508.pdf",
+    "read_on": "2026-11-30",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-11-30"
+    },
+    "note": "Section lead-in and item joined into one question; 'Not sure' shown as Don't know."
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations"
+   ],
+   "crosswalk": null,
+   "reading_grade": 16.3
+  },
+  {
+   "id": "mcde-s130",
+   "tier": "supplemental",
+   "module": "mental-health",
+   "domain": "outcomes",
+   "label": "Stress in the past 30 days",
+   "question": "Stress means a situation in which a person feels tense, restless, nervous or anxious or is unable to sleep at night because their mind is troubled all the time. Within the last 30 days, how often have you felt this kind of stress?",
+   "type": "single",
+   "answers": [
+    {
+     "value": 1,
+     "label": "Always"
+    },
+    {
+     "value": 2,
+     "label": "Usually"
+    },
+    {
+     "value": 3,
+     "label": "Sometimes"
+    },
+    {
+     "value": 4,
+     "label": "Rarely"
+    },
+    {
+     "value": 5,
+     "label": "Never"
+    },
+    {
+     "value": 99,
+     "label": "Don't know"
+    }
+   ],
+   "collect": "each-visit",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "adapted",
+    "name": "BRFSS 2023 Questionnaire, CDC",
+    "item": "Module 29, Social Determinants and Health Equity: stress",
+    "url": "https://www.cdc.gov/brfss/questionnaires/pdf-ques/2023-BRFSS-Questionnaire-508.pdf",
+    "read_on": "2026-11-30",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-11-30"
+    },
+    "note": "Interviewer tail 'Was it...' dropped. Asked at each visit, so repeated answers show stress that lasts."
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+   ],
+   "crosswalk": null,
+   "reading_grade": 7.9
+  },
+  {
+   "id": "mcde-s131",
+   "tier": "supplemental",
+   "module": "symptom-instruments",
+   "domain": "patient-reported-outcomes",
+   "label": "VA Whole Health Personal Health Inventory",
+   "type": "reference",
+   "collect": "each-visit",
+   "instrument": {
+    "name": "Personal Health Inventory (short form)",
+    "full_name": "VA Whole Health Personal Health Inventory, short form (VA IB 10-930)",
+    "purpose": "Self-rated physical, mental and day-to-day well-being, what matters most, and where the person is and wants to be in each Circle of Health area",
+    "items": "3 well-being ratings from 1 to 5, a question on what matters most, and a now and wanted rating for each Circle of Health area",
+    "holder": "US Department of Veterans Affairs, Office of Patient Centered Care and Cultural Transformation"
+   },
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "none",
+    "name": "Named and cited only; items not reproduced",
+    "url": "https://www.va.gov/WHOLEHEALTH/docs/PHI_Jan2022_Final_508.pdf",
+    "read_on": "2026-11-30",
+    "note": "A VA form with no copyright notice, so its items could be added in a later release. VA's Well-Being Signs (three items) are a related Whole Health measure. The long-form inventory adapts content copyrighted by Duke Integrative Medicine, so it is not used here.",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://department.va.gov/copyright-policy/",
+     "quote": "Pursuant to federal law, government-produced materials appearing on this and other VA websites are not copyright protected.",
+     "read_on": "2026-11-30"
+    }
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations"
+   ],
    "crosswalk": null
+  },
+  {
+   "id": "mcde-s132",
+   "tier": "supplemental",
+   "module": "symptom-detail",
+   "domain": "patient-reported-outcomes",
+   "label": "Bother from feelings about how your body looks",
+   "question": "In the past 2 weeks, how much have feelings about how your body looks bothered you?",
+   "type": "single",
+   "answers": [
+    {
+     "value": 0,
+     "label": "Not at all"
+    },
+    {
+     "value": 1,
+     "label": "A little bit"
+    },
+    {
+     "value": 2,
+     "label": "Somewhat"
+    },
+    {
+     "value": 3,
+     "label": "Quite a bit"
+    },
+    {
+     "value": 4,
+     "label": "Very much"
+    }
+   ],
+   "collect": "each-visit",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+     "status": "cc-by-4.0",
+     "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+   ],
+   "crosswalk": null,
+   "reading_grade": 5.4
+  },
+  {
+   "id": "mcde-s133",
+   "tier": "supplemental",
+   "module": "lifestyle",
+   "domain": "contextual-factors",
+   "label": "Overall diet",
+   "question": "In general, how healthy is your overall diet?",
+   "type": "single",
+   "answers": [
+    {
+     "value": 1,
+     "label": "Excellent"
+    },
+    {
+     "value": 2,
+     "label": "Very good"
+    },
+    {
+     "value": 3,
+     "label": "Good"
+    },
+    {
+     "value": 4,
+     "label": "Fair"
+    },
+    {
+     "value": 5,
+     "label": "Poor"
+    },
+    {
+     "value": 99,
+     "label": "Don't know"
+    }
+   ],
+   "collect": "yearly",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "adapted",
+    "name": "NHANES 2017-March 2020 Diet Behavior and Nutrition questionnaire, CDC",
+    "item": "DBQ700",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_DBQ.htm",
+    "read_on": "2026-11-30",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-11-30"
+    },
+    "note": "Respondent fill {your/his/her} resolved to the self-report form; lead-in and 'Would you say' dropped."
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+   ],
+   "crosswalk": null,
+   "reading_grade": 6.7
+  },
+  {
+   "id": "mcde-s134",
+   "tier": "supplemental",
+   "module": "lifestyle",
+   "domain": "contextual-factors",
+   "label": "Muscle-strengthening exercise",
+   "question": "During the past month, how many times per week did you do physical activities or exercises to strengthen your muscles?",
+   "help": "Do not count aerobic activities like walking, running, or bicycling. Count activities using your own body weight like yoga, sit-ups or push-ups and those using weight machines, free weights, or elastic bands. Enter 0 if never.",
+   "type": "integer",
+   "unit": {
+    "ucum": "/wk",
+    "label": "times per week"
+   },
+   "min": 0,
+   "max": 50,
+   "collect": "yearly",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "adapted",
+    "name": "BRFSS 2023 Questionnaire, CDC",
+    "item": "Core Section 4, muscle strengthening",
+    "url": "https://www.cdc.gov/brfss/questionnaires/pdf-ques/2023-BRFSS-Questionnaire-508.pdf",
+    "read_on": "2026-11-30",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-11-30"
+    },
+    "note": "The source takes times per week or per month; here times per week only. Help is the interviewer note."
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+   ],
+   "crosswalk": null,
+   "reading_grade": 9.9
+  },
+  {
+   "id": "mcde-s135",
+   "tier": "supplemental",
+   "module": "body-heart-bone",
+   "domain": "physiological-changes",
+   "label": "Body fat percentage",
+   "question": "Body fat as a percentage of body weight, by DXA or bioelectrical impedance",
+   "type": "decimal",
+   "unit": {
+    "ucum": "%",
+    "label": "%"
+   },
+   "min": 0,
+   "max": 80,
+   "collect": "yearly",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+     "status": "cc-by-4.0",
+     "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+   ],
+   "crosswalk": null
+  },
+  {
+   "id": "mcde-s136",
+   "tier": "supplemental",
+   "module": "body-heart-bone",
+   "domain": "physiological-changes",
+   "label": "Six-minute walk distance",
+   "question": "Distance walked in 6 minutes on a flat course (six-minute walk test)",
+   "type": "integer",
+   "unit": {
+    "ucum": "m",
+    "label": "meters"
+   },
+   "min": 0,
+   "max": 1000,
+   "collect": "yearly",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+     "status": "cc-by-4.0",
+     "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+   ],
+   "crosswalk": null
+  },
+  {
+   "id": "mcde-s137",
+   "tier": "supplemental",
+   "module": "reproductive-history",
+   "domain": "reproductive-history",
+   "label": "Told periods stopped from low energy",
+   "question": "Has a doctor or other health professional ever told you that your periods stopped because of low body weight, a lot of exercise or not eating enough?",
+   "type": "single",
+   "answers": [
+    {
+     "value": 1,
+     "label": "Yes"
+    },
+    {
+     "value": 0,
+     "label": "No"
+    },
+    {
+     "value": 99,
+     "label": "Don't know"
+    }
+   ],
+   "collect": "once",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+     "status": "cc-by-4.0",
+     "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+   ],
+   "crosswalk": null,
+   "reading_grade": 12.4
+  },
+  {
+   "id": "mcde-s138",
+   "tier": "supplemental",
+   "module": "breast-cancer-risk",
+   "domain": "breast-cancer-risk",
+   "label": "Relative with breast cancer before age 50",
+   "question": "Was any of them diagnosed with breast cancer before age 50?",
+   "type": "single",
+   "answers": [
+    {
+     "value": 1,
+     "label": "Yes"
+    },
+    {
+     "value": 0,
+     "label": "No"
+    },
+    {
+     "value": 99,
+     "label": "Don't know"
+    }
+   ],
+   "show_if": {
+    "q": "mcde-s86",
+    "op": ">=",
+    "value": 1
+   },
+   "collect": "yearly",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+     "status": "cc-by-4.0",
+     "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+   ],
+   "crosswalk": null,
+   "reading_grade": 5.9
   },
   {
    "id": "mcde-x01",
@@ -11343,7 +12222,8 @@
      ]
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 4.4
   },
   {
    "id": "mcde-x02",
@@ -11416,7 +12296,8 @@
      "cite": "Lensen S, Menopause, 2024"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 2.8
   },
   {
    "id": "mcde-x03",
@@ -11493,7 +12374,8 @@
      "cite": "Lensen S, Menopause, 2024"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 3.7
   },
   {
    "id": "mcde-x04",
@@ -11570,7 +12452,8 @@
      "cite": "Lensen S, Menopause, 2024"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 6.9
   },
   {
    "id": "mcde-x05",
@@ -11659,7 +12542,8 @@
      ]
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 9.1
   },
   {
    "id": "mcde-x06",
@@ -11699,7 +12583,8 @@
     "data-tiering",
     "implementation"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 7.6
   },
   {
    "id": "mcde-x07",
@@ -11826,7 +12711,8 @@
     "data-tiering",
     "implementation"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 5.1
   },
   {
    "id": "mcde-x10",
@@ -11930,7 +12816,8 @@
     "data-tiering",
     "implementation"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 6.1
   },
   {
    "id": "mcde-x12",
@@ -11970,7 +12857,8 @@
     "data-tiering",
     "implementation"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 3.8
   },
   {
    "id": "mcde-x13",
@@ -11997,7 +12885,8 @@
     "data-tiering",
     "implementation"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "reading_grade": 8.8
   },
   {
    "id": "mcde-x14",
@@ -12397,6 +13286,39 @@
     "priority-domains",
     "data-tiering",
     "implementation"
+   ],
+   "crosswalk": null,
+   "reading_grade": 4.4
+  },
+  {
+   "id": "mcde-x22",
+   "tier": "exploratory",
+   "module": "emerging-biomarkers",
+   "domain": "biomarkers",
+   "label": "N-terminal telopeptide (NTX)",
+   "question": "Collagen type I N-terminal telopeptide (NTX) in urine, per creatinine, a bone resorption marker",
+   "type": "decimal",
+   "unit": {
+    "ucum": "nmol{BCE}/mmol{creat}",
+    "label": "nmol BCE/mmol creatinine"
+   },
+   "min": 0,
+   "max": 500,
+   "collect": "each-visit",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+     "status": "cc-by-4.0",
+     "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
    ],
    "crosswalk": null
   }

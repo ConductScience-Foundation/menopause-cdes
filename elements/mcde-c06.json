@@ -89,6 +89,7 @@
     },
     "note": "Categories of PhenX 70501 (natural; chemotherapy, medication induced; surgery on reproductive organs; other) and NHANES RHQ_L RHD043 (pregnancy; breast feeding; hysterectomy; menopause/change of life; other), split so each cause that changes bleeding can be told apart."
   },
+  "survey_module": true,
   "rfi_topics": [
     "priority-domains",
     "data-tiering",
