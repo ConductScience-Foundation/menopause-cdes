@@ -980,11 +980,22 @@
     }
    }
   },
+  "mcde-c22": {
+   "status": "draft, not yet cognitively tested",
+   "question": {
+    "en": "About how old were you when you had your last menstrual period?",
+    "es": "¿Más o menos qué edad tenía cuando tuvo su último período menstrual?"
+   },
+   "help": {
+    "en": "Answer only if you do not know the month and year.",
+    "es": "Responda solo si no sabe el mes y el año."
+   }
+  },
   "mcde-k07": {
    "status": "draft, not yet cognitively tested",
    "question": {
-    "en": "Postmenopausal by the Nurses' Health Study age convention, when bleeding cannot show it after a hysterectomy with ovaries kept, or when no reason is given for the end of periods",
-    "es": "Posmenopausia según la convención de edad del Nurses' Health Study, cuando el sangrado no puede mostrarla después de una histerectomía con los ovarios conservados, o cuando no se da una razón para el fin de los períodos"
+    "en": "Postmenopausal by the Nurses' Health Study age convention, given when bleeding cannot show menopausal status",
+    "es": "Posmenopausia según la convención de edad del Nurses' Health Study, dada cuando el sangrado no puede mostrar el estado menopáusico"
    },
    "answers": {
     "1": {
