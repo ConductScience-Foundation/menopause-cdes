@@ -40,6 +40,9 @@ py -3.12 scripts/check.py        # schema, wording, exports, FHIR structure, cal
 
 `scripts/check_codes.py` re-checks every code against a local UMLS release (set `MCDE_UMLS_META`).
 
+The site is served by GitHub Pages from the `gh-pages` branch, which holds `site/` as its root. Publish a release with
+`git subtree split --prefix site -b gh-pages && git push -f origin gh-pages`, then delete the local `gh-pages` branch.
+
 ## Contributing
 
 Open an issue to suggest an element, a change to wording or answers, a code, or a public study to add to the evidence.
