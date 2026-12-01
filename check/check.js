@@ -36,6 +36,14 @@ ready.then(([d, , acc]) => {
 
 function show(html) { $("out").innerHTML = html; }
 
+get(new URL("cohorts.json", import.meta.url)).then((c) => {
+  $("cohort-rows").innerHTML = c.cohorts.map((x) => `<tr><td>${esc(x.name)}</td><td><a href="${esc(x.url)}">${esc(x.study)}</a></td>
+    <td class="n">${x.variables.toLocaleString("en-US")}</td><td class="n">${x.core.found} of ${x.core.total}</td>
+    <td class="n">${x.core.confirmed_by_hand.length}</td></tr>`).join("");
+  $("cohort-notes").textContent = [...c.cohorts.filter((x) => x.note).map((x) => x.note), ...c.not_on_dbgap].join(" ") +
+    " Full results: cohorts.json.";
+}).catch((err) => { $("cohort-rows").innerHTML = `<tr><td colspan="5">${esc(err.message)}</td></tr>`; });
+
 async function run(text, name) {
   last = { text, name };
   show(`<p class="muted">Reading ${esc(name)}.</p>`);
