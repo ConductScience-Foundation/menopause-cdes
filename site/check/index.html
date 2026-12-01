@@ -69,6 +69,16 @@
 
 <section id="out" class="out" aria-live="polite"></section>
 
+<h2 id="cohorts">Whole cohorts on dbGaP</h2>
+<p>Every public dbGaP data dictionary of each cohort, checked at once with this page's matcher. "Confirmed by hand"
+  counts the core questions whose match a person checked against the variable description and found to be the same
+  question; not every match was checked.</p>
+<div class="table-wrap"><table>
+  <thead><tr><th>Cohort</th><th>dbGaP study</th><th class="n">Variables</th><th class="n">Core questions found</th><th class="n">Confirmed by hand</th></tr></thead>
+  <tbody id="cohort-rows"><tr><td colspan="5" class="muted">Loading.</td></tr></tbody>
+</table></div>
+<p class="small muted" id="cohort-notes"></p>
+
 <h2>How it matches</h2>
 <ol>
   <li>Known names. Variable names that NHANES and dbGaP studies use for these facts, from the project's
