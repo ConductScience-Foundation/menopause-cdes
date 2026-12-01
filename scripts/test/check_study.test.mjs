@@ -72,15 +72,16 @@ test("the project's own REDCap dictionary finds every core question with the sam
   for (const e of elements.filter((x) => x.tier === "core" && x.type !== "computed")) assert.equal(r.status.get(e.id), "same", e.id);
 });
 
-test("demo files: NHANES 2017-2018 finds 8 of 31, MESA Exam 1 finds 7 of 31", () => {
+test("demo files: NHANES 2017-2018 finds 8 of 31, MESA Exam 1 finds 6 of 31", () => {
   const nh = M.checkStudy(index, M.readDictionary(read("site/check/examples/nhanes-2017-2018-rhq_j.csv")).variables);
   assert.equal(nh.coverage.found, 8);
   assert.equal(nh.byElement.get("mcde-c02")[0].variable.name, "RHQ031");
   const mesa = M.checkStudy(index, M.readDictionary(read("site/check/examples/mesa-exam1-main.data_dict.xml")).variables);
-  assert.equal(mesa.coverage.found, 7);
-  // Breast cancer is not a menopause stage, and age at exam is not age at menopause: neither is shown by default.
+  assert.equal(mesa.coverage.found, 6);
+  // Breast cancer is not a menopause stage, age at exam is not age at menopause, ever taking hormone therapy is not its
+  // route and the year of the last period is not an age: none is shown by default.
   const shown = new Set(mesa.matches.map((m) => m.variable.name + " " + m.element.id));
-  assert.ok(!shown.has("brstcn1 mcde-k01") && !shown.has("age1c mcde-k03"));
+  assert.ok(!shown.has("brstcn1 mcde-k01") && !shown.has("age1c mcde-k03") && !shown.has("hrmrep1 mcde-c10") && !shown.has("mnspyr1 mcde-k03"));
   assert.ok(mesa.weak.every((m) => m.confidence <= index.params.threshold && m.confidence >= index.params.weakFloor - 0.005));
 });
 

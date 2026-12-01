@@ -171,6 +171,10 @@ function score(results) {
 // Weak matches: from this score up to the tuned threshold, shown only on request and never counted in the headline.
 const WEAK_FLOOR = 0.25;
 const TOLERANCE = 0.01;
+// How much a variable about a detail the element does not name (how long, what type, a data flag) scores less. Fixed,
+// not tuned: the key's negatives hold few such variables. Chosen on the WHI, MESA, CARDIA and SWAN hand checks (0.3 lost
+// tuning recall; 0.7 let through more wrong suggestions).
+const DETAIL = 0.5;
 // Every look at a held-out set, oldest first. Run 3 is filled in from the fresh set below.
 const HISTORY = [
   { run: 1, date: "2026-11-30", heldout: "odd half of the key (6 NHANES cycles, MESA Exam 1, odd dbGaP studies)",
@@ -211,9 +215,9 @@ export function build({ log = false } = {}) {
   // Best tuning F1 at each threshold, over the other settings.
   const atThreshold = new Map();
   for (const nameBonus of [0.1, 0.2, 0.3]) for (const unknown of [0.5, 1]) for (const boost of [1, 2, 3, 4, 6]) for (const offTopic of [0.5, 1]) {
-    const { index, out } = run(tune, tuneKnowledge({ nameBonus, unknown, boost, offTopic, threshold: 0, margin: 0 }), true);
+    const { index, out } = run(tune, tuneKnowledge({ nameBonus, unknown, boost, offTopic, detail: DETAIL, threshold: 0, margin: 0 }), true);
     for (let t = 16; t <= 80; t += 2) for (let m = -10; m <= 20; m += 2) {
-      const params = { nameBonus, unknown, boost, offTopic, threshold: t / 100, margin: m / 100 };
+      const params = { nameBonus, unknown, boost, offTopic, detail: DETAIL, threshold: t / 100, margin: m / 100 };
       const res = out.map((r) => ({ it: r.it, pick: decide(index, r.s, params) }));
       const sc = score(res);
       const f = (2 * sc.recall * sc.precision) / (sc.recall + sc.precision || 1);

@@ -1,11 +1,12 @@
 {
- "matcher": "0.2.0",
+ "matcher": "0.3.0",
  "params": {
   "nameBonus": 0.3,
   "unknown": 0.5,
-  "boost": 4,
+  "boost": 2,
   "offTopic": 0.5,
-  "threshold": 0.48,
+  "detail": 0.5,
+  "threshold": 0.4,
   "margin": -0.1,
   "weakFloor": 0.25
  },
