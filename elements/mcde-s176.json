@@ -21,15 +21,6 @@
             "source": "UMLS 2026AA",
             "date": "2026-12-01"
           }
-        },
-        {
-          "system": "SNOMED CT",
-          "code": "407376001",
-          "display": "Male-to-female transsexual",
-          "verified_in": {
-            "source": "UMLS 2026AA",
-            "date": "2026-12-01"
-          }
         }
       ]
     },
@@ -40,15 +31,6 @@
         {
           "system": "LOINC",
           "code": "LA22880-1",
-          "display": "Female-to-male transsexual",
-          "verified_in": {
-            "source": "UMLS 2026AA",
-            "date": "2026-12-01"
-          }
-        },
-        {
-          "system": "SNOMED CT",
-          "code": "407377005",
           "display": "Female-to-male transsexual",
           "verified_in": {
             "source": "UMLS 2026AA",
@@ -120,6 +102,7 @@
       }
     }
   ],
+  "codes_note": "SNOMED CT inactivated 407376001 (Male-to-female transsexual) and 407377005 (Female-to-male transsexual) on 2026-02-01 (international release 2026-07-01, read on tx.fhir.org 2026-12-01), so answers 1 and 2 carry their LOINC answer codes only.",
   "source": {
     "wording": "adapted",
     "name": "BRFSS 2023 Questionnaire, CDC",

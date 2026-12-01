@@ -79,15 +79,15 @@
     {
       "system": "LOINC",
       "code": "61577-3",
-      "display": "In general, would you say your health is",
+      "display": "In general, would you say your health is [PROMIS]",
       "status": {
         "value": "ACTIVE",
         "source": "LOINC 2.83 on tx.fhir.org",
         "date": "2026-12-01"
       },
       "verified_in": {
-        "source": "UMLS 2026AA",
-        "date": "2026-11-30"
+        "source": "tx.fhir.org",
+        "date": "2026-12-01"
       }
     },
     {
