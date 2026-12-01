@@ -2683,5 +2683,2366 @@
   ],
   "rule": "Fresh set fixed on 2026-11-30 before any matching change; labelled by hand (see FRESH in scripts/check_study/build.mjs).",
   "reproduce": "items() with half \"fresh\" in scripts/check_study/build.mjs"
+ },
+ "run 4": {
+  "history_runs": [
+   4
+  ],
+  "rule": "Each label says a variable records an element's fact (right: its values can fill the element, with a recode if needed) or is on the element's topic but no recode makes it the element (related). Every other suggestion is wrong. Labels cover all 31 core questions and every computed core element. The labels for mcde-c20, mcde-c21 and mcde-k07, which joined the core on 2026-12-01, were added that day, before any matcher that targets them ran on these files. Variables were found by searching every name and description for each element's words, then read one by one. A variable whose description gives only a code (such as SF-36 items named mh1) is not labelled.",
+  "fixed": "Answer key for run 4 of Check a study: whole public dbGaP data dictionaries of four cohorts no earlier tuning or test used as dictionaries. Fixed on 2026-12-01 from the variable descriptions and answer codes, before any version of the matcher was run on these files.",
+  "overlap": "Each cohort has a few variables in the crosswalk's hand-reviewed concepts (menopausal status, age at menopause), which the shipped knowledge learned from; they are taken out of the knowledge when that cohort is scored.",
+  "reproduce": "node scripts/check_study/fresh_cohorts.mjs",
+  "cohorts": [
+   {
+    "study": "phs000287.v7.p1",
+    "name": "Cardiovascular Health Study (CHS)",
+    "selection": "Its 5 dictionaries with reproductive history or women's health questions (BASE1, BASEBOTH, YR4, YR5NEW, ESP_HeartGO_CHS_Subject_Phenotypes) and a seeded random sample (mulberry32, seed 20261201) of its other 60: 2 of the 11 with 500 or more variables and 4 of the 49 smaller ones.",
+    "dictionaries": [
+     {
+      "file": "phs000287.v7.pht001450.v1.BASE1.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht001450.v1.BASE1.data_dict.xml",
+      "variables": 892
+     },
+     {
+      "file": "phs000287.v7.pht001452.v1.BASEBOTH.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht001452.v1.BASEBOTH.data_dict.xml",
+      "variables": 314
+     },
+     {
+      "file": "phs000287.v7.pht001455.v1.CARE_ADIPONECTIN.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht001455.v1.CARE_ADIPONECTIN.data_dict.xml",
+      "variables": 5
+     },
+     {
+      "file": "phs000287.v7.pht001457.v1.CARE_DDDIMER_WEIGHTS_1_10.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht001457.v1.CARE_DDDIMER_WEIGHTS_1_10.data_dict.xml",
+      "variables": 5
+     },
+     {
+      "file": "phs000287.v7.pht001475.v1.YR11.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht001475.v1.YR11.data_dict.xml",
+      "variables": 981
+     },
+     {
+      "file": "phs000287.v7.pht001476.v1.YR12ANNUAL.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht001476.v1.YR12ANNUAL.data_dict.xml",
+      "variables": 52
+     },
+     {
+      "file": "phs000287.v7.pht001488.v1.YR3.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht001488.v1.YR3.data_dict.xml",
+      "variables": 687
+     },
+     {
+      "file": "phs000287.v7.pht001489.v1.YR4.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht001489.v1.YR4.data_dict.xml",
+      "variables": 631
+     },
+     {
+      "file": "phs000287.v7.pht001490.v1.YR5NEW.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht001490.v1.YR5NEW.data_dict.xml",
+      "variables": 1421
+     },
+     {
+      "file": "phs000287.v7.pht002536.v2.ESP_HeartGO_CHS_Subject_Phenotypes.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht002536.v2.ESP_HeartGO_CHS_Subject_Phenotypes.data_dict.xml",
+      "variables": 113
+     },
+     {
+      "file": "phs000287.v7.pht003218.v2.STAMPEED_CHS_Sample_Attributes.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht003218.v2.STAMPEED_CHS_Sample_Attributes.data_dict.xml",
+      "variables": 2
+     }
+    ],
+    "answer_key": [
+     {
+      "dataset": "*",
+      "variable": "MENOPS08",
+      "element": "mcde-k03",
+      "verdict": "right",
+      "note": "age at menopause"
+     },
+     {
+      "dataset": "*",
+      "variable": "MENOPS58",
+      "element": "mcde-k03",
+      "verdict": "right",
+      "note": "age at menopause"
+     },
+     {
+      "dataset": "*",
+      "variable": "HYSTR08",
+      "element": "mcde-c07",
+      "verdict": "right",
+      "note": "hysterectomy ever"
+     },
+     {
+      "dataset": "*",
+      "variable": "HYSTR58",
+      "element": "mcde-c07",
+      "verdict": "right",
+      "note": "hysterectomy ever"
+     },
+     {
+      "dataset": "*",
+      "variable": "OVARY08",
+      "element": "mcde-c08",
+      "verdict": "right",
+      "note": "ovary removed ever"
+     },
+     {
+      "dataset": "*",
+      "variable": "OVARY58",
+      "element": "mcde-c08",
+      "verdict": "right",
+      "note": "ovary removed ever"
+     },
+     {
+      "dataset": "*",
+      "variable": "NOVARY08",
+      "element": "mcde-c08",
+      "verdict": "right",
+      "note": "number of ovaries removed"
+     },
+     {
+      "dataset": "*",
+      "variable": "NOVARY58",
+      "element": "mcde-c08",
+      "verdict": "right",
+      "note": "number of ovaries removed"
+     },
+     {
+      "dataset": "*",
+      "variable": "PREMAR08",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "ever taken Premarin or other estrogens, not current use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ESTROG08",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "ever taken Premarin or other estrogens, not current use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ESTRGN06",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "estrogen, progestin or Premarin on the current medication inventory"
+     },
+     {
+      "dataset": "*",
+      "variable": "PROGST06",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "estrogen, progestin or Premarin on the current medication inventory"
+     },
+     {
+      "dataset": "*",
+      "variable": "PREMAR06",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "estrogen, progestin or Premarin on the current medication inventory"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "MENOPS",
+      "element": "mcde-k03",
+      "verdict": "right",
+      "note": "age at menopause"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "HYSTR",
+      "element": "mcde-c07",
+      "verdict": "right",
+      "note": "hysterectomy"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "SURGER",
+      "element": "mcde-c07a",
+      "verdict": "right",
+      "note": "age at hysterectomy"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "OVARY",
+      "element": "mcde-c08",
+      "verdict": "right",
+      "note": "ovary removed; number removed"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "NOVARY",
+      "element": "mcde-c08",
+      "verdict": "right",
+      "note": "ovary removed; number removed"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "AGEOVA",
+      "element": "mcde-c08a",
+      "verdict": "right",
+      "note": "age ovary removed"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "ESTBL",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "estrogen use at baseline: never, former, current"
+     },
+     {
+      "dataset": "pht001452",
+      "variable": "ESTBLNC",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "estrogen use at baseline: never, former, current"
+     },
+     {
+      "dataset": "pht001488",
+      "variable": "PREMAR38",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "takes Premarin for hot flashes; takes estrogens or other female hormones"
+     },
+     {
+      "dataset": "pht001488",
+      "variable": "ESTROG38",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "takes Premarin for hot flashes; takes estrogens or other female hormones"
+     },
+     {
+      "dataset": "*",
+      "variable": "ESTROC39",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "currently taking estrogen or progestin"
+     },
+     {
+      "dataset": "*",
+      "variable": "ESTROC58",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "currently taking estrogen or progestin"
+     },
+     {
+      "dataset": "*",
+      "variable": "ESTROC59",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "currently taking estrogen or progestin"
+     },
+     {
+      "dataset": "*",
+      "variable": "PROGC39",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "currently taking estrogen or progestin"
+     },
+     {
+      "dataset": "*",
+      "variable": "PROGC58",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "currently taking estrogen or progestin"
+     },
+     {
+      "dataset": "*",
+      "variable": "PROGC59",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "currently taking estrogen or progestin"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECDAY39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECDAY58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECDAY59",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECMO39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECMO58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECYR58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECHOTF39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECHOTF58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECHOTF59",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECSX39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECSX58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECSX59",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECOSTE39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECOSTE58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECOSTE59",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECCHD39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECCHD58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECCHD59",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECOTH39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECOTH58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECOTH59",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECOSPC39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECOSPC58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECOSPC59",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "PCDAY39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "PCDAY58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "PCDAY59",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "PCMO39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "PCYR58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "days, months, years or reason of current estrogen or progestin use"
+     },
+     {
+      "dataset": "*",
+      "variable": "ESTROP39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "ESTROP58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EPDAY39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EPDAY58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EYR39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EYR58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EAGE39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EAGE58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EPYR58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EPMO39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EPMO58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EPHOTF39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EPHOTF58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EPSX39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EPSX58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EPOSTE39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EPOSTE58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EPCHD39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EPCHD58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EPOTH39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EPOTH58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EPOSPC39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EPOSPC58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "EPOSPC59",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "PROGP39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "PROGP58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "PPDAY39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "PPDAY58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "PYR39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "PYR58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "PAGE39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "PAGE58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "PPYR58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "PPMO39",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "*",
+      "variable": "PPMO58",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "past estrogen or progestin use and its details"
+     },
+     {
+      "dataset": "pht002536",
+      "variable": "ESP_menopause_status_baseline",
+      "element": "mcde-k01",
+      "verdict": "right",
+      "note": "menopause status"
+     },
+     {
+      "dataset": "pht002536",
+      "variable": "ESP_age_at_menopause",
+      "element": "mcde-k03",
+      "verdict": "right",
+      "note": "age at menopause"
+     },
+     {
+      "dataset": "pht002536",
+      "variable": "ESP_surgical_menopause",
+      "element": "mcde-k02",
+      "verdict": "right",
+      "note": "surgical menopause, yes or no"
+     },
+     {
+      "dataset": "pht002536",
+      "variable": "ESP_hormone_replacement_baseline",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "current hormone therapy, yes or no"
+     },
+     {
+      "dataset": "pht002536",
+      "variable": "ESP_bmi_baseline",
+      "element": "mcde-s50",
+      "verdict": "right",
+      "note": "BMI"
+     },
+     {
+      "dataset": "pht002536",
+      "variable": "ESP_weight_baseline",
+      "element": "mcde-s49",
+      "verdict": "right",
+      "note": "weight, kg"
+     },
+     {
+      "dataset": "pht002536",
+      "variable": "ESP_height_baseline",
+      "element": "mcde-s48",
+      "verdict": "right",
+      "note": "standing height, cm"
+     },
+     {
+      "dataset": "*",
+      "variable": "HEALT01",
+      "element": "mcde-c18",
+      "verdict": "right",
+      "note": "general health, excellent to poor"
+     },
+     {
+      "dataset": "pht001475",
+      "variable": "HLTH159",
+      "element": "mcde-c18",
+      "verdict": "right",
+      "note": "health in general, excellent to poor"
+     },
+     {
+      "dataset": "pht001476",
+      "variable": "GNHLTH32",
+      "element": "mcde-c18",
+      "verdict": "right",
+      "note": "general health, excellent to poor"
+     },
+     {
+      "dataset": "pht001488",
+      "variable": "HLTH137",
+      "element": "mcde-c18",
+      "verdict": "right",
+      "note": "health in general, excellent to poor"
+     },
+     {
+      "dataset": "*",
+      "variable": "RLHLTH01",
+      "element": "mcde-c18",
+      "verdict": "related",
+      "note": "health compared with others"
+     },
+     {
+      "dataset": "pht001476",
+      "variable": "CMHLTH32",
+      "element": "mcde-c18",
+      "verdict": "related",
+      "note": "health compared with others or with 6 months ago"
+     },
+     {
+      "dataset": "pht001476",
+      "variable": "CHHLTH32",
+      "element": "mcde-c18",
+      "verdict": "related",
+      "note": "health compared with others or with 6 months ago"
+     },
+     {
+      "dataset": "pht001488",
+      "variable": "HLTH237",
+      "element": "mcde-c18",
+      "verdict": "related",
+      "note": "health compared with others or with 6 months ago"
+     },
+     {
+      "dataset": "pht001488",
+      "variable": "HLTH337",
+      "element": "mcde-c18",
+      "verdict": "related",
+      "note": "health compared with others or with 6 months ago"
+     },
+     {
+      "dataset": "*",
+      "variable": "DEPRES05",
+      "element": "mcde-c19b",
+      "verdict": "right",
+      "note": "CES-D: felt depressed, past week"
+     },
+     {
+      "dataset": "*",
+      "variable": "DEPSCR05",
+      "element": "mcde-k05",
+      "verdict": "related",
+      "note": "CES-D total, not PHQ-2"
+     },
+     {
+      "dataset": "*",
+      "variable": "DEPRE137",
+      "element": "mcde-c19b",
+      "verdict": "related",
+      "note": "depression, yes or no"
+     },
+     {
+      "dataset": "*",
+      "variable": "DEPRE237",
+      "element": "mcde-c19b",
+      "verdict": "related",
+      "note": "depression, yes or no"
+     },
+     {
+      "dataset": "*",
+      "variable": "DEPRES37",
+      "element": "mcde-c19b",
+      "verdict": "related",
+      "note": "depression, yes or no"
+     },
+     {
+      "dataset": "*",
+      "variable": "DEPRE157",
+      "element": "mcde-c19b",
+      "verdict": "related",
+      "note": "depression, yes or no"
+     },
+     {
+      "dataset": "*",
+      "variable": "DEPRE257",
+      "element": "mcde-c19b",
+      "verdict": "related",
+      "note": "depression, yes or no"
+     },
+     {
+      "dataset": "*",
+      "variable": "DEPRES57",
+      "element": "mcde-c19b",
+      "verdict": "related",
+      "note": "depression, yes or no"
+     },
+     {
+      "dataset": "*",
+      "variable": "ANX137",
+      "element": "mcde-c19c",
+      "verdict": "related",
+      "note": "anxiety or nervous disorder, yes or no"
+     },
+     {
+      "dataset": "*",
+      "variable": "ANX237",
+      "element": "mcde-c19c",
+      "verdict": "related",
+      "note": "anxiety or nervous disorder, yes or no"
+     },
+     {
+      "dataset": "*",
+      "variable": "ANX157",
+      "element": "mcde-c19c",
+      "verdict": "related",
+      "note": "anxiety or nervous disorder, yes or no"
+     },
+     {
+      "dataset": "*",
+      "variable": "ANX257",
+      "element": "mcde-c19c",
+      "verdict": "related",
+      "note": "anxiety or nervous disorder, yes or no"
+     },
+     {
+      "dataset": "*",
+      "variable": "NERV01",
+      "element": "mcde-c19c",
+      "verdict": "related",
+      "note": "anxiety or nervous disorder, yes or no"
+     },
+     {
+      "dataset": "*",
+      "variable": "SEXUA137",
+      "element": "mcde-c16",
+      "verdict": "related",
+      "note": "sexual disorder or ability, not pain"
+     },
+     {
+      "dataset": "*",
+      "variable": "SEXUA237",
+      "element": "mcde-c16",
+      "verdict": "related",
+      "note": "sexual disorder or ability, not pain"
+     },
+     {
+      "dataset": "*",
+      "variable": "SEXUA157",
+      "element": "mcde-c16",
+      "verdict": "related",
+      "note": "sexual disorder or ability, not pain"
+     },
+     {
+      "dataset": "*",
+      "variable": "SEXUA257",
+      "element": "mcde-c16",
+      "verdict": "related",
+      "note": "sexual disorder or ability, not pain"
+     },
+     {
+      "dataset": "*",
+      "variable": "SEXREL59",
+      "element": "mcde-c16",
+      "verdict": "related",
+      "note": "sexual disorder or ability, not pain"
+     },
+     {
+      "dataset": "pht001490",
+      "variable": "WKURIN58",
+      "element": "mcde-c17",
+      "verdict": "related",
+      "note": "wakes at night to urinate, not urgency"
+     },
+     {
+      "dataset": "*",
+      "variable": "FEET01",
+      "element": "mcde-s48",
+      "verdict": "right",
+      "note": "height (feet and inches, or standing cm)"
+     },
+     {
+      "dataset": "*",
+      "variable": "INCHES01",
+      "element": "mcde-s48",
+      "verdict": "right",
+      "note": "height (feet and inches, or standing cm)"
+     },
+     {
+      "dataset": "*",
+      "variable": "STHT13",
+      "element": "mcde-s48",
+      "verdict": "right",
+      "note": "height (feet and inches, or standing cm)"
+     },
+     {
+      "dataset": "*",
+      "variable": "SITHT13",
+      "element": "mcde-s48",
+      "verdict": "related",
+      "note": "sitting height"
+     },
+     {
+      "dataset": "*",
+      "variable": "WEIGHT01",
+      "element": "mcde-s49",
+      "verdict": "right",
+      "note": "weight"
+     },
+     {
+      "dataset": "*",
+      "variable": "WEIGHT13",
+      "element": "mcde-s49",
+      "verdict": "right",
+      "note": "weight"
+     },
+     {
+      "dataset": "*",
+      "variable": "WEIGHT33",
+      "element": "mcde-s49",
+      "verdict": "right",
+      "note": "weight"
+     },
+     {
+      "dataset": "*",
+      "variable": "WGT5008",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight at age 50, as a teenager, or weight change"
+     },
+     {
+      "dataset": "*",
+      "variable": "WGT50",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight at age 50, as a teenager, or weight change"
+     },
+     {
+      "dataset": "*",
+      "variable": "WGT5058",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight at age 50, as a teenager, or weight change"
+     },
+     {
+      "dataset": "*",
+      "variable": "WEIGHT08",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight at age 50, as a teenager, or weight change"
+     },
+     {
+      "dataset": "*",
+      "variable": "WGTCH",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight at age 50, as a teenager, or weight change"
+     },
+     {
+      "dataset": "*",
+      "variable": "WEIGHT59",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight at age 50, as a teenager, or weight change"
+     },
+     {
+      "dataset": "*",
+      "variable": "WEIGHT38",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight at age 50, as a teenager, or weight change"
+     },
+     {
+      "dataset": "*",
+      "variable": "WEIGHT58",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight at age 50, as a teenager, or weight change"
+     },
+     {
+      "dataset": "*",
+      "variable": "WGTEEN",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight at age 50, as a teenager, or weight change"
+     },
+     {
+      "dataset": "*",
+      "variable": "BMI",
+      "element": "mcde-s50",
+      "verdict": "right",
+      "note": "BMI"
+     },
+     {
+      "dataset": "*",
+      "variable": "EAGE39",
+      "element": "mcde-c20",
+      "verdict": "related",
+      "note": "age stopped taking estrogen or progestin, not age first used"
+     },
+     {
+      "dataset": "*",
+      "variable": "EAGE58",
+      "element": "mcde-c20",
+      "verdict": "related",
+      "note": "age stopped taking estrogen or progestin, not age first used"
+     },
+     {
+      "dataset": "*",
+      "variable": "PAGE39",
+      "element": "mcde-c20",
+      "verdict": "related",
+      "note": "age stopped taking estrogen or progestin, not age first used"
+     },
+     {
+      "dataset": "*",
+      "variable": "PAGE58",
+      "element": "mcde-c20",
+      "verdict": "related",
+      "note": "age stopped taking estrogen or progestin, not age first used"
+     }
+    ]
+   },
+   {
+    "study": "phs001238.v2.p1",
+    "name": "Genetic Epidemiology Network of Arteriopathy (GENOA)",
+    "selection": "Every dictionary.",
+    "dictionaries": [
+     {
+      "file": "phs001238.v2.pht006028.v2.GENOA_Subject.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006028.v2.GENOA_Subject.data_dict.xml",
+      "variables": 2
+     },
+     {
+      "file": "phs001238.v2.pht006029.v2.GENOA_Pedigree.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006029.v2.GENOA_Pedigree.data_dict.xml",
+      "variables": 6
+     },
+     {
+      "file": "phs001238.v2.pht006030.v1.GENOA_AfricanAmerican_CKD_Exam.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006030.v1.GENOA_AfricanAmerican_CKD_Exam.data_dict.xml",
+      "variables": 25
+     },
+     {
+      "file": "phs001238.v2.pht006031.v1.GENOA_AfricanAmerican_CKD_Labs.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006031.v1.GENOA_AfricanAmerican_CKD_Labs.data_dict.xml",
+      "variables": 9
+     },
+     {
+      "file": "phs001238.v2.pht006032.v1.GENOA_AfricanAmerican_CKD_Medications.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006032.v1.GENOA_AfricanAmerican_CKD_Medications.data_dict.xml",
+      "variables": 5
+     },
+     {
+      "file": "phs001238.v2.pht006033.v1.GENOA_AfricanAmerican_CKD_SubjectHistory.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006033.v1.GENOA_AfricanAmerican_CKD_SubjectHistory.data_dict.xml",
+      "variables": 8
+     },
+     {
+      "file": "phs001238.v2.pht006034.v1.GENOA_AfricanAmerican_JacksonCAC_Exam.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006034.v1.GENOA_AfricanAmerican_JacksonCAC_Exam.data_dict.xml",
+      "variables": 22
+     },
+     {
+      "file": "phs001238.v2.pht006035.v1.GENOA_AfricanAmerican_JacksonCAC_FamilyHistory.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006035.v1.GENOA_AfricanAmerican_JacksonCAC_FamilyHistory.data_dict.xml",
+      "variables": 47
+     },
+     {
+      "file": "phs001238.v2.pht006036.v1.GENOA_AfricanAmerican_JacksonCAC_LabData.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006036.v1.GENOA_AfricanAmerican_JacksonCAC_LabData.data_dict.xml",
+      "variables": 13
+     },
+     {
+      "file": "phs001238.v2.pht006037.v1.GENOA_AfricanAmerican_JacksonCAC_Medications.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006037.v1.GENOA_AfricanAmerican_JacksonCAC_Medications.data_dict.xml",
+      "variables": 9
+     },
+     {
+      "file": "phs001238.v2.pht006038.v1.GENOA_AfricanAmerican_JacksonCAC_SubjectHistory.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006038.v1.GENOA_AfricanAmerican_JacksonCAC_SubjectHistory.data_dict.xml",
+      "variables": 88
+     },
+     {
+      "file": "phs001238.v2.pht006039.v1.GENOA_AfricanAmerican_Phase1_Exam.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006039.v1.GENOA_AfricanAmerican_Phase1_Exam.data_dict.xml",
+      "variables": 31
+     },
+     {
+      "file": "phs001238.v2.pht006040.v1.GENOA_AfricanAmerican_Phase1_FamilyHistory.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006040.v1.GENOA_AfricanAmerican_Phase1_FamilyHistory.data_dict.xml",
+      "variables": 35
+     },
+     {
+      "file": "phs001238.v2.pht006041.v1.GENOA_AfricanAmerican_Phase1_LabData.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006041.v1.GENOA_AfricanAmerican_Phase1_LabData.data_dict.xml",
+      "variables": 12
+     },
+     {
+      "file": "phs001238.v2.pht006042.v1.GENOA_AfricanAmerican_Phase1_Medications.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006042.v1.GENOA_AfricanAmerican_Phase1_Medications.data_dict.xml",
+      "variables": 8
+     },
+     {
+      "file": "phs001238.v2.pht006043.v1.GENOA_AfricanAmerican_Phase1_SubjectHistory.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006043.v1.GENOA_AfricanAmerican_Phase1_SubjectHistory.data_dict.xml",
+      "variables": 62
+     },
+     {
+      "file": "phs001238.v2.pht006044.v1.GENOA_AfricanAmerican_Phase2_Brain.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006044.v1.GENOA_AfricanAmerican_Phase2_Brain.data_dict.xml",
+      "variables": 10
+     },
+     {
+      "file": "phs001238.v2.pht006045.v1.GENOA_AfricanAmerican_Phase2_ECHO.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006045.v1.GENOA_AfricanAmerican_Phase2_ECHO.data_dict.xml",
+      "variables": 94
+     },
+     {
+      "file": "phs001238.v2.pht006046.v1.GENOA_AfricanAmerican_Phase2_Exam.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006046.v1.GENOA_AfricanAmerican_Phase2_Exam.data_dict.xml",
+      "variables": 35
+     },
+     {
+      "file": "phs001238.v2.pht006047.v1.GENOA_AfricanAmerican_Phase2_FamilyHistory.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006047.v1.GENOA_AfricanAmerican_Phase2_FamilyHistory.data_dict.xml",
+      "variables": 47
+     },
+     {
+      "file": "phs001238.v2.pht006048.v1.GENOA_AfricanAmerican_Phase2_LabData.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006048.v1.GENOA_AfricanAmerican_Phase2_LabData.data_dict.xml",
+      "variables": 18
+     },
+     {
+      "file": "phs001238.v2.pht006049.v1.GENOA_AfricanAmerican_Phase2_Medications.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006049.v1.GENOA_AfricanAmerican_Phase2_Medications.data_dict.xml",
+      "variables": 9
+     },
+     {
+      "file": "phs001238.v2.pht006050.v1.GENOA_AfricanAmerican_Phase2_SubjectHistory.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006050.v1.GENOA_AfricanAmerican_Phase2_SubjectHistory.data_dict.xml",
+      "variables": 100
+     },
+     {
+      "file": "phs001238.v2.pht006648.v2.GENOA_Sample.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006648.v2.GENOA_Sample.data_dict.xml",
+      "variables": 3
+     },
+     {
+      "file": "phs001238.v2.pht006649.v1.GENOA_EuropeanAmerican_CKD_Exam.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006649.v1.GENOA_EuropeanAmerican_CKD_Exam.data_dict.xml",
+      "variables": 25
+     },
+     {
+      "file": "phs001238.v2.pht006650.v1.GENOA_EuropeanAmerican_CKD_Labs.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006650.v1.GENOA_EuropeanAmerican_CKD_Labs.data_dict.xml",
+      "variables": 9
+     },
+     {
+      "file": "phs001238.v2.pht006651.v1.GENOA_EuropeanAmerican_CKD_Medications.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006651.v1.GENOA_EuropeanAmerican_CKD_Medications.data_dict.xml",
+      "variables": 5
+     },
+     {
+      "file": "phs001238.v2.pht006652.v1.GENOA_EuropeanAmerican_CKD_SubjectHistory.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006652.v1.GENOA_EuropeanAmerican_CKD_SubjectHistory.data_dict.xml",
+      "variables": 8
+     },
+     {
+      "file": "phs001238.v2.pht006653.v1.GENOA_EuropeanAmerican_Phase1_Exam.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006653.v1.GENOA_EuropeanAmerican_Phase1_Exam.data_dict.xml",
+      "variables": 31
+     },
+     {
+      "file": "phs001238.v2.pht006654.v1.GENOA_EuropeanAmerican_Phase1_FamilyHistory.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006654.v1.GENOA_EuropeanAmerican_Phase1_FamilyHistory.data_dict.xml",
+      "variables": 35
+     },
+     {
+      "file": "phs001238.v2.pht006655.v1.GENOA_EuropeanAmerican_Phase1_LabData.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006655.v1.GENOA_EuropeanAmerican_Phase1_LabData.data_dict.xml",
+      "variables": 12
+     },
+     {
+      "file": "phs001238.v2.pht006656.v1.GENOA_EuropeanAmerican_Phase1_Medications.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006656.v1.GENOA_EuropeanAmerican_Phase1_Medications.data_dict.xml",
+      "variables": 8
+     },
+     {
+      "file": "phs001238.v2.pht006657.v1.GENOA_EuropeanAmerican_Phase1_SubjectHistory.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006657.v1.GENOA_EuropeanAmerican_Phase1_SubjectHistory.data_dict.xml",
+      "variables": 62
+     },
+     {
+      "file": "phs001238.v2.pht006658.v1.GENOA_EuropeanAmerican_Phase2_Brain.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006658.v1.GENOA_EuropeanAmerican_Phase2_Brain.data_dict.xml",
+      "variables": 14
+     },
+     {
+      "file": "phs001238.v2.pht006659.v1.GENOA_EuropeanAmerican_Phase2_Exam.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006659.v1.GENOA_EuropeanAmerican_Phase2_Exam.data_dict.xml",
+      "variables": 37
+     },
+     {
+      "file": "phs001238.v2.pht006660.v1.GENOA_EuropeanAmerican_Phase2_FamilyHistory.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006660.v1.GENOA_EuropeanAmerican_Phase2_FamilyHistory.data_dict.xml",
+      "variables": 47
+     },
+     {
+      "file": "phs001238.v2.pht006661.v1.GENOA_EuropeanAmerican_Phase2_LabData.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006661.v1.GENOA_EuropeanAmerican_Phase2_LabData.data_dict.xml",
+      "variables": 18
+     },
+     {
+      "file": "phs001238.v2.pht006662.v1.GENOA_EuropeanAmerican_Phase2_Medications.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006662.v1.GENOA_EuropeanAmerican_Phase2_Medications.data_dict.xml",
+      "variables": 9
+     },
+     {
+      "file": "phs001238.v2.pht006663.v1.GENOA_EuropeanAmerican_Phase2_SubjectHistory.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006663.v1.GENOA_EuropeanAmerican_Phase2_SubjectHistory.data_dict.xml",
+      "variables": 100
+     },
+     {
+      "file": "phs001238.v2.pht006664.v1.GENOA_GWAS_Sample_Attributes.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006664.v1.GENOA_GWAS_Sample_Attributes.data_dict.xml",
+      "variables": 4
+     }
+    ],
+    "answer_key": [
+     {
+      "dataset": "*",
+      "variable": "MENOP",
+      "element": "mcde-k01",
+      "verdict": "right",
+      "note": "reached menopause, yes or no"
+     },
+     {
+      "dataset": "*",
+      "variable": "MENONAT",
+      "element": "mcde-k02",
+      "verdict": "right",
+      "note": "menopause natural or from surgery, radiation or chemotherapy"
+     },
+     {
+      "dataset": "*",
+      "variable": "MENOSURG",
+      "element": "mcde-k02",
+      "verdict": "right",
+      "note": "menopause natural or from surgery, radiation or chemotherapy"
+     },
+     {
+      "dataset": "*",
+      "variable": "MENORAD",
+      "element": "mcde-k02",
+      "verdict": "right",
+      "note": "menopause natural or from surgery, radiation or chemotherapy"
+     },
+     {
+      "dataset": "*",
+      "variable": "MENOCHEMO",
+      "element": "mcde-k02",
+      "verdict": "right",
+      "note": "menopause natural or from surgery, radiation or chemotherapy"
+     },
+     {
+      "dataset": "*",
+      "variable": "MENO_OTHER",
+      "element": "mcde-k02",
+      "verdict": "right",
+      "note": "menopause natural or from surgery, radiation or chemotherapy"
+     },
+     {
+      "dataset": "*",
+      "variable": "NSR",
+      "element": "mcde-k02",
+      "verdict": "right",
+      "note": "menopause natural or from surgery, radiation or chemotherapy"
+     },
+     {
+      "dataset": "*",
+      "variable": "MENONAT",
+      "element": "mcde-c06",
+      "verdict": "right",
+      "note": "menopause natural or from surgery, radiation or chemotherapy"
+     },
+     {
+      "dataset": "*",
+      "variable": "MENOSURG",
+      "element": "mcde-c06",
+      "verdict": "right",
+      "note": "menopause natural or from surgery, radiation or chemotherapy"
+     },
+     {
+      "dataset": "*",
+      "variable": "MENORAD",
+      "element": "mcde-c06",
+      "verdict": "right",
+      "note": "menopause natural or from surgery, radiation or chemotherapy"
+     },
+     {
+      "dataset": "*",
+      "variable": "MENOCHEMO",
+      "element": "mcde-c06",
+      "verdict": "right",
+      "note": "menopause natural or from surgery, radiation or chemotherapy"
+     },
+     {
+      "dataset": "*",
+      "variable": "MENO_OTHER",
+      "element": "mcde-c06",
+      "verdict": "right",
+      "note": "menopause natural or from surgery, radiation or chemotherapy"
+     },
+     {
+      "dataset": "*",
+      "variable": "NSR",
+      "element": "mcde-c06",
+      "verdict": "right",
+      "note": "menopause natural or from surgery, radiation or chemotherapy"
+     },
+     {
+      "dataset": "*",
+      "variable": "MENO_YR",
+      "element": "mcde-c03",
+      "verdict": "right",
+      "note": "year reached menopause: the year of the last period, no month"
+     },
+     {
+      "dataset": "*",
+      "variable": "MENO_YR",
+      "element": "mcde-k03",
+      "verdict": "related",
+      "note": "a year, not an age"
+     },
+     {
+      "dataset": "*",
+      "variable": "MENO_YR",
+      "element": "mcde-k04",
+      "verdict": "related",
+      "note": "a year, not years since"
+     },
+     {
+      "dataset": "*",
+      "variable": "MENO_AGE",
+      "element": "mcde-k03",
+      "verdict": "right",
+      "note": "age reached menopause"
+     },
+     {
+      "dataset": "*",
+      "variable": "HOR_EST",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "hormone or estrogen therapy in the last month"
+     },
+     {
+      "dataset": "*",
+      "variable": "HEIGHT",
+      "element": "mcde-s48",
+      "verdict": "right",
+      "note": "height"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECHO_HT",
+      "element": "mcde-s48",
+      "verdict": "right",
+      "note": "height"
+     },
+     {
+      "dataset": "*",
+      "variable": "BIRTHC",
+      "element": "mcde-c21",
+      "verdict": "right",
+      "note": "pills, shots or implants for birth control in the last month"
+     },
+     {
+      "dataset": "*",
+      "variable": "WEIGHT",
+      "element": "mcde-s49",
+      "verdict": "right",
+      "note": "weight"
+     },
+     {
+      "dataset": "*",
+      "variable": "ECHO_WT",
+      "element": "mcde-s49",
+      "verdict": "right",
+      "note": "weight"
+     }
+    ]
+   },
+   {
+    "study": "phs000810.v2.p2",
+    "name": "Hispanic Community Health Study / Study of Latinos (HCHS/SOL)",
+    "selection": "Every dictionary.",
+    "dictionaries": [
+     {
+      "file": "phs000810.v2.pht004713.v2.HCHS_SOL_Cohort_Subject.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000810/phs000810.v2.p2/pheno_variable_summaries/phs000810.v2.pht004713.v2.HCHS_SOL_Cohort_Subject.data_dict.xml",
+      "variables": 5
+     },
+     {
+      "file": "phs000810.v2.pht004714.v2.HCHS_SOL_Cohort_Sample.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000810/phs000810.v2.p2/pheno_variable_summaries/phs000810.v2.pht004714.v2.HCHS_SOL_Cohort_Sample.data_dict.xml",
+      "variables": 3
+     },
+     {
+      "file": "phs000810.v2.pht004715.v2.HCHS_SOL_Cohort_Subject_Phenotypes.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000810/phs000810.v2.p2/pheno_variable_summaries/phs000810.v2.pht004715.v2.HCHS_SOL_Cohort_Subject_Phenotypes.data_dict.xml",
+      "variables": 1563
+     },
+     {
+      "file": "phs000810.v2.pht004716.v2.PAGE_CALiCo_SOL_Sample_Attributes.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000810/phs000810.v2.p2/pheno_variable_summaries/phs000810.v2.pht004716.v2.PAGE_CALiCo_SOL_Sample_Attributes.data_dict.xml",
+      "variables": 7
+     },
+     {
+      "file": "phs000810.v2.pht004717.v2.HCHS_SOL_Ola_Sample_Attributes.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000810/phs000810.v2.p2/pheno_variable_summaries/phs000810.v2.pht004717.v2.HCHS_SOL_Ola_Sample_Attributes.data_dict.xml",
+      "variables": 5
+     }
+    ],
+    "answer_key": [
+     {
+      "dataset": "pht004715",
+      "variable": "MHEA28",
+      "element": "mcde-c02",
+      "verdict": "right",
+      "note": "currently has menstrual periods"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MHEA28",
+      "element": "mcde-k01",
+      "verdict": "related",
+      "note": "periods now, not stated menopause"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MHEA29",
+      "element": "mcde-c07",
+      "verdict": "right",
+      "note": "hysterectomy ever, with or without both ovaries"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MHEA29",
+      "element": "mcde-c08",
+      "verdict": "related",
+      "note": "both ovaries removed with the hysterectomy only"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MHEA30",
+      "element": "mcde-c07a",
+      "verdict": "right",
+      "note": "age at hysterectomy"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MHEA31",
+      "element": "mcde-k01",
+      "verdict": "right",
+      "note": "menopause reached"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MHEA32",
+      "element": "mcde-k03",
+      "verdict": "right",
+      "note": "age menopause reached; age at natural menopause"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MENO_C",
+      "element": "mcde-k03",
+      "verdict": "right",
+      "note": "age menopause reached; age at natural menopause"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MHEA38",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "female hormones now (not birth control); hormone therapy, estrogen or progestin on the medication list"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MHEA39",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "female hormones now (not birth control); hormone therapy, estrogen or progestin on the medication list"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MED_CURRENT_HRT",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "female hormones now (not birth control); hormone therapy, estrogen or progestin on the medication list"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MED_ESTROGENS",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "female hormones now (not birth control); hormone therapy, estrogen or progestin on the medication list"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MED_ESTROGEN_COMBO",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "female hormones now (not birth control); hormone therapy, estrogen or progestin on the medication list"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MED_PROGESTINS",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "female hormones now (not birth control); hormone therapy, estrogen or progestin on the medication list"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "WBEA3",
+      "element": "mcde-c19b",
+      "verdict": "right",
+      "note": "CES-D: felt depressed"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "CESD10",
+      "element": "mcde-k05",
+      "verdict": "related",
+      "note": "CES-D 10 score, not PHQ-2"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "STAI10",
+      "element": "mcde-k06",
+      "verdict": "related",
+      "note": "STAI 10 score, not GAD-2"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "HEIGHT",
+      "element": "mcde-s48",
+      "verdict": "right",
+      "note": "height, cm"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "WHEA2A",
+      "element": "mcde-s48",
+      "verdict": "related",
+      "note": "height at age 21"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "WHEA2B",
+      "element": "mcde-s48",
+      "verdict": "related",
+      "note": "height at age 21"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "WHEA2C",
+      "element": "mcde-s48",
+      "verdict": "related",
+      "note": "height at age 21"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "WHEA2A_CM",
+      "element": "mcde-s48",
+      "verdict": "related",
+      "note": "height at age 21"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "ANTA4",
+      "element": "mcde-s49",
+      "verdict": "right",
+      "note": "measured or self-reported weight"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "ANTA3A",
+      "element": "mcde-s49",
+      "verdict": "right",
+      "note": "measured or self-reported weight"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "ANTA3A_KG",
+      "element": "mcde-s49",
+      "verdict": "right",
+      "note": "measured or self-reported weight"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "WHEA3A",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight at an earlier age, or weight change"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "WHEA4A",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight at an earlier age, or weight change"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "WHEA5A",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight at an earlier age, or weight change"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "WHEA3A_KG",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight at an earlier age, or weight change"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "WHEA4A_KG",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight at an earlier age, or weight change"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "WHEA5A_KG",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight at an earlier age, or weight change"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "WHEA6A",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight at an earlier age, or weight change"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "WHEA6A_KG",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight at an earlier age, or weight change"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "WHEA7",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight at an earlier age, or weight change"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "WHEA8",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight at an earlier age, or weight change"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "BMI",
+      "element": "mcde-s50",
+      "verdict": "right",
+      "note": "BMI"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MHEA37",
+      "element": "mcde-c21",
+      "verdict": "right",
+      "note": "birth control medication; contraceptives on the medication list"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "MED_CONTRACEPTIVES",
+      "element": "mcde-c21",
+      "verdict": "right",
+      "note": "birth control medication; contraceptives on the medication list"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "BMIGRP_C4",
+      "element": "mcde-s50",
+      "verdict": "related",
+      "note": "BMI group"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "BMIGRP_C6",
+      "element": "mcde-s50",
+      "verdict": "related",
+      "note": "BMI group"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "AGG_PHYS",
+      "element": "mcde-c18",
+      "verdict": "related",
+      "note": "SF-12 summary score"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "AGG_MENT",
+      "element": "mcde-c18",
+      "verdict": "related",
+      "note": "SF-12 summary score"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "SOL_WHI_STRESS_SUM",
+      "element": "mcde-s130",
+      "verdict": "related",
+      "note": "stress score, 13 items"
+     },
+     {
+      "dataset": "pht004715",
+      "variable": "WHIIRS",
+      "element": "mcde-c14",
+      "verdict": "related",
+      "note": "insomnia score, not menopause symptoms"
+     }
+    ]
+   },
+   {
+    "study": "phs000284.v2.p1",
+    "name": "Cleveland Family Study (CFS)",
+    "selection": "Every dictionary.",
+    "dictionaries": [
+     {
+      "file": "phs000284.v2.pht001899.v2.CFS_CARe_Subject.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000284/phs000284.v2.p1/pheno_variable_summaries/phs000284.v2.pht001899.v2.CFS_CARe_Subject.data_dict.xml",
+      "variables": 4
+     },
+     {
+      "file": "phs000284.v2.pht001900.v2.CFS_CARe_Pedigree.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000284/phs000284.v2.p1/pheno_variable_summaries/phs000284.v2.pht001900.v2.CFS_CARe_Pedigree.data_dict.xml",
+      "variables": 6
+     },
+     {
+      "file": "phs000284.v2.pht001901.v1.CFS_CARe_Sample.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000284/phs000284.v2.p1/pheno_variable_summaries/phs000284.v2.pht001901.v1.CFS_CARe_Sample.data_dict.xml",
+      "variables": 5
+     },
+     {
+      "file": "phs000284.v2.pht001902.v1.CFS_CARe_Subject_Phenotypes.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000284/phs000284.v2.p1/pheno_variable_summaries/phs000284.v2.pht001902.v1.CFS_CARe_Subject_Phenotypes.data_dict.xml",
+      "variables": 2318
+     },
+     {
+      "file": "phs000284.v2.pht001903.v1.CFS_CARe_ECG.data_dict.xml",
+      "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000284/phs000284.v2.p1/pheno_variable_summaries/phs000284.v2.pht001903.v1.CFS_CARe_ECG.data_dict.xml",
+      "variables": 6
+     }
+    ],
+    "answer_key": [
+     {
+      "dataset": "pht001902",
+      "variable": "MENOPAUS",
+      "element": "mcde-k01",
+      "verdict": "right",
+      "note": "reached menopause; post-menopausal; periods stopped permanently"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "pmp",
+      "element": "mcde-k01",
+      "verdict": "right",
+      "note": "reached menopause; post-menopausal; periods stopped permanently"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "PERSTOP",
+      "element": "mcde-k01",
+      "verdict": "right",
+      "note": "reached menopause; post-menopausal; periods stopped permanently"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "AGEMENP",
+      "element": "mcde-k03",
+      "verdict": "right",
+      "note": "age at menopause; age natural periods ceased"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "AGESTOP",
+      "element": "mcde-k03",
+      "verdict": "right",
+      "note": "age at menopause; age natural periods ceased"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "SURGERY",
+      "element": "mcde-c06",
+      "verdict": "right",
+      "note": "periods stopped from surgery, chemotherapy or naturally"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "RADCHEMO",
+      "element": "mcde-c06",
+      "verdict": "right",
+      "note": "periods stopped from surgery, chemotherapy or naturally"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "NATURAL",
+      "element": "mcde-c06",
+      "verdict": "right",
+      "note": "periods stopped from surgery, chemotherapy or naturally"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "SURGERY",
+      "element": "mcde-k02",
+      "verdict": "right",
+      "note": "periods stopped from surgery, chemotherapy or naturally"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "RADCHEMO",
+      "element": "mcde-k02",
+      "verdict": "right",
+      "note": "periods stopped from surgery, chemotherapy or naturally"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "NATURAL",
+      "element": "mcde-k02",
+      "verdict": "right",
+      "note": "periods stopped from surgery, chemotherapy or naturally"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "OVARIES",
+      "element": "mcde-c08",
+      "verdict": "right",
+      "note": "ovaries removed"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "N1OVREM",
+      "element": "mcde-c08",
+      "verdict": "right",
+      "note": "ovaries removed"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "N2OVREM",
+      "element": "mcde-c08",
+      "verdict": "right",
+      "note": "ovaries removed"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "UTERGONE",
+      "element": "mcde-c07",
+      "verdict": "right",
+      "note": "uterus removed after natural menopause"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "NATSURNO",
+      "element": "mcde-c07",
+      "verdict": "related",
+      "note": "no surgery after natural menopause"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "NATSURNO",
+      "element": "mcde-c08",
+      "verdict": "related",
+      "note": "no surgery after natural menopause"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "PROGNOW",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "still takes hormones; Premarin, Estrace, Estratest or hormone therapy on the medication list; progesterone in the last 3 days"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "PREMARIN",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "still takes hormones; Premarin, Estrace, Estratest or hormone therapy on the medication list; progesterone in the last 3 days"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "ESTRACE",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "still takes hormones; Premarin, Estrace, Estratest or hormone therapy on the medication list; progesterone in the last 3 days"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "ESTRATE",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "still takes hormones; Premarin, Estrace, Estratest or hormone therapy on the medication list; progesterone in the last 3 days"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "hrtx",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "still takes hormones; Premarin, Estrace, Estratest or hormone therapy on the medication list; progesterone in the last 3 days"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "PROG3DY",
+      "element": "mcde-c09",
+      "verdict": "right",
+      "note": "still takes hormones; Premarin, Estrace, Estratest or hormone therapy on the medication list; progesterone in the last 3 days"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "PROG",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "ever, past-year or unspecified hormone use"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "OTHHPILL",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "ever, past-year or unspecified hormone use"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "PROGYR",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "ever, past-year or unspecified hormone use"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "HORMONES",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "ever, past-year or unspecified hormone use"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "YRSHORMO",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "ever, past-year or unspecified hormone use"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "OTHESTRO",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "ever, past-year or unspecified hormone use"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "OTHPROG",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "ever, past-year or unspecified hormone use"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "PREMPROB",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "ever, past-year or unspecified hormone use"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "SPECEST",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "ever, past-year or unspecified hormone use"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "SPECPROG",
+      "element": "mcde-c09",
+      "verdict": "related",
+      "note": "ever, past-year or unspecified hormone use"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "PATCHEST",
+      "element": "mcde-c10",
+      "verdict": "right",
+      "note": "ever used patch or vaginal estrogen: a route"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "VAGESTRO",
+      "element": "mcde-c10",
+      "verdict": "right",
+      "note": "ever used patch or vaginal estrogen: a route"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "VAGINAL",
+      "element": "mcde-c10",
+      "verdict": "right",
+      "note": "ever used patch or vaginal estrogen: a route"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "LSTMENS",
+      "element": "mcde-c03",
+      "verdict": "related",
+      "note": "time since last period in bands to 6 months, not a date"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "LASTMENS",
+      "element": "mcde-c03",
+      "verdict": "related",
+      "note": "time since last period in bands to 6 months, not a date"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "LSTMENS",
+      "element": "mcde-c02",
+      "verdict": "related",
+      "note": "bands stop at 6 months; menstruating at the visit"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "LASTMENS",
+      "element": "mcde-c02",
+      "verdict": "related",
+      "note": "bands stop at 6 months; menstruating at the visit"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "MENSNOW",
+      "element": "mcde-c02",
+      "verdict": "related",
+      "note": "bands stop at 6 months; menstruating at the visit"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "DAYCYCL",
+      "element": "mcde-c04",
+      "verdict": "related",
+      "note": "days between periods, not a change"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "CDSWEATS",
+      "element": "mcde-c12",
+      "verdict": "related",
+      "note": "cold sweats in bed, how often"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "DEPRSLP",
+      "element": "mcde-c19b",
+      "verdict": "related",
+      "note": "lies awake depressed; depression, yes or no"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "DEPRESS",
+      "element": "mcde-c19b",
+      "verdict": "related",
+      "note": "lies awake depressed; depression, yes or no"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "DEPDIAG",
+      "element": "mcde-c19b",
+      "verdict": "related",
+      "note": "lies awake depressed; depression, yes or no"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "DEPPRES",
+      "element": "mcde-c19b",
+      "verdict": "related",
+      "note": "lies awake depressed; depression, yes or no"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "ANXDIAG",
+      "element": "mcde-c19c",
+      "verdict": "related",
+      "note": "anxiety diagnosed"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "MOSQ1",
+      "element": "mcde-c18",
+      "verdict": "right",
+      "note": "SF-36 general health item, excellent to poor"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "PR",
+      "element": "mcde-c18",
+      "verdict": "related",
+      "note": "general health scale score or health transition item"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "PP",
+      "element": "mcde-c18",
+      "verdict": "related",
+      "note": "general health scale score or health transition item"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "sf36_rawgh",
+      "element": "mcde-c18",
+      "verdict": "related",
+      "note": "general health scale score or health transition item"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "sf36_gh",
+      "element": "mcde-c18",
+      "verdict": "related",
+      "note": "general health scale score or health transition item"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "GH",
+      "element": "mcde-c18",
+      "verdict": "related",
+      "note": "general health scale score or health transition item"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "ghraw",
+      "element": "mcde-c18",
+      "verdict": "related",
+      "note": "general health scale score or health transition item"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "MOSQ2",
+      "element": "mcde-c18",
+      "verdict": "related",
+      "note": "general health scale score or health transition item"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "CHGR",
+      "element": "mcde-c18",
+      "verdict": "related",
+      "note": "general health scale score or health transition item"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "wtkg",
+      "element": "mcde-s49",
+      "verdict": "right",
+      "note": "weight, kg"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "WHTKG",
+      "element": "mcde-s49",
+      "verdict": "right",
+      "note": "weight, kg"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "WEIGHT3",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight 3 months ago, or weight change"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "DIFFWGT",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight 3 months ago, or weight change"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "WGTGAIN",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight 3 months ago, or weight change"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "WGTLOST",
+      "element": "mcde-s49",
+      "verdict": "related",
+      "note": "weight 3 months ago, or weight change"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "htcm",
+      "element": "mcde-s48",
+      "verdict": "right",
+      "note": "height, cm"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "bmi",
+      "element": "mcde-s50",
+      "verdict": "right",
+      "note": "BMI"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "BCONTROL",
+      "element": "mcde-c21",
+      "verdict": "right",
+      "note": "birth control on the medication list"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "OTHHPILL",
+      "element": "mcde-c21",
+      "verdict": "related",
+      "note": "other hormones or birth control pills together"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "OTHPILSP",
+      "element": "mcde-c21",
+      "verdict": "related",
+      "note": "other hormones or birth control pills together"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "lnbmi",
+      "element": "mcde-s50",
+      "verdict": "related",
+      "note": "log BMI; BMI 30 or more"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "bmige30",
+      "element": "mcde-s50",
+      "verdict": "related",
+      "note": "log BMI; BMI 30 or more"
+     },
+     {
+      "dataset": "pht001902",
+      "variable": "birthyr_interval",
+      "element": "mcde-c01",
+      "verdict": "related",
+      "note": "birth year in intervals"
+     }
+    ]
+   }
+  ]
  }
 }
