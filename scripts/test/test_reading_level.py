@@ -30,16 +30,13 @@ assert build.question_text({"group": {"stem": "Over the last 2 weeks:"}, "questi
     "Over the last 2 weeks: Feeling down?"
 
 
-def sentences(parts):
-    parts = [p.strip() for p in parts if p and p.strip()]
-    return " ".join(p if p[-1] in ".?!:" else p + "." for p in parts)
-
-
 def grade(e):
-    """(grade, stem grade, answer grade or None) for one element."""
-    stem = build.reading_grade(sentences([build.question_text(e), e.get("help")]))
-    answers = build.reading_grade(sentences([a["label"] for a in e["answers"]])) if e.get("answers") else None
-    return max(g for g in (stem, answers) if g is not None), stem, answers
+    """(grade, stem grade, answer grade or None) for one element; the grade is the one build.py publishes."""
+    stem = build.reading_grade(" ".join(p if p[-1] in ".?!:" else p + "." for p in
+                                        [q.strip() for q in (build.question_text(e), e.get("help")) if q and q.strip()]))
+    answers = build.reading_grade(" ".join(a["label"].strip() + ("" if a["label"].strip()[-1] in ".?!:" else ".")
+                                           for a in e["answers"])) if e.get("answers") else None
+    return build.element_grade(e), stem, answers
 
 
 # Answers count: a plain stem with hard answers scores as hard.

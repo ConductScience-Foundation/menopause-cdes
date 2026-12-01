@@ -101,6 +101,18 @@ def question_text(e):
     return " ".join(x for x in (e.get("group", {}).get("stem"), e.get("question")) if x)
 
 
+def element_grade(e):
+    """Grade of what the respondent reads: the harder of the stem (instruction, question, help) and the answer list,
+    each answer label read as its own sentence, so a plain question cannot hide hard answers."""
+    def sentences(parts):
+        parts = [p.strip() for p in parts if p and p.strip()]
+        return " ".join(p if p[-1] in ".?!:" else p + "." for p in parts)
+    stem = reading_grade(sentences([question_text(e), e.get("help")]))
+    answers = reading_grade(sentences([a["label"] for a in e["answers"]])) if e.get("answers") else None
+    grades = [g for g in (stem, answers) if g is not None]
+    return max(grades) if grades else None
+
+
 # ---------------- Branching ----------------
 def redcap_logic(show_if, by_id):
     behavior, conds = mcde.conditions(show_if)
@@ -559,7 +571,7 @@ def outputs():
     add_crosswalk(elements)
     for e in elements:
         if e["type"] not in ("computed", "reference") and e["source"]["wording"] != "none":
-            e["reading_grade"] = reading_grade(question_text(e))
+            e["reading_grade"] = element_grade(e)
     version = mcde.version()
     files = {}
     files["exports/redcap/menopause-cdes-redcap.csv"] = write_csv(redcap_rows(elements), REDCAP_HEADER)

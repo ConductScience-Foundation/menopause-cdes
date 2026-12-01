@@ -234,7 +234,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 0.0
+   "reading_grade": 2.1
   },
   {
    "id": "mcde-c02",
@@ -517,7 +517,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 4.0
+   "reading_grade": 7.2
   },
   {
    "id": "mcde-c03",
@@ -662,7 +662,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 2.6
+   "reading_grade": 2.5
   },
   {
    "id": "mcde-c04",
@@ -776,7 +776,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 5.2
+   "reading_grade": 5.0
   },
   {
    "id": "mcde-c05",
@@ -1215,7 +1215,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 1.5
+   "reading_grade": 9.7
   },
   {
    "id": "mcde-c07",
@@ -1889,7 +1889,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 2.5
+   "reading_grade": 5.4
   },
   {
    "id": "mcde-c08a",
@@ -2315,7 +2315,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 8.0
+   "reading_grade": 6.4
   },
   {
    "id": "mcde-c10",
@@ -2771,7 +2771,7 @@
     "data-tiering"
    ],
    "crosswalk": null,
-   "reading_grade": 3.0
+   "reading_grade": 9.5
   },
   {
    "id": "mcde-c12",
@@ -2844,7 +2844,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 4.2
+   "reading_grade": 2.4
   },
   {
    "id": "mcde-c13",
@@ -3400,7 +3400,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 2.3
+   "reading_grade": 2.6
   },
   {
    "id": "mcde-c19a",
@@ -4091,7 +4091,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 5.8
+   "reading_grade": 4.9
   },
   {
    "id": "mcde-c21",
@@ -4167,7 +4167,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 8.0
+   "reading_grade": 4.4
   },
   {
    "id": "mcde-k01",
@@ -5875,7 +5875,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 6.3
+   "reading_grade": 6.9
   },
   {
    "id": "mcde-s06",
@@ -6321,7 +6321,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 11.2
+   "reading_grade": 11.3
   },
   {
    "id": "mcde-s12",
@@ -6427,7 +6427,7 @@
     "data-tiering"
    ],
    "crosswalk": null,
-   "reading_grade": 2.6
+   "reading_grade": 1.0
   },
   {
    "id": "mcde-s14",
@@ -6518,7 +6518,7 @@
     "data-tiering"
    ],
    "crosswalk": null,
-   "reading_grade": 5.8
+   "reading_grade": 2.8
   },
   {
    "id": "mcde-s16",
@@ -7929,7 +7929,7 @@
     }
    ],
    "crosswalk": null,
-   "reading_grade": 2.3
+   "reading_grade": 8.6
   },
   {
    "id": "mcde-s37",
@@ -8556,7 +8556,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 2.3
+   "reading_grade": 5.3
   },
   {
    "id": "mcde-s49",
@@ -8643,7 +8643,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 2.3
+   "reading_grade": 2.8
   },
   {
    "id": "mcde-s50",
@@ -10979,7 +10979,7 @@
     "data-tiering"
    ],
    "crosswalk": null,
-   "reading_grade": 8.0
+   "reading_grade": 11.7
   },
   {
    "id": "mcde-s86",
@@ -11440,7 +11440,7 @@
     }
    ],
    "crosswalk": null,
-   "reading_grade": 8.8
+   "reading_grade": 5.9
   },
   {
    "id": "mcde-s94",
@@ -11551,7 +11551,7 @@
     "data-tiering"
    ],
    "crosswalk": null,
-   "reading_grade": 4.3
+   "reading_grade": 7.8
   },
   {
    "id": "mcde-s95",
@@ -11698,7 +11698,7 @@
     "data-tiering"
    ],
    "crosswalk": null,
-   "reading_grade": 4.8
+   "reading_grade": 9.2
   },
   {
    "id": "mcde-s97",
@@ -11763,7 +11763,7 @@
     }
    ],
    "crosswalk": null,
-   "reading_grade": 6.9
+   "reading_grade": 8.3
   },
   {
    "id": "mcde-s98",
@@ -12189,7 +12189,7 @@
     "standards"
    ],
    "crosswalk": null,
-   "reading_grade": 6.7
+   "reading_grade": 10.2
   },
   {
    "id": "mcde-s105",
@@ -12269,7 +12269,7 @@
     "populations"
    ],
    "crosswalk": null,
-   "reading_grade": 4.4
+   "reading_grade": 10.2
   },
   {
    "id": "mcde-s106",
@@ -12525,7 +12525,7 @@
     "populations"
    ],
    "crosswalk": null,
-   "reading_grade": 0.0
+   "reading_grade": 4.5
   },
   {
    "id": "mcde-s111",
@@ -12731,7 +12731,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 3.7
+   "reading_grade": 10.8
   },
   {
    "id": "mcde-s112",
@@ -12824,7 +12824,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 3.7
+   "reading_grade": 5.2
   },
   {
    "id": "mcde-s113",
@@ -13000,7 +13000,7 @@
     "engagement"
    ],
    "crosswalk": null,
-   "reading_grade": 15.0
+   "reading_grade": 13.7
   },
   {
    "id": "mcde-s115",
@@ -13663,7 +13663,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 2.0
+   "reading_grade": 7.7
   },
   {
    "id": "mcde-s124",
@@ -13738,7 +13738,7 @@
     "populations"
    ],
    "crosswalk": null,
-   "reading_grade": 3.6
+   "reading_grade": 4.2
   },
   {
    "id": "mcde-s125",
@@ -13842,7 +13842,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 6.3
+   "reading_grade": 9.3
   },
   {
    "id": "mcde-s126",
@@ -13897,7 +13897,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 0.0
+   "reading_grade": 7.0
   },
   {
    "id": "mcde-s127",
@@ -14017,7 +14017,7 @@
     "populations"
    ],
    "crosswalk": null,
-   "reading_grade": 13.0
+   "reading_grade": 10.2
   },
   {
    "id": "mcde-s129",
@@ -14155,7 +14155,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 7.9
+   "reading_grade": 10.2
   },
   {
    "id": "mcde-s131",
@@ -14357,7 +14357,7 @@
     "standards"
    ],
    "crosswalk": null,
-   "reading_grade": 9.9
+   "reading_grade": 7.8
   },
   {
    "id": "mcde-s135",
@@ -14713,7 +14713,7 @@
      ]
     }
    ],
-   "reading_grade": 14.9
+   "reading_grade": 16.1
   },
   {
    "id": "mcde-s141",
@@ -14781,7 +14781,7 @@
      ]
     }
    ],
-   "reading_grade": 15.9
+   "reading_grade": 11.8
   },
   {
    "id": "mcde-s170",
@@ -14928,7 +14928,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 7.7
+   "reading_grade": 8.6
   },
   {
    "id": "mcde-s170a",
@@ -14962,7 +14962,7 @@
     "populations"
    ],
    "crosswalk": null,
-   "reading_grade": 2.9
+   "reading_grade": 7.5
   },
   {
    "id": "mcde-s171",
@@ -15154,7 +15154,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 8.4
+   "reading_grade": 11.1
   },
   {
    "id": "mcde-s173",
@@ -15238,7 +15238,7 @@
     "implementation"
    ],
    "crosswalk": null,
-   "reading_grade": 13.1
+   "reading_grade": 14.7
   },
   {
    "id": "mcde-s174",
@@ -15617,7 +15617,7 @@
      "checked": "2026-12-01"
     }
    ],
-   "reading_grade": 7.4
+   "reading_grade": 7.7
   },
   {
    "id": "mcde-x01",
@@ -15759,7 +15759,7 @@
      "cite": "Lensen S, Menopause, 2024"
     }
    ],
-   "reading_grade": 4.7
+   "reading_grade": 3.2
   },
   {
    "id": "mcde-x01b",
@@ -15812,7 +15812,7 @@
      "cite": "Lensen S, Menopause, 2024"
     }
    ],
-   "reading_grade": 6.1
+   "reading_grade": 6.4
   },
   {
    "id": "mcde-x01c",
@@ -15865,7 +15865,7 @@
      "cite": "Lensen S, Menopause, 2024"
     }
    ],
-   "reading_grade": 5.4
+   "reading_grade": 6.0
   },
   {
    "id": "mcde-x01d",
@@ -17154,7 +17154,7 @@
     "implementation"
    ],
    "crosswalk": null,
-   "reading_grade": 4.4
+   "reading_grade": 4.8
   },
   {
    "id": "mcde-x22",
