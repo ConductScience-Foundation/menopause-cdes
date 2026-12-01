@@ -125,7 +125,7 @@
         {
           "linkId": "mcde_c04",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c04",
-          "text": "In the past 12 months, has the time from the start of one period to the start of the next changed by 7 days or more, more than once?",
+          "text": "In the past 12 months, has the length of your cycle changed by 7 days or more, more than once?",
           "type": "choice",
           "enableWhen": [
             {
@@ -164,7 +164,7 @@
           "item": [
             {
               "linkId": "mcde_c04_help",
-              "text": "For example, a 28-day cycle followed by a 36-day cycle, and then another change like it.",
+              "text": "A cycle runs from the first day of one period to the first day of the next. For example: 28 days, then 36 days, then another change like that.",
               "type": "display"
             }
           ]
@@ -250,7 +250,7 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
                 "code": "1",
-                "display": "Natural: menopause or the change of life"
+                "display": "Natural menopause (change of life)"
               }
             },
             {
@@ -271,7 +271,7 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
                 "code": "4",
-                "display": "Procedure to remove the lining of the uterus (endometrial ablation)"
+                "display": "Lining of the uterus removed (ablation)"
               }
             },
             {
@@ -285,7 +285,7 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
                 "code": "6",
-                "display": "Medicines that stop periods, for example for endometriosis, fibroids or breast cancer"
+                "display": "Medicine that stops periods, such as for endometriosis, fibroids or breast cancer"
               }
             },
             {
@@ -299,7 +299,7 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
                 "code": "8",
-                "display": "Menopausal hormone therapy"
+                "display": "Hormone therapy for menopause"
               }
             },
             {
@@ -427,7 +427,7 @@
               "display": "Oophorectomy"
             }
           ],
-          "text": "Have you had one or both of your ovaries removed (either when you had your uterus removed or at another time)?",
+          "text": "Have you had one or both of your ovaries removed?",
           "type": "choice",
           "answerOption": [
             {
@@ -458,12 +458,19 @@
                 "display": "Don't know"
               }
             }
+          ],
+          "item": [
+            {
+              "linkId": "mcde_c08_help",
+              "text": "Count any surgery, with your uterus or at another time.",
+              "type": "display"
+            }
           ]
         },
         {
           "linkId": "mcde_c08a",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c08a",
-          "text": "How old were you when you had your ovaries removed or last ovary removed if removed at different times?",
+          "text": "How old were you when your ovaries were removed? If at different times, give your age when the last one was removed.",
           "type": "integer",
           "extension": [
             {
@@ -517,7 +524,7 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
                 "code": "0",
-                "display": "No"
+                "display": "No, never"
               }
             },
             {
@@ -546,6 +553,13 @@
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
                 "code": "4",
                 "display": "Yes, but not sure which"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "code": "5",
+                "display": "No, but I used it in the past"
               }
             },
             {
@@ -698,7 +712,7 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
                 "code": "1",
-                "display": "An antidepressant (SSRI or SNRI), for example paroxetine or venlafaxine"
+                "display": "An antidepressant, such as paroxetine or venlafaxine"
               }
             },
             {
@@ -712,7 +726,7 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
                 "code": "3",
-                "display": "A neurokinin receptor medicine, for example fezolinetant or elinzanetant"
+                "display": "Fezolinetant or elinzanetant (newer pills for hot flashes)"
               }
             },
             {
@@ -733,14 +747,14 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
                 "code": "6",
-                "display": "Vaginal moisturizer or lubricant"
+                "display": "Vaginal moisturizer or lube"
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
                 "code": "7",
-                "display": "A supplement or herbal product, for example black cohosh or soy"
+                "display": "A supplement or herb, such as black cohosh or soy"
               }
             },
             {
@@ -785,15 +799,15 @@
               "display": "Menopausal flushing"
             }
           ],
-          "text": "In the past 2 weeks, on a typical day, how many hot flashes or night sweats did you have?",
+          "text": "In the past 7 days, how many hot flashes or night sweats did you have in all?",
           "type": "integer",
           "extension": [
             {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "/d",
-                "display": "per day"
+                "code": "/wk",
+                "display": "per week"
               }
             },
             {
@@ -802,13 +816,13 @@
             },
             {
               "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
-              "valueInteger": 50
+              "valueInteger": 350
             }
           ],
           "item": [
             {
               "linkId": "mcde_c12_help",
-              "text": "A hot flash is a sudden feeling of heat, often with sweating or flushing. Enter 0 if none.",
+              "text": "Count day and night. A hot flash is a sudden feeling of heat, often with sweating or flushing. Enter 0 if none.",
               "type": "display"
             }
           ]
@@ -828,7 +842,7 @@
               "display": "Menopausal flushing"
             }
           ],
-          "text": "In the past 2 weeks, how much did hot flashes or night sweats bother you?",
+          "text": "In the past 7 days, how much did hot flashes or night sweats bother you?",
           "type": "choice",
           "enableWhen": [
             {
@@ -1371,6 +1385,121 @@
           ]
         },
         {
+          "linkId": "mcde_c20",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c20",
+          "text": "How old were you when you first used hormone therapy for menopause?",
+          "type": "integer",
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
+              "valueCoding": {
+                "system": "http://unitsofmeasure.org",
+                "code": "a",
+                "display": "years"
+              }
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/minValue",
+              "valueInteger": 10
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
+              "valueInteger": 90
+            }
+          ],
+          "enableWhen": [
+            {
+              "question": "mcde_c09",
+              "operator": "=",
+              "answerCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "code": "1",
+                "display": "Yes, estrogen alone"
+              }
+            },
+            {
+              "question": "mcde_c09",
+              "operator": "=",
+              "answerCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "code": "2",
+                "display": "Yes, estrogen with a progestogen (progesterone or a progestin)"
+              }
+            },
+            {
+              "question": "mcde_c09",
+              "operator": "=",
+              "answerCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "code": "3",
+                "display": "Yes, another hormone, for example testosterone, tibolone or DHEA"
+              }
+            },
+            {
+              "question": "mcde_c09",
+              "operator": "=",
+              "answerCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "code": "4",
+                "display": "Yes, but not sure which"
+              }
+            },
+            {
+              "question": "mcde_c09",
+              "operator": "=",
+              "answerCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "code": "5",
+                "display": "No, but I used it in the past"
+              }
+            }
+          ],
+          "enableBehavior": "any",
+          "item": [
+            {
+              "linkId": "mcde_c20_help",
+              "text": "Count any kind: pills, patches, gels, sprays, vaginal products, shots or implants. Do not count birth control.",
+              "type": "display"
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_c21",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c21",
+          "text": "Are you now using hormonal birth control, such as the pill, patch, ring, shot, implant or a hormonal IUD?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c21",
+                "code": "1",
+                "display": "Yes"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c21",
+                "code": "0",
+                "display": "No"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c21",
+                "code": "99",
+                "display": "Don't know"
+              }
+            }
+          ],
+          "item": [
+            {
+              "linkId": "mcde_c21_help",
+              "text": "Include pills taken without a break. Do not count a copper IUD.",
+              "type": "display"
+            }
+          ]
+        },
+        {
           "linkId": "mcde_k01",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-k01",
           "text": "Menopause stage by STRAW+10 bleeding criteria",
@@ -1519,6 +1648,13 @@
                 "code": "8",
                 "display": "Answers disagree about the last period"
               }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01a",
+                "code": "9",
+                "display": "Periods stopped for another or unknown reason"
+              }
             }
           ]
         },
@@ -1559,7 +1695,7 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k02",
                 "code": "3",
-                "display": "Medical: periods stopped after chemotherapy, radiation or medicines"
+                "display": "Periods stopped after chemotherapy or radiation; may be temporary"
               }
             },
             {
@@ -1598,7 +1734,7 @@
               "display": "Age at menopause"
             }
           ],
-          "text": "Age at menopause: age at the final period, or age when both ovaries were removed",
+          "text": "Age at menopause: age at the final period, or age when both ovaries were removed if no final period came 12 months or more before",
           "type": "integer",
           "extension": [
             {
@@ -1615,7 +1751,7 @@
         {
           "linkId": "mcde_k04",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-k04",
-          "text": "Whole years since the final period, or since both ovaries were removed",
+          "text": "Whole years since the final period, or since both ovaries were removed if no final period came 12 months or more before",
           "type": "integer",
           "extension": [
             {
@@ -1686,6 +1822,321 @@
             }
           ],
           "readOnly": true
+        },
+        {
+          "linkId": "mcde_k07",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-k07",
+          "text": "Postmenopausal by the Nurses' Health Study age convention, when bleeding cannot show it after a hysterectomy with ovaries kept, or when no reason is given for the end of periods",
+          "type": "choice",
+          "readOnly": true,
+          "answerOption": [
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k07",
+                "code": "1",
+                "display": "Yes: age 56 or older, or 54 or older if smoking now"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k07",
+                "code": "0",
+                "display": "No: younger than that, so status is not known"
+              }
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_s16",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s16",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "161715007",
+              "display": "Usual duration of menstrual flow"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0425944",
+              "display": "Usual duration of menstrual flow"
+            }
+          ],
+          "text": "In the past 12 months, how many days did a typical period last?",
+          "type": "choice",
+          "enableWhen": [
+            {
+              "question": "mcde_c02",
+              "operator": "=",
+              "answerCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c02",
+                "code": "1",
+                "display": "Yes"
+              }
+            }
+          ],
+          "answerOption": [
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s16",
+                "code": "1",
+                "display": "1 to 3 days"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s16",
+                "code": "2",
+                "display": "4 to 5 days"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s16",
+                "code": "3",
+                "display": "6 to 7 days"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s16",
+                "code": "4",
+                "display": "8 days or more"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s16",
+                "code": "99",
+                "display": "Don't know"
+              }
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_s17",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s17",
+          "text": "In the past 12 months, how would you describe your usual menstrual flow?",
+          "type": "choice",
+          "enableWhen": [
+            {
+              "question": "mcde_c02",
+              "operator": "=",
+              "answerCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c02",
+                "code": "1",
+                "display": "Yes"
+              }
+            }
+          ],
+          "answerOption": [
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s17",
+                "code": "1",
+                "display": "Light"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s17",
+                "code": "2",
+                "display": "Moderate"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s17",
+                "code": "3",
+                "display": "Heavy"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s17",
+                "code": "4",
+                "display": "Very heavy, for example soaking a pad or tampon every hour or passing large clots"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s17",
+                "code": "99",
+                "display": "Don't know"
+              }
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_s48",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s48",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0487985",
+              "display": "Body height"
+            }
+          ],
+          "text": "About how tall are you without shoes?",
+          "type": "decimal",
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
+              "valueCoding": {
+                "system": "http://unitsofmeasure.org",
+                "code": "cm",
+                "display": "cm"
+              }
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/minValue",
+              "valueDecimal": 100
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
+              "valueDecimal": 230
+            }
+          ],
+          "item": [
+            {
+              "linkId": "mcde_s48_help",
+              "text": "In centimeters. To change inches to centimeters, multiply by 2.54. A measured height can be used instead.",
+              "type": "display"
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_s49",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s49",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0944911",
+              "display": "Body weight"
+            }
+          ],
+          "text": "About how much do you weigh without shoes?",
+          "type": "decimal",
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
+              "valueCoding": {
+                "system": "http://unitsofmeasure.org",
+                "code": "kg",
+                "display": "kg"
+              }
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/minValue",
+              "valueDecimal": 25
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
+              "valueDecimal": 350
+            }
+          ],
+          "item": [
+            {
+              "linkId": "mcde_s49_help",
+              "text": "In kilograms. To change pounds to kilograms, divide by 2.2. A measured weight can be used instead.",
+              "type": "display"
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_s50",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s50",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C1542867",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
+          "text": "Body mass index: weight in kg divided by height in meters squared",
+          "type": "decimal",
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
+              "valueCoding": {
+                "system": "http://unitsofmeasure.org",
+                "code": "kg/m2",
+                "display": "kg/m²"
+              }
+            }
+          ],
+          "readOnly": true
+        },
+        {
+          "linkId": "mcde_s130",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s130",
+          "code": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0038435",
+              "display": "Stress"
+            }
+          ],
+          "text": "Stress means a situation in which a person feels tense, restless, nervous or anxious or is unable to sleep at night because their mind is troubled all the time. Within the last 30 days, how often have you felt this kind of stress?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s130",
+                "code": "1",
+                "display": "Always"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s130",
+                "code": "2",
+                "display": "Usually"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s130",
+                "code": "3",
+                "display": "Sometimes"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s130",
+                "code": "4",
+                "display": "Rarely"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s130",
+                "code": "5",
+                "display": "Never"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s130",
+                "code": "99",
+                "display": "Don't know"
+              }
+            }
+          ]
         }
       ]
     }
