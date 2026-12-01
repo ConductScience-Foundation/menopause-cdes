@@ -1,5 +1,38 @@
 # Changelog
 
+## 0.5.0, 2026-12-01
+
+- Stage rules respect the order of events: ovaries removed, a hysterectomy or hormone therapy begun 12 months or more
+  after the last period leave a natural menopause in place. Hormonal birth control (new core `mcde-c21`) blocks staging
+  whatever the bleeding. Periods stopped by chemotherapy, radiation or medicines are not called menopause, since they
+  can return (STRAW+10). "Other" or "Don't know" as the cause is no longer read as natural. New computed `mcde-k07`:
+  postmenopausal by the Nurses' Health Study age convention (PMID 20051955), reported apart from the stage. Every case
+  is a named test.
+- Core: 31 questions and 9 computed values. New `mcde-c20` (age at first hormone therapy) and `c21`; `mcde-c09` adds
+  past use; `mcde-c12` counts hot flashes over the past 7 days. Moved to core, ids kept: `mcde-s16`, `s17`, `s48`,
+  `s49`, `s50`, `s130` (days of bleeding, flow, height, weight, BMI, stress). Branching: cycle, bleeding-day and flow
+  questions show only after a period in the past 12 months.
+- `scripts/redcap_fill.mjs` fills stage, type, age at menopause and years since menopause into a REDCap export, using
+  `site/js/stage.js`.
+- Reading grade counts each question's answer list as well as its stem; core highest 10.2, median 5.3.
+- Pooled NHANES rerun with the new rules; the page says the Sprague 2012 check covers hormone pills, her age groups and
+  1999 to 2010.
+- Every element has a definition and its own version (all 1.0.0); rules in `GOVERNANCE.md`. FHIR: a CodeSystem and
+  ValueSet for every answer list, published at their canonical URLs under `fhir/`; month and year items, never a day;
+  FHIRPath calculations for simple computed values; 0 errors in the HL7 FHIR validator 7.0.8, now part of
+  `scripts/check.py`. LOINC status recorded (4 TRIAL). New codes: 14 ICD-10-CM, 4 RxNorm, 7 CDC Race and Ethnicity;
+  367 codes in all. 94 links to existing NIH CDE Repository elements on 68 elements. LOINC term request drafts in
+  `standards/loinc-requests/` (not submitted).
+- Health center module (`mcde-s170` to `s176`): language, interpreter need, insurance, income as a percent of the
+  poverty guideline, household size, sexual orientation, transgender status. Spanish for the core: official Pfizer
+  Spanish for the PHQ-2 and GAD-2, the rest drafts marked as not yet cognitively tested; Spanish FHIR translations and
+  a Spanish REDCap dictionary.
+- Check a study: matcher 0.3.0. On the whole public data dictionaries of 4 cohorts it was not tuned on (10,147
+  variables), 53 of 73 suggestions were right, 13 on the topic and 7 wrong (0.2.0: 54 of 121, 48 and 19). Cohort
+  results for WHI, MESA, CARDIA and SWAN's dbGaP subset in `site/check/cohorts.json`; every test file and answer key in
+  `site/check/test-sets.json`. Related collections, including DiscoverWHR, in `docs/related-cde-collections.md`.
+- Rodent counterparts no longer name products.
+
 ## 0.4.1, 2026-12-01
 
 - Check a study: weak matches sit under "Show weak matches" and no longer appear by default. Matching weighs words
