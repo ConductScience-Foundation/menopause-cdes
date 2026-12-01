@@ -5,6 +5,8 @@
 Writes:
   site/check/examples/nhanes-2017-2018-rhq_j.csv     demo: NHANES 2017-2018 reproductive health (from evidence/)
   site/check/examples/mesa-exam1-main.data_dict.xml  demo and tuning: MESA Exam 1 (dbGaP phs000209)
+  site/check/examples/whi-form31-reproductive-history.data_dict.xml   demo: WHI Form 31 (dbGaP phs000200)
+  site/check/examples/swan-phenotypes-baseline.data_dict.xml          demo: SWAN baseline (dbGaP phs001470)
   scripts/check_study/data/aric-hhxb.data_dict.xml   tuning: ARIC medical history, visit 2 (dbGaP phs000280)
   scripts/check_study/data/aric-rhxa.data_dict.xml   tuning: ARIC reproductive history, visit 1 (dbGaP phs000280)
   scripts/check_study/data/aric-geneva-subject-phenotypes.data_dict.xml   tuning: ARIC derived variables (phs000280)
@@ -38,6 +40,10 @@ FTP = "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/"
 XML = {
     EXAMPLES / "mesa-exam1-main.data_dict.xml":
         FTP + "phs000209/phs000209.v13.p3/pheno_variable_summaries/phs000209.v13.pht001116.v10.MESA_Exam1Main.data_dict.xml",
+    EXAMPLES / "whi-form31-reproductive-history.data_dict.xml":
+        FTP + "phs000200/phs000200.v12.p3/pheno_variable_summaries/phs000200.v12.pht001000.v7.f31_rel1.data_dict.xml",
+    EXAMPLES / "swan-phenotypes-baseline.data_dict.xml":
+        FTP + "phs001470/phs001470.v1.p1/pheno_variable_summaries/phs001470.v1.pht008167.v1.CIDR_SWAN_Phenotypes_Baseline.data_dict.xml",
     DATA / "aric-hhxb.data_dict.xml":
         FTP + "phs000280/phs000280.v9.p3/pheno_variable_summaries/phs000280.v9.pht004103.v4.HHXB.data_dict.xml",
     DATA / "aric-rhxa.data_dict.xml":

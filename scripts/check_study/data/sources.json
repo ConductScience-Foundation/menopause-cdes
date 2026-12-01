@@ -6,6 +6,18 @@
   "sha256": "0d955cf35a9cf2c9e32a3c1eb586242a42316fb4dcadb96946069b0fc44adb7d"
  },
  {
+  "file": "site/check/examples/whi-form31-reproductive-history.data_dict.xml",
+  "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000200/phs000200.v12.p3/pheno_variable_summaries/phs000200.v12.pht001000.v7.f31_rel1.data_dict.xml",
+  "retrieved": "2026-12-01",
+  "sha256": "36ae4b94bc6e3e45d1541a6138d5633439c322caf82505f454b7be13f540007a"
+ },
+ {
+  "file": "site/check/examples/swan-phenotypes-baseline.data_dict.xml",
+  "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001470/phs001470.v1.p1/pheno_variable_summaries/phs001470.v1.pht008167.v1.CIDR_SWAN_Phenotypes_Baseline.data_dict.xml",
+  "retrieved": "2026-12-01",
+  "sha256": "bcef4e102b3aa18daefc178efd081b0d40ed980fd2389b932b63bb4f584f10c4"
+ },
+ {
   "file": "scripts/check_study/data/aric-hhxb.data_dict.xml",
   "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000280/phs000280.v9.p3/pheno_variable_summaries/phs000280.v9.pht004103.v4.HHXB.data_dict.xml",
   "retrieved": "2026-11-30",
