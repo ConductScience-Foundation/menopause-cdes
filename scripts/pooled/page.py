@@ -67,7 +67,7 @@ def compute():
     d = pd.read_csv(EV / "core_from_nhanes.csv", dtype={"mcde-c06": str, "mcde-c10": str, "mcde-k01a": str})
     cov = json.loads((EV / "coverage.json").read_text(encoding="utf-8"))
     cycles = cov["cycles"]
-    known = d["mcde-c09"].isin([0, 1, 2, 3, 4])
+    known = d["mcde-c09"].isin([0, 1, 2, 3, 4, 5])
     using = d["mcde-c09"].isin([1, 2, 3, 4]).astype(float)
     oral = d["mcde-c10"].fillna("").str.split(";").map(lambda x: "1" in x).astype(float)
 
@@ -93,6 +93,8 @@ def compute():
     early = d.cycle.isin(cycles[:2])
     pooled_w = np.where(early, d.weight_mec_4yr * 2 / HT_CYCLES, d.weight_mec / HT_CYCLES)
     answered = d["mcde-c02"].isin([0, 1])
+    # "Not enough answers" without a period in the past year means no reason was given: not staged from bleeding.
+    k01 = d["mcde-k01"].mask((d["mcde-k01"] == 11) & (d["mcde-c02"] == 0), 10)
     views = [("1999-2000 to 2011-2012 combined", d.cycle.isin(cycles[:HT_CYCLES]), pooled_w)]
     views += [(cy, d.cycle == cy, d.weight_mec) for cy in cycles[:HT_CYCLES]]
     stage = []
@@ -101,19 +103,36 @@ def compute():
         for lo, hi in AGE_BANDS:
             m = sel & answered & d.age.between(lo, hi)
             ww = pd.Series(w, index=d.index)[m]
-            k = d.loc[m, "mcde-k01"]
+            k = k01[m]
             shares = [round(100 * ww[k.isin(codes)].sum() / ww.sum(), 1) for _, codes, _ in STAGE_GROUPS]
             rows.append({"ages": "%d to %d" % (lo, hi) if hi < 200 else "%d and over" % lo, "n": int(m.sum()),
                          "shares": shares})
         stage.append({"view": name, "rows": rows})
     assert all(abs(sum(r["shares"]) - 100) < 0.5 for v in stage for r in v["rows"]), "stage groups must cover k01"
 
+    # Why women 55 to 59 in 1999-2000 to 2011-2012 cannot be staged from bleeding, weighted.
+    m = views[0][1] & answered & d.age.between(55, 59) & (k01 == 10)
+    w = pd.Series(pooled_w, index=d.index)[m]
+    why = d.loc[m, "mcde-k01a"].fillna("").str.split(";")
+    cannot = {"hysterectomy_or_hormones": round(100 * w[why.map(lambda x: "1" in x or "4" in x)].sum() / w.sum(), 1)}
+
+    # Order of events, counted over distinct women (2017-2018 is inside the 2017-March 2020 file).
+    u = d[d.cycle != "2017-2018"]
+    hyst65 = u[(u.age >= 65) & (u["mcde-c07"] == 1) & (u["mcde-c08"] != 2)]
+    order = {
+        "ovaries_removed_after_final_period": int(((u["mcde-c08"] == 2) & (u["mcde-k02"] == 1)).sum()),
+        "hysterectomy_65_plus": int(len(hyst65)),
+        "hysterectomy_65_plus_staged": int(hyst65["mcde-k01"].between(4, 8).sum()),
+        "hysterectomy_65_plus_not_staged": int((hyst65["mcde-k01"] == 10).sum()),
+        "hysterectomy_65_plus_convention": int((hyst65["mcde-k07"] == 1).sum()),
+    }
+
     grid = {cy: {s: sum(cov["coverage"][el][cy]["status"] == s for el in cov["elements"])
                  for s in ("same", "recoded", "missing")} for cy in cycles}
     return {
         # The 2017-March 2020 file holds the 2017-2018 sample under new numbers, so distinct women leave 2017-2018 out.
         "rows": int(len(d)), "women": int((d.cycle != "2017-2018").sum()), "cycles": cycles, "by_cycle": d.groupby("cycle", sort=False).size().to_dict(),
-        "grid": grid, "ht": ht, "validation": val, "stage": stage,
+        "grid": grid, "ht": ht, "validation": val, "stage": stage, "cannot_55_59": cannot, "order": order,
         "stage_groups": [g[0] for g in STAGE_GROUPS], "coverage": cov,
     }
 
@@ -213,11 +232,13 @@ def page(r):
     first, last = ht[0], ht[-1]
     vfirst = v5059[0]
     validation = (
-        'Counted the way Sprague and colleagues counted it (current hormone pills, women who answered), our '
-        'estimates fall inside their 95%% intervals in %d of %d age groups and cycles from 1999-2000 to 2009-2010, '
-        'and differ from their estimates by at most %.1f percentage points. Women 50 to 59 in 1999-2000: %.1f%% '
-        '(95%% CI %.1f to %.1f) here, %.1f%% (%.1f to %.1f) in the paper (Sprague BL, Obstet Gynecol, 2012, '
-        '<a href="https://pubmed.ncbi.nlm.nih.gov/22914469/">PubMed 22914469</a>).'
+        'Check against a published estimate. Sprague and colleagues counted current use of hormone pills only, not '
+        'patches, among women who answered, in five age groups (40 to 49, 50 to 59, 60 to 69, 70 to 79, 80 and '
+        'over) and six cycles, 1999-2000 to 2009-2010. Counted the same way, our estimates fall inside their 95%% '
+        'intervals in %d of %d age groups and cycles and differ from theirs by at most %.1f percentage points. '
+        'Women 50 to 59 in 1999-2000: %.1f%% (95%% CI %.1f to %.1f) here, %.1f%% (%.1f to %.1f) in the paper '
+        '(Sprague BL, Obstet Gynecol, 2012, <a href="https://pubmed.ncbi.nlm.nih.gov/22914469/">PubMed '
+        '22914469</a>). The figure above, pills or patches at ages 50 to 64, was not part of that check.'
         % (inside, len(val), gap, vfirst["pct"], vfirst["lo"], vfirst["hi"], vfirst["paper"], vfirst["paper_lo"],
            vfirst["paper_hi"]))
     vrows = "".join(
@@ -233,7 +254,9 @@ def page(r):
         head=head, body="".join(body), notes="".join(notes),
         hrows="".join(hrows), axis=axis, validation=validation, vrows=vrows,
         legend=legend, options="".join(opts), blocks="".join(blocks),
-        bleed5559="%.0f" % s5559[0], cannot5559="%.0f" % s5559[5], repo=REPO,
+        bleed5559="%.0f" % s5559[0], cannot5559="%.0f" % s5559[5],
+        why5559="%.0f" % r["cannot_55_59"]["hysterectomy_or_hormones"], repo=REPO,
+        **{k: "{:,}".format(v) for k, v in r["order"].items()},
     )
 
 
@@ -338,9 +361,12 @@ TEMPLATE = """<!doctype html>
     <a class="site-brand" href="../index.html">Open Menopause Data Elements</a>
     <nav class="site-nav" aria-label="Site">
       <a href="../index.html">Home</a>
+      <a href="../coverage.html">NIH topics</a>
       <a href="../browse.html">Browse</a>
       <a href="../calculator.html">Calculator</a>
+      <a href="../check/">Check a study</a>
       <a href="../evidence/">Evidence</a>
+      <a href="../pooled/" aria-current="page">Pooled NHANES</a>
       <a href="../reach/">Reach</a>
       <a href="../downloads.html">Downloads</a>
       <a href="../about.html">About</a>
@@ -359,8 +385,9 @@ TEMPLATE = """<!doctype html>
       that separate the reproductive years from the early and late menopausal transition.</p></div>
     <div class="pl-stat"><p class="pl-num">{first_pct}% to {last_pct}%</p><p>of women 50 to 64 used hormone pills
       or patches in 1999-2000 and in {last_cycle}. NHANES then stopped asking about current use.</p></div>
-    <div class="pl-stat"><p class="pl-num">{inside} of {nval}</p><p>published NHANES estimates of hormone use
-      (Sprague 2012) are matched within their 95% intervals, at most {gap} points apart.</p></div>
+    <div class="pl-stat"><p class="pl-num">{inside} of {nval}</p><p>published estimates of current hormone pill
+      use (Sprague 2012: pills only, ages 40 to 80 and over, 1999-2000 to 2009-2010) are matched within their 95%
+      intervals, at most {gap} points apart.</p></div>
   </div>
 </section>
 
@@ -404,7 +431,14 @@ TEMPLATE = """<!doctype html>
   <h2 id="st-h">Menopause stage by age</h2>
   <p>Stage from the site's <a href="../calculator.html">stage calculator</a>, run on every woman. In 1999-2000 to
     2011-2012 combined, {bleed5559}% of women 55 to 59 still had periods and {cannot5559}% could not be staged from
-    bleeding, almost all after a hysterectomy or while on hormone therapy.</p>
+    bleeding, {why5559}% of them after a hysterectomy or with hormone therapy that may hide the final period.</p>
+  <p>The calculator reads the order of events. Across all cycles, {ovaries_removed_after_final_period} women whose
+    ovaries were removed 12 months or more after a natural final period are staged from that period. Of
+    {hysterectomy_65_plus} women 65 and over with a hysterectomy and their ovaries kept,
+    {hysterectomy_65_plus_staged} are staged from a final period that came first; the other
+    {hysterectomy_65_plus_not_staged} cannot be staged from bleeding, and {hysterectomy_65_plus_convention} of them
+    are postmenopausal by the Nurses' Health Study age convention (element k07: 56 or older), which is kept apart
+    from the STRAW+10 stage.</p>
   <div class="pl-control"><label for="stage-view">Cycles</label><select id="stage-view">{options}</select></div>
   <ul class="pl-key">{legend}</ul>
   {blocks}

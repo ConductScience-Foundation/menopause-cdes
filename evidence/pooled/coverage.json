@@ -27,10 +27,13 @@
   "mcde-c09",
   "mcde-c10",
   "mcde-c11",
+  "mcde-c20",
+  "mcde-c21",
   "mcde-k01",
   "mcde-k02",
   "mcde-k03",
-  "mcde-k04"
+  "mcde-k04",
+  "mcde-k07"
  ],
  "coverage": {
   "mcde-c01": {
@@ -718,37 +721,37 @@
   "mcde-c09": {
    "1999-2000": {
     "status": "recoded",
-    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections.",
+    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections. Ever use with no current pill or patch is past use, which may hide a current cream or vaginal form.",
     "variables": "RHQ540, RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
    },
    "2001-2002": {
     "status": "recoded",
-    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections.",
+    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections. Ever use with no current pill or patch is past use, which may hide a current cream or vaginal form.",
     "variables": "RHQ540, RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
    },
    "2003-2004": {
     "status": "recoded",
-    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections.",
+    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections. Ever use with no current pill or patch is past use, which may hide a current cream or vaginal form.",
     "variables": "RHQ540, RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
    },
    "2005-2006": {
     "status": "recoded",
-    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections.",
+    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections. Ever use with no current pill or patch is past use, which may hide a current cream or vaginal form.",
     "variables": "RHQ540, RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
    },
    "2007-2008": {
     "status": "recoded",
-    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections.",
+    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections. Ever use with no current pill or patch is past use, which may hide a current cream or vaginal form.",
     "variables": "RHQ540, RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
    },
    "2009-2010": {
     "status": "recoded",
-    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections.",
+    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections. Ever use with no current pill or patch is past use, which may hide a current cream or vaginal form.",
     "variables": "RHQ540, RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
    },
    "2011-2012": {
     "status": "recoded",
-    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections.",
+    "note": "Current use asked for estrogen, progestin and combined pills and patches; not for creams, vaginal forms or injections. Ever use with no current pill or patch is past use, which may hide a current cream or vaginal form.",
     "variables": "RHQ540, RHQ558, RHQ566, RHQ574, RHQ584, RHQ600"
    },
    "2013-2014": {
@@ -839,127 +842,251 @@
     "variables": ""
    }
   },
+  "mcde-c20": {
+   "1999-2000": {
+    "status": "recoded",
+    "note": "Youngest age at first use of estrogen, progestin or combined pills or patches; first use of creams, vaginal forms or injections is not asked.",
+    "variables": "RHQ556, RHQ564, RHQ572, RHQ582, RHQ598"
+   },
+   "2001-2002": {
+    "status": "recoded",
+    "note": "Youngest age at first use of estrogen, progestin or combined pills or patches; first use of creams, vaginal forms or injections is not asked.",
+    "variables": "RHQ556, RHQ564, RHQ572, RHQ582, RHQ598"
+   },
+   "2003-2004": {
+    "status": "recoded",
+    "note": "Youngest age at first use of estrogen, progestin or combined pills or patches; first use of creams, vaginal forms or injections is not asked.",
+    "variables": "RHQ556, RHQ564, RHQ572, RHQ582, RHQ598"
+   },
+   "2005-2006": {
+    "status": "recoded",
+    "note": "Youngest age at first use of estrogen, progestin or combined pills or patches; first use of creams, vaginal forms or injections is not asked.",
+    "variables": "RHQ556, RHQ564, RHQ572, RHQ582, RHQ598"
+   },
+   "2007-2008": {
+    "status": "missing",
+    "note": "Age at first use is not asked.",
+    "variables": ""
+   },
+   "2009-2010": {
+    "status": "missing",
+    "note": "Age at first use is not asked.",
+    "variables": ""
+   },
+   "2011-2012": {
+    "status": "missing",
+    "note": "Age at first use is not asked.",
+    "variables": ""
+   },
+   "2013-2014": {
+    "status": "missing",
+    "note": "Age at first use is not asked.",
+    "variables": ""
+   },
+   "2015-2016": {
+    "status": "missing",
+    "note": "Age at first use is not asked.",
+    "variables": ""
+   },
+   "2017-2018": {
+    "status": "missing",
+    "note": "Age at first use is not asked.",
+    "variables": ""
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "missing",
+    "note": "Age at first use is not asked.",
+    "variables": ""
+   },
+   "August 2021-August 2023": {
+    "status": "missing",
+    "note": "Age at first use is not asked.",
+    "variables": ""
+   }
+  },
+  "mcde-c21": {
+   "1999-2000": {
+    "status": "recoded",
+    "note": "Birth control pills or injectables now; the patch, ring, implant and hormonal IUD are not asked.",
+    "variables": "RHQ420, RHD440 or RHD442, RHQ510, RHQ520"
+   },
+   "2001-2002": {
+    "status": "recoded",
+    "note": "Birth control pills or injectables now; the patch, ring, implant and hormonal IUD are not asked.",
+    "variables": "RHQ420, RHD440 or RHD442, RHQ510, RHQ520"
+   },
+   "2003-2004": {
+    "status": "recoded",
+    "note": "Birth control pills or injectables now; the patch, ring, implant and hormonal IUD are not asked.",
+    "variables": "RHQ420, RHD440 or RHD442, RHQ510, RHQ520"
+   },
+   "2005-2006": {
+    "status": "recoded",
+    "note": "Birth control pills or injectables now; the patch, ring, implant and hormonal IUD are not asked.",
+    "variables": "RHQ420, RHD440 or RHD442, RHQ510, RHQ520"
+   },
+   "2007-2008": {
+    "status": "recoded",
+    "note": "Birth control pills or injectables now; the patch, ring, implant and hormonal IUD are not asked.",
+    "variables": "RHQ420, RHD440 or RHD442, RHQ510, RHQ520"
+   },
+   "2009-2010": {
+    "status": "recoded",
+    "note": "Birth control pills or injectables now; the patch, ring, implant and hormonal IUD are not asked.",
+    "variables": "RHQ420, RHD440 or RHD442, RHQ510, RHQ520"
+   },
+   "2011-2012": {
+    "status": "recoded",
+    "note": "Birth control pills or injectables now; the patch, ring, implant and hormonal IUD are not asked.",
+    "variables": "RHQ420, RHD440 or RHD442, RHQ510, RHQ520"
+   },
+   "2013-2014": {
+    "status": "missing",
+    "note": "Current birth control is not asked.",
+    "variables": ""
+   },
+   "2015-2016": {
+    "status": "missing",
+    "note": "Current birth control is not asked.",
+    "variables": ""
+   },
+   "2017-2018": {
+    "status": "missing",
+    "note": "Current birth control is not asked.",
+    "variables": ""
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "missing",
+    "note": "Current birth control is not asked.",
+    "variables": ""
+   },
+   "August 2021-August 2023": {
+    "status": "missing",
+    "note": "Current birth control is not asked.",
+    "variables": ""
+   }
+  },
   "mcde-k01": {
    "1999-2000": {
     "status": "recoded",
-    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked.",
+    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked. From 2007-2008, age at first hormone therapy (c20) is not asked, so the final period of a woman who ever used it cannot be confirmed.",
     "variables": ""
    },
    "2001-2002": {
     "status": "recoded",
-    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked.",
+    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked. From 2007-2008, age at first hormone therapy (c20) is not asked, so the final period of a woman who ever used it cannot be confirmed.",
     "variables": ""
    },
    "2003-2004": {
     "status": "recoded",
-    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked.",
+    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked. From 2007-2008, age at first hormone therapy (c20) is not asked, so the final period of a woman who ever used it cannot be confirmed.",
     "variables": ""
    },
    "2005-2006": {
     "status": "recoded",
-    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked.",
+    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked. From 2007-2008, age at first hormone therapy (c20) is not asked, so the final period of a woman who ever used it cannot be confirmed.",
     "variables": ""
    },
    "2007-2008": {
     "status": "recoded",
-    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked.",
+    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked. From 2007-2008, age at first hormone therapy (c20) is not asked, so the final period of a woman who ever used it cannot be confirmed.",
     "variables": ""
    },
    "2009-2010": {
     "status": "recoded",
-    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked.",
+    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked. From 2007-2008, age at first hormone therapy (c20) is not asked, so the final period of a woman who ever used it cannot be confirmed.",
     "variables": ""
    },
    "2011-2012": {
     "status": "recoded",
-    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked.",
+    "note": "Postmenopause stages from whole years since the last period. Women still having periods cannot be split into reproductive, early or late transition: c04 and c05 are never asked. From 2007-2008, age at first hormone therapy (c20) is not asked, so the final period of a woman who ever used it cannot be confirmed.",
     "variables": ""
    },
    "2013-2014": {
     "status": "recoded",
-    "note": "As before, and current hormone therapy is not asked, so women using it are staged as if their bleeding were natural.",
+    "note": "As before, and current hormone therapy and birth control are not asked, so women using them are staged as if their bleeding were natural.",
     "variables": ""
    },
    "2015-2016": {
     "status": "recoded",
-    "note": "As before, and current hormone therapy is not asked, so women using it are staged as if their bleeding were natural.",
+    "note": "As before, and current hormone therapy and birth control are not asked, so women using them are staged as if their bleeding were natural.",
     "variables": ""
    },
    "2017-2018": {
     "status": "recoded",
-    "note": "As before, and current hormone therapy is not asked, so women using it are staged as if their bleeding were natural.",
+    "note": "As before, and current hormone therapy and birth control are not asked, so women using them are staged as if their bleeding were natural.",
     "variables": ""
    },
    "2017-March 2020 (pre-pandemic)": {
     "status": "recoded",
-    "note": "As before, and current hormone therapy is not asked, so women using it are staged as if their bleeding were natural.",
+    "note": "As before, and current hormone therapy and birth control are not asked, so women using them are staged as if their bleeding were natural.",
     "variables": ""
    },
    "August 2021-August 2023": {
     "status": "recoded",
-    "note": "As before, and current hormone therapy is not asked, so women using it are staged as if their bleeding were natural.",
+    "note": "As before, and current hormone therapy and birth control are not asked, so women using them are staged as if their bleeding were natural.",
     "variables": ""
    }
   },
   "mcde-k02": {
    "1999-2000": {
     "status": "recoded",
-    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions and their ages.",
     "variables": ""
    },
    "2001-2002": {
     "status": "recoded",
-    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions and their ages.",
     "variables": ""
    },
    "2003-2004": {
     "status": "recoded",
-    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions and their ages.",
     "variables": ""
    },
    "2005-2006": {
     "status": "recoded",
-    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions and their ages.",
     "variables": ""
    },
    "2007-2008": {
     "status": "recoded",
-    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions and their ages.",
     "variables": ""
    },
    "2009-2010": {
     "status": "recoded",
-    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions and their ages.",
     "variables": ""
    },
    "2011-2012": {
     "status": "recoded",
-    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions and their ages.",
     "variables": ""
    },
    "2013-2014": {
     "status": "recoded",
-    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions and their ages.",
     "variables": ""
    },
    "2015-2016": {
     "status": "recoded",
-    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions and their ages.",
     "variables": ""
    },
    "2017-2018": {
     "status": "recoded",
-    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions and their ages.",
     "variables": ""
    },
    "2017-March 2020 (pre-pandemic)": {
     "status": "recoded",
-    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions and their ages.",
     "variables": ""
    },
    "August 2021-August 2023": {
     "status": "recoded",
-    "note": "From the reason periods stopped, hysterectomy and ovary questions.",
+    "note": "From the reason periods stopped, hysterectomy and ovary questions and their ages.",
     "variables": ""
    }
   },
@@ -1084,6 +1211,68 @@
    "August 2021-August 2023": {
     "status": "recoded",
     "note": "Age now minus age at menopause, in whole years.",
+    "variables": ""
+   }
+  },
+  "mcde-k07": {
+   "1999-2000": {
+    "status": "recoded",
+    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "variables": ""
+   },
+   "2001-2002": {
+    "status": "recoded",
+    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "variables": ""
+   },
+   "2003-2004": {
+    "status": "recoded",
+    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "variables": ""
+   },
+   "2005-2006": {
+    "status": "recoded",
+    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "variables": ""
+   },
+   "2007-2008": {
+    "status": "recoded",
+    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "variables": ""
+   },
+   "2009-2010": {
+    "status": "recoded",
+    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "variables": ""
+   },
+   "2011-2012": {
+    "status": "recoded",
+    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "variables": ""
+   },
+   "2013-2014": {
+    "status": "recoded",
+    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "variables": ""
+   },
+   "2015-2016": {
+    "status": "recoded",
+    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "variables": ""
+   },
+   "2017-2018": {
+    "status": "recoded",
+    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "variables": ""
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "recoded",
+    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "variables": ""
+   },
+   "August 2021-August 2023": {
+    "status": "recoded",
+    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
     "variables": ""
    }
   }
