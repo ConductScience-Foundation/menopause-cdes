@@ -1,6 +1,6 @@
 // Check your study: read a data dictionary, match its variables to the menopause data elements and compare answers.
 // Pure functions with no DOM and no network, shared by the page (check.js) and the accuracy test (scripts/test/).
-export const MATCHER_VERSION = "0.2.0";
+export const MATCHER_VERSION = "0.3.0";
 
 /* ---------- Reading files ---------- */
 
@@ -124,6 +124,24 @@ const PHRASES = [
   [/\bbso\b/g, "both ovary removed"],
   [/\bhysterectom\w*/g, "hysterectomy uterus removed"],
   [/\b(post|pre|peri)-?menopaus\w*/g, "$1 menopause"],
+  // "Period" as a stretch of time, not a menstrual period.
+  [/\b(during|adherence|contact|follow-?up|study|time|sleep|min|minute|hr|hour|day|week|month|year|waiting|grace|reference|recall|observation|treatment|washout|exposure)s?\s+periods?\b/g, "$1 interval"],
+  [/\bfor an? (long |short |longer |extended )?periods?\b/g, "for an interval"],
+  [/\bperiods? of (time|\d)/g, "interval of $1"],
+  // The first period (menarche), not the last.
+  [/\b(first|1st)\s+(regular\s+)?(menstrual\s+)?(period|menstruation|menses)\w*/g, "menarche"],
+  [/(?<!last\s)(?<!last menstrual\s)\b(menstruation|menstrual periods?|periods?|menses)\s+(began|begun|begin|started|start|starting)\b/g, "menarche"],
+  [/\bonset of (menstruation|menses|menstrual periods?|periods?)\b/g, "menarche"],
+  // "Last 12 months" is a time window, not the last period.
+  [/\b(last|previous|preceding)\s+(\d+|one|two|three|six|twelve)\s+(month|year|week|day)/g, "past $2 $3"],
+  [/\blast (month|year|week)\b/g, "past $1"],
+  // How long something lasted is a detail, not the fact itself. Days or years since an event are kept.
+  [/\b(how many|number|#|total|average)\s+(of\s+)?(months|years|weeks|days)\b(?!\s+since)/g, "duration"],
+  [/\b(months|years|weeks|days)\s+(used|took|taken|taking|on)\b/g, "duration $2"],
+  [/\b(days|months|years)\s+(from\s+)?(enrollment|randomization|baseline|entry|screening)\s+to\b/g, "duration to"],
+  // Birth control is not menopausal hormone therapy, unless it is excluded.
+  [/\b(excluding|other than|not including|except|besides|no)\s+(bcps?|bc|birth control( pills?)?|oral contraceptives?)\b/g, " "],
+  [/\b(birth\s+control\w*|bcps?|bc|oral contraceptives?|contraceptives?)\b/g, "contraception"],
 ];
 const CANON = {
   menses: "period", menstrual: "period", menstruation: "period", menstruating: "period", menstruate: "period", mens: "period",
@@ -137,7 +155,7 @@ const CANON = {
   currently: "now", current: "now", presently: "now",
   taking: "use", take: "use", taken: "use", took: "use", used: "use", using: "use", user: "use", usage: "use",
   tablet: "pill", tablets: "pill", surgeries: "surgery", operation: "surgery", surgical: "surgery", surgically: "surgery",
-  naturally: "natural", reached: "reach", only: "alone",
+  naturally: "natural", reached: "reach", only: "alone", why: "reason", cause: "reason",
 };
 const NAME_PARTS = [["meno", "menopause"], ["hyst", "hysterectomy uterus removed"], ["ovar", "ovary"], ["ooph", "ovary removed"],
   ["hrt", "hormone replacement therapy"], ["horm", "hormone"], ["hrm", "hormone"], ["lmp", "last period"], ["estr", "estrogen"],
@@ -172,8 +190,10 @@ function nameWords(name) {
 // Features: words and adjacent word pairs, as a set.
 export function features(text, name = "") {
   const w = words(text);
-  const f = new Set(w);
-  for (let i = 1; i < w.length; i++) f.add([w[i - 1], w[i]].sort().join("_"));
+  // A number alone ("6" in "0 to 6" or "SFA 6:0") says little; next to a word ("12 months") it stays.
+  const num = (t) => /^\d+$/.test(t);
+  const f = new Set(w.filter((t) => !num(t)));
+  for (let i = 1; i < w.length; i++) if (!num(w[i - 1]) || !num(w[i])) f.add([w[i - 1], w[i]].sort().join("_"));
   for (const x of nameWords(name)) f.add(x);
   return f;
 }
@@ -186,6 +206,36 @@ const variableText = (v) => [v.label, v.question].filter(Boolean).join(" ");
 const DOMAIN = new Set(["menopause", "period", "bleeding", "straw", "hysterectomy", "uterus", "ovary", "hormone", "estrogen", "progestin"]);
 const isDomain = (t) => t.split("_").some((w) => DOMAIN.has(w));
 const AGE = new Set(["age", "old"]);
+// A calendar year or date is not an age, even for a number with "year" in it.
+const DATE = /\b(year of|what year|which year|calendar year|date|month and year|yyyy|years? since)\b/i;
+// Kinds of topic word. A variable whose topic words are all of kinds the element's wording does not have (hormones,
+// for a menopause stage) is off its topic.
+const KINDS = [["menopause", "period", "bleeding", "straw"], ["hysterectomy", "uterus"], ["ovary"], ["hormone", "estrogen", "progestin"]];
+const kindsOf = (f) => new Set(KINDS.map((k, i) => (k.some((t) => f.has(t)) ? i : -1)).filter((i) => i >= 0));
+// Other sides of a fact an element's label can name: a route, a reason. Such an element needs a variable that names
+// the same side, as an age element needs an age word.
+const FACETS = [
+  { cue: ["route"], need: new Set(["route", "pill", "patch", "patche", "cream", "gel", "spray", "vagina", "vaginal", "vaginally", "injection",
+    "shot", "implant", "pellet", "ring", "insert", "suppository", "oral", "mouth", "skin", "form", "transdermal", "nasal"]) },
+  { cue: ["reason"], need: new Set(["reason", "due", "because", "result", "natural", "surgery", "induced"]) },
+  { cue: ["first"], need: new Set(["first", "start", "started", "starting", "began", "begin", "begun", "initial", "initiated", "onset"]) },
+  { cue: ["birth"], need: new Set(["birth", "born", "dob"]) },
+  { cue: ["contraception"], need: new Set(["contraception", "iud", "levonorgestrel", "depo"]) },
+  { cue: ["phq"], need: new Set(["phq", "depression", "depressed", "depressive", "interest", "pleasure", "down", "hopeless"]) },
+  { cue: ["gad"], need: new Set(["gad", "anxiety", "anxious", "nervous", "worry", "worrying", "worried"]) },
+];
+// Details of a fact: how long, what dose or type, its source, a data flag, a test score. A variable about one of these
+// is about something else than an element whose own wording does not name it.
+const DETAIL = new Set(["reason", "type", "kind", "brand", "name", "dose", "dosage", "duration", "long", "length", "day",
+  "between", "first", "menarche", "specify", "text", "result", "test", "score", "component", "correct", "error",
+  "contraception", "testosterone", "androgen", "relative", "family", "mother", "sister", "cancer", "advice", "advised",
+  "recommend", "recommended", "prevent"]);
+// Words of a data note rather than an answer: a flag, a source, a check that an answer was given before. They count
+// twice as much as a detail.
+const META = new Set(["previously", "flag", "imputed", "interpolated", "skip", "check", "source", "ascertainment", "exact",
+  "info", "media", "code"]);
+// An element about now cannot be filled from a variable about another time (ever, in the past year).
+const OTHER_TIME = new Set(["ever", "former", "previous", "prior", "history", "ago", "past", "since"]);
 
 /* ---------- Answers ---------- */
 
@@ -301,7 +351,11 @@ export function buildIndex(knowledge, elements, { all = false } = {}) {
   const own = targets.map((e) => [e.id, features(e.label)]);
   const topical = new Set(own.filter(([, f]) => [...f].some((t) => DOMAIN.has(t))).map(([id]) => id));
   const ages = new Set(own.filter(([, f]) => [...f].some((t) => AGE.has(t))).map(([id]) => id));
-  return { ex, idf, idfMax, inv, byName, byId, kinds, topical, ages, params: knowledge.params };
+  const facets = new Map(own.map(([id, f]) => [id, FACETS.filter((x) => x.cue.some((t) => f.has(t)))]));
+  const wording = new Map(targets.map((e) => [e.id, features([e.label, e.question].filter(Boolean).join(" "))]));
+  const topicKinds = new Map([...wording].map(([id, f]) => [id, kindsOf(f)]));
+  const now = new Set(own.filter(([, f]) => f.has("now")).map(([id]) => id));
+  return { ex, idf, idfMax, inv, byName, byId, kinds, topical, ages, facets, wording, topicKinds, now, params: knowledge.params };
 }
 
 // Words found in more than a quarter of a file's variables (form names, visit labels) count for less.
@@ -325,9 +379,19 @@ export function scoreVariable(index, v, f, weights, { exclude, nameBonus = index
   const named = new Set(index.byName.get(String(v.name).toUpperCase()) || []);
   for (const i of named) if (!acc.has(i)) acc.set(i, 0);
   const vk = kindOfVariable(v);
-  const offTopic = index.params.offTopic ?? 1;
-  const noDomain = ![...f].some((t) => DOMAIN.has(t));
-  const noAge = ![...f].some((t) => AGE.has(t)) && !(vk !== "yesno" && vk !== "coded" && f.has("year"));
+  const offTopic = index.params.offTopic ?? 1, aside = index.params.detail ?? 1;
+  // Topic words must be in the description: a name such as LMP_850 or Z33ESTRK can look like one by chance.
+  const said = features(variableText(v));
+  const noDomain = ![...said].some((t) => DOMAIN.has(t));
+  const otherTime = [...said].filter((t) => OTHER_TIME.has(t));
+  const noAge = ![...f].some((t) => AGE.has(t)) && (!(vk !== "yesno" && vk !== "coded" && f.has("year")) || DATE.test(variableText(v)));
+  const details = [...f].filter((t) => DETAIL.has(t)), meta = [...f].some((t) => META.has(t));
+  const vKinds = kindsOf(f);
+  // The answers can name the side too: "How do you take it?" with "Pill; Patch; Cream".
+  const answered = v.answers.flatMap((a) => words(a.label));
+  // An age (a number or age groups) is not the answer to an element that is not about an age.
+  const anAge = vk !== "yesno" && [...said].some((t) => AGE.has(t));
+  const offKind = (el) => { const k = index.topicKinds.get(el); return vKinds.size > 0 && k.size > 0 && ![...vKinds].some((i) => k.has(i)); };
   const best = new Map();
   let neg = 0;
   for (const [i, dot] of acc) {
@@ -337,6 +401,10 @@ export function scoreVariable(index, v, f, weights, { exclude, nameBonus = index
     if (!x.el) { neg = Math.max(neg, s); continue; }
     s *= kindFactor(index.kinds.get(x.el), vk);
     if ((noDomain && index.topical.has(x.el)) || (noAge && index.ages.has(x.el))) s *= offTopic;
+    if (index.facets.get(x.el).some((c) => ![...f, ...answered].some((t) => c.need.has(t))) || offKind(x.el) ||
+      (anAge && !index.ages.has(x.el)) || details.some((t) => !index.wording.get(x.el).has(t)) ||
+      (index.now.has(x.el) && otherTime.some((t) => !index.wording.get(x.el).has(t)))) s *= aside;
+    if (meta) s *= aside * aside;
     const b = best.get(x.el);
     if (!b || s > b.score) best.set(x.el, { element: x.el, score: s, byName: named.has(i) });
   }

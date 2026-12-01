@@ -1,5 +1,5 @@
 {
- "matcher": "0.2.0",
+ "matcher": "0.3.0",
  "target": {
   "recall": 0.9,
   "precision": 0.9
@@ -8,21 +8,22 @@
  "params": {
   "nameBonus": 0.3,
   "unknown": 0.5,
-  "boost": 4,
+  "boost": 2,
   "offTopic": 0.5,
-  "threshold": 0.48,
+  "detail": 0.5,
+  "threshold": 0.4,
   "margin": -0.1,
   "weakFloor": 0.25
  },
  "tuning": {
   "known_matches": 419,
   "non_matches": 2291,
-  "found": 400,
-  "suggestions": 405,
-  "wrong": 5,
-  "recall": 0.9547,
-  "precision": 0.9877,
-  "f1": 0.9709,
+  "found": 402,
+  "suggestions": 406,
+  "wrong": 4,
+  "recall": 0.9594,
+  "precision": 0.9901,
+  "f1": 0.9745,
   "by_source": {
    "NHANES": {
     "known_matches": 245,
@@ -36,11 +37,11 @@
    "dbGaP": {
     "known_matches": 174,
     "non_matches": 1745,
-    "found": 155,
-    "suggestions": 160,
-    "wrong": 5,
-    "recall": 0.8908,
-    "precision": 0.9688
+    "found": 157,
+    "suggestions": 161,
+    "wrong": 4,
+    "recall": 0.9023,
+    "precision": 0.9752
    }
   }
  },
@@ -57,10 +58,10 @@
    "known_matches": 4,
    "non_matches": 383,
    "found": 4,
-   "suggestions": 4,
-   "wrong": 0,
+   "suggestions": 6,
+   "wrong": 2,
    "recall": 1,
-   "precision": 1
+   "precision": 0.6667
   }
  },
  "fresh_set": {
