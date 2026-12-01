@@ -1,0 +1,35 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "mcde-s106",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s106",
+ "version": "1.0.0",
+ "name": "McdeS106Answers",
+ "title": "Has a personal health care provider: stored answer values",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Stored answer values for draft element mcde-s106 (Has a personal health care provider), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "caseSensitive": true,
+ "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s106",
+ "content": "complete",
+ "count": 4,
+ "concept": [
+  {
+   "code": "1",
+   "display": "Yes, only one"
+  },
+  {
+   "code": "2",
+   "display": "More than one"
+  },
+  {
+   "code": "0",
+   "display": "No"
+  },
+  {
+   "code": "99",
+   "display": "Don't know"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "resourceType": "ValueSet",
+ "id": "mcde-s124",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s124",
+ "version": "1.0.0",
+ "name": "McdeS124",
+ "title": "Exposures at work or where you live: answers",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Allowed answers for draft element mcde-s124, version 1.0.0: every value in its local code system. The code system lists a standard code for an answer where one exists.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "compose": {
+  "include": [
+   {
+    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s124",
+    "version": "1.0.0",
+    "concept": [
+     {
+      "code": "0",
+      "display": "None of these"
+     },
+     {
+      "code": "1",
+      "display": "Night or rotating shift work"
+     },
+     {
+      "code": "2",
+      "display": "Heavy lifting or hard physical work"
+     },
+     {
+      "code": "3",
+      "display": "Chemicals, solvents or pesticides"
+     },
+     {
+      "code": "4",
+      "display": "Dust, smoke or fumes"
+     },
+     {
+      "code": "5",
+      "display": "Extreme heat"
+     },
+     {
+      "code": "6",
+      "display": "Loud noise"
+     },
+     {
+      "code": "7",
+      "display": "Burn pits or other airborne hazards during military service"
+     },
+     {
+      "code": "8",
+      "display": "Other"
+     },
+     {
+      "code": "99",
+      "display": "Don't know"
+     }
+    ]
+   }
+  ]
+ }
+}

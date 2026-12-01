@@ -1,0 +1,51 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "mcde-s110",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s110",
+ "version": "1.0.0",
+ "name": "McdeS110Answers",
+ "title": "Barriers to menopause care: stored answer values",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Stored answer values for draft element mcde-s110 (Barriers to menopause care), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "caseSensitive": true,
+ "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s110",
+ "content": "complete",
+ "count": 8,
+ "concept": [
+  {
+   "code": "1",
+   "display": "Cost"
+  },
+  {
+   "code": "2",
+   "display": "No provider nearby"
+  },
+  {
+   "code": "3",
+   "display": "Could not get an appointment"
+  },
+  {
+   "code": "4",
+   "display": "Provider did not take my symptoms seriously"
+  },
+  {
+   "code": "5",
+   "display": "Transportation"
+  },
+  {
+   "code": "6",
+   "display": "Time off work or caregiving"
+  },
+  {
+   "code": "7",
+   "display": "Did not know where to go"
+  },
+  {
+   "code": "8",
+   "display": "Other"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "mcde-x06",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x06",
+ "version": "1.0.0",
+ "name": "McdeX06Answers",
+ "title": "Bleeding today: stored answer values",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Stored answer values for draft element mcde-x06 (Bleeding today), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "caseSensitive": true,
+ "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-x06",
+ "content": "complete",
+ "count": 3,
+ "concept": [
+  {
+   "code": "0",
+   "display": "No"
+  },
+  {
+   "code": "1",
+   "display": "Spotting",
+   "definition": "A few drops of blood, not enough to need a pad, tampon or cup."
+  },
+  {
+   "code": "2",
+   "display": "Bleeding",
+   "definition": "Enough blood to need a pad, tampon or cup."
+  }
+ ]
+}

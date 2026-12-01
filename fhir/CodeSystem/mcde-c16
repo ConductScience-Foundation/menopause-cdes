@@ -1,0 +1,49 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "mcde-c16",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c16",
+ "version": "1.0.0",
+ "name": "McdeC16Answers",
+ "title": "Bother from pain with sexual activity: stored answer values",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Stored answer values for draft element mcde-c16 (Bother from pain with sexual activity), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "caseSensitive": true,
+ "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c16",
+ "content": "complete",
+ "count": 7,
+ "concept": [
+  {
+   "code": "0",
+   "display": "Not at all"
+  },
+  {
+   "code": "1",
+   "display": "A little bit"
+  },
+  {
+   "code": "2",
+   "display": "Somewhat"
+  },
+  {
+   "code": "3",
+   "display": "Quite a bit"
+  },
+  {
+   "code": "4",
+   "display": "Very much"
+  },
+  {
+   "code": "98",
+   "display": "I have not been sexually active in the past 2 weeks",
+   "definition": "Not sexually active in the past 2 weeks, so bother from pain was not rated."
+  },
+  {
+   "code": "97",
+   "display": "Prefer not to answer",
+   "definition": "The person chose not to answer."
+  }
+ ]
+}

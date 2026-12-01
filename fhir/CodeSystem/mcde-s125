@@ -1,0 +1,67 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "mcde-s125",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s125",
+ "version": "1.0.0",
+ "name": "McdeS125Answers",
+ "title": "Annual household income: stored answer values",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Stored answer values for draft element mcde-s125 (Annual household income), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "caseSensitive": true,
+ "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s125",
+ "content": "complete",
+ "count": 12,
+ "concept": [
+  {
+   "code": "1",
+   "display": "Less than $10,000"
+  },
+  {
+   "code": "2",
+   "display": "$10,000 to less than $15,000"
+  },
+  {
+   "code": "3",
+   "display": "$15,000 to less than $20,000"
+  },
+  {
+   "code": "4",
+   "display": "$20,000 to less than $25,000"
+  },
+  {
+   "code": "5",
+   "display": "$25,000 to less than $35,000"
+  },
+  {
+   "code": "6",
+   "display": "$35,000 to less than $50,000"
+  },
+  {
+   "code": "7",
+   "display": "$50,000 to less than $75,000"
+  },
+  {
+   "code": "8",
+   "display": "$75,000 to less than $100,000"
+  },
+  {
+   "code": "9",
+   "display": "$100,000 to less than $150,000"
+  },
+  {
+   "code": "10",
+   "display": "$150,000 to less than $200,000"
+  },
+  {
+   "code": "11",
+   "display": "$200,000 or more"
+  },
+  {
+   "code": "99",
+   "display": "Don't know"
+  }
+ ]
+}

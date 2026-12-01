@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Downloads | Open Menopause Data Elements</title>
-<meta name="description" content="The menopause data elements as a REDCap data dictionary, FHIR R4 Questionnaires, a CSV catalog and a JSON bundle.">
+<meta name="description" content="The menopause data elements as a REDCap data dictionary, FHIR R4 Questionnaires, CodeSystems and ValueSets, a CSV catalog and a JSON bundle.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
@@ -51,12 +51,20 @@
       <td class="n" data-size="downloads/menopause-cdes-catalog.csv"></td></tr>
     <tr><td><a href="downloads/menopause-cdes.json">menopause-cdes.json</a></td>
       <td>Every element with all its fields in one JSON file.</td><td class="n" data-size="downloads/menopause-cdes.json"></td></tr>
+    <tr><td><a href="downloads/valuesets/menopause-cdes-codesystems.json">menopause-cdes-codesystems.json</a></td>
+      <td>Every answer list as a FHIR R4 CodeSystem, in one Bundle: stored values, labels, definitions where the label
+        is not enough, and the standard code for an answer where one exists.</td>
+      <td class="n" data-size="downloads/valuesets/menopause-cdes-codesystems.json"></td></tr>
     <tr><td><a href="downloads/valuesets/menopause-cdes-valuesets.json">menopause-cdes-valuesets.json</a></td>
-      <td>Every answer list as a FHIR R4 ValueSet, in one Bundle: stored values and labels, plus LOINC or SNOMED CT codes
-        where an answer has one.</td><td class="n" data-size="downloads/valuesets/menopause-cdes-valuesets.json"></td></tr>
+      <td>Every answer list as a FHIR R4 ValueSet, in one Bundle: all values of the element's CodeSystem.</td>
+      <td class="n" data-size="downloads/valuesets/menopause-cdes-valuesets.json"></td></tr>
     <tr><td><a href="downloads/valuesets/menopause-cdes-valuesets.csv">menopause-cdes-valuesets.csv</a></td>
-      <td>The same answer lists, one row per answer and code: code system, code and name.</td>
-      <td class="n" data-size="downloads/valuesets/menopause-cdes-valuesets.csv"></td></tr>
+      <td>The same answer lists, one row per answer and code: element version, answer definition, code system, code and
+        name.</td><td class="n" data-size="downloads/valuesets/menopause-cdes-valuesets.csv"></td></tr>
+    <tr><td><a href="downloads/fhir/extensions/StructureDefinition-element-version.json">StructureDefinition-element-version.json</a>,
+        <a href="downloads/fhir/extensions/StructureDefinition-element-definition.json">StructureDefinition-element-definition.json</a></td>
+      <td>The two FHIR extensions the Questionnaires use to carry each element's version and definition.</td>
+      <td class="n" data-size="downloads/fhir/extensions/StructureDefinition-element-version.json"></td></tr>
     <tr><td><a href="downloads/survey-module/menopause-cdes-survey-module.csv">menopause-cdes-survey-module.csv</a></td>
       <td>Survey module: a few core questions for national surveys, one row per question.</td>
       <td class="n" data-size="downloads/survey-module/menopause-cdes-survey-module.csv"></td></tr>
@@ -71,25 +79,64 @@
 <ul>
   <li>Upload it in Project Setup, Data Dictionary. The first field, <code>record_id</code>, is the record ID.</li>
   <li>REDCap has no month and year field, so each month and year question is two fields, a month list and a year.</li>
-  <li>Stage, reasons, type, age at menopause and years since menopause (mcde-k01 to mcde-k04) are read-only fields
-    hidden on surveys. Fill them from the <a href="calculator.html">stage calculator</a> code. The PHQ-2, GAD-2 and BMI
-    scores are REDCap calculated fields.</li>
+  <li>Stage, reasons, type, age at menopause, years since menopause and the age convention (mcde-k01 to mcde-k04 and
+    mcde-k07) are read-only fields hidden on surveys. Fill them from a data export with
+    <code>node scripts/redcap_fill.mjs export.csv --as-of YYYY-MM</code> (or <code>--date-field FIELD</code>), which
+    runs the same code as the <a href="calculator.html">stage calculator</a>. The PHQ-2, GAD-2 and BMI scores are
+    REDCap calculated fields.</li>
+  <li>Each field's annotation gives the element id, its version and its definition.</li>
   <li>Branching logic only refers to earlier fields in the same instrument.</li>
 </ul>
 
 <h2>FHIR R4</h2>
 <ul>
-  <li>Each item carries its LOINC, SNOMED CT and UMLS codes, answer options as codings and enableWhen conditions.</li>
-  <li>The files pass a structural check of the R4 Questionnaire rules (<code>scripts/check_fhir.py</code>). They have not
-    been run through the HL7 FHIR validator.</li>
+  <li>Each item carries its LOINC and SNOMED CT codes, answer options as codings from the element's CodeSystem, and
+    enableWhen conditions. UMLS CUIs are in the catalog and JSON but not in the FHIR files: HL7's only system URI for
+    the UMLS is retired.</li>
+  <li>Month and year questions (birth, last period) are a group of two whole-number items, month and year, as in
+    REDCap. No item collects a day.</li>
+  <li>PHQ-2 and GAD-2 scores, BMI and the daily check-in totals carry an SDC calculatedExpression (FHIRPath). Age at
+    menopause and years since menopause carry one too, but it needs menopause type (mcde-k02), which comes from the
+    stage calculator, not from FHIRPath. Stage, reasons, type and the age convention have no expression.</li>
+  <li>Each item carries its element's version and definition in two extensions defined here (files above). They are
+    drafts and not registered with HL7.</li>
+  <li>The official HL7 FHIR validator (version 7.0.8, FHIR R4 4.0.1, codes checked on tx.fhir.org) was run on every FHIR
+    file here on 2026-12-01: 0 errors. Its 241 warnings are all the same best-practice note, that a resource should
+    carry a human-readable narrative. <code>scripts/check.py</code> runs the validator again and fails on any error.</li>
 </ul>
 
-<h2>Value sets</h2>
+<h2>Value sets and code systems</h2>
 <ul>
-  <li>One ValueSet per element with an answer list. The stored values sit in a code system named after the element;
-    answers with a LOINC or SNOMED CT code also list that code.</li>
-  <li>The files are for loading into terminology tools such as NLM's Value Set Authority Center. They have not been
-    submitted to any of them.</li>
+  <li>Each element with an answer list has a CodeSystem of its stored values and a ValueSet that includes all of them,
+    so each answer appears once. A standard code for the same answer (LOINC, SNOMED CT, RxNorm, ICD-10-CM or CDC Race
+    and Ethnicity) is a property of that answer in the CodeSystem. 78 of the 551 answers have one; the rest are local values only.</li>
+  <li>Every resource has a canonical URL on this site, such as
+    <code>fhir/CodeSystem/mcde-c08</code> and <code>fhir/ValueSet/mcde-c08</code>, and the file is published at that
+    address. They are plain JSON files, not a FHIR terminology server.</li>
+  <li>All of it is draft. The code systems are local to this project: they are not registered with HL7 and have no
+    OIDs, and none of the files has been submitted to NLM's Value Set Authority Center (VSAC) or another terminology
+    service. VSAC builds value sets from the code systems it supports, so these lists would first need their answers
+    mapped to standard codes.</li>
+</ul>
+
+<h2 id="versions">Element versions</h2>
+<p>Each element has its own version, shown on its page and carried in every file above.</p>
+<ul>
+  <li>Major: what is recorded changes (question meaning, time frame, answer values or their meaning, unit, answer type,
+    or how a computed element is worked out), so data from two versions need a rule to pool.</li>
+  <li>Minor: data from the earlier version stay valid (an answer added, a code added, removed or corrected, a change to
+    when the question is asked).</li>
+  <li>Patch: wording, help, definitions or links that do not change the data.</li>
+</ul>
+<p>All elements start at 1.0.0. The rules, and how changes are proposed and checked, are in
+  <a href="https://github.com/ConductScience-Foundation/menopause-cdes/blob/main/GOVERNANCE.md">GOVERNANCE.md</a>.</p>
+
+<h2>Codes</h2>
+<ul>
+  <li>Every code was looked up in its source before it was added; the element page says where and when.</li>
+  <li>LOINC status is recorded for each LOINC question code. Four are TRIAL, which LOINC may still change:
+    63889-0 (mcde-c02), 64633-1 (mcde-c07), 63891-6 (mcde-k02) and 63892-4 (mcde-s02). The rest are ACTIVE.</li>
+  <li>68 elements link to elements in the NIH CDE Repository that record the same thing (36 links), a close variant (34) or a related concept (24), matched by hand and shown on each element page.</li>
 </ul>
 
 <h2>Survey module</h2>
@@ -116,8 +163,8 @@
     extension.</li>
 </ul>
 
-<h2>Codes and notices</h2>
-<p>The files contain content from LOINC, SNOMED CT and the UMLS under their own terms. The notices are in
+<h2>Notices</h2>
+<p>The files contain content from LOINC, SNOMED CT, RxNorm, ICD-10-CM and the UMLS under their own terms. The notices are in
   <a href="https://github.com/ConductScience-Foundation/menopause-cdes/blob/main/LICENSES/THIRD-PARTY.md">LICENSES/THIRD-PARTY.md</a>.</p>
 <script type="module">
   for (const el of document.querySelectorAll("[data-size]")) {

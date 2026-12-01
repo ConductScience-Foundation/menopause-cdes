@@ -1,0 +1,39 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "mcde-s25",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s25",
+ "version": "1.0.0",
+ "name": "McdeS25Answers",
+ "title": "Bother from mood changes: stored answer values",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Stored answer values for draft element mcde-s25 (Bother from mood changes), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "caseSensitive": true,
+ "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s25",
+ "content": "complete",
+ "count": 5,
+ "concept": [
+  {
+   "code": "0",
+   "display": "Not at all"
+  },
+  {
+   "code": "1",
+   "display": "A little bit"
+  },
+  {
+   "code": "2",
+   "display": "Somewhat"
+  },
+  {
+   "code": "3",
+   "display": "Quite a bit"
+  },
+  {
+   "code": "4",
+   "display": "Very much"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "mcde-s170",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s170",
+ "version": "1.0.0",
+ "name": "McdeS170Answers",
+ "title": "Language used with health care providers: stored answer values",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Stored answer values for draft element mcde-s170 (Language used with health care providers), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "caseSensitive": true,
+ "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s170",
+ "content": "complete",
+ "count": 4,
+ "property": [
+  {
+   "code": "standard-code",
+   "description": "The same answer in LOINC, SNOMED CT, RxNorm, ICD-10-CM or CDC Race and Ethnicity, looked up in that code system's source.",
+   "type": "Coding"
+  }
+ ],
+ "concept": [
+  {
+   "code": "1",
+   "display": "English",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://loinc.org",
+      "code": "LA43-5",
+      "display": "English"
+     }
+    },
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://snomed.info/sct",
+      "code": "297487008",
+      "display": "English language"
+     }
+    }
+   ]
+  },
+  {
+   "code": "2",
+   "display": "Spanish",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://loinc.org",
+      "code": "LA44-3",
+      "display": "Spanish"
+     }
+    },
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://snomed.info/sct",
+      "code": "297510001",
+      "display": "Spanish language"
+     }
+    }
+   ]
+  },
+  {
+   "code": "3",
+   "display": "Sign language",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://snomed.info/sct",
+      "code": "442389001",
+      "display": "Sign language"
+     }
+    }
+   ]
+  },
+  {
+   "code": "4",
+   "display": "Another language"
+  }
+ ]
+}

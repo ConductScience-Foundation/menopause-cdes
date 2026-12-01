@@ -1,0 +1,56 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "element-version",
+  "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+  "version": "0.4.1",
+  "name": "ElementVersion",
+  "title": "Data element version",
+  "status": "draft",
+  "experimental": true,
+  "publisher": "ConductScience",
+  "description": "The version of the data element this item asks, MAJOR.MINOR.PATCH, under the element version rule. Defined by this draft; not registered with HL7.",
+  "fhirVersion": "4.0.1",
+  "kind": "complex-type",
+  "abstract": false,
+  "context": [
+    {
+      "type": "element",
+      "expression": "Questionnaire.item"
+    }
+  ],
+  "type": "Extension",
+  "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Extension",
+  "derivation": "constraint",
+  "differential": {
+    "element": [
+      {
+        "id": "Extension",
+        "path": "Extension",
+        "short": "Data element version",
+        "definition": "The version of the data element this item asks, MAJOR.MINOR.PATCH, under the element version rule.",
+        "min": 0,
+        "max": "1"
+      },
+      {
+        "id": "Extension.extension",
+        "path": "Extension.extension",
+        "max": "0"
+      },
+      {
+        "id": "Extension.url",
+        "path": "Extension.url",
+        "fixedUri": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version"
+      },
+      {
+        "id": "Extension.value[x]",
+        "path": "Extension.value[x]",
+        "min": 1,
+        "type": [
+          {
+            "code": "string"
+          }
+        ]
+      }
+    ]
+  }
+}

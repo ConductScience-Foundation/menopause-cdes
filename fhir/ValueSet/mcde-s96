@@ -1,0 +1,55 @@
+{
+ "resourceType": "ValueSet",
+ "id": "mcde-s96",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s96",
+ "version": "1.0.0",
+ "name": "McdeS96",
+ "title": "Treatment for heavy or irregular periods: answers",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Allowed answers for draft element mcde-s96, version 1.0.0: every value in its local code system. The code system lists a standard code for an answer where one exists.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "compose": {
+  "include": [
+   {
+    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s96",
+    "version": "1.0.0",
+    "concept": [
+     {
+      "code": "0",
+      "display": "None of these"
+     },
+     {
+      "code": "1",
+      "display": "Tranexamic acid"
+     },
+     {
+      "code": "2",
+      "display": "A hormonal IUD"
+     },
+     {
+      "code": "3",
+      "display": "Birth control pills or other hormones"
+     },
+     {
+      "code": "4",
+      "display": "Endometrial ablation"
+     },
+     {
+      "code": "5",
+      "display": "Surgery or a procedure for fibroids"
+     },
+     {
+      "code": "6",
+      "display": "Hysterectomy"
+     },
+     {
+      "code": "7",
+      "display": "Other"
+     }
+    ]
+   }
+  ]
+ }
+}

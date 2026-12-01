@@ -21,7 +21,6 @@
       "item": [
         {
           "linkId": "mcde_c01",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c01",
           "code": [
             {
               "system": "http://loinc.org",
@@ -32,16 +31,37 @@
               "system": "http://snomed.info/sct",
               "code": "184099003",
               "display": "Date of birth"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0803906",
-              "display": "Birth date"
             }
           ],
           "text": "What is your month and year of birth?",
-          "type": "date",
+          "type": "group",
           "item": [
+            {
+              "linkId": "mcde_c01_month",
+              "text": "Month (1 to 12)",
+              "type": "integer",
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/minValue",
+                  "valueInteger": 1
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
+                  "valueInteger": 12
+                }
+              ]
+            },
+            {
+              "linkId": "mcde_c01_year",
+              "text": "Year",
+              "type": "integer",
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/minValue",
+                  "valueInteger": 1900
+                }
+              ]
+            },
             {
               "linkId": "mcde_c01_help",
               "text": "Used with the date of your last period to work out age at menopause.",
@@ -65,6 +85,16 @@
               }
             }
           ],
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The month and year the person was born, as the person reports them."
+            }
+          ],
           "_text": {
             "extension": [
               {
@@ -85,25 +115,29 @@
         },
         {
           "linkId": "mcde_c02",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c02",
           "code": [
             {
               "system": "http://loinc.org",
               "code": "63889-0",
               "display": "Have you had a menstrual period within the last year [PhenX]"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C3173158",
-              "display": "Have you had a menstrual period within the last year [PhenX]"
             }
           ],
           "text": "Have you had at least one menstrual period in the past 12 months?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "Whether the person has had at least one menstrual period in the 12 months before the visit. Bleeding caused by a medical condition, hormone therapy or surgery does not count."
+            }
+          ],
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c02",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c02",
                 "code": "1",
                 "display": "Yes",
                 "_display": {
@@ -127,7 +161,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c02",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c02",
                 "code": "0",
                 "display": "No",
                 "_display": {
@@ -151,7 +185,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c02",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c02",
                 "code": "99",
                 "display": "Don't know",
                 "_display": {
@@ -218,22 +252,42 @@
         },
         {
           "linkId": "mcde_c03",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c03",
           "code": [
             {
               "system": "http://loinc.org",
               "code": "8665-2",
               "display": "Last menstrual period start date"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0488490",
-              "display": "Last menstrual period start date"
             }
           ],
           "text": "In what month and year did your last menstrual period start?",
-          "type": "date",
+          "type": "group",
           "item": [
+            {
+              "linkId": "mcde_c03_month",
+              "text": "Month (1 to 12)",
+              "type": "integer",
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/minValue",
+                  "valueInteger": 1
+                },
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
+                  "valueInteger": 12
+                }
+              ]
+            },
+            {
+              "linkId": "mcde_c03_year",
+              "text": "Year",
+              "type": "integer",
+              "extension": [
+                {
+                  "url": "http://hl7.org/fhir/StructureDefinition/minValue",
+                  "valueInteger": 1900
+                }
+              ]
+            },
             {
               "linkId": "mcde_c03_help",
               "text": "If you are not sure, give your best estimate.",
@@ -257,6 +311,16 @@
               }
             }
           ],
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The month and year in which the person's most recent menstrual period started."
+            }
+          ],
           "_text": {
             "extension": [
               {
@@ -277,15 +341,24 @@
         },
         {
           "linkId": "mcde_c04",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c04",
           "text": "In the past 12 months, has the length of your cycle changed by 7 days or more, more than once?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "Whether the length of the person's menstrual cycle, from the start of one period to the start of the next, changed by 7 days or more more than once in the past 12 months. A STRAW+10 marker of the early menopausal transition."
+            }
+          ],
           "enableWhen": [
             {
               "question": "mcde_c02",
               "operator": "=",
               "answerCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c02",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c02",
                 "code": "1",
                 "display": "Yes"
               }
@@ -294,7 +367,7 @@
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c04",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c04",
                 "code": "1",
                 "display": "Yes",
                 "_display": {
@@ -318,7 +391,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c04",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c04",
                 "code": "0",
                 "display": "No",
                 "_display": {
@@ -342,7 +415,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c04",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c04",
                 "code": "99",
                 "display": "Don't know",
                 "_display": {
@@ -409,15 +482,24 @@
         },
         {
           "linkId": "mcde_c05",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c05",
           "text": "In the past 12 months, have you gone 60 days or more without a period?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "Whether the person went 60 days or more without a menstrual period at any time in the past 12 months. A STRAW+10 marker of the late menopausal transition."
+            }
+          ],
           "enableWhen": [
             {
               "question": "mcde_c02",
               "operator": "=",
               "answerCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c02",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c02",
                 "code": "1",
                 "display": "Yes"
               }
@@ -426,7 +508,7 @@
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c05",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c05",
                 "code": "1",
                 "display": "Yes",
                 "_display": {
@@ -450,7 +532,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c05",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c05",
                 "code": "0",
                 "display": "No",
                 "_display": {
@@ -474,7 +556,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c05",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c05",
                 "code": "99",
                 "display": "Don't know",
                 "_display": {
@@ -517,15 +599,24 @@
         },
         {
           "linkId": "mcde_c06",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c06",
           "text": "What is the reason your periods stopped or changed? Choose all that apply.",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The reasons the person gives for their periods stopping or changing, such as natural menopause, surgery, cancer treatment, medicines, hormones or pregnancy. More than one reason can be recorded."
+            }
+          ],
           "enableWhen": [
             {
               "question": "mcde_c02",
               "operator": "=",
               "answerCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c02",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c02",
                 "code": "0",
                 "display": "No"
               }
@@ -534,7 +625,7 @@
               "question": "mcde_c04",
               "operator": "=",
               "answerCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c04",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c04",
                 "code": "1",
                 "display": "Yes"
               }
@@ -543,7 +634,7 @@
               "question": "mcde_c05",
               "operator": "=",
               "answerCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c05",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c05",
                 "code": "1",
                 "display": "Yes"
               }
@@ -554,7 +645,7 @@
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c06",
                 "code": "1",
                 "display": "Natural menopause (change of life)",
                 "_display": {
@@ -578,7 +669,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c06",
                 "code": "2",
                 "display": "Uterus removed (hysterectomy)",
                 "_display": {
@@ -602,7 +693,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c06",
                 "code": "3",
                 "display": "Both ovaries removed",
                 "_display": {
@@ -626,7 +717,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c06",
                 "code": "4",
                 "display": "Lining of the uterus removed (ablation)",
                 "_display": {
@@ -650,7 +741,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c06",
                 "code": "5",
                 "display": "Chemotherapy or radiation",
                 "_display": {
@@ -674,7 +765,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c06",
                 "code": "6",
                 "display": "Medicine that stops periods, such as for endometriosis, fibroids or breast cancer",
                 "_display": {
@@ -698,7 +789,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c06",
                 "code": "7",
                 "display": "Hormonal birth control or a hormonal IUD",
                 "_display": {
@@ -722,7 +813,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c06",
                 "code": "8",
                 "display": "Hormone therapy for menopause",
                 "_display": {
@@ -746,7 +837,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c06",
                 "code": "9",
                 "display": "Pregnancy or breastfeeding",
                 "_display": {
@@ -770,7 +861,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c06",
                 "code": "10",
                 "display": "Other",
                 "_display": {
@@ -794,7 +885,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c06",
                 "code": "99",
                 "display": "Don't know",
                 "_display": {
@@ -843,7 +934,6 @@
         },
         {
           "linkId": "mcde_c07",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c07",
           "code": [
             {
               "system": "http://snomed.info/sct",
@@ -854,19 +944,24 @@
               "system": "http://loinc.org",
               "code": "64633-1",
               "display": "Have you had a hysterectomy - womb removed [PhenX]"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0020699",
-              "display": "Hysterectomy"
             }
           ],
           "text": "Have you had a hysterectomy, that is, surgery to remove your uterus or womb?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "Whether the person has had a hysterectomy, that is, surgery to remove the uterus."
+            }
+          ],
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c07",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c07",
                 "code": "1",
                 "display": "Yes",
                 "_display": {
@@ -890,7 +985,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c07",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c07",
                 "code": "0",
                 "display": "No",
                 "_display": {
@@ -914,7 +1009,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c07",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c07",
                 "code": "99",
                 "display": "Don't know",
                 "_display": {
@@ -957,16 +1052,22 @@
         },
         {
           "linkId": "mcde_c07a",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c07a",
           "text": "How old were you when your uterus was removed?",
           "type": "integer",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The person's age, in whole years, when the uterus was removed."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "a",
-                "display": "years"
+                "code": "a"
               }
             },
             {
@@ -983,7 +1084,7 @@
               "question": "mcde_c07",
               "operator": "=",
               "answerCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c07",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c07",
                 "code": "1",
                 "display": "Yes"
               }
@@ -1009,25 +1110,29 @@
         },
         {
           "linkId": "mcde_c08",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c08",
           "code": [
             {
               "system": "http://snomed.info/sct",
               "code": "83152002",
               "display": "Oophorectomy"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0029936",
-              "display": "Oophorectomy"
             }
           ],
           "text": "Have you had one or both of your ovaries removed?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "Whether the person has had no ovary, one ovary or both ovaries removed, at any time and for any reason."
+            }
+          ],
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c08",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c08",
                 "code": "0",
                 "display": "No",
                 "_display": {
@@ -1051,7 +1156,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c08",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c08",
                 "code": "1",
                 "display": "Yes, one ovary",
                 "_display": {
@@ -1075,7 +1180,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c08",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c08",
                 "code": "2",
                 "display": "Yes, both ovaries",
                 "_display": {
@@ -1099,7 +1204,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c08",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c08",
                 "code": "99",
                 "display": "Don't know",
                 "_display": {
@@ -1166,16 +1271,22 @@
         },
         {
           "linkId": "mcde_c08a",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c08a",
           "text": "How old were you when your ovaries were removed? If at different times, give your age when the last one was removed.",
           "type": "integer",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The person's age, in whole years, when the ovaries were removed, or when the last remaining ovary was removed if they were removed at different times."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "a",
-                "display": "years"
+                "code": "a"
               }
             },
             {
@@ -1192,7 +1303,7 @@
               "question": "mcde_c08",
               "operator": "=",
               "answerCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c08",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c08",
                 "code": "2",
                 "display": "Yes, both ovaries"
               }
@@ -1218,25 +1329,29 @@
         },
         {
           "linkId": "mcde_c09",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c09",
           "code": [
             {
               "system": "http://snomed.info/sct",
               "code": "724158008",
               "display": "Postmenopausal hormone replacement therapy"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0019930",
-              "display": "Postmenopausal hormone replacement therapy"
             }
           ],
           "text": "Are you now using hormone therapy for menopause or its symptoms?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "Whether the person uses hormone therapy for menopause or its symptoms now, used it only in the past, or never used it; for current use, which kind: estrogen alone, estrogen with a progestogen, or another hormone. Birth control does not count."
+            }
+          ],
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c09",
                 "code": "0",
                 "display": "No, never",
                 "_display": {
@@ -1260,7 +1375,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c09",
                 "code": "1",
                 "display": "Yes, estrogen alone",
                 "_display": {
@@ -1284,7 +1399,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c09",
                 "code": "2",
                 "display": "Yes, estrogen with a progestogen (progesterone or a progestin)",
                 "_display": {
@@ -1308,7 +1423,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c09",
                 "code": "3",
                 "display": "Yes, another hormone, for example testosterone, tibolone or DHEA",
                 "_display": {
@@ -1332,7 +1447,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c09",
                 "code": "4",
                 "display": "Yes, but not sure which",
                 "_display": {
@@ -1356,7 +1471,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c09",
                 "code": "5",
                 "display": "No, but I used it in the past",
                 "_display": {
@@ -1380,7 +1495,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c09",
                 "code": "99",
                 "display": "Don't know",
                 "_display": {
@@ -1447,15 +1562,24 @@
         },
         {
           "linkId": "mcde_c10",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c10",
           "text": "How do you take your hormone therapy? Choose all that apply.",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "How the person takes their current menopausal hormone therapy: by mouth, through the skin, in the vagina, by injection or by implant. More than one route can be recorded."
+            }
+          ],
           "enableWhen": [
             {
               "question": "mcde_c09",
               "operator": "=",
               "answerCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c09",
                 "code": "1",
                 "display": "Yes, estrogen alone"
               }
@@ -1464,7 +1588,7 @@
               "question": "mcde_c09",
               "operator": "=",
               "answerCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c09",
                 "code": "2",
                 "display": "Yes, estrogen with a progestogen (progesterone or a progestin)"
               }
@@ -1473,7 +1597,7 @@
               "question": "mcde_c09",
               "operator": "=",
               "answerCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c09",
                 "code": "3",
                 "display": "Yes, another hormone, for example testosterone, tibolone or DHEA"
               }
@@ -1482,7 +1606,7 @@
               "question": "mcde_c09",
               "operator": "=",
               "answerCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c09",
                 "code": "4",
                 "display": "Yes, but not sure which"
               }
@@ -1493,7 +1617,7 @@
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c10",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c10",
                 "code": "1",
                 "display": "Pill by mouth",
                 "_display": {
@@ -1517,7 +1641,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c10",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c10",
                 "code": "2",
                 "display": "Skin patch",
                 "_display": {
@@ -1541,7 +1665,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c10",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c10",
                 "code": "3",
                 "display": "Gel, cream or spray on the skin",
                 "_display": {
@@ -1565,7 +1689,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c10",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c10",
                 "code": "4",
                 "display": "In the vagina: cream, tablet, ring or insert",
                 "_display": {
@@ -1589,7 +1713,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c10",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c10",
                 "code": "5",
                 "display": "Injection",
                 "_display": {
@@ -1613,7 +1737,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c10",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c10",
                 "code": "6",
                 "display": "Implant or pellet under the skin",
                 "_display": {
@@ -1637,7 +1761,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c10",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c10",
                 "code": "7",
                 "display": "Other",
                 "_display": {
@@ -1661,7 +1785,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c10",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c10",
                 "code": "99",
                 "display": "Don't know",
                 "_display": {
@@ -1710,14 +1834,23 @@
         },
         {
           "linkId": "mcde_c11",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c11",
           "text": "In the past month, have you used any of these for menopause symptoms? Choose all that apply.",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "Which non-hormonal treatments the person used for menopause symptoms in the past month, including prescription medicines, vaginal products and supplements."
+            }
+          ],
           "repeats": true,
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c11",
                 "code": "0",
                 "display": "None of these",
                 "_display": {
@@ -1747,7 +1880,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c11",
                 "code": "1",
                 "display": "An antidepressant, such as paroxetine or venlafaxine",
                 "_display": {
@@ -1771,7 +1904,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c11",
                 "code": "2",
                 "display": "Gabapentin",
                 "_display": {
@@ -1795,7 +1928,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c11",
                 "code": "3",
                 "display": "Fezolinetant or elinzanetant (newer pills for hot flashes)",
                 "_display": {
@@ -1819,7 +1952,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c11",
                 "code": "4",
                 "display": "Clonidine",
                 "_display": {
@@ -1843,7 +1976,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c11",
                 "code": "5",
                 "display": "Oxybutynin",
                 "_display": {
@@ -1867,7 +2000,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c11",
                 "code": "6",
                 "display": "Vaginal moisturizer or lube",
                 "_display": {
@@ -1891,7 +2024,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c11",
                 "code": "7",
                 "display": "A supplement or herb, such as black cohosh or soy",
                 "_display": {
@@ -1915,7 +2048,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c11",
                 "code": "8",
                 "display": "Other",
                 "_display": {
@@ -1939,7 +2072,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c11",
                 "code": "99",
                 "display": "Don't know",
                 "_display": {
@@ -1988,33 +2121,22 @@
         },
         {
           "linkId": "mcde_c12",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c12",
-          "code": [
-            {
-              "system": "http://snomed.info/sct",
-              "code": "198436008",
-              "display": "Menopausal flushing"
-            },
-            {
-              "system": "http://snomed.info/sct",
-              "code": "42984000",
-              "display": "Night sweats"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0600142",
-              "display": "Menopausal flushing"
-            }
-          ],
           "text": "In the past 7 days, how many hot flashes or night sweats did you have in all?",
           "type": "integer",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The total number of hot flashes or night sweats, day and night, the person had in the past 7 days."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "/wk",
-                "display": "per week"
+                "code": "/wk"
               }
             },
             {
@@ -2070,21 +2192,18 @@
         },
         {
           "linkId": "mcde_c13",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c13",
-          "code": [
-            {
-              "system": "http://snomed.info/sct",
-              "code": "198436008",
-              "display": "Menopausal flushing"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0600142",
-              "display": "Menopausal flushing"
-            }
-          ],
           "text": "In the past 7 days, how much did hot flashes or night sweats bother you?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "How much hot flashes or night sweats bothered the person in the past 7 days, on a five-point scale from not at all to very much."
+            }
+          ],
           "enableWhen": [
             {
               "question": "mcde_c12",
@@ -2095,7 +2214,7 @@
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c13",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c13",
                 "code": "0",
                 "display": "Not at all",
                 "_display": {
@@ -2119,7 +2238,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c13",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c13",
                 "code": "1",
                 "display": "A little bit",
                 "_display": {
@@ -2143,7 +2262,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c13",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c13",
                 "code": "2",
                 "display": "Somewhat",
                 "_display": {
@@ -2167,7 +2286,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c13",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c13",
                 "code": "3",
                 "display": "Quite a bit",
                 "_display": {
@@ -2191,7 +2310,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c13",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c13",
                 "code": "4",
                 "display": "Very much",
                 "_display": {
@@ -2234,25 +2353,29 @@
         },
         {
           "linkId": "mcde_c14",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c14",
           "code": [
             {
               "system": "http://snomed.info/sct",
               "code": "301345002",
               "display": "Difficulty sleeping"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0235162",
-              "display": "Difficulty sleeping"
             }
           ],
           "text": "In the past 2 weeks, how much did menopause symptoms, such as hot flashes or night sweats, disturb your sleep?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "How much menopause symptoms such as hot flashes or night sweats disturbed the person's sleep in the past 2 weeks, on a five-point scale from not at all to very much."
+            }
+          ],
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c14",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c14",
                 "code": "0",
                 "display": "Not at all",
                 "_display": {
@@ -2276,7 +2399,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c14",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c14",
                 "code": "1",
                 "display": "A little bit",
                 "_display": {
@@ -2300,7 +2423,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c14",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c14",
                 "code": "2",
                 "display": "Somewhat",
                 "_display": {
@@ -2324,7 +2447,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c14",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c14",
                 "code": "3",
                 "display": "Quite a bit",
                 "_display": {
@@ -2348,7 +2471,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c14",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c14",
                 "code": "4",
                 "display": "Very much",
                 "_display": {
@@ -2391,25 +2514,29 @@
         },
         {
           "linkId": "mcde_c15",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c15",
           "code": [
             {
               "system": "http://snomed.info/sct",
               "code": "31908003",
               "display": "Vaginal dryness"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0241633",
-              "display": "Vaginal dryness"
             }
           ],
           "text": "In the past 2 weeks, how much has vaginal dryness bothered you?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "How much vaginal dryness bothered the person in the past 2 weeks, on a five-point scale from not at all to very much."
+            }
+          ],
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c15",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c15",
                 "code": "0",
                 "display": "Not at all",
                 "_display": {
@@ -2433,7 +2560,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c15",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c15",
                 "code": "1",
                 "display": "A little bit",
                 "_display": {
@@ -2457,7 +2584,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c15",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c15",
                 "code": "2",
                 "display": "Somewhat",
                 "_display": {
@@ -2481,7 +2608,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c15",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c15",
                 "code": "3",
                 "display": "Quite a bit",
                 "_display": {
@@ -2505,7 +2632,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c15",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c15",
                 "code": "4",
                 "display": "Very much",
                 "_display": {
@@ -2548,25 +2675,29 @@
         },
         {
           "linkId": "mcde_c16",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c16",
           "code": [
             {
               "system": "http://snomed.info/sct",
               "code": "71315007",
               "display": "Dyspareunia"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C1384606",
-              "display": "Dyspareunia"
             }
           ],
           "text": "In the past 2 weeks, how much has pain during sexual activity bothered you?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "How much pain during sexual activity bothered the person in the past 2 weeks, on a five-point scale from not at all to very much. Separate answers record no sexual activity in that time and a choice not to answer."
+            }
+          ],
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c16",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c16",
                 "code": "0",
                 "display": "Not at all",
                 "_display": {
@@ -2590,7 +2721,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c16",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c16",
                 "code": "1",
                 "display": "A little bit",
                 "_display": {
@@ -2614,7 +2745,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c16",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c16",
                 "code": "2",
                 "display": "Somewhat",
                 "_display": {
@@ -2638,7 +2769,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c16",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c16",
                 "code": "3",
                 "display": "Quite a bit",
                 "_display": {
@@ -2662,7 +2793,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c16",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c16",
                 "code": "4",
                 "display": "Very much",
                 "_display": {
@@ -2686,7 +2817,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c16",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c16",
                 "code": "98",
                 "display": "I have not been sexually active in the past 2 weeks",
                 "_display": {
@@ -2710,7 +2841,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c16",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c16",
                 "code": "97",
                 "display": "Prefer not to answer",
                 "_display": {
@@ -2753,25 +2884,29 @@
         },
         {
           "linkId": "mcde_c17",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c17",
           "code": [
             {
               "system": "http://snomed.info/sct",
               "code": "75088002",
               "display": "Urgent desire to urinate"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0085606",
-              "display": "Urgent desire to urinate"
             }
           ],
           "text": "In the past 2 weeks, how much has a sudden, strong need to urinate bothered you?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "How much urinary urgency, a sudden strong need to urinate, bothered the person in the past 2 weeks, on a five-point scale from not at all to very much."
+            }
+          ],
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c17",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c17",
                 "code": "0",
                 "display": "Not at all",
                 "_display": {
@@ -2795,7 +2930,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c17",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c17",
                 "code": "1",
                 "display": "A little bit",
                 "_display": {
@@ -2819,7 +2954,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c17",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c17",
                 "code": "2",
                 "display": "Somewhat",
                 "_display": {
@@ -2843,7 +2978,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c17",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c17",
                 "code": "3",
                 "display": "Quite a bit",
                 "_display": {
@@ -2867,7 +3002,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c17",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c17",
                 "code": "4",
                 "display": "Very much",
                 "_display": {
@@ -2910,25 +3045,29 @@
         },
         {
           "linkId": "mcde_c18",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c18",
           "code": [
             {
               "system": "http://loinc.org",
               "code": "61577-3",
-              "display": "In general, would you say your health is"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C3698686",
-              "display": "In general, would you say your health is"
+              "display": "In general, would you say your health is [PROMIS]"
             }
           ],
           "text": "Would you say that in general your health is:",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The person's rating of their own general health, from excellent to poor."
+            }
+          ],
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c18",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c18",
                 "code": "1",
                 "display": "Excellent",
                 "_display": {
@@ -2952,7 +3091,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c18",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c18",
                 "code": "2",
                 "display": "Very good",
                 "_display": {
@@ -2976,7 +3115,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c18",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c18",
                 "code": "3",
                 "display": "Good",
                 "_display": {
@@ -3000,7 +3139,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c18",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c18",
                 "code": "4",
                 "display": "Fair",
                 "_display": {
@@ -3024,7 +3163,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c18",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c18",
                 "code": "5",
                 "display": "Poor",
                 "_display": {
@@ -3072,25 +3211,29 @@
           "item": [
             {
               "linkId": "mcde_c19a",
-              "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c19a",
               "code": [
                 {
                   "system": "http://loinc.org",
                   "code": "44250-9",
                   "display": "Little interest or pleasure in doing things in last 2 weeks"
-                },
-                {
-                  "system": "http://terminology.hl7.org/CodeSystem/umls",
-                  "code": "C1715508",
-                  "display": "Little interest or pleasure in doing things in last 2 weeks"
                 }
               ],
               "text": "Little interest or pleasure in doing things",
               "type": "choice",
+              "extension": [
+                {
+                  "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+                  "valueString": "1.0.0"
+                },
+                {
+                  "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+                  "valueMarkdown": "PHQ-2 item 1: how often in the past 2 weeks the person was bothered by little interest or pleasure in doing things, scored 0 to 3."
+                }
+              ],
               "answerOption": [
                 {
                   "valueCoding": {
-                    "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19a",
+                    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c19a",
                     "code": "0",
                     "display": "Not at all",
                     "_display": {
@@ -3114,7 +3257,7 @@
                 },
                 {
                   "valueCoding": {
-                    "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19a",
+                    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c19a",
                     "code": "1",
                     "display": "Several days",
                     "_display": {
@@ -3138,7 +3281,7 @@
                 },
                 {
                   "valueCoding": {
-                    "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19a",
+                    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c19a",
                     "code": "2",
                     "display": "More than half the days",
                     "_display": {
@@ -3162,7 +3305,7 @@
                 },
                 {
                   "valueCoding": {
-                    "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19a",
+                    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c19a",
                     "code": "3",
                     "display": "Nearly every day",
                     "_display": {
@@ -3205,25 +3348,29 @@
             },
             {
               "linkId": "mcde_c19b",
-              "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c19b",
               "code": [
                 {
                   "system": "http://loinc.org",
                   "code": "44255-8",
                   "display": "Feeling down, depressed, or hopeless in last 2 weeks"
-                },
-                {
-                  "system": "http://terminology.hl7.org/CodeSystem/umls",
-                  "code": "C1715513",
-                  "display": "Feeling down, depressed, or hopeless in last 2 weeks"
                 }
               ],
               "text": "Feeling down, depressed, or hopeless",
               "type": "choice",
+              "extension": [
+                {
+                  "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+                  "valueString": "1.0.0"
+                },
+                {
+                  "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+                  "valueMarkdown": "PHQ-2 item 2: how often in the past 2 weeks the person was bothered by feeling down, depressed or hopeless, scored 0 to 3."
+                }
+              ],
               "answerOption": [
                 {
                   "valueCoding": {
-                    "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19b",
+                    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c19b",
                     "code": "0",
                     "display": "Not at all",
                     "_display": {
@@ -3247,7 +3394,7 @@
                 },
                 {
                   "valueCoding": {
-                    "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19b",
+                    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c19b",
                     "code": "1",
                     "display": "Several days",
                     "_display": {
@@ -3271,7 +3418,7 @@
                 },
                 {
                   "valueCoding": {
-                    "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19b",
+                    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c19b",
                     "code": "2",
                     "display": "More than half the days",
                     "_display": {
@@ -3295,7 +3442,7 @@
                 },
                 {
                   "valueCoding": {
-                    "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19b",
+                    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c19b",
                     "code": "3",
                     "display": "Nearly every day",
                     "_display": {
@@ -3362,25 +3509,29 @@
           "item": [
             {
               "linkId": "mcde_c19c",
-              "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c19c",
               "code": [
                 {
                   "system": "http://loinc.org",
                   "code": "69725-0",
                   "display": "Feeling nervous, anxious or on edge in last 2 weeks"
-                },
-                {
-                  "system": "http://terminology.hl7.org/CodeSystem/umls",
-                  "code": "C3263511",
-                  "display": "Feeling nervous, anxious or on edge in last 2 weeks"
                 }
               ],
               "text": "Feeling nervous, anxious or on edge",
               "type": "choice",
+              "extension": [
+                {
+                  "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+                  "valueString": "1.0.0"
+                },
+                {
+                  "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+                  "valueMarkdown": "GAD-2 item 1: how often in the past 2 weeks the person was bothered by feeling nervous, anxious or on edge, scored 0 to 3."
+                }
+              ],
               "answerOption": [
                 {
                   "valueCoding": {
-                    "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19c",
+                    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c19c",
                     "code": "0",
                     "display": "Not at all",
                     "_display": {
@@ -3404,7 +3555,7 @@
                 },
                 {
                   "valueCoding": {
-                    "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19c",
+                    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c19c",
                     "code": "1",
                     "display": "Several days",
                     "_display": {
@@ -3428,7 +3579,7 @@
                 },
                 {
                   "valueCoding": {
-                    "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19c",
+                    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c19c",
                     "code": "2",
                     "display": "More than half the days",
                     "_display": {
@@ -3452,7 +3603,7 @@
                 },
                 {
                   "valueCoding": {
-                    "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19c",
+                    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c19c",
                     "code": "3",
                     "display": "Nearly every day",
                     "_display": {
@@ -3495,25 +3646,29 @@
             },
             {
               "linkId": "mcde_c19d",
-              "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c19d",
               "code": [
                 {
                   "system": "http://loinc.org",
                   "code": "68509-9",
                   "display": "Not able to stop or control worrying in the last 2 weeks"
-                },
-                {
-                  "system": "http://terminology.hl7.org/CodeSystem/umls",
-                  "code": "C3262398",
-                  "display": "Not able to stop or control worrying in the last 2 weeks"
                 }
               ],
               "text": "Not being able to stop or control worrying",
               "type": "choice",
+              "extension": [
+                {
+                  "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+                  "valueString": "1.0.0"
+                },
+                {
+                  "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+                  "valueMarkdown": "GAD-2 item 2: how often in the past 2 weeks the person was bothered by not being able to stop or control worrying, scored 0 to 3."
+                }
+              ],
               "answerOption": [
                 {
                   "valueCoding": {
-                    "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19d",
+                    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c19d",
                     "code": "0",
                     "display": "Not at all",
                     "_display": {
@@ -3537,7 +3692,7 @@
                 },
                 {
                   "valueCoding": {
-                    "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19d",
+                    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c19d",
                     "code": "1",
                     "display": "Several days",
                     "_display": {
@@ -3561,7 +3716,7 @@
                 },
                 {
                   "valueCoding": {
-                    "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19d",
+                    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c19d",
                     "code": "2",
                     "display": "More than half the days",
                     "_display": {
@@ -3585,7 +3740,7 @@
                 },
                 {
                   "valueCoding": {
-                    "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19d",
+                    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c19d",
                     "code": "3",
                     "display": "Nearly every day",
                     "_display": {
@@ -3647,16 +3802,22 @@
         },
         {
           "linkId": "mcde_c20",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c20",
           "text": "How old were you when you first used hormone therapy for menopause?",
           "type": "integer",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The person's age, in whole years, when they first used hormone therapy for menopause of any kind. Birth control does not count."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "a",
-                "display": "years"
+                "code": "a"
               }
             },
             {
@@ -3673,7 +3834,7 @@
               "question": "mcde_c09",
               "operator": "=",
               "answerCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c09",
                 "code": "1",
                 "display": "Yes, estrogen alone"
               }
@@ -3682,7 +3843,7 @@
               "question": "mcde_c09",
               "operator": "=",
               "answerCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c09",
                 "code": "2",
                 "display": "Yes, estrogen with a progestogen (progesterone or a progestin)"
               }
@@ -3691,7 +3852,7 @@
               "question": "mcde_c09",
               "operator": "=",
               "answerCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c09",
                 "code": "3",
                 "display": "Yes, another hormone, for example testosterone, tibolone or DHEA"
               }
@@ -3700,7 +3861,7 @@
               "question": "mcde_c09",
               "operator": "=",
               "answerCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c09",
                 "code": "4",
                 "display": "Yes, but not sure which"
               }
@@ -3709,7 +3870,7 @@
               "question": "mcde_c09",
               "operator": "=",
               "answerCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c09",
                 "code": "5",
                 "display": "No, but I used it in the past"
               }
@@ -3760,13 +3921,22 @@
         },
         {
           "linkId": "mcde_c21",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-c21",
           "text": "Are you now using hormonal birth control, such as the pill, patch, ring, shot, implant or a hormonal IUD?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "Whether the person now uses hormonal birth control: the pill, patch, ring, shot, implant or a hormonal IUD. A copper IUD does not count."
+            }
+          ],
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c21",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c21",
                 "code": "1",
                 "display": "Yes",
                 "_display": {
@@ -3790,7 +3960,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c21",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c21",
                 "code": "0",
                 "display": "No",
                 "_display": {
@@ -3814,7 +3984,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c21",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c21",
                 "code": "99",
                 "display": "Don't know",
                 "_display": {
@@ -3881,157 +4051,182 @@
         },
         {
           "linkId": "mcde_k01",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-k01",
           "text": "Menopause stage by STRAW+10 bleeding criteria",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The person's menopause stage under the STRAW+10 bleeding criteria, worked out from the answers on periods, surgery and treatments. It also records when bleeding cannot be used for staging and when answers needed for staging are missing. In REDCap, scripts/redcap_fill.mjs fills it from a data export; the site's stage calculator (calculator.html) works it out for one person."
+            }
+          ],
           "readOnly": true,
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01",
                 "code": "1",
                 "display": "Reproductive (STRAW+10 -5 to -3a)"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01",
                 "code": "2",
                 "display": "Early menopausal transition (-2)"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01",
                 "code": "3",
                 "display": "Late menopausal transition (-1)"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01",
                 "code": "4",
                 "display": "Early postmenopause (+1b), 1 to 2 years after the final period"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01",
                 "code": "5",
                 "display": "Early postmenopause (+1c), 2 to 5 years after the final period"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01",
                 "code": "6",
                 "display": "Early or late postmenopause (+1c or +2), 5 to 8 years after the final period"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01",
                 "code": "7",
                 "display": "Late postmenopause (+2), 8 or more years after the final period"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01",
                 "code": "8",
                 "display": "Postmenopause, time since final period not known"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01",
                 "code": "9",
                 "display": "Postmenopause after removal of both ovaries"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01",
                 "code": "10",
                 "display": "Cannot be determined from bleeding"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01",
                 "code": "11",
                 "display": "Not enough answers"
               }
+            }
+          ],
+          "item": [
+            {
+              "linkId": "mcde_k01_help",
+              "text": "Not asked: worked out from the answers. In REDCap, fill it, with mcde_k01a, mcde_k02 to mcde_k04 and mcde_k07, from a data export: node scripts/redcap_fill.mjs export.csv --as-of YYYY-MM (or --date-field FIELD). For one person, use the stage calculator: https://conductscience-foundation.github.io/menopause-cdes/calculator.html",
+              "type": "display"
             }
           ]
         },
         {
           "linkId": "mcde_k01a",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-k01a",
           "text": "Reasons bleeding cannot be used for staging",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The reasons the person's bleeding pattern cannot be used to assign a STRAW+10 stage, such as a hysterectomy with the ovaries kept, endometrial ablation or hormone use."
+            }
+          ],
           "repeats": true,
           "readOnly": true,
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01a",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01a",
                 "code": "1",
                 "display": "Uterus removed, ovaries kept"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01a",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01a",
                 "code": "2",
                 "display": "Endometrial ablation"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01a",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01a",
                 "code": "3",
                 "display": "Hormonal birth control or hormonal IUD"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01a",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01a",
                 "code": "4",
                 "display": "Menopausal hormone therapy"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01a",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01a",
                 "code": "5",
                 "display": "Medicines that stop periods"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01a",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01a",
                 "code": "6",
                 "display": "Chemotherapy or radiation"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01a",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01a",
                 "code": "7",
                 "display": "Pregnancy or breastfeeding"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01a",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01a",
                 "code": "8",
                 "display": "Answers disagree about the last period"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01a",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01a",
                 "code": "9",
                 "display": "Periods stopped for another or unknown reason"
               }
@@ -4040,54 +4235,58 @@
         },
         {
           "linkId": "mcde_k02",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-k02",
           "code": [
             {
               "system": "http://loinc.org",
               "code": "63891-6",
               "display": "Cause of menopause [PhenX]"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C3172250",
-              "display": "Cause of menopause [PhenX]"
             }
           ],
           "text": "Menopause type",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "Whether the person's menopause was natural or surgical (both ovaries removed), whether periods stopped after chemotherapy or radiation (which may be temporary), or whether the type cannot be determined or menopause has not yet happened. Worked out from the answers."
+            }
+          ],
           "readOnly": true,
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k02",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k02",
                 "code": "1",
                 "display": "Natural"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k02",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k02",
                 "code": "2",
                 "display": "Surgical: both ovaries removed"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k02",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k02",
                 "code": "3",
                 "display": "Periods stopped after chemotherapy or radiation; may be temporary"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k02",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k02",
                 "code": "4",
                 "display": "Undetermined"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k02",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k02",
                 "code": "5",
                 "display": "Not yet reached"
               }
@@ -4096,7 +4295,6 @@
         },
         {
           "linkId": "mcde_k03",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-k03",
           "code": [
             {
               "system": "http://loinc.org",
@@ -4107,22 +4305,31 @@
               "system": "http://snomed.info/sct",
               "code": "773251000",
               "display": "Age at menopause"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C1625754",
-              "display": "Age at menopause"
             }
           ],
           "text": "Age at menopause: age at the final period, or age when both ovaries were removed if no final period came 12 months or more before",
           "type": "integer",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The person's age at menopause in whole years: age at the final menstrual period for natural menopause, or age when both ovaries were removed for surgical menopause. Empty for other types. Worked out from the answers."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "a",
-                "display": "years"
+                "code": "a"
+              }
+            },
+            {
+              "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-calculatedExpression",
+              "valueExpression": {
+                "language": "text/fhirpath",
+                "expression": "iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '2', %resource.repeat(item).where(linkId='mcde_c08a').answer.value, iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '1', ((%resource.repeat(item).where(linkId='mcde_c03_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c03_month').answer.value) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12, {}))"
               }
             }
           ],
@@ -4130,16 +4337,29 @@
         },
         {
           "linkId": "mcde_k04",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-k04",
           "text": "Whole years since the final period, or since both ovaries were removed if no final period came 12 months or more before",
           "type": "integer",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "Whole years from menopause (the final menstrual period for natural menopause, or removal of both ovaries for surgical menopause) to the visit. Worked out from the answers."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "a",
-                "display": "years"
+                "code": "a"
+              }
+            },
+            {
+              "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-calculatedExpression",
+              "valueExpression": {
+                "language": "text/fhirpath",
+                "expression": "iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '2', iif((((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12) - %resource.repeat(item).where(linkId='mcde_c08a').answer.value < 0, 0, (((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12) - %resource.repeat(item).where(linkId='mcde_c08a').answer.value), iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '1', ((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c03_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c03_month').answer.value)) div 12, {}))"
               }
             }
           ],
@@ -4147,16 +4367,10 @@
         },
         {
           "linkId": "mcde_k05",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-k05",
           "code": [
             {
               "system": "http://loinc.org",
               "code": "55758-7",
-              "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C2707402",
               "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]"
             }
           ],
@@ -4164,28 +4378,37 @@
           "type": "integer",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The PHQ-2 depression screening score: the sum of the two PHQ-2 items, from 0 to 6."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/minValue",
               "valueInteger": 0
             },
             {
               "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
               "valueInteger": 6
+            },
+            {
+              "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-calculatedExpression",
+              "valueExpression": {
+                "language": "text/fhirpath",
+                "expression": "%resource.repeat(item).where(linkId='mcde_c19a').answer.value.code.toInteger() + %resource.repeat(item).where(linkId='mcde_c19b').answer.value.code.toInteger()"
+              }
             }
           ],
           "readOnly": true
         },
         {
           "linkId": "mcde_k06",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-k06",
           "code": [
             {
               "system": "http://snomed.info/sct",
               "code": "1365837005",
-              "display": "Generalized Anxiety Disorder 2 item score"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C6009460",
               "display": "Generalized Anxiety Disorder 2 item score"
             }
           ],
@@ -4193,26 +4416,50 @@
           "type": "integer",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The GAD-2 anxiety screening score: the sum of the two GAD-2 items, from 0 to 6."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/minValue",
               "valueInteger": 0
             },
             {
               "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
               "valueInteger": 6
+            },
+            {
+              "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-calculatedExpression",
+              "valueExpression": {
+                "language": "text/fhirpath",
+                "expression": "%resource.repeat(item).where(linkId='mcde_c19c').answer.value.code.toInteger() + %resource.repeat(item).where(linkId='mcde_c19d').answer.value.code.toInteger()"
+              }
             }
           ],
           "readOnly": true
         },
         {
           "linkId": "mcde_k07",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-k07",
           "text": "Postmenopausal by the Nurses' Health Study age convention, when bleeding cannot show it after a hysterectomy with ovaries kept, or when no reason is given for the end of periods",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "Whether the person counts as postmenopausal by the Nurses' Health Study age convention (age 56 or older, or 54 or older if smoking now), given only when bleeding cannot show menopause: after a hysterectomy with the ovaries kept, or when periods stopped for another or unknown reason."
+            }
+          ],
           "readOnly": true,
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k07",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k07",
                 "code": "1",
                 "display": "Yes: age 56 or older, or 54 or older if smoking now",
                 "_display": {
@@ -4236,7 +4483,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k07",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k07",
                 "code": "0",
                 "display": "No: younger than that, so status is not known",
                 "_display": {
@@ -4279,27 +4526,31 @@
         },
         {
           "linkId": "mcde_s16",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s16",
           "code": [
             {
               "system": "http://snomed.info/sct",
               "code": "161715007",
               "display": "Usual duration of menstrual flow"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0425944",
-              "display": "Usual duration of menstrual flow"
             }
           ],
           "text": "In the past 12 months, how many days did a typical period last?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "How many days a typical period lasted in the past 12 months, in bands."
+            }
+          ],
           "enableWhen": [
             {
               "question": "mcde_c02",
               "operator": "=",
               "answerCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c02",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c02",
                 "code": "1",
                 "display": "Yes"
               }
@@ -4308,7 +4559,7 @@
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s16",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s16",
                 "code": "1",
                 "display": "1 to 3 days",
                 "_display": {
@@ -4332,7 +4583,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s16",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s16",
                 "code": "2",
                 "display": "4 to 5 days",
                 "_display": {
@@ -4356,7 +4607,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s16",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s16",
                 "code": "3",
                 "display": "6 to 7 days",
                 "_display": {
@@ -4380,7 +4631,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s16",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s16",
                 "code": "4",
                 "display": "8 days or more",
                 "_display": {
@@ -4404,7 +4655,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s16",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s16",
                 "code": "99",
                 "display": "Don't know",
                 "_display": {
@@ -4447,15 +4698,24 @@
         },
         {
           "linkId": "mcde_s17",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s17",
           "text": "In the past 12 months, how would you describe your usual menstrual flow?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The person's description of their usual menstrual flow in the past 12 months, from light to very heavy."
+            }
+          ],
           "enableWhen": [
             {
               "question": "mcde_c02",
               "operator": "=",
               "answerCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c02",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c02",
                 "code": "1",
                 "display": "Yes"
               }
@@ -4464,7 +4724,7 @@
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s17",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s17",
                 "code": "1",
                 "display": "Light",
                 "_display": {
@@ -4488,7 +4748,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s17",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s17",
                 "code": "2",
                 "display": "Moderate",
                 "_display": {
@@ -4512,7 +4772,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s17",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s17",
                 "code": "3",
                 "display": "Heavy",
                 "_display": {
@@ -4536,7 +4796,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s17",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s17",
                 "code": "4",
                 "display": "Very heavy, for example soaking a pad or tampon every hour or passing large clots",
                 "_display": {
@@ -4560,7 +4820,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s17",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s17",
                 "code": "99",
                 "display": "Don't know",
                 "_display": {
@@ -4603,16 +4863,10 @@
         },
         {
           "linkId": "mcde_s48",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s48",
           "code": [
             {
               "system": "http://loinc.org",
               "code": "8302-2",
-              "display": "Body height"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0487985",
               "display": "Body height"
             }
           ],
@@ -4620,11 +4874,18 @@
           "type": "decimal",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The person's height without shoes in centimeters, as the person reports it or as measured."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "cm",
-                "display": "cm"
+                "code": "cm"
               }
             },
             {
@@ -4680,16 +4941,10 @@
         },
         {
           "linkId": "mcde_s49",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s49",
           "code": [
             {
               "system": "http://loinc.org",
               "code": "29463-7",
-              "display": "Body weight"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0944911",
               "display": "Body weight"
             }
           ],
@@ -4697,11 +4952,18 @@
           "type": "decimal",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The person's weight without shoes in kilograms, as the person reports it or as measured."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "kg",
-                "display": "kg"
+                "code": "kg"
               }
             },
             {
@@ -4757,16 +5019,10 @@
         },
         {
           "linkId": "mcde_s50",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s50",
           "code": [
             {
               "system": "http://loinc.org",
               "code": "39156-5",
-              "display": "Body mass index (BMI) [Ratio]"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C1542867",
               "display": "Body mass index (BMI) [Ratio]"
             }
           ],
@@ -4774,11 +5030,25 @@
           "type": "decimal",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "Body mass index: weight in kilograms divided by the square of height in meters, computed from the height and weight answers."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "kg/m2",
-                "display": "kg/m²"
+                "code": "kg/m2"
+              }
+            },
+            {
+              "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-calculatedExpression",
+              "valueExpression": {
+                "language": "text/fhirpath",
+                "expression": "(%resource.repeat(item).where(linkId='mcde_s49').answer.value / (%resource.repeat(item).where(linkId='mcde_s48').answer.value / 100).power(2)).round(1)"
               }
             }
           ],
@@ -4803,20 +5073,22 @@
         },
         {
           "linkId": "mcde_s130",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s130",
-          "code": [
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0038435",
-              "display": "Stress"
-            }
-          ],
           "text": "Stress means a situation in which a person feels tense, restless, nervous or anxious or is unable to sleep at night because their mind is troubled all the time. Within the last 30 days, how often have you felt this kind of stress?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "How often in the past 30 days the person felt stress: tense, restless, nervous or anxious, or unable to sleep at night because the mind was troubled."
+            }
+          ],
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s130",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s130",
                 "code": "1",
                 "display": "Always",
                 "_display": {
@@ -4840,7 +5112,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s130",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s130",
                 "code": "2",
                 "display": "Usually",
                 "_display": {
@@ -4864,7 +5136,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s130",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s130",
                 "code": "3",
                 "display": "Sometimes",
                 "_display": {
@@ -4888,7 +5160,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s130",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s130",
                 "code": "4",
                 "display": "Rarely",
                 "_display": {
@@ -4912,7 +5184,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s130",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s130",
                 "code": "5",
                 "display": "Never",
                 "_display": {
@@ -4936,7 +5208,7 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s130",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s130",
                 "code": "99",
                 "display": "Don't know",
                 "_display": {

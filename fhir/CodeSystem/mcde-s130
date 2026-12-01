@@ -1,0 +1,43 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "mcde-s130",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s130",
+ "version": "1.0.0",
+ "name": "McdeS130Answers",
+ "title": "Stress in the past 30 days: stored answer values",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Stored answer values for draft element mcde-s130 (Stress in the past 30 days), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "caseSensitive": true,
+ "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s130",
+ "content": "complete",
+ "count": 6,
+ "concept": [
+  {
+   "code": "1",
+   "display": "Always"
+  },
+  {
+   "code": "2",
+   "display": "Usually"
+  },
+  {
+   "code": "3",
+   "display": "Sometimes"
+  },
+  {
+   "code": "4",
+   "display": "Rarely"
+  },
+  {
+   "code": "5",
+   "display": "Never"
+  },
+  {
+   "code": "99",
+   "display": "Don't know"
+  }
+ ]
+}

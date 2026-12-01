@@ -1,0 +1,48 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "mcde-s11",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s11",
+ "version": "1.0.0",
+ "name": "McdeS11Answers",
+ "title": "Told had polyendocrine metabolic ovarian syndrome (formerly polycystic ovary syndrome): stored answer values",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Stored answer values for draft element mcde-s11 (Told had polyendocrine metabolic ovarian syndrome (formerly polycystic ovary syndrome)), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "caseSensitive": true,
+ "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s11",
+ "content": "complete",
+ "count": 3,
+ "property": [
+  {
+   "code": "standard-code",
+   "description": "The same answer in LOINC, SNOMED CT, RxNorm, ICD-10-CM or CDC Race and Ethnicity, looked up in that code system's source.",
+   "type": "Coding"
+  }
+ ],
+ "concept": [
+  {
+   "code": "1",
+   "display": "Yes",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://hl7.org/fhir/sid/icd-10-cm",
+      "code": "E28.2",
+      "display": "Polycystic ovarian syndrome"
+     }
+    }
+   ]
+  },
+  {
+   "code": "0",
+   "display": "No"
+  },
+  {
+   "code": "99",
+   "display": "Don't know"
+  }
+ ]
+}

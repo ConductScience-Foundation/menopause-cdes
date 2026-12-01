@@ -1,0 +1,55 @@
+{
+ "resourceType": "ValueSet",
+ "id": "mcde-s113",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s113",
+ "version": "1.0.0",
+ "name": "McdeS113",
+ "title": "Employment status: answers",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Allowed answers for draft element mcde-s113, version 1.0.0: every value in its local code system. The code system lists a standard code for an answer where one exists.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "compose": {
+  "include": [
+   {
+    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s113",
+    "version": "1.0.0",
+    "concept": [
+     {
+      "code": "1",
+      "display": "Employed for wages"
+     },
+     {
+      "code": "2",
+      "display": "Self-employed"
+     },
+     {
+      "code": "3",
+      "display": "Out of work for 1 year or more"
+     },
+     {
+      "code": "4",
+      "display": "Out of work for less than 1 year"
+     },
+     {
+      "code": "5",
+      "display": "Homemaker"
+     },
+     {
+      "code": "6",
+      "display": "Student"
+     },
+     {
+      "code": "7",
+      "display": "Retired"
+     },
+     {
+      "code": "8",
+      "display": "Unable to work"
+     }
+    ]
+   }
+  ]
+ }
+}

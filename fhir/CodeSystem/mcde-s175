@@ -1,0 +1,114 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "mcde-s175",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s175",
+ "version": "1.0.0",
+ "name": "McdeS175Answers",
+ "title": "Sexual orientation: stored answer values",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Stored answer values for draft element mcde-s175 (Sexual orientation), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "caseSensitive": true,
+ "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s175",
+ "content": "complete",
+ "count": 6,
+ "property": [
+  {
+   "code": "standard-code",
+   "description": "The same answer in LOINC, SNOMED CT, RxNorm, ICD-10-CM or CDC Race and Ethnicity, looked up in that code system's source.",
+   "type": "Coding"
+  }
+ ],
+ "concept": [
+  {
+   "code": "1",
+   "display": "Lesbian or gay",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://loinc.org",
+      "code": "LA22875-1",
+      "display": "Homosexual"
+     }
+    },
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://snomed.info/sct",
+      "code": "38628009",
+      "display": "Gay"
+     }
+    }
+   ]
+  },
+  {
+   "code": "2",
+   "display": "Straight, that is, not lesbian or gay",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://loinc.org",
+      "code": "LA22876-9",
+      "display": "Heterosexual"
+     }
+    },
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://snomed.info/sct",
+      "code": "20430005",
+      "display": "Heterosexual"
+     }
+    }
+   ]
+  },
+  {
+   "code": "3",
+   "display": "Bisexual",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://loinc.org",
+      "code": "LA22877-7",
+      "display": "Bisexual"
+     }
+    },
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://snomed.info/sct",
+      "code": "42035005",
+      "display": "Bisexual"
+     }
+    }
+   ]
+  },
+  {
+   "code": "4",
+   "display": "Something else",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://loinc.org",
+      "code": "LA16253-9",
+      "display": "Something else"
+     }
+    }
+   ]
+  },
+  {
+   "code": "5",
+   "display": "I don't know the answer"
+  },
+  {
+   "code": "97",
+   "display": "Prefer not to answer"
+  }
+ ]
+}

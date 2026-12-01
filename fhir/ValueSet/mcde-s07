@@ -1,0 +1,51 @@
+{
+ "resourceType": "ValueSet",
+ "id": "mcde-s07",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s07",
+ "version": "1.0.0",
+ "name": "McdeS07",
+ "title": "Pregnancy complications: answers",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Allowed answers for draft element mcde-s07, version 1.0.0: every value in its local code system. The code system lists a standard code for an answer where one exists.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "compose": {
+  "include": [
+   {
+    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s07",
+    "version": "1.0.0",
+    "concept": [
+     {
+      "code": "0",
+      "display": "None of these"
+     },
+     {
+      "code": "1",
+      "display": "Diabetes during pregnancy (gestational diabetes)"
+     },
+     {
+      "code": "2",
+      "display": "High blood pressure during pregnancy"
+     },
+     {
+      "code": "3",
+      "display": "Preeclampsia or eclampsia"
+     },
+     {
+      "code": "4",
+      "display": "A baby born more than 3 weeks early (preterm birth)"
+     },
+     {
+      "code": "5",
+      "display": "Other"
+     },
+     {
+      "code": "99",
+      "display": "Don't know"
+     }
+    ]
+   }
+  ]
+ }
+}

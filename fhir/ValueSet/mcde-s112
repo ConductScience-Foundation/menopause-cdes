@@ -1,0 +1,47 @@
+{
+ "resourceType": "ValueSet",
+ "id": "mcde-s112",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s112",
+ "version": "1.0.0",
+ "name": "McdeS112",
+ "title": "Highest grade or year of school: answers",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Allowed answers for draft element mcde-s112, version 1.0.0: every value in its local code system. The code system lists a standard code for an answer where one exists.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "compose": {
+  "include": [
+   {
+    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s112",
+    "version": "1.0.0",
+    "concept": [
+     {
+      "code": "1",
+      "display": "Never attended school or only attended kindergarten"
+     },
+     {
+      "code": "2",
+      "display": "Grades 1 through 8 (Elementary)"
+     },
+     {
+      "code": "3",
+      "display": "Grades 9 through 11 (Some high school)"
+     },
+     {
+      "code": "4",
+      "display": "Grade 12 or GED (High school graduate)"
+     },
+     {
+      "code": "5",
+      "display": "College 1 year to 3 years (Some college or technical school)"
+     },
+     {
+      "code": "6",
+      "display": "College 4 years or more (College graduate)"
+     }
+    ]
+   }
+  ]
+ }
+}
