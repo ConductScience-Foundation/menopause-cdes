@@ -10,7 +10,7 @@
   "answers": [
     {
       "value": 0,
-      "label": "No"
+      "label": "No, never"
     },
     {
       "value": 1,
@@ -27,6 +27,10 @@
     {
       "value": 4,
       "label": "Yes, but not sure which"
+    },
+    {
+      "value": 5,
+      "label": "No, but I used it in the past"
     },
     {
       "value": 99,
@@ -60,7 +64,8 @@
     "license": {
       "status": "cc-by-4.0",
       "terms_url": "https://creativecommons.org/licenses/by/4.0/"
-    }
+    },
+    "note": "Answer 5 (past use) and mcde-c20 (age at first use) let the stage calculator tell whether hormone therapy began before the periods stopped."
   },
   "survey_module": true,
   "rfi_topics": [
