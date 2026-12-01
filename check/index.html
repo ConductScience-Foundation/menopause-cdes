@@ -48,6 +48,7 @@
   </div>
   <div class="field">
     <label class="choice"><input type="checkbox" id="all"> Also match supplemental and exploratory elements</label>
+    <label class="choice"><input type="checkbox" id="weak"> Show weak matches (each needs a check)</label>
   </div>
   <p class="examples-h">Or try a public example:</p>
   <div class="btn-row">
@@ -68,7 +69,12 @@
   <li>Known names. Variable names that NHANES and dbGaP studies use for these facts, from the project's
     <a href="../evidence/">crosswalk</a>, are a strong hint.</li>
   <li>Wording. Each variable's label and question are compared word by word with every element and with the labels
-    of known matching and known non-matching variables. Abbreviations such as LMP and HRT are spelled out first.</li>
+    of known matching and known non-matching variables. Abbreviations such as LMP and HRT are spelled out first.
+    Words about periods, menopause, the uterus, the ovaries and hormones count three times as much as other words. A
+    variable with none of them scores half as much against an element about them, and one with no word for age scores
+    half as much against an age element.</li>
+  <li>Strength. Matches that score at least the tuned threshold are shown and counted. Weaker ones are hidden unless
+    you tick "Show weak matches", and each needs a check.</li>
   <li>Answers. Answer codes are compared with the element's answers. Where they differ, the page proposes a recode by
     matching answer labels and marks codes it cannot place with "?" to set by hand.</li>
 </ol>
