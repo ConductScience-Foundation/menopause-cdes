@@ -1,0 +1,2687 @@
+{
+ "about": "What each held-out accuracy test in accuracy.json was scored on: every dictionary, by source, NHANES cycle or dbGaP accession, and the known-match answer key. Every other scored variable of these dictionaries is a known non-match. For dbGaP studies listed with whole_dictionary false, only the variables in the answer key were scored, as read from the crosswalk (evidence/crosswalk/dbgap_menopause_variables.csv), each with its live dbGaP page.",
+ "runs 1 and 2": {
+  "history_runs": [
+   1,
+   2
+  ],
+  "known_matches": 205,
+  "non_matches": 1431,
+  "dictionaries": [
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/RHQ_B.htm",
+    "known_matches": 27,
+    "non_matches": 74
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/RHQ_D.htm",
+    "known_matches": 27,
+    "non_matches": 57
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/RHQ_F.htm",
+    "known_matches": 22,
+    "non_matches": 36
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2013-2014",
+    "file": "RHQ_H",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/RHQ_H.htm",
+    "known_matches": 17,
+    "non_matches": 29
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2017-2018",
+    "file": "RHQ_J",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/RHQ_J.htm",
+    "known_matches": 17,
+    "non_matches": 30
+   },
+   {
+    "source": "NHANES",
+    "cycle": "August 2021-August 2023",
+    "file": "RHQ_L",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm",
+    "known_matches": 6,
+    "non_matches": 7
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000030",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000031",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000032",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000033",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000034",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000035",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000036",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000044",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000074",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000307",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000747",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht003094",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht006005",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht010724",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht015104",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht006006",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000179",
+    "dataset": "pht002239",
+    "whole_dictionary": false,
+    "known_matches": 3,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000209",
+    "dataset": "pht001111",
+    "whole_dictionary": false,
+    "known_matches": 3,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000209",
+    "dataset": "pht001116",
+    "whole_dictionary": true,
+    "file": "phs000209.v13.pht001116.v10.MESA_Exam1Main.data_dict.xml",
+    "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000209/phs000209.v13.p3/pheno_variable_summaries/phs000209.v13.pht001116.v10.MESA_Exam1Main.data_dict.xml",
+    "known_matches": 3,
+    "non_matches": 1128
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000209",
+    "dataset": "pht001121",
+    "whole_dictionary": false,
+    "known_matches": 3,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000285",
+    "dataset": "pht001840",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000287",
+    "dataset": "pht001450",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000287",
+    "dataset": "pht001452",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000287",
+    "dataset": "pht001490",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000383",
+    "dataset": "pht002870",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000397",
+    "dataset": "pht002410",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000287",
+    "dataset": "pht002536",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000209",
+    "dataset": "pht003102",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs001541",
+    "dataset": "pht008307",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs001641",
+    "dataset": "pht010026",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs002171",
+    "dataset": "pht013893",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs002733",
+    "dataset": "pht011987",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs002835",
+    "dataset": "pht012456",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs003143",
+    "dataset": "pht013806",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs003945",
+    "dataset": "pht015864",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht005140",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000017",
+    "dataset": "pht000056",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000017",
+    "dataset": "pht000057",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000017",
+    "dataset": "pht000058",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000017",
+    "dataset": "pht000367",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000091",
+    "dataset": "pht000115",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000285",
+    "dataset": "pht001716",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000285",
+    "dataset": "pht001775",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000343",
+    "dataset": "pht003145",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000369",
+    "dataset": "pht002587",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht002476",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000523",
+    "dataset": "pht002922",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000547",
+    "dataset": "pht003007",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000605",
+    "dataset": "pht007635",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000931",
+    "dataset": "pht009403",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000975",
+    "dataset": "pht004935",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs001013",
+    "dataset": "pht005311",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs001119",
+    "dataset": "pht013308",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs001293",
+    "dataset": "pht008896",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs001863",
+    "dataset": "pht009385",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs002183",
+    "dataset": "pht012427",
+    "whole_dictionary": false,
+    "known_matches": 2,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs003253",
+    "dataset": "pht013432",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs003275",
+    "dataset": "pht013628",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs004261",
+    "dataset": "pht017051",
+    "whole_dictionary": false,
+    "known_matches": 1,
+    "non_matches": 0
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2017-2018",
+    "file": "MCQ_J",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm",
+    "known_matches": 0,
+    "non_matches": 70
+   }
+  ],
+  "answer_key": [
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ030",
+    "elements": [
+     "mcde-c02"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ040",
+    "elements": [
+     "mcde-c06"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ050",
+    "elements": [
+     "mcde-c03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ060",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ070",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHD080",
+    "elements": [
+     "mcde-c03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHD280",
+    "elements": [
+     "mcde-c07"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ290",
+    "elements": [
+     "mcde-c07"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ300",
+    "elements": [
+     "mcde-c08"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ310",
+    "elements": [
+     "mcde-c08"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ320",
+    "elements": [
+     "mcde-c08"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ330",
+    "elements": [
+     "mcde-c08",
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ340",
+    "elements": [
+     "mcde-c08",
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ540",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ541A",
+    "elements": [
+     "mcde-c10"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ541B",
+    "elements": [
+     "mcde-c10"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ541C",
+    "elements": [
+     "mcde-c10"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ554",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ558",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ562",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ566",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ570",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ574",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ580",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ584",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ596",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2001-2002",
+    "file": "RHQ_B",
+    "variable": "RHQ600",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ031",
+    "elements": [
+     "mcde-c02"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHD042",
+    "elements": [
+     "mcde-c06"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ051",
+    "elements": [
+     "mcde-c03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ060",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ070",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHD080",
+    "elements": [
+     "mcde-c03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHD280",
+    "elements": [
+     "mcde-c07"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ291",
+    "elements": [
+     "mcde-c07"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ300",
+    "elements": [
+     "mcde-c08"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ310",
+    "elements": [
+     "mcde-c08"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ320",
+    "elements": [
+     "mcde-c08"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ330",
+    "elements": [
+     "mcde-c08",
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ340",
+    "elements": [
+     "mcde-c08",
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ540",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ541A",
+    "elements": [
+     "mcde-c10"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ541B",
+    "elements": [
+     "mcde-c10"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ541C",
+    "elements": [
+     "mcde-c10"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ554",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ558",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ562",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ566",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ570",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ574",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ580",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ584",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ596",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2005-2006",
+    "file": "RHQ_D",
+    "variable": "RHQ600",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHQ031",
+    "elements": [
+     "mcde-c02"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHD042",
+    "elements": [
+     "mcde-c06"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHQ060",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHQ070",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHD280",
+    "elements": [
+     "mcde-c07"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHQ291",
+    "elements": [
+     "mcde-c07"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHQ305",
+    "elements": [
+     "mcde-c08"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHQ332",
+    "elements": [
+     "mcde-c08",
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHQ540",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHQ541A",
+    "elements": [
+     "mcde-c10"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHQ541B",
+    "elements": [
+     "mcde-c10"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHQ541C",
+    "elements": [
+     "mcde-c10"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHQ554",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHQ558",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHQ562",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHQ566",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHQ570",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHQ574",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHQ580",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHQ584",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHQ596",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2009-2010",
+    "file": "RHQ_F",
+    "variable": "RHQ600",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2013-2014",
+    "file": "RHQ_H",
+    "variable": "RHQ031",
+    "elements": [
+     "mcde-c02"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2013-2014",
+    "file": "RHQ_H",
+    "variable": "RHD043",
+    "elements": [
+     "mcde-c06"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2013-2014",
+    "file": "RHQ_H",
+    "variable": "RHQ060",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2013-2014",
+    "file": "RHQ_H",
+    "variable": "RHQ070",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2013-2014",
+    "file": "RHQ_H",
+    "variable": "RHD280",
+    "elements": [
+     "mcde-c07"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2013-2014",
+    "file": "RHQ_H",
+    "variable": "RHQ291",
+    "elements": [
+     "mcde-c07"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2013-2014",
+    "file": "RHQ_H",
+    "variable": "RHQ305",
+    "elements": [
+     "mcde-c08"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2013-2014",
+    "file": "RHQ_H",
+    "variable": "RHQ332",
+    "elements": [
+     "mcde-c08",
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2013-2014",
+    "file": "RHQ_H",
+    "variable": "RHQ540",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2013-2014",
+    "file": "RHQ_H",
+    "variable": "RHQ542A",
+    "elements": [
+     "mcde-c10"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2013-2014",
+    "file": "RHQ_H",
+    "variable": "RHQ542B",
+    "elements": [
+     "mcde-c10"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2013-2014",
+    "file": "RHQ_H",
+    "variable": "RHQ542C",
+    "elements": [
+     "mcde-c10"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2013-2014",
+    "file": "RHQ_H",
+    "variable": "RHQ542D",
+    "elements": [
+     "mcde-c10"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2013-2014",
+    "file": "RHQ_H",
+    "variable": "RHQ554",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2013-2014",
+    "file": "RHQ_H",
+    "variable": "RHQ570",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2013-2014",
+    "file": "RHQ_H",
+    "variable": "RHQ580",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2013-2014",
+    "file": "RHQ_H",
+    "variable": "RHQ596",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2017-2018",
+    "file": "RHQ_J",
+    "variable": "RHQ031",
+    "elements": [
+     "mcde-c02"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2017-2018",
+    "file": "RHQ_J",
+    "variable": "RHD043",
+    "elements": [
+     "mcde-c06"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2017-2018",
+    "file": "RHQ_J",
+    "variable": "RHQ060",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2017-2018",
+    "file": "RHQ_J",
+    "variable": "RHQ070",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2017-2018",
+    "file": "RHQ_J",
+    "variable": "RHD280",
+    "elements": [
+     "mcde-c07"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2017-2018",
+    "file": "RHQ_J",
+    "variable": "RHQ291",
+    "elements": [
+     "mcde-c07"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2017-2018",
+    "file": "RHQ_J",
+    "variable": "RHQ305",
+    "elements": [
+     "mcde-c08"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2017-2018",
+    "file": "RHQ_J",
+    "variable": "RHQ332",
+    "elements": [
+     "mcde-c08",
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2017-2018",
+    "file": "RHQ_J",
+    "variable": "RHQ540",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2017-2018",
+    "file": "RHQ_J",
+    "variable": "RHQ542A",
+    "elements": [
+     "mcde-c10"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2017-2018",
+    "file": "RHQ_J",
+    "variable": "RHQ542B",
+    "elements": [
+     "mcde-c10"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2017-2018",
+    "file": "RHQ_J",
+    "variable": "RHQ542C",
+    "elements": [
+     "mcde-c10"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2017-2018",
+    "file": "RHQ_J",
+    "variable": "RHQ542D",
+    "elements": [
+     "mcde-c10"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2017-2018",
+    "file": "RHQ_J",
+    "variable": "RHQ554",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2017-2018",
+    "file": "RHQ_J",
+    "variable": "RHQ570",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2017-2018",
+    "file": "RHQ_J",
+    "variable": "RHQ580",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "2017-2018",
+    "file": "RHQ_J",
+    "variable": "RHQ596",
+    "elements": [
+     "mcde-c09"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "August 2021-August 2023",
+    "file": "RHQ_L",
+    "variable": "RHQ031",
+    "elements": [
+     "mcde-c02"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "August 2021-August 2023",
+    "file": "RHQ_L",
+    "variable": "RHD043",
+    "elements": [
+     "mcde-c06"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "August 2021-August 2023",
+    "file": "RHQ_L",
+    "variable": "RHQ060",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "August 2021-August 2023",
+    "file": "RHQ_L",
+    "variable": "RHD280",
+    "elements": [
+     "mcde-c07"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "August 2021-August 2023",
+    "file": "RHQ_L",
+    "variable": "RHQ305",
+    "elements": [
+     "mcde-c08"
+    ]
+   },
+   {
+    "source": "NHANES",
+    "cycle": "August 2021-August 2023",
+    "file": "RHQ_L",
+    "variable": "RHQ332",
+    "elements": [
+     "mcde-c08",
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000030.v12.p16",
+    "variable": "A89",
+    "phv": "phv00007602",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=7602",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000031.v12.p16",
+    "variable": "B71",
+    "phv": "phv00007721",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=7721",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000032.v11.p16",
+    "variable": "C48",
+    "phv": "phv00008423",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=8423",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000033.v13.p16",
+    "variable": "D054",
+    "phv": "phv00008823",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=8823",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000034.v12.p16",
+    "variable": "E274",
+    "phv": "phv00009227",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=9227",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000035.v13.p16",
+    "variable": "F238",
+    "phv": "phv00009728",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=9728",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000036.v13.p16",
+    "variable": "G078",
+    "phv": "phv00010221",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=10221",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000044.v2.p16",
+    "variable": "AM2",
+    "phv": "phv00011075",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=11075",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000074.v14.p16",
+    "variable": "G3A051",
+    "phv": "phv00020906",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=20906",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000307.v11.p16",
+    "variable": "STOP_AGE",
+    "phv": "phv00036419",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=36419",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000747.v10.p16",
+    "variable": "H043",
+    "phv": "phv00072071",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=72071",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht003094.v9.p16",
+    "variable": "g3b0081",
+    "phv": "phv00253876",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=253876",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht006005.v1.p16",
+    "variable": "g3a051",
+    "phv": "phv00273740",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=273740",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht010724.v3.p16",
+    "variable": "G3C0234",
+    "phv": "phv00461804",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=461804",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht015104.v2.p16",
+    "variable": "K0291",
+    "phv": "phv00545228",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=545228",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht006006.v6.p16",
+    "variable": "g3a051",
+    "phv": "phv00565903",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=565903",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000179",
+    "dataset": "pht002239.v5.p2",
+    "variable": "PostmenoAge",
+    "phv": "phv00569058",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000179.v7.p2&phv=569058",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000209",
+    "dataset": "pht001111.v4.p3",
+    "variable": "menoage1",
+    "phv": "phv00083034",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000209.v13.p3&phv=83034",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000209",
+    "dataset": "pht001116.v10.p3",
+    "variable": "menoage1",
+    "phv": "phv00085267",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000209.v13.p3&phv=85267",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000209",
+    "dataset": "pht001121.v3.p3",
+    "variable": "menoagef",
+    "phv": "phv00087184",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000209.v13.p3&phv=87184",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000285",
+    "dataset": "pht001840.v2.p2",
+    "variable": "F68STPAG",
+    "phv": "phv00120559",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000285.v3.p2&phv=120559",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000287",
+    "dataset": "pht001450.v1.p1",
+    "variable": "MENOPS08",
+    "phv": "phv00099227",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000287.v7.p1&phv=99227",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000287",
+    "dataset": "pht001452.v1.p1",
+    "variable": "MENOPS",
+    "phv": "phv00100351",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000287.v7.p1&phv=100351",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000287",
+    "dataset": "pht001490.v1.p1",
+    "variable": "MENOPS58",
+    "phv": "phv00106340",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000287.v7.p1&phv=106340",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000383",
+    "dataset": "pht002870.v1.p1",
+    "variable": "Age_menopause",
+    "phv": "phv00172024",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000383.v1.p1&phv=172024",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000397",
+    "dataset": "pht002410.v3.p3",
+    "variable": "menopage",
+    "phv": "phv00163297",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000397.v3.p3&phv=163297",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000287",
+    "dataset": "pht002536.v2.p1",
+    "variable": "ESP_age_at_menopause",
+    "phv": "phv00165190",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000400.v6.p1&phv=165190",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000209",
+    "dataset": "pht003102.v1.p3",
+    "variable": "ESP_age_at_menopause",
+    "phv": "phv00178057",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000403.v3.p3&phv=178057",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs001541",
+    "dataset": "pht008307.v1.p1",
+    "variable": "age_nomen",
+    "phv": "phv00393388",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs001541.v1.p1&phv=393388",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs001641",
+    "dataset": "pht010026.v1.p1",
+    "variable": "menopause_age",
+    "phv": "phv00428027",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs001641.v1.p1&phv=428027",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs002171",
+    "dataset": "pht013893.v1.p1",
+    "variable": "MP_STOP_AGE",
+    "phv": "phv00533013",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs002171.v1.p1&phv=533013",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs002733",
+    "dataset": "pht011987.v1.p2",
+    "variable": "MP_STOP_AGE",
+    "phv": "phv00496803",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs002733.v2.p2&phv=496803",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs002835",
+    "dataset": "pht012456.v1.p1",
+    "variable": "MENSES_END_AGE",
+    "phv": "phv00505079",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs002835.v1.p1&phv=505079",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs003143",
+    "dataset": "pht013806.v1.p1",
+    "variable": "AGE_MENOPAUSE_IMF",
+    "phv": "phv00531630",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs003143.v1.p1&phv=531630",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs003945",
+    "dataset": "pht015864.v1.p1",
+    "variable": "MENO_AGE_CAT_BC1",
+    "phv": "phv00559390",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs003945.v1.p1&phv=559390",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000030.v12.p16",
+    "variable": "A88",
+    "phv": "phv00007601",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=7601",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000031.v12.p16",
+    "variable": "B70",
+    "phv": "phv00007720",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=7720",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000032.v11.p16",
+    "variable": "C47",
+    "phv": "phv00008422",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=8422",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000033.v13.p16",
+    "variable": "D053",
+    "phv": "phv00008822",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=8822",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000034.v12.p16",
+    "variable": "E273",
+    "phv": "phv00009226",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=9226",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000035.v13.p16",
+    "variable": "F237",
+    "phv": "phv00009727",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=9727",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000036.v13.p16",
+    "variable": "G077",
+    "phv": "phv00010220",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=10220",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000074.v14.p16",
+    "variable": "G3A045",
+    "phv": "phv00020903",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=20903",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht000747.v10.p16",
+    "variable": "H038",
+    "phv": "phv00072069",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=72069",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht005140.v6.p16",
+    "variable": "j031",
+    "phv": "phv00254031",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=254031",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht006005.v1.p16",
+    "variable": "g3a045",
+    "phv": "phv00273737",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=273737",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht010724.v3.p16",
+    "variable": "G3C0228",
+    "phv": "phv00461800",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=461800",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht015104.v2.p16",
+    "variable": "K0285",
+    "phv": "phv00545224",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=545224",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht006006.v6.p16",
+    "variable": "g3a045",
+    "phv": "phv00565900",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000007.v35.p16&phv=565900",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000017",
+    "dataset": "pht000056.v1.p1",
+    "variable": "I1470",
+    "phv": "phv00011761",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000017.v3.p1&phv=11761",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000017",
+    "dataset": "pht000057.v1.p1",
+    "variable": "Menopausal",
+    "phv": "phv00014778",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000017.v3.p1&phv=14778",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000017",
+    "dataset": "pht000058.v1.p1",
+    "variable": "V181",
+    "phv": "phv00017209",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000017.v3.p1&phv=17209",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000017",
+    "dataset": "pht000367.v1.p1",
+    "variable": "V181",
+    "phv": "phv00052043",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000017.v3.p1&phv=52043",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000091",
+    "dataset": "pht000115.v2.p1",
+    "variable": "pmh",
+    "phv": "phv00022886",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000091.v2.p1&phv=22886",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000179",
+    "dataset": "pht002239.v5.p2",
+    "variable": "Postmenopausal",
+    "phv": "phv00569057",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000179.v7.p2&phv=569057",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000179",
+    "dataset": "pht002239.v5.p2",
+    "variable": "postmenopausal_slv",
+    "phv": "phv00569062",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000179.v7.p2&phv=569062",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000209",
+    "dataset": "pht001111.v4.p3",
+    "variable": "mnpause1",
+    "phv": "phv00083029",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000209.v13.p3&phv=83029",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000209",
+    "dataset": "pht001111.v4.p3",
+    "variable": "menop1",
+    "phv": "phv00083030",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000209.v13.p3&phv=83030",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000209",
+    "dataset": "pht001116.v10.p3",
+    "variable": "mnpause1",
+    "phv": "phv00085262",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000209.v13.p3&phv=85262",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000209",
+    "dataset": "pht001116.v10.p3",
+    "variable": "menop1",
+    "phv": "phv00085263",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000209.v13.p3&phv=85263",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000209",
+    "dataset": "pht001121.v3.p3",
+    "variable": "mnpausef",
+    "phv": "phv00087179",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000209.v13.p3&phv=87179",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000209",
+    "dataset": "pht001121.v3.p3",
+    "variable": "menopf",
+    "phv": "phv00087180",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000209.v13.p3&phv=87180",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000285",
+    "dataset": "pht001716.v2.p2",
+    "variable": "D09MENOP",
+    "phv": "phv00117133",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000285.v3.p2&phv=117133",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000285",
+    "dataset": "pht001775.v2.p2",
+    "variable": "E09MENOP",
+    "phv": "phv00118732",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000285.v3.p2&phv=118732",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000285",
+    "dataset": "pht001840.v2.p2",
+    "variable": "F68MNPSE",
+    "phv": "phv00120557",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000285.v3.p2&phv=120557",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000343",
+    "dataset": "pht003145.v2.p1",
+    "variable": "MHX21",
+    "phv": "phv00179626",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000343.v4.p1&phv=179626",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000369",
+    "dataset": "pht002587.v1.p1",
+    "variable": "Menopausal Status",
+    "phv": "phv00167362",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000369.v1.p1&phv=167362",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000383",
+    "dataset": "pht002870.v1.p1",
+    "variable": "Menopause",
+    "phv": "phv00172023",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000383.v1.p1&phv=172023",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000287",
+    "dataset": "pht002536.v2.p1",
+    "variable": "ESP_menopause_status_baseline",
+    "phv": "phv00181180",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000400.v6.p1&phv=181180",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000007",
+    "dataset": "pht002476.v5.p16",
+    "variable": "ESP_fhs_meno_at_bmd",
+    "phv": "phv00182419",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000401.v18.p16&phv=182419",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000209",
+    "dataset": "pht003102.v1.p3",
+    "variable": "ESP_menopause_status_baseline",
+    "phv": "phv00178056",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000403.v3.p3&phv=178056",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000523",
+    "dataset": "pht002922.v1.p1",
+    "variable": "MENOPAUSAL2005",
+    "phv": "phv00173305",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000523.v1.p1&phv=173305",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000547",
+    "dataset": "pht003007.v1.p1",
+    "variable": "menopause_status",
+    "phv": "phv00174065",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000547.v1.p1&phv=174065",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000605",
+    "dataset": "pht007635.v1.p1",
+    "variable": "Menopause",
+    "phv": "phv00359551",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000605.v1.p1&phv=359551",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000931",
+    "dataset": "pht009403.v1.p1",
+    "variable": "MENOP",
+    "phv": "phv00417587",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000931.v1.p1&phv=417587",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs000975",
+    "dataset": "pht004935.v1.p1",
+    "variable": "MEN_MAM",
+    "phv": "phv00252666",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs000975.v1.p1&phv=252666",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs001013",
+    "dataset": "pht005311.v2.p2",
+    "variable": "pstm",
+    "phv": "phv00328533",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs001013.v3.p2&phv=328533",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs001119",
+    "dataset": "pht013308.v1.p1",
+    "variable": "MENOPAUSE",
+    "phv": "phv00528806",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs001119.v1.p1&phv=528806",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs001293",
+    "dataset": "pht008896.v2.p1",
+    "variable": "YR6MENOPAUS",
+    "phv": "phv00405077",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs001293.v4.p1&phv=405077",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs001863",
+    "dataset": "pht009385.v1.p1",
+    "variable": "MENO",
+    "phv": "phv00417477",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs001863.v1.p1&phv=417477",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs002171",
+    "dataset": "pht013893.v1.p1",
+    "variable": "MP_STOP",
+    "phv": "phv00533012",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs002171.v1.p1&phv=533012",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs002183",
+    "dataset": "pht012427.v1.p1",
+    "variable": "Q1_w_menotype",
+    "phv": "phv00504677",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs002183.v2.p1&phv=504677",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs002183",
+    "dataset": "pht012427.v1.p1",
+    "variable": "Q1_W_menostag",
+    "phv": "phv00504698",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs002183.v2.p1&phv=504698",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs002733",
+    "dataset": "pht011987.v1.p2",
+    "variable": "MP_STOP",
+    "phv": "phv00496802",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs002733.v2.p2&phv=496802",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs002835",
+    "dataset": "pht012456.v1.p1",
+    "variable": "MENSES_END",
+    "phv": "phv00505077",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs002835.v1.p1&phv=505077",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs003253",
+    "dataset": "pht013432.v1.p1",
+    "variable": "MENOPAUSAL_STATUS",
+    "phv": "phv00529513",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs003253.v1.p1&phv=529513",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs003275",
+    "dataset": "pht013628.v2.p1",
+    "variable": "MENO_STATUS",
+    "phv": "phv00530924",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs003275.v2.p1&phv=530924",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs003945",
+    "dataset": "pht015864.v1.p1",
+    "variable": "MENO_STATUS_BC1",
+    "phv": "phv00559374",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs003945.v1.p1&phv=559374",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs004261",
+    "dataset": "pht017051.v1.p1",
+    "variable": "menopause",
+    "phv": "phv00576904",
+    "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/variable.cgi?study_id=phs004261.v1.p1&phv=576904",
+    "elements": [
+     "mcde-k01"
+    ]
+   }
+  ],
+  "rule": "NHANES reproductive health cycles at odd positions from 1999-2000 (2001-2002, 2005-2006, 2009-2010, 2013-2014, 2017-2018, August 2021-August 2023) and NHANES 2017-2018 medical conditions; dbGaP studies with an odd accession number; known matches are the crosswalk's checked mappings.",
+  "reproduce": "items() with half \"test\" in scripts/check_study/build.mjs at commit b04d4f4f3183a1f34f30e7641cc1f3e3a59975a6"
+ },
+ "run 3": {
+  "history_runs": [
+   3
+  ],
+  "known_matches": 4,
+  "non_matches": 383,
+  "dictionaries": [
+   {
+    "source": "dbGaP",
+    "study": "phs000252",
+    "dataset": "pht001271",
+    "whole_dictionary": true,
+    "file": "phs000252.v2.pht001271.v1.HMP_Gut_Crohns_Diet_COMBO_Subject_Phenotypes.data_dict.xml",
+    "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000252/phs000252.v2.p1/pheno_variable_summaries/phs000252.v2.pht001271.v1.HMP_Gut_Crohns_Diet_COMBO_Subject_Phenotypes.data_dict.xml",
+    "known_matches": 0,
+    "non_matches": 296
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs001078",
+    "dataset": "pht005744",
+    "whole_dictionary": true,
+    "file": "phs001078.v1.pht005744.v1.GECCO_PMH_CCFR_Subject_Phenotypes.data_dict.xml",
+    "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001078/phs001078.v1.p1/pheno_variable_summaries/phs001078.v1.pht005744.v1.GECCO_PMH_CCFR_Subject_Phenotypes.data_dict.xml",
+    "known_matches": 0,
+    "non_matches": 6
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs001078",
+    "dataset": "pht005745",
+    "whole_dictionary": true,
+    "file": "phs001078.v1.pht005745.v1.GECCO_PMH_CCFR_Sample_Attributes.data_dict.xml",
+    "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001078/phs001078.v1.p1/pheno_variable_summaries/phs001078.v1.pht005745.v1.GECCO_PMH_CCFR_Sample_Attributes.data_dict.xml",
+    "known_matches": 0,
+    "non_matches": 5
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs003636",
+    "dataset": "pht015306",
+    "whole_dictionary": true,
+    "file": "phs003636.v1.pht015306.v1.APOLLO_4C_Subject_Phenotypes.data_dict.xml",
+    "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs003636/phs003636.v1.p1/pheno_variable_summaries/phs003636.v1.pht015306.v1.APOLLO_4C_Subject_Phenotypes.data_dict.xml",
+    "known_matches": 2,
+    "non_matches": 18
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs004252",
+    "dataset": "pht017594",
+    "whole_dictionary": true,
+    "file": "phs004252.v1.pht017594.v1.NCT02115282_D1.data_dict.xml",
+    "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs004252/phs004252.v1.p1/pheno_variable_summaries/phs004252.v1.pht017594.v1.NCT02115282_D1.data_dict.xml",
+    "known_matches": 1,
+    "non_matches": 53
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs004702",
+    "dataset": "pht018042",
+    "whole_dictionary": true,
+    "file": "phs004702.v1.pht018042.v1.OC_Fallopian_Tubes_Subject_Phenotypes.data_dict.xml",
+    "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs004702/phs004702.v1.p1/pheno_variable_summaries/phs004702.v1.pht018042.v1.OC_Fallopian_Tubes_Subject_Phenotypes.data_dict.xml",
+    "known_matches": 1,
+    "non_matches": 5
+   }
+  ],
+  "answer_key": [
+   {
+    "source": "dbGaP",
+    "study": "phs003636",
+    "dataset": "pht015306",
+    "variable": "DX_MENOPAUSAL_STATUS",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs003636",
+    "dataset": "pht015306",
+    "variable": "MENOPAUSE_AGE",
+    "elements": [
+     "mcde-k03"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs004252",
+    "dataset": "pht017594",
+    "variable": "menopause_stat",
+    "elements": [
+     "mcde-k01"
+    ]
+   },
+   {
+    "source": "dbGaP",
+    "study": "phs004702",
+    "dataset": "pht018042",
+    "variable": "MENOPAUSE_STATE",
+    "elements": [
+     "mcde-k01"
+    ]
+   }
+  ],
+  "rule": "Fresh set fixed on 2026-11-30 before any matching change; labelled by hand (see FRESH in scripts/check_study/build.mjs).",
+  "reproduce": "items() with half \"fresh\" in scripts/check_study/build.mjs"
+ }
+}
