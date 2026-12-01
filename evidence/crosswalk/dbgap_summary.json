@@ -1,0 +1,203 @@
+{
+  "dataset": "dbgap-menopause-variables",
+  "version": "0.1.0",
+  "snapshot": "2026-09-21",
+  "snapshot_size": {
+    "variables": 465836,
+    "studies": 3198
+  },
+  "candidate_variables": 890,
+  "by_concept": {
+    "hormone_therapy": 239,
+    "hysterectomy": 148,
+    "ovary_removal": 126,
+    "other_menopause": 110,
+    "menopausal_status": 101,
+    "age_at_menopause": 73,
+    "last_period": 58,
+    "cause_of_menopause": 35
+  },
+  "age_at_menopause": {
+    "variables": 73,
+    "studies": 30,
+    "study_families": 25,
+    "studies_with_more_than_one_variable": 8,
+    "distinct_names": 48,
+    "distinct_descriptions": 53,
+    "distinct_answer_sets": 15,
+    "distinct_answer_label_sets": 15,
+    "variables_with_coded_answers": 23,
+    "units": {
+      "years": 42,
+      "(none given)": 29,
+      "years old": 1,
+      "year": 1
+    },
+    "types": {
+      "integer": 67,
+      "enum_integer": 3,
+      "decimal": 2,
+      "string": 1
+    },
+    "forms": {
+      "number": 64,
+      "calendar year": 5,
+      "age bands": 3,
+      "text or other": 1
+    },
+    "definitions": {
+      "menopause (unstated)": 37,
+      "periods stopped": 21,
+      "natural only": 8,
+      "surgical only": 5,
+      "last menstrual period": 2
+    },
+    "top_answer_sets": [
+      {
+        "answers": "0=not stopped; 88=man",
+        "variables": 5
+      },
+      {
+        "answers": "88=male",
+        "variables": 3
+      },
+      {
+        "answers": "0=not stopped; 88=male",
+        "variables": 2
+      },
+      {
+        "answers": "0=not stopped",
+        "variables": 2
+      },
+      {
+        "answers": "0=did not stop; 88=male",
+        "variables": 1
+      },
+      {
+        "answers": "0=periods not stopped",
+        "variables": 1
+      },
+      {
+        "answers": "0=not stopped as of last attended exam",
+        "variables": 1
+      },
+      {
+        "answers": "0=k0285 1 2 or 3 or questions not asked",
+        "variables": 1
+      }
+    ],
+    "most_answer_sets_in_one_study": [
+      {
+        "study": "phs000007.v35.p16",
+        "study_name": "Framingham Cohort",
+        "variables": 16,
+        "answer_sets": 8
+      },
+      {
+        "study": "phs000220.v2.p2",
+        "study_name": "PAGE: Multiethnic Cohort (MEC)",
+        "variables": 2,
+        "answer_sets": 2
+      },
+      {
+        "study": "phs000090.v9.p3",
+        "study_name": "GENEVA: The Atherosclerosis Risk in Communities (ARIC) Study",
+        "variables": 3,
+        "answer_sets": 1
+      }
+    ]
+  },
+  "menopausal_status": {
+    "variables": 101,
+    "studies": 52,
+    "study_families": 47,
+    "studies_with_more_than_one_variable": 15,
+    "distinct_names": 68,
+    "distinct_descriptions": 72,
+    "distinct_answer_sets": 42,
+    "distinct_answer_label_sets": 37,
+    "variables_with_coded_answers": 81,
+    "units": {
+      "(none given)": 100,
+      "years": 1
+    },
+    "types": {
+      "enum_integer": 72,
+      "string": 27,
+      "integer": 2
+    },
+    "forms": {
+      "2 categories": 41,
+      "0 categories": 20,
+      "3 categories": 16,
+      "5 categories": 6,
+      "4 categories": 5,
+      "6 categories": 4,
+      "8 categories": 3,
+      "9 categories": 2,
+      "7 categories": 2,
+      "13 categories": 1,
+      "1 categories": 1
+    },
+    "definitions": null,
+    "top_answer_sets": [
+      {
+        "answers": "0=no; 1=yes",
+        "variables": 16
+      },
+      {
+        "answers": "N=no; Y=yes",
+        "variables": 8
+      },
+      {
+        "answers": "0=premenopausal; 1=postmenopausal",
+        "variables": 6
+      },
+      {
+        "answers": "0=no; 1=yes; 8=man",
+        "variables": 3
+      },
+      {
+        "answers": "0=no; 1=yes; 8=male",
+        "variables": 3
+      },
+      {
+        "answers": "0=not stopped pregnant breast feeding; 1=stopped but now have periods induced by hormones; 2=yes stopped > 1 year; 3=yes stopped < 1 year",
+        "variables": 2
+      },
+      {
+        "answers": "1=not stopped; 2=periods stopped due to pregnancy breast feeding or hormonal contraceptive for example depo provera progestin releasing iud extended release birth control pill; 3=periods stopped due to low body weight heavy exercise or due to medication or health condition such as thyroid disease pituitary tumor hormone imbalance stress; 4=periods stopped for less than 1 year premenopausal; 5=periods stopped for 1 year or more; 6=periods stopped but now have periods induced by hormones",
+        "variables": 2
+      },
+      {
+        "answers": ".t=special missing; 2=premenopause; 3=perimenopause; 4=post natural; 5=post surgical; 6=unknown ovarian; 7=post radiation; 8=post unknown",
+        "variables": 2
+      }
+    ],
+    "most_answer_sets_in_one_study": [
+      {
+        "study": "phs000007.v35.p16",
+        "study_name": "Framingham Cohort",
+        "variables": 14,
+        "answer_sets": 8
+      },
+      {
+        "study": "phs000280.v9.p3",
+        "study_name": "Atherosclerosis Risk in Communities (ARIC) Cohort",
+        "variables": 8,
+        "answer_sets": 4
+      },
+      {
+        "study": "phs000090.v9.p3",
+        "study_name": "GENEVA: The Atherosclerosis Risk in Communities (ARIC) Study",
+        "variables": 4,
+        "answer_sets": 3
+      }
+    ]
+  },
+  "either": {
+    "studies": 61,
+    "study_families": 54,
+    "variables": 174
+  }
+}

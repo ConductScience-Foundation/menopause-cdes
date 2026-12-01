@@ -1,0 +1,1712 @@
+{
+  "dataset": "crosswalk-by-element",
+  "version": "0.1.0",
+  "sources": {
+    "nhanes": "evidence/crosswalk/nhanes_rhq_variables.json",
+    "phenx": "evidence/crosswalk/phenx_protocols.json",
+    "dbgap": "evidence/crosswalk/dbgap_summary.json"
+  },
+  "elements": {
+    "mcde-c02": {
+      "label": "Any menstrual bleeding in the past 12 months",
+      "nhanes": {
+        "variables": [
+          "RHQ030",
+          "RHQ031"
+        ],
+        "note": "",
+        "cycles": [
+          {
+            "cycle": "1999-2000",
+            "file": "RHQ",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/RHQ.htm",
+            "variables": [
+              "RHQ030"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2001-2002",
+            "file": "RHQ_B",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/RHQ_B.htm",
+            "variables": [
+              "RHQ030"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2003-2004",
+            "file": "RHQ_C",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/RHQ_C.htm",
+            "variables": [
+              "RHQ031"
+            ],
+            "changes": [
+              "RHQ031 added",
+              "RHQ030 dropped"
+            ],
+            "note": "Asks about at least one period instead of regular periods, and excludes bleeding from hormone therapy."
+          },
+          {
+            "cycle": "2005-2006",
+            "file": "RHQ_D",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/RHQ_D.htm",
+            "variables": [
+              "RHQ031"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2007-2008",
+            "file": "RHQ_E",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/RHQ_E.htm",
+            "variables": [
+              "RHQ031"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2009-2010",
+            "file": "RHQ_F",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/RHQ_F.htm",
+            "variables": [
+              "RHQ031"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2011-2012",
+            "file": "RHQ_G",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/RHQ_G.htm",
+            "variables": [
+              "RHQ031"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2013-2014",
+            "file": "RHQ_H",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/RHQ_H.htm",
+            "variables": [
+              "RHQ031"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2015-2016",
+            "file": "RHQ_I",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/RHQ_I.htm",
+            "variables": [
+              "RHQ031"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2017-2018",
+            "file": "RHQ_J",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/RHQ_J.htm",
+            "variables": [
+              "RHQ031"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2017-March 2020 (pre-pandemic)",
+            "file": "P_RHQ",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_RHQ.htm",
+            "variables": [
+              "RHQ031"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "August 2021-August 2023",
+            "file": "RHQ_L",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm",
+            "variables": [
+              "RHQ031"
+            ],
+            "changes": [],
+            "note": ""
+          }
+        ]
+      },
+      "phenx": [
+        {
+          "protocol": "70501",
+          "name": "Ovulation History",
+          "url": "https://www.phenxtoolkit.org/protocols/view/70501",
+          "item": 2,
+          "text": "Have you had a menstrual period within the last year?",
+          "answers": [
+            "Yes",
+            "No → Age at last menstrual period:"
+          ],
+          "availability": "This protocol is freely available; permission not required for use."
+        },
+        {
+          "protocol": "101101",
+          "name": "Menstrual History",
+          "url": "https://www.phenxtoolkit.org/protocols/view/101101",
+          "item": 6,
+          "text": "Have your menstrual periods stopped permanently?",
+          "answers": [
+            "Yes, no menstrual periods",
+            "Yes, but have periods now due to female hormones (end)",
+            "No (end)",
+            "Not sure (end)"
+          ],
+          "availability": "This protocol is freely available; permission not required for use."
+        }
+      ]
+    },
+    "mcde-c03": {
+      "label": "Month and year of last menstrual period",
+      "nhanes": {
+        "variables": [
+          "RHQ050",
+          "RHQ051",
+          "RHD080"
+        ],
+        "note": "",
+        "cycles": [
+          {
+            "cycle": "1999-2000",
+            "file": "RHQ",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/RHQ.htm",
+            "variables": [
+              "RHD080",
+              "RHQ050"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2001-2002",
+            "file": "RHQ_B",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/RHQ_B.htm",
+            "variables": [
+              "RHD080",
+              "RHQ050"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2003-2004",
+            "file": "RHQ_C",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/RHQ_C.htm",
+            "variables": [
+              "RHD080",
+              "RHQ051"
+            ],
+            "changes": [
+              "RHQ051 added",
+              "RHQ050 dropped"
+            ],
+            "note": "Last period answers stop at 9 to 11 months ago; the probe asks months only."
+          },
+          {
+            "cycle": "2005-2006",
+            "file": "RHQ_D",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/RHQ_D.htm",
+            "variables": [
+              "RHD080",
+              "RHQ051"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2007-2008",
+            "file": "RHQ_E",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/RHQ_E.htm",
+            "variables": [],
+            "changes": [
+              "RHQ051 dropped",
+              "RHD080 dropped"
+            ],
+            "note": "Date of last period and days since it are no longer released."
+          },
+          {
+            "cycle": "2009-2010",
+            "file": "RHQ_F",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/RHQ_F.htm",
+            "variables": [],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2011-2012",
+            "file": "RHQ_G",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/RHQ_G.htm",
+            "variables": [],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2013-2014",
+            "file": "RHQ_H",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/RHQ_H.htm",
+            "variables": [],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2015-2016",
+            "file": "RHQ_I",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/RHQ_I.htm",
+            "variables": [],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2017-2018",
+            "file": "RHQ_J",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/RHQ_J.htm",
+            "variables": [],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2017-March 2020 (pre-pandemic)",
+            "file": "P_RHQ",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_RHQ.htm",
+            "variables": [],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "August 2021-August 2023",
+            "file": "RHQ_L",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm",
+            "variables": [],
+            "changes": [],
+            "note": ""
+          }
+        ]
+      },
+      "phenx": [],
+      "dbgap": {
+        "concept": "last_period",
+        "variables": 58,
+        "studies": 18,
+        "reviewed": false,
+        "summary": null
+      }
+    },
+    "mcde-c04": {
+      "label": "Cycle length changed by 7 days or more, past 12 months",
+      "nhanes": {
+        "variables": [],
+        "note": "",
+        "cycles": []
+      },
+      "phenx": [
+        {
+          "protocol": "101101",
+          "name": "Menstrual History",
+          "url": "https://www.phenxtoolkit.org/protocols/view/101101",
+          "item": 5,
+          "text": "On average, during the last year, how many days were there in a typical menstrual cycle, that is, from the beginning of bleeding of one menstrual period to the beginning of bleeding of the next period?",
+          "answers": [
+            "Less than 21 days",
+            "21-25 days",
+            "26-32 days",
+            "33-35 days",
+            "36-90 days",
+            "More than 90 days",
+            "Too variable to say",
+            "Don’t know"
+          ],
+          "availability": "This protocol is freely available; permission not required for use."
+        }
+      ],
+      "phenx_note": "related, not the same: typical cycle length last year"
+    },
+    "mcde-c05": {
+      "label": "60 days or more without a period, past 12 months",
+      "nhanes": {
+        "variables": [],
+        "note": "",
+        "cycles": []
+      },
+      "phenx": [
+        {
+          "protocol": "101101",
+          "name": "Menstrual History",
+          "url": "https://www.phenxtoolkit.org/protocols/view/101101",
+          "item": 1,
+          "text": "Since the age of 18, have you ever experienced a time interval of 3 or more months when you did not have a menstrual period? [PROBE: IF \"YES\": Was this one time only or more than once?]",
+          "answers": [
+            "No (Skip to question 4)",
+            "Yes One time only",
+            "Yes More than once",
+            "Don’t know (Skip to question 4)"
+          ],
+          "availability": "This protocol is freely available; permission not required for use."
+        }
+      ],
+      "phenx_note": "related, not the same: 3 or more months, since age 18"
+    },
+    "mcde-c06": {
+      "label": "Why periods stopped or changed",
+      "nhanes": {
+        "variables": [
+          "RHQ040",
+          "RHD042",
+          "RHD043"
+        ],
+        "note": "",
+        "cycles": [
+          {
+            "cycle": "1999-2000",
+            "file": "RHQ",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/RHQ.htm",
+            "variables": [
+              "RHQ040"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2001-2002",
+            "file": "RHQ_B",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/RHQ_B.htm",
+            "variables": [
+              "RHQ040"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2003-2004",
+            "file": "RHQ_C",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/RHQ_C.htm",
+            "variables": [
+              "RHD042"
+            ],
+            "changes": [
+              "RHD042 added",
+              "RHQ040 dropped"
+            ],
+            "note": "Reason now asked about any period; menopause and hysterectomy share one answer (7)."
+          },
+          {
+            "cycle": "2005-2006",
+            "file": "RHQ_D",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/RHQ_D.htm",
+            "variables": [
+              "RHD042"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2007-2008",
+            "file": "RHQ_E",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/RHQ_E.htm",
+            "variables": [
+              "RHD042"
+            ],
+            "changes": [
+              "RHD042 target ages"
+            ],
+            "note": "Public file now covers ages 20 and over (was 12 and over)."
+          },
+          {
+            "cycle": "2009-2010",
+            "file": "RHQ_F",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/RHQ_F.htm",
+            "variables": [
+              "RHD042"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2011-2012",
+            "file": "RHQ_G",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/RHQ_G.htm",
+            "variables": [
+              "RHD042"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2013-2014",
+            "file": "RHQ_H",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/RHQ_H.htm",
+            "variables": [
+              "RHD043"
+            ],
+            "changes": [
+              "RHD043 added",
+              "RHD042 dropped"
+            ],
+            "note": "Hysterectomy gets its own answer (3), apart from menopause (7); medical conditions or treatments removed."
+          },
+          {
+            "cycle": "2015-2016",
+            "file": "RHQ_I",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/RHQ_I.htm",
+            "variables": [
+              "RHD043"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2017-2018",
+            "file": "RHQ_J",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/RHQ_J.htm",
+            "variables": [
+              "RHD043"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2017-March 2020 (pre-pandemic)",
+            "file": "P_RHQ",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_RHQ.htm",
+            "variables": [
+              "RHD043"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "August 2021-August 2023",
+            "file": "RHQ_L",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm",
+            "variables": [
+              "RHD043"
+            ],
+            "changes": [],
+            "note": ""
+          }
+        ]
+      },
+      "phenx": [
+        {
+          "protocol": "70501",
+          "name": "Ovulation History",
+          "url": "https://www.phenxtoolkit.org/protocols/view/70501",
+          "item": 3,
+          "text": "Cause of Menopause:",
+          "answers": [
+            "natural",
+            "chemotherapy, medication induced",
+            "surgery on reproductive organs",
+            "other:"
+          ],
+          "availability": "This protocol is freely available; permission not required for use."
+        }
+      ],
+      "dbgap": {
+        "concept": "cause_of_menopause",
+        "variables": 35,
+        "studies": 11,
+        "reviewed": false,
+        "summary": null
+      }
+    },
+    "mcde-c07": {
+      "label": "Uterus removed, and age",
+      "nhanes": {
+        "variables": [
+          "RHD280",
+          "RHQ290",
+          "RHQ291"
+        ],
+        "note": "",
+        "cycles": [
+          {
+            "cycle": "1999-2000",
+            "file": "RHQ",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/RHQ.htm",
+            "variables": [
+              "RHD280",
+              "RHQ290"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2001-2002",
+            "file": "RHQ_B",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/RHQ_B.htm",
+            "variables": [
+              "RHD280",
+              "RHQ290"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2003-2004",
+            "file": "RHQ_C",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/RHQ_C.htm",
+            "variables": [
+              "RHD280",
+              "RHQ291"
+            ],
+            "changes": [
+              "RHQ291 added",
+              "RHQ290 dropped",
+              "RHD280 wording"
+            ],
+            "note": "Drops \"including a partial hysterectomy\"."
+          },
+          {
+            "cycle": "2005-2006",
+            "file": "RHQ_D",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/RHQ_D.htm",
+            "variables": [
+              "RHD280",
+              "RHQ291"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2007-2008",
+            "file": "RHQ_E",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/RHQ_E.htm",
+            "variables": [
+              "RHD280",
+              "RHQ291"
+            ],
+            "changes": [
+              "RHD280 wording",
+              "RHD280 target ages"
+            ],
+            "note": "\"Including a partial hysterectomy\" returns; public file covers ages 12 and over."
+          },
+          {
+            "cycle": "2009-2010",
+            "file": "RHQ_F",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/RHQ_F.htm",
+            "variables": [
+              "RHD280",
+              "RHQ291"
+            ],
+            "changes": [
+              "RHD280 target ages"
+            ],
+            "note": "Public file back to ages 20 and over."
+          },
+          {
+            "cycle": "2011-2012",
+            "file": "RHQ_G",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/RHQ_G.htm",
+            "variables": [
+              "RHD280",
+              "RHQ291"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2013-2014",
+            "file": "RHQ_H",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/RHQ_H.htm",
+            "variables": [
+              "RHD280",
+              "RHQ291"
+            ],
+            "changes": [
+              "RHD280 wording"
+            ],
+            "note": "Drops \"including a partial hysterectomy\" again."
+          },
+          {
+            "cycle": "2015-2016",
+            "file": "RHQ_I",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/RHQ_I.htm",
+            "variables": [
+              "RHD280",
+              "RHQ291"
+            ],
+            "changes": [
+              "RHQ291 answers"
+            ],
+            "note": "Age at hysterectomy top-coded: 19 or under, 60 or older."
+          },
+          {
+            "cycle": "2017-2018",
+            "file": "RHQ_J",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/RHQ_J.htm",
+            "variables": [
+              "RHD280",
+              "RHQ291"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2017-March 2020 (pre-pandemic)",
+            "file": "P_RHQ",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_RHQ.htm",
+            "variables": [
+              "RHD280"
+            ],
+            "changes": [
+              "RHQ291 dropped"
+            ],
+            "note": "Age at hysterectomy not in the public file."
+          },
+          {
+            "cycle": "August 2021-August 2023",
+            "file": "RHQ_L",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm",
+            "variables": [
+              "RHD280"
+            ],
+            "changes": [],
+            "note": ""
+          }
+        ]
+      },
+      "phenx": [],
+      "dbgap": {
+        "concept": "hysterectomy",
+        "variables": 148,
+        "studies": 24,
+        "reviewed": false,
+        "summary": null
+      }
+    },
+    "mcde-c08": {
+      "label": "Ovaries removed (none, one, both), and age",
+      "nhanes": {
+        "variables": [
+          "RHQ300",
+          "RHQ310",
+          "RHQ320",
+          "RHQ330",
+          "RHQ340",
+          "RHQ305",
+          "RHQ332"
+        ],
+        "note": "",
+        "cycles": [
+          {
+            "cycle": "1999-2000",
+            "file": "RHQ",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/RHQ.htm",
+            "variables": [
+              "RHQ300",
+              "RHQ310",
+              "RHQ320",
+              "RHQ330",
+              "RHQ340"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2001-2002",
+            "file": "RHQ_B",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/RHQ_B.htm",
+            "variables": [
+              "RHQ300",
+              "RHQ310",
+              "RHQ320",
+              "RHQ330",
+              "RHQ340"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2003-2004",
+            "file": "RHQ_C",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/RHQ_C.htm",
+            "variables": [
+              "RHQ300",
+              "RHQ310",
+              "RHQ320",
+              "RHQ330",
+              "RHQ340"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2005-2006",
+            "file": "RHQ_D",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/RHQ_D.htm",
+            "variables": [
+              "RHQ300",
+              "RHQ310",
+              "RHQ320",
+              "RHQ330",
+              "RHQ340"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2007-2008",
+            "file": "RHQ_E",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/RHQ_E.htm",
+            "variables": [
+              "RHQ305",
+              "RHQ332"
+            ],
+            "changes": [
+              "RHQ305 added",
+              "RHQ332 added",
+              "RHQ300 dropped",
+              "RHQ310 dropped",
+              "RHQ320 dropped",
+              "RHQ330 dropped",
+              "RHQ340 dropped"
+            ],
+            "note": "Only \"both ovaries removed?\" is asked; removal of one ovary is no longer recorded."
+          },
+          {
+            "cycle": "2009-2010",
+            "file": "RHQ_F",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/RHQ_F.htm",
+            "variables": [
+              "RHQ305",
+              "RHQ332"
+            ],
+            "changes": [
+              "RHQ305 target ages"
+            ],
+            "note": "Public file back to ages 20 and over (was 12 and over)."
+          },
+          {
+            "cycle": "2011-2012",
+            "file": "RHQ_G",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/RHQ_G.htm",
+            "variables": [
+              "RHQ305",
+              "RHQ332"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2013-2014",
+            "file": "RHQ_H",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/RHQ_H.htm",
+            "variables": [
+              "RHQ305",
+              "RHQ332"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2015-2016",
+            "file": "RHQ_I",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/RHQ_I.htm",
+            "variables": [
+              "RHQ305",
+              "RHQ332"
+            ],
+            "changes": [
+              "RHQ332 answers"
+            ],
+            "note": "Age at ovary removal top-coded: 19 or under, 60 or older."
+          },
+          {
+            "cycle": "2017-2018",
+            "file": "RHQ_J",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/RHQ_J.htm",
+            "variables": [
+              "RHQ305",
+              "RHQ332"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2017-March 2020 (pre-pandemic)",
+            "file": "P_RHQ",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_RHQ.htm",
+            "variables": [
+              "RHQ305",
+              "RHQ332"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "August 2021-August 2023",
+            "file": "RHQ_L",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm",
+            "variables": [
+              "RHQ305",
+              "RHQ332"
+            ],
+            "changes": [],
+            "note": ""
+          }
+        ]
+      },
+      "phenx": [],
+      "dbgap": {
+        "concept": "ovary_removal",
+        "variables": 126,
+        "studies": 16,
+        "reviewed": false,
+        "summary": null
+      }
+    },
+    "mcde-c09": {
+      "label": "Current menopausal hormone therapy",
+      "nhanes": {
+        "variables": [
+          "RHQ540",
+          "RHQ554",
+          "RHQ558",
+          "RHQ562",
+          "RHQ566",
+          "RHQ570",
+          "RHQ574",
+          "RHQ580",
+          "RHQ584",
+          "RHQ596",
+          "RHQ600"
+        ],
+        "note": "",
+        "cycles": [
+          {
+            "cycle": "1999-2000",
+            "file": "RHQ",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/RHQ.htm",
+            "variables": [
+              "RHQ540",
+              "RHQ554",
+              "RHQ558",
+              "RHQ562",
+              "RHQ566",
+              "RHQ570",
+              "RHQ574",
+              "RHQ580",
+              "RHQ584",
+              "RHQ596",
+              "RHQ600"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2001-2002",
+            "file": "RHQ_B",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/RHQ_B.htm",
+            "variables": [
+              "RHQ540",
+              "RHQ554",
+              "RHQ558",
+              "RHQ562",
+              "RHQ566",
+              "RHQ570",
+              "RHQ574",
+              "RHQ580",
+              "RHQ584",
+              "RHQ596",
+              "RHQ600"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2003-2004",
+            "file": "RHQ_C",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/RHQ_C.htm",
+            "variables": [
+              "RHQ540",
+              "RHQ554",
+              "RHQ558",
+              "RHQ562",
+              "RHQ566",
+              "RHQ570",
+              "RHQ574",
+              "RHQ580",
+              "RHQ584",
+              "RHQ596",
+              "RHQ600"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2005-2006",
+            "file": "RHQ_D",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/RHQ_D.htm",
+            "variables": [
+              "RHQ540",
+              "RHQ554",
+              "RHQ558",
+              "RHQ562",
+              "RHQ566",
+              "RHQ570",
+              "RHQ574",
+              "RHQ580",
+              "RHQ584",
+              "RHQ596",
+              "RHQ600"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2007-2008",
+            "file": "RHQ_E",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/RHQ_E.htm",
+            "variables": [
+              "RHQ540",
+              "RHQ554",
+              "RHQ558",
+              "RHQ562",
+              "RHQ566",
+              "RHQ570",
+              "RHQ574",
+              "RHQ580",
+              "RHQ584",
+              "RHQ596",
+              "RHQ600"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2009-2010",
+            "file": "RHQ_F",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/RHQ_F.htm",
+            "variables": [
+              "RHQ540",
+              "RHQ554",
+              "RHQ558",
+              "RHQ562",
+              "RHQ566",
+              "RHQ570",
+              "RHQ574",
+              "RHQ580",
+              "RHQ584",
+              "RHQ596",
+              "RHQ600"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2011-2012",
+            "file": "RHQ_G",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/RHQ_G.htm",
+            "variables": [
+              "RHQ540",
+              "RHQ554",
+              "RHQ558",
+              "RHQ562",
+              "RHQ566",
+              "RHQ570",
+              "RHQ574",
+              "RHQ580",
+              "RHQ584",
+              "RHQ596",
+              "RHQ600"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2013-2014",
+            "file": "RHQ_H",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/RHQ_H.htm",
+            "variables": [
+              "RHQ540",
+              "RHQ554",
+              "RHQ570",
+              "RHQ580",
+              "RHQ596"
+            ],
+            "changes": [
+              "RHQ558 dropped",
+              "RHQ562 dropped",
+              "RHQ566 dropped",
+              "RHQ574 dropped",
+              "RHQ584 dropped",
+              "RHQ600 dropped"
+            ],
+            "note": "Questions on current use dropped; only ever-use remains."
+          },
+          {
+            "cycle": "2015-2016",
+            "file": "RHQ_I",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/RHQ_I.htm",
+            "variables": [
+              "RHQ540",
+              "RHQ554",
+              "RHQ570",
+              "RHQ580",
+              "RHQ596"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2017-2018",
+            "file": "RHQ_J",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/RHQ_J.htm",
+            "variables": [
+              "RHQ540",
+              "RHQ554",
+              "RHQ570",
+              "RHQ580",
+              "RHQ596"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2017-March 2020 (pre-pandemic)",
+            "file": "P_RHQ",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_RHQ.htm",
+            "variables": [
+              "RHQ540",
+              "RHQ554",
+              "RHQ570"
+            ],
+            "changes": [
+              "RHQ580 dropped",
+              "RHQ596 dropped"
+            ],
+            "note": "Patch questions not in the combined file."
+          },
+          {
+            "cycle": "August 2021-August 2023",
+            "file": "RHQ_L",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm",
+            "variables": [],
+            "changes": [
+              "RHQ540 dropped",
+              "RHQ554 dropped",
+              "RHQ570 dropped"
+            ],
+            "note": "No hormone therapy questions."
+          }
+        ]
+      },
+      "phenx": [],
+      "dbgap": {
+        "concept": "hormone_therapy",
+        "variables": 239,
+        "studies": 35,
+        "reviewed": false,
+        "summary": null
+      }
+    },
+    "mcde-c10": {
+      "label": "Route of hormone therapy",
+      "nhanes": {
+        "variables": [
+          "RHQ541A",
+          "RHQ541B",
+          "RHQ541C",
+          "RHQ542A",
+          "RHQ542B",
+          "RHQ542C",
+          "RHQ542D"
+        ],
+        "note": "",
+        "cycles": [
+          {
+            "cycle": "1999-2000",
+            "file": "RHQ",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/RHQ.htm",
+            "variables": [
+              "RHQ541A",
+              "RHQ541B",
+              "RHQ541C"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2001-2002",
+            "file": "RHQ_B",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/RHQ_B.htm",
+            "variables": [
+              "RHQ541A",
+              "RHQ541B",
+              "RHQ541C"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2003-2004",
+            "file": "RHQ_C",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/RHQ_C.htm",
+            "variables": [
+              "RHQ541A",
+              "RHQ541B",
+              "RHQ541C"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2005-2006",
+            "file": "RHQ_D",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/RHQ_D.htm",
+            "variables": [
+              "RHQ541A",
+              "RHQ541B",
+              "RHQ541C"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2007-2008",
+            "file": "RHQ_E",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/RHQ_E.htm",
+            "variables": [
+              "RHQ541A",
+              "RHQ541B",
+              "RHQ541C"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2009-2010",
+            "file": "RHQ_F",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/RHQ_F.htm",
+            "variables": [
+              "RHQ541A",
+              "RHQ541B",
+              "RHQ541C"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2011-2012",
+            "file": "RHQ_G",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/RHQ_G.htm",
+            "variables": [
+              "RHQ541A",
+              "RHQ541B",
+              "RHQ541C"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2013-2014",
+            "file": "RHQ_H",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/RHQ_H.htm",
+            "variables": [
+              "RHQ542A",
+              "RHQ542B",
+              "RHQ542C",
+              "RHQ542D"
+            ],
+            "changes": [
+              "RHQ542A added",
+              "RHQ542B added",
+              "RHQ542C added",
+              "RHQ542D added",
+              "RHQ541A dropped",
+              "RHQ541B dropped",
+              "RHQ541C dropped"
+            ],
+            "note": "An \"other\" form is added."
+          },
+          {
+            "cycle": "2015-2016",
+            "file": "RHQ_I",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/RHQ_I.htm",
+            "variables": [
+              "RHQ542A",
+              "RHQ542B",
+              "RHQ542C",
+              "RHQ542D"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2017-2018",
+            "file": "RHQ_J",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/RHQ_J.htm",
+            "variables": [
+              "RHQ542A",
+              "RHQ542B",
+              "RHQ542C",
+              "RHQ542D"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2017-March 2020 (pre-pandemic)",
+            "file": "P_RHQ",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_RHQ.htm",
+            "variables": [
+              "RHQ542A",
+              "RHQ542B",
+              "RHQ542C",
+              "RHQ542D"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "August 2021-August 2023",
+            "file": "RHQ_L",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm",
+            "variables": [],
+            "changes": [
+              "RHQ542A dropped",
+              "RHQ542B dropped",
+              "RHQ542C dropped",
+              "RHQ542D dropped"
+            ],
+            "note": "Hormone forms no longer asked."
+          }
+        ]
+      },
+      "phenx": []
+    },
+    "mcde-c11": {
+      "label": "Current non-hormonal treatment for menopause symptoms",
+      "nhanes": {
+        "variables": [],
+        "note": "",
+        "cycles": []
+      },
+      "phenx": []
+    },
+    "mcde-k01": {
+      "label": "Menopause stage (computed)",
+      "nhanes": {
+        "variables": [],
+        "note": "",
+        "cycles": []
+      },
+      "phenx": [],
+      "dbgap": {
+        "concept": "menopausal_status",
+        "variables": 101,
+        "studies": 52,
+        "reviewed": true,
+        "summary": {
+          "variables": 101,
+          "studies": 52,
+          "study_families": 47,
+          "studies_with_more_than_one_variable": 15,
+          "distinct_names": 68,
+          "distinct_descriptions": 72,
+          "distinct_answer_sets": 42,
+          "distinct_answer_label_sets": 37,
+          "variables_with_coded_answers": 81,
+          "units": {
+            "(none given)": 100,
+            "years": 1
+          },
+          "types": {
+            "enum_integer": 72,
+            "string": 27,
+            "integer": 2
+          },
+          "forms": {
+            "2 categories": 41,
+            "0 categories": 20,
+            "3 categories": 16,
+            "5 categories": 6,
+            "4 categories": 5,
+            "6 categories": 4,
+            "8 categories": 3,
+            "9 categories": 2,
+            "7 categories": 2,
+            "13 categories": 1,
+            "1 categories": 1
+          },
+          "definitions": null,
+          "top_answer_sets": [
+            {
+              "answers": "0=no; 1=yes",
+              "variables": 16
+            },
+            {
+              "answers": "N=no; Y=yes",
+              "variables": 8
+            },
+            {
+              "answers": "0=premenopausal; 1=postmenopausal",
+              "variables": 6
+            },
+            {
+              "answers": "0=no; 1=yes; 8=man",
+              "variables": 3
+            },
+            {
+              "answers": "0=no; 1=yes; 8=male",
+              "variables": 3
+            },
+            {
+              "answers": "0=not stopped pregnant breast feeding; 1=stopped but now have periods induced by hormones; 2=yes stopped > 1 year; 3=yes stopped < 1 year",
+              "variables": 2
+            },
+            {
+              "answers": "1=not stopped; 2=periods stopped due to pregnancy breast feeding or hormonal contraceptive for example depo provera progestin releasing iud extended release birth control pill; 3=periods stopped due to low body weight heavy exercise or due to medication or health condition such as thyroid disease pituitary tumor hormone imbalance stress; 4=periods stopped for less than 1 year premenopausal; 5=periods stopped for 1 year or more; 6=periods stopped but now have periods induced by hormones",
+              "variables": 2
+            },
+            {
+              "answers": ".t=special missing; 2=premenopause; 3=perimenopause; 4=post natural; 5=post surgical; 6=unknown ovarian; 7=post radiation; 8=post unknown",
+              "variables": 2
+            }
+          ],
+          "most_answer_sets_in_one_study": [
+            {
+              "study": "phs000007.v35.p16",
+              "study_name": "Framingham Cohort",
+              "variables": 14,
+              "answer_sets": 8
+            },
+            {
+              "study": "phs000280.v9.p3",
+              "study_name": "Atherosclerosis Risk in Communities (ARIC) Cohort",
+              "variables": 8,
+              "answer_sets": 4
+            },
+            {
+              "study": "phs000090.v9.p3",
+              "study_name": "GENEVA: The Atherosclerosis Risk in Communities (ARIC) Study",
+              "variables": 4,
+              "answer_sets": 3
+            }
+          ]
+        }
+      }
+    },
+    "mcde-k02": {
+      "label": "Menopause type (computed)",
+      "nhanes": {
+        "variables": [],
+        "note": "not asked; it has to be derived from the reason periods stopped, hysterectomy and ovary questions",
+        "cycles": []
+      },
+      "phenx": []
+    },
+    "mcde-k03": {
+      "label": "Age at menopause (computed)",
+      "nhanes": {
+        "variables": [
+          "RHQ060",
+          "RHQ070",
+          "RHQ330",
+          "RHQ340",
+          "RHQ332"
+        ],
+        "note": "",
+        "cycles": [
+          {
+            "cycle": "1999-2000",
+            "file": "RHQ",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/RHQ.htm",
+            "variables": [
+              "RHQ060",
+              "RHQ070",
+              "RHQ330",
+              "RHQ340"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2001-2002",
+            "file": "RHQ_B",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/RHQ_B.htm",
+            "variables": [
+              "RHQ060",
+              "RHQ070",
+              "RHQ330",
+              "RHQ340"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2003-2004",
+            "file": "RHQ_C",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/RHQ_C.htm",
+            "variables": [
+              "RHQ060",
+              "RHQ070",
+              "RHQ330",
+              "RHQ340"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2005-2006",
+            "file": "RHQ_D",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/RHQ_D.htm",
+            "variables": [
+              "RHQ060",
+              "RHQ070",
+              "RHQ330",
+              "RHQ340"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2007-2008",
+            "file": "RHQ_E",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/RHQ_E.htm",
+            "variables": [
+              "RHQ060",
+              "RHQ070",
+              "RHQ332"
+            ],
+            "changes": [
+              "RHQ332 added",
+              "RHQ330 dropped",
+              "RHQ340 dropped"
+            ],
+            "note": "Age at ovary removal becomes one question: age when both, or the last, were removed."
+          },
+          {
+            "cycle": "2009-2010",
+            "file": "RHQ_F",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/RHQ_F.htm",
+            "variables": [
+              "RHQ060",
+              "RHQ070",
+              "RHQ332"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2011-2012",
+            "file": "RHQ_G",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/RHQ_G.htm",
+            "variables": [
+              "RHQ060",
+              "RHQ070",
+              "RHQ332"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2013-2014",
+            "file": "RHQ_H",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/RHQ_H.htm",
+            "variables": [
+              "RHQ060",
+              "RHQ070",
+              "RHQ332"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2015-2016",
+            "file": "RHQ_I",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/RHQ_I.htm",
+            "variables": [
+              "RHQ060",
+              "RHQ070",
+              "RHQ332"
+            ],
+            "changes": [
+              "RHQ060 answers",
+              "RHQ332 answers"
+            ],
+            "note": "Ages at last period and at ovary removal top-coded: 19 or under, 60 or older."
+          },
+          {
+            "cycle": "2017-2018",
+            "file": "RHQ_J",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/RHQ_J.htm",
+            "variables": [
+              "RHQ060",
+              "RHQ070",
+              "RHQ332"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "2017-March 2020 (pre-pandemic)",
+            "file": "P_RHQ",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_RHQ.htm",
+            "variables": [
+              "RHQ060",
+              "RHQ070",
+              "RHQ332"
+            ],
+            "changes": [],
+            "note": ""
+          },
+          {
+            "cycle": "August 2021-August 2023",
+            "file": "RHQ_L",
+            "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm",
+            "variables": [
+              "RHQ060",
+              "RHQ332"
+            ],
+            "changes": [
+              "RHQ070 dropped"
+            ],
+            "note": "Age-band follow-up (RHQ070) dropped."
+          }
+        ]
+      },
+      "phenx": [
+        {
+          "protocol": "70501",
+          "name": "Ovulation History",
+          "url": "https://www.phenxtoolkit.org/protocols/view/70501",
+          "item": 2,
+          "text": "Have you had a menstrual period within the last year?",
+          "answers": [
+            "Yes",
+            "No → Age at last menstrual period:"
+          ],
+          "availability": "This protocol is freely available; permission not required for use."
+        },
+        {
+          "protocol": "101101",
+          "name": "Menstrual History",
+          "url": "https://www.phenxtoolkit.org/protocols/view/101101",
+          "item": 7,
+          "text": "How old were you when your periods stopped?",
+          "answers": [
+            "Less than 35",
+            "35-39",
+            "40-44",
+            "45-49",
+            "50-54",
+            "55 or more"
+          ],
+          "availability": "This protocol is freely available; permission not required for use."
+        }
+      ],
+      "dbgap": {
+        "concept": "age_at_menopause",
+        "variables": 73,
+        "studies": 30,
+        "reviewed": true,
+        "summary": {
+          "variables": 73,
+          "studies": 30,
+          "study_families": 25,
+          "studies_with_more_than_one_variable": 8,
+          "distinct_names": 48,
+          "distinct_descriptions": 53,
+          "distinct_answer_sets": 15,
+          "distinct_answer_label_sets": 15,
+          "variables_with_coded_answers": 23,
+          "units": {
+            "years": 42,
+            "(none given)": 29,
+            "years old": 1,
+            "year": 1
+          },
+          "types": {
+            "integer": 67,
+            "enum_integer": 3,
+            "decimal": 2,
+            "string": 1
+          },
+          "forms": {
+            "number": 64,
+            "calendar year": 5,
+            "age bands": 3,
+            "text or other": 1
+          },
+          "definitions": {
+            "menopause (unstated)": 37,
+            "periods stopped": 21,
+            "natural only": 8,
+            "surgical only": 5,
+            "last menstrual period": 2
+          },
+          "top_answer_sets": [
+            {
+              "answers": "0=not stopped; 88=man",
+              "variables": 5
+            },
+            {
+              "answers": "88=male",
+              "variables": 3
+            },
+            {
+              "answers": "0=not stopped; 88=male",
+              "variables": 2
+            },
+            {
+              "answers": "0=not stopped",
+              "variables": 2
+            },
+            {
+              "answers": "0=did not stop; 88=male",
+              "variables": 1
+            },
+            {
+              "answers": "0=periods not stopped",
+              "variables": 1
+            },
+            {
+              "answers": "0=not stopped as of last attended exam",
+              "variables": 1
+            },
+            {
+              "answers": "0=k0285 1 2 or 3 or questions not asked",
+              "variables": 1
+            }
+          ],
+          "most_answer_sets_in_one_study": [
+            {
+              "study": "phs000007.v35.p16",
+              "study_name": "Framingham Cohort",
+              "variables": 16,
+              "answer_sets": 8
+            },
+            {
+              "study": "phs000220.v2.p2",
+              "study_name": "PAGE: Multiethnic Cohort (MEC)",
+              "variables": 2,
+              "answer_sets": 2
+            },
+            {
+              "study": "phs000090.v9.p3",
+              "study_name": "GENEVA: The Atherosclerosis Risk in Communities (ARIC) Study",
+              "variables": 3,
+              "answer_sets": 1
+            }
+          ]
+        }
+      }
+    }
+  }
+}

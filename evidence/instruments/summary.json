@@ -1,0 +1,424 @@
+{
+  "dataset": "instrument-counts",
+  "version": "0.1.0",
+  "retrieved": [
+    "2026-11-30"
+  ],
+  "sources": {
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/ through NCBI E-utilities esearch, title/abstract field [tiab], publication date [dp]",
+    "clinicaltrials_gov": "https://clinicaltrials.gov/data-api/api (API v2), query.outc and query.cond"
+  },
+  "instruments": [
+    {
+      "id": "menqol",
+      "name": "Menopause-Specific Quality of Life Questionnaire",
+      "short": "MENQOL",
+      "named_in_rfi": true,
+      "pubmed_query": "MENQOL[tiab] OR \"Menopause-Specific Quality of Life Questionnaire\"[tiab]",
+      "pubmed_total": 448,
+      "pubmed_2021_2025": 174,
+      "pubmed_first_year": 1996,
+      "ctgov_query": "MENQOL OR \"Menopause-Specific Quality of Life Questionnaire\"",
+      "trials": 193,
+      "spotcheck": {
+        "pubmed": {
+          "use": 20,
+          "mention": 0,
+          "other": 0,
+          "unclear": 0,
+          "read": 20,
+          "use_share": 1.0
+        },
+        "ctgov": {
+          "use": 20,
+          "mention": 0,
+          "other": 0,
+          "unclear": 0,
+          "read": 20,
+          "use_share": 1.0
+        }
+      }
+    },
+    {
+      "id": "mrs",
+      "name": "Menopause Rating Scale",
+      "short": "MRS",
+      "named_in_rfi": true,
+      "pubmed_query": "\"Menopause Rating Scale\"[tiab] OR \"Menopausal Rating Scale\"[tiab]",
+      "pubmed_total": 742,
+      "pubmed_2021_2025": 318,
+      "pubmed_first_year": 1994,
+      "ctgov_query": "\"Menopause Rating Scale\" OR \"Menopausal Rating Scale\"",
+      "trials": 191,
+      "spotcheck": {
+        "pubmed": {
+          "use": 20,
+          "mention": 0,
+          "other": 0,
+          "unclear": 0,
+          "read": 20,
+          "use_share": 1.0
+        },
+        "ctgov": {
+          "use": 20,
+          "mention": 0,
+          "other": 0,
+          "unclear": 0,
+          "read": 20,
+          "use_share": 1.0
+        }
+      }
+    },
+    {
+      "id": "greene",
+      "name": "Greene Climacteric Scale",
+      "short": "Greene",
+      "named_in_rfi": true,
+      "pubmed_query": "\"Greene Climacteric\"[tiab] OR \"Greene's Climacteric\"[tiab] OR (\"Greene scale\"[tiab] AND (menopaus*[tiab] OR climacteric[tiab]))",
+      "pubmed_total": 269,
+      "pubmed_2021_2025": 67,
+      "pubmed_first_year": 1994,
+      "ctgov_query": "\"Greene Climacteric\" OR \"Greene's Climacteric\" OR \"Greene scale\"",
+      "trials": 64,
+      "spotcheck": {
+        "pubmed": {
+          "use": 20,
+          "mention": 0,
+          "other": 0,
+          "unclear": 0,
+          "read": 20,
+          "use_share": 1.0
+        },
+        "ctgov": {
+          "use": 20,
+          "mention": 0,
+          "other": 0,
+          "unclear": 0,
+          "read": 20,
+          "use_share": 1.0
+        }
+      }
+    },
+    {
+      "id": "hfrdis",
+      "name": "Hot Flash Related Daily Interference Scale",
+      "short": "HFRDIS",
+      "named_in_rfi": true,
+      "pubmed_query": "HFRDIS[tiab] OR \"Hot Flash Related Daily Interference\"[tiab] OR \"Hot Flush Related Daily Interference\"[tiab] OR \"hot flash interference\"[tiab] OR \"hot flush interference\"[tiab]",
+      "pubmed_total": 74,
+      "pubmed_2021_2025": 22,
+      "pubmed_first_year": 2001,
+      "ctgov_query": "HFRDIS OR \"Hot Flash Related Daily Interference\" OR \"Hot Flush Related Daily Interference\" OR \"hot flash interference\" OR \"hot flush interference\"",
+      "trials": 98,
+      "spotcheck": {
+        "pubmed": {
+          "use": 17,
+          "mention": 0,
+          "other": 0,
+          "unclear": 3,
+          "read": 20,
+          "use_share": 0.85
+        },
+        "ctgov": {
+          "use": 20,
+          "mention": 0,
+          "other": 0,
+          "unclear": 0,
+          "read": 20,
+          "use_share": 1.0
+        }
+      }
+    },
+    {
+      "id": "fsfi",
+      "name": "Female Sexual Function Index",
+      "short": "FSFI",
+      "named_in_rfi": true,
+      "pubmed_query": "FSFI[tiab] OR \"Female Sexual Function Index\"[tiab]",
+      "pubmed_total": 4008,
+      "pubmed_2021_2025": 1793,
+      "pubmed_first_year": 1983,
+      "ctgov_query": "FSFI OR \"Female Sexual Function Index\"",
+      "trials": 989,
+      "spotcheck": {
+        "pubmed": {
+          "use": 18,
+          "mention": 1,
+          "other": 1,
+          "unclear": 0,
+          "read": 20,
+          "use_share": 0.9
+        },
+        "ctgov": {
+          "use": 20,
+          "mention": 0,
+          "other": 0,
+          "unclear": 0,
+          "read": 20,
+          "use_share": 1.0
+        }
+      }
+    },
+    {
+      "id": "fsds",
+      "name": "Female Sexual Distress Scale (FSDS, FSDS-R)",
+      "short": "FSDS",
+      "named_in_rfi": true,
+      "pubmed_query": "FSDS[tiab] OR FSDS-R[tiab] OR \"Female Sexual Distress Scale\"[tiab]",
+      "pubmed_total": 561,
+      "pubmed_2021_2025": 245,
+      "pubmed_first_year": 1986,
+      "ctgov_query": "FSDS OR \"FSDS-R\" OR \"Female Sexual Distress Scale\"",
+      "trials": 158,
+      "spotcheck": {
+        "pubmed": {
+          "use": 19,
+          "mention": 0,
+          "other": 1,
+          "unclear": 0,
+          "read": 20,
+          "use_share": 0.95
+        },
+        "ctgov": {
+          "use": 20,
+          "mention": 0,
+          "other": 0,
+          "unclear": 0,
+          "read": 20,
+          "use_share": 1.0
+        }
+      }
+    },
+    {
+      "id": "diva",
+      "name": "Day-to-Day Impact of Vaginal Aging questionnaire",
+      "short": "DIVA",
+      "named_in_rfi": true,
+      "pubmed_query": "\"Day-to-Day Impact of Vaginal Aging\"[tiab] OR (DIVA[tiab] AND (\"vaginal aging\"[tiab] OR vaginal[tiab] OR vulvovaginal[tiab] OR menopaus*[tiab]))",
+      "pubmed_total": 42,
+      "pubmed_2021_2025": 26,
+      "pubmed_first_year": 2008,
+      "ctgov_query": "\"Day-to-Day Impact of Vaginal Aging\" OR (DIVA AND (vaginal OR vulvovaginal OR menopause))",
+      "trials": 22,
+      "spotcheck": {
+        "pubmed": {
+          "use": 20,
+          "mention": 0,
+          "other": 0,
+          "unclear": 0,
+          "read": 20,
+          "use_share": 1.0
+        },
+        "ctgov": {
+          "use": 20,
+          "mention": 0,
+          "other": 0,
+          "unclear": 0,
+          "read": 20,
+          "use_share": 1.0
+        }
+      }
+    },
+    {
+      "id": "kupperman",
+      "name": "Kupperman Index",
+      "short": "Kupperman",
+      "named_in_rfi": false,
+      "pubmed_query": "Kupperman[tiab] OR \"Kuppermann index\"[tiab] OR \"Kuppermann menopausal\"[tiab] OR \"Kuppermann score\"[tiab]",
+      "pubmed_total": 683,
+      "pubmed_2021_2025": 167,
+      "pubmed_first_year": 1975,
+      "ctgov_query": "Kupperman OR \"Kuppermann index\" OR \"Kuppermann menopausal\" OR \"Kuppermann score\"",
+      "trials": 67,
+      "spotcheck": {
+        "pubmed": {
+          "use": 20,
+          "mention": 0,
+          "other": 0,
+          "unclear": 0,
+          "read": 20,
+          "use_share": 1.0
+        },
+        "ctgov": {
+          "use": 19,
+          "mention": 1,
+          "other": 0,
+          "unclear": 0,
+          "read": 20,
+          "use_share": 0.95
+        }
+      }
+    },
+    {
+      "id": "hotflash",
+      "name": "Hot flash diary or Hot Flash Score",
+      "short": "Hot flash diary",
+      "named_in_rfi": false,
+      "pubmed_query": "\"hot flash diary\"[tiab] OR \"hot flash diaries\"[tiab] OR \"hot flush diary\"[tiab] OR \"hot flush diaries\"[tiab] OR \"hot flash score\"[tiab] OR \"hot flush score\"[tiab] OR \"hot flash composite score\"[tiab] OR \"hot flush composite score\"[tiab]",
+      "pubmed_total": 151,
+      "pubmed_2021_2025": 18,
+      "pubmed_first_year": 1999,
+      "ctgov_query": "\"hot flash diary\" OR \"hot flash diaries\" OR \"hot flush diary\" OR \"hot flush diaries\" OR \"hot flash score\" OR \"hot flush score\" OR \"hot flash composite score\" OR \"hot flush composite score\"",
+      "trials": 89,
+      "spotcheck": {
+        "pubmed": {
+          "use": 19,
+          "mention": 0,
+          "other": 0,
+          "unclear": 1,
+          "read": 20,
+          "use_share": 0.95
+        },
+        "ctgov": {
+          "use": 20,
+          "mention": 0,
+          "other": 0,
+          "unclear": 0,
+          "read": 20,
+          "use_share": 1.0
+        }
+      }
+    },
+    {
+      "id": "whq",
+      "name": "Women's Health Questionnaire",
+      "short": "WHQ",
+      "named_in_rfi": false,
+      "pubmed_query": "\"Women's Health Questionnaire\"[tiab] OR \"Womens Health Questionnaire\"[tiab]",
+      "pubmed_total": 142,
+      "pubmed_2021_2025": 28,
+      "pubmed_first_year": 1990,
+      "ctgov_query": "\"Women's Health Questionnaire\" OR \"Womens Health Questionnaire\"",
+      "trials": 31,
+      "spotcheck": {
+        "pubmed": {
+          "use": 18,
+          "mention": 1,
+          "other": 1,
+          "unclear": 0,
+          "read": 20,
+          "use_share": 0.9
+        },
+        "ctgov": {
+          "use": 19,
+          "mention": 0,
+          "other": 1,
+          "unclear": 0,
+          "read": 20,
+          "use_share": 0.95
+        }
+      }
+    },
+    {
+      "id": "utian",
+      "name": "Utian Quality of Life Scale",
+      "short": "Utian QoL",
+      "named_in_rfi": false,
+      "pubmed_query": "\"Utian Quality of Life\"[tiab] OR UQOL[tiab]",
+      "pubmed_total": 66,
+      "pubmed_2021_2025": 20,
+      "pubmed_first_year": 2002,
+      "ctgov_query": "\"Utian Quality of Life\" OR UQOL OR Utian",
+      "trials": 15,
+      "spotcheck": {
+        "pubmed": {
+          "use": 17,
+          "mention": 0,
+          "other": 3,
+          "unclear": 0,
+          "read": 20,
+          "use_share": 0.85
+        },
+        "ctgov": {
+          "use": 14,
+          "mention": 0,
+          "other": 1,
+          "unclear": 0,
+          "read": 15,
+          "use_share": 0.93
+        }
+      }
+    }
+  ],
+  "spotcheck_totals": {
+    "pubmed": {
+      "read": 220,
+      "use": 208,
+      "mention": 2,
+      "other": 6,
+      "unclear": 4
+    },
+    "ctgov": {
+      "read": 215,
+      "use": 212,
+      "mention": 1,
+      "other": 2,
+      "unclear": 0
+    }
+  },
+  "symptom_trials": {
+    "query": {
+      "query.cond": "\"hot flashes\" OR \"hot flushes\" OR \"vasomotor symptoms\" OR \"menopausal symptoms\" OR \"climacteric symptoms\" OR \"genitourinary syndrome of menopause\" OR \"vulvovaginal atrophy\" OR perimenopause OR menopause",
+      "query.term": "AREA[StudyType]INTERVENTIONAL"
+    },
+    "symptom_condition_pattern": "hot fl|vasomotor|menopaus\\w* symptom|climacteric|menopaus(e|al) syndrome|menopause related condition|genitourinary syndrome|vulvovaginal atrophy|vaginal atrophy|atrophic vagin|vaginal dryness|night sweat|perimenopausal (disorder|symptom|syndrome|depression)|postmenopausal symptom",
+    "total": 1867,
+    "searched_with_outcome_measures": 1824,
+    "symptom_trials_with_outcome_measures": 602,
+    "named_at_least_one": 296,
+    "top_combinations": [
+      {
+        "instruments": "fsfi",
+        "trials": 46
+      },
+      {
+        "instruments": "mrs",
+        "trials": 36
+      },
+      {
+        "instruments": "menqol",
+        "trials": 30
+      },
+      {
+        "instruments": "hotflash",
+        "trials": 26
+      },
+      {
+        "instruments": "hfrdis;hotflash",
+        "trials": 19
+      },
+      {
+        "instruments": "hfrdis",
+        "trials": 16
+      },
+      {
+        "instruments": "greene",
+        "trials": 12
+      },
+      {
+        "instruments": "menqol;mrs",
+        "trials": 12
+      }
+    ],
+    "by_instrument_count": {
+      "0": 306,
+      "1": 188,
+      "2": 85,
+      "3+": 23
+    },
+    "per_instrument": {
+      "menqol": 76,
+      "mrs": 65,
+      "greene": 31,
+      "hfrdis": 59,
+      "fsfi": 75,
+      "fsds": 10,
+      "diva": 14,
+      "kupperman": 18,
+      "hotflash": 70,
+      "whq": 10,
+      "utian": 3
+    },
+    "distinct_combinations": 43
+  }
+}
