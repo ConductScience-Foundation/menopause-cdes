@@ -1,5 +1,5 @@
 // Headless check of the "Check your study" page with results on screen, at 375, 768 and 1440 px:
-// both example buttons and a picked file (the project's own REDCap dictionary, which must cover 24 of 24) render a
+// every example button and a picked file (the project's own REDCap dictionary, which must cover 24 of 24) render a
 // result (MESA once more with "Show weak matches" ticked), every control is at least 44 px and labelled, nothing scrolls
 // sideways, weak matches appear only when asked for, the downloads are local blob links,
 // and no request leaves this site after the page has loaded. No dependencies beyond Node 22+.
@@ -88,6 +88,8 @@ const redcap = path.join(ROOT, "exports", "redcap", "menopause-cdes-redcap.csv")
 const runs = [
   ["NHANES example", `document.querySelectorAll("[data-example]")[0].click()`],
   ["MESA example", `document.querySelectorAll("[data-example]")[1].click()`],
+  ["WHI example", `document.querySelectorAll("[data-example]")[2].click()`],
+  ["SWAN example", `document.querySelectorAll("[data-example]")[3].click()`],
   ["picked REDCap file", null],
   ["MESA with weak matches", `document.getElementById("weak").checked = true; document.querySelectorAll("[data-example]")[1].click()`],
 ];
