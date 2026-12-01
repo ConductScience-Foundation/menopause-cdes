@@ -156,8 +156,35 @@
    "help": "Used with the date of your last period to work out age at menopause.",
    "type": "date-month",
    "collect": "once",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "21112-8",
+     "display": "Birth date",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "SNOMED CT",
+     "code": "184099003",
+     "display": "Date of birth",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0803906",
+     "display": "Birth date",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -196,8 +223,26 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "63889-0",
+     "display": "Have you had a menstrual period within the last year [PhenX]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3173158",
+     "display": "Have you had a menstrual period within the last year [PhenX]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "verbatim",
     "name": "NHANES August 2021-August 2023, Reproductive Health (RHQ_L)",
@@ -251,8 +296,26 @@
    "help": "If you are not sure, give your best estimate.",
    "type": "date-month",
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "8665-2",
+     "display": "Last menstrual period start date",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0488490",
+     "display": "Last menstrual period start date",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -299,7 +362,7 @@
    },
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "No LOINC or SNOMED CT code for a change of 7 days or more in cycle length was found in UMLS 2026AA.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -372,7 +435,7 @@
    },
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "No LOINC or SNOMED CT code for 60 days or more without a period was found in UMLS 2026AA.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -492,7 +555,7 @@
    },
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "No code for this list of reasons was found in UMLS 2026AA. LOINC 63891-6 (Cause of menopause) is on mcde-k02.",
    "source": {
     "wording": "adapted",
     "name": "PhenX Toolkit protocol 70501, Ovulation History",
@@ -544,8 +607,35 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "236886002",
+     "display": "Hysterectomy",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "LOINC",
+     "code": "64633-1",
+     "display": "Have you had a hysterectomy - womb removed [PhenX]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0020699",
+     "display": "Hysterectomy",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "adapted",
     "name": "NHANES August 2021-August 2023, Reproductive Health (RHQ_L)",
@@ -589,7 +679,7 @@
    },
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "UMLS 2026AA has LOINC codes for the date of a hysterectomy but none for age at hysterectomy.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -624,7 +714,18 @@
     },
     {
      "value": 2,
-     "label": "Yes, both ovaries"
+     "label": "Yes, both ovaries",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "391083006",
+       "display": "History of bilateral oophorectomy",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 99,
@@ -632,21 +733,34 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
-   "source": {
-    "wording": "adapted",
-    "name": "NHANES August 2021-August 2023, Reproductive Health (RHQ_L)",
-    "item": "RHQ305",
-    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm",
-    "read_on": "2026-11-30",
-    "license": {
-     "status": "public-domain",
-     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
-     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
-     "read_on": "2026-11-30"
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "83152002",
+     "display": "Oophorectomy",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
     },
-    "note": "NHANES asks about both ovaries (yes or no); this version also records one ovary."
+    {
+     "system": "UMLS",
+     "code": "C0029936",
+     "display": "Oophorectomy",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
+   "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+     "status": "cc-by-4.0",
+     "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "note": "Our wording and answers. Since 2007-2008, NHANES asks only whether both ovaries were removed (RHQ305, https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm); answer 2 matches that question."
    },
    "rfi_topics": [
     "priority-domains",
@@ -696,7 +810,7 @@
    },
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "No LOINC or SNOMED CT code for age at oophorectomy was found in UMLS 2026AA.",
    "source": {
     "wording": "verbatim",
     "name": "NHANES August 2021-August 2023, Reproductive Health (RHQ_L)",
@@ -755,8 +869,26 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "724158008",
+     "display": "Postmenopausal hormone replacement therapy",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0019930",
+     "display": "Postmenopausal hormone replacement therapy",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -855,7 +987,7 @@
    },
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -939,7 +1071,7 @@
    ],
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -970,8 +1102,35 @@
    "min": 0,
    "max": 50,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "198436008",
+     "display": "Menopausal flushing",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "SNOMED CT",
+     "code": "42984000",
+     "display": "Night sweats",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0600142",
+     "display": "Menopausal flushing",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -1051,8 +1210,26 @@
     "value": 1
    },
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "198436008",
+     "display": "Menopausal flushing",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0600142",
+     "display": "Menopausal flushing",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -1109,8 +1286,26 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "301345002",
+     "display": "Difficulty sleeping",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0235162",
+     "display": "Difficulty sleeping",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -1167,8 +1362,26 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "31908003",
+     "display": "Vaginal dryness",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0241633",
+     "display": "Vaginal dryness",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -1233,8 +1446,26 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "71315007",
+     "display": "Dyspareunia",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C1384606",
+     "display": "Dyspareunia",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -1291,8 +1522,26 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "75088002",
+     "display": "Urgent desire to urinate",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0085606",
+     "display": "Urgent desire to urinate",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -1324,7 +1573,18 @@
    "answers": [
     {
      "value": 1,
-     "label": "Excellent"
+     "label": "Excellent",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "135816001",
+       "display": "General health excellent",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 2,
@@ -1332,20 +1592,71 @@
     },
     {
      "value": 3,
-     "label": "Good"
+     "label": "Good",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "135815002",
+       "display": "General health good",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 4,
-     "label": "Fair"
+     "label": "Fair",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "135817005",
+       "display": "General health fair",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 5,
-     "label": "Poor"
+     "label": "Poor",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "135818000",
+       "display": "General health poor",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "61577-3",
+     "display": "In general, would you say your health is",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3698686",
+     "display": "In general, would you say your health is",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "adapted",
     "name": "BRFSS 2024 Questionnaire, CDC",
@@ -1382,24 +1693,86 @@
    "answers": [
     {
      "value": 0,
-     "label": "Not at all"
+     "label": "Not at all",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA6568-5",
+       "display": "Not at all",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 1,
-     "label": "Several days"
+     "label": "Several days",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA6569-3",
+       "display": "Several days",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 2,
-     "label": "More than half the days"
+     "label": "More than half the days",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA6570-1",
+       "display": "More than half the days",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 3,
-     "label": "Nearly every day"
+     "label": "Nearly every day",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA6571-9",
+       "display": "Nearly every day",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "44250-9",
+     "display": "Little interest or pleasure in doing things in last 2 weeks",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C1715508",
+     "display": "Little interest or pleasure in doing things in last 2 weeks",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "verbatim",
     "name": "Pfizer PHQ and GAD-7 screeners",
@@ -1442,24 +1815,86 @@
    "answers": [
     {
      "value": 0,
-     "label": "Not at all"
+     "label": "Not at all",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA6568-5",
+       "display": "Not at all",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 1,
-     "label": "Several days"
+     "label": "Several days",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA6569-3",
+       "display": "Several days",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 2,
-     "label": "More than half the days"
+     "label": "More than half the days",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA6570-1",
+       "display": "More than half the days",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 3,
-     "label": "Nearly every day"
+     "label": "Nearly every day",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA6571-9",
+       "display": "Nearly every day",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "44255-8",
+     "display": "Feeling down, depressed, or hopeless in last 2 weeks",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C1715513",
+     "display": "Feeling down, depressed, or hopeless in last 2 weeks",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "verbatim",
     "name": "Pfizer PHQ and GAD-7 screeners",
@@ -1502,24 +1937,86 @@
    "answers": [
     {
      "value": 0,
-     "label": "Not at all"
+     "label": "Not at all",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA6568-5",
+       "display": "Not at all",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 1,
-     "label": "Several days"
+     "label": "Several days",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA6569-3",
+       "display": "Several days",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 2,
-     "label": "More than half the days"
+     "label": "More than half the days",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA6570-1",
+       "display": "More than half the days",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 3,
-     "label": "Nearly every day"
+     "label": "Nearly every day",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA6571-9",
+       "display": "Nearly every day",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "69725-0",
+     "display": "Feeling nervous, anxious or on edge in last 2 weeks",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3263511",
+     "display": "Feeling nervous, anxious or on edge in last 2 weeks",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "verbatim",
     "name": "Pfizer PHQ and GAD-7 screeners",
@@ -1585,24 +2082,86 @@
    "answers": [
     {
      "value": 0,
-     "label": "Not at all"
+     "label": "Not at all",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA6568-5",
+       "display": "Not at all",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 1,
-     "label": "Several days"
+     "label": "Several days",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA6569-3",
+       "display": "Several days",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 2,
-     "label": "More than half the days"
+     "label": "More than half the days",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA6570-1",
+       "display": "More than half the days",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 3,
-     "label": "Nearly every day"
+     "label": "Nearly every day",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA6571-9",
+       "display": "Nearly every day",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "68509-9",
+     "display": "Not able to stop or control worrying in the last 2 weeks",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3262398",
+     "display": "Not able to stop or control worrying in the last 2 weeks",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "verbatim",
     "name": "Pfizer PHQ and GAD-7 screeners",
@@ -1665,39 +2224,138 @@
    "answers": [
     {
      "value": 1,
-     "label": "Reproductive (STRAW+10 -5 to -3a)"
+     "label": "Reproductive (STRAW+10 -5 to -3a)",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "22636003",
+       "display": "Premenopausal state",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 2,
-     "label": "Early menopausal transition (-2)"
+     "label": "Early menopausal transition (-2)",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "161541000119104",
+       "display": "Perimenopausal state",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 3,
-     "label": "Late menopausal transition (-1)"
+     "label": "Late menopausal transition (-1)",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "161541000119104",
+       "display": "Perimenopausal state",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 4,
-     "label": "Early postmenopause (+1b), 1 to 2 years after the final period"
+     "label": "Early postmenopause (+1b), 1 to 2 years after the final period",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "76498008",
+       "display": "Postmenopausal state",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 5,
-     "label": "Early postmenopause (+1c), 2 to 5 years after the final period"
+     "label": "Early postmenopause (+1c), 2 to 5 years after the final period",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "76498008",
+       "display": "Postmenopausal state",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 6,
-     "label": "Early or late postmenopause (+1c or +2), 5 to 8 years after the final period"
+     "label": "Early or late postmenopause (+1c or +2), 5 to 8 years after the final period",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "76498008",
+       "display": "Postmenopausal state",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 7,
-     "label": "Late postmenopause (+2), 8 or more years after the final period"
+     "label": "Late postmenopause (+2), 8 or more years after the final period",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "76498008",
+       "display": "Postmenopausal state",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 8,
-     "label": "Postmenopause, time since final period not known"
+     "label": "Postmenopause, time since final period not known",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "76498008",
+       "display": "Postmenopausal state",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 9,
-     "label": "Postmenopause after removal of both ovaries"
+     "label": "Postmenopause after removal of both ovaries",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "371036001",
+       "display": "Postsurgical menopause",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 10,
@@ -1723,7 +2381,7 @@
    },
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "No code for a STRAW+10 stage was found in UMLS 2026AA. The answers carry SNOMED CT menopausal state codes.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -1828,7 +2486,7 @@
    },
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -1867,7 +2525,18 @@
     },
     {
      "value": 2,
-     "label": "Surgical: both ovaries removed"
+     "label": "Surgical: both ovaries removed",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "371036001",
+       "display": "Postsurgical menopause",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 3,
@@ -1896,8 +2565,26 @@
     "method": "Stage calculator (site/js/stage.js), STRAW+10 bleeding criteria."
    },
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "63891-6",
+     "display": "Cause of menopause [PhenX]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3172250",
+     "display": "Cause of menopause [PhenX]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -1962,8 +2649,35 @@
     "method": "Stage calculator (site/js/stage.js), STRAW+10 bleeding criteria."
    },
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "42802-9",
+     "display": "Age at menopause",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "SNOMED CT",
+     "code": "773251000",
+     "display": "Age at menopause",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C1625754",
+     "display": "Age at menopause",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2010,7 +2724,7 @@
    },
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "No LOINC or SNOMED CT code for years since menopause was found in UMLS 2026AA.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2046,8 +2760,26 @@
     "redcap_calc": "[mcde_c19a] + [mcde_c19b]"
    },
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "55758-7",
+     "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C2707402",
+     "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "verbatim",
     "name": "Pfizer PHQ and GAD-7 screeners",
@@ -2095,8 +2827,26 @@
     "redcap_calc": "[mcde_c19c] + [mcde_c19d]"
    },
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "1365837005",
+     "display": "Generalized Anxiety Disorder 2 item score",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C6009460",
+     "display": "Generalized Anxiety Disorder 2 item score",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "verbatim",
     "name": "Pfizer PHQ and GAD-7 screeners",
@@ -2162,8 +2912,35 @@
    "min": 6,
    "max": 25,
    "collect": "once",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "42798-9",
+     "display": "Age at menarche",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "SNOMED CT",
+     "code": "398700009",
+     "display": "Age at menarche",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C1626276",
+     "display": "Age at menarche",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "adapted",
     "name": "NHANES August 2021-August 2023, Reproductive Health (RHQ_L)",
@@ -2208,8 +2985,26 @@
     }
    ],
    "collect": "once",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "63892-4",
+     "display": "Have you ever been pregnant [PhenX]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3172252",
+     "display": "Have you ever been pregnant [PhenX]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "adapted",
     "name": "NHANES August 2021-August 2023, Reproductive Health (RHQ_L)",
@@ -2250,8 +3045,26 @@
     "value": 1
    },
    "collect": "once",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "11996-6",
+     "display": "[#] Pregnancies",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0552112",
+     "display": "[#] Pregnancies",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2287,8 +3100,26 @@
     "value": 1
    },
    "collect": "once",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "11636-8",
+     "display": "[#] Births.live",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0551755",
+     "display": "[#] Births.live",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2324,8 +3155,26 @@
     "value": 1
    },
    "collect": "once",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "11614-5",
+     "display": "[#] Abortions.spontaneous",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0551733",
+     "display": "[#] Abortions.spontaneous",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2361,7 +3210,7 @@
    },
    "collect": "once",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "UMLS 2026AA has LOINC 42797-1 (Age at first pregnancy) but no code for age at first birth.",
    "source": {
     "wording": "adapted",
     "name": "PhenX Toolkit protocol 70501, Ovulation History",
@@ -2429,7 +3278,7 @@
    },
    "collect": "once",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2469,7 +3318,7 @@
    ],
    "collect": "once",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2507,8 +3356,26 @@
     }
    ],
    "collect": "once",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "129103003",
+     "display": "Endometriosis (clinical)",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0014175",
+     "display": "Endometriosis (clinical)",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2546,8 +3413,26 @@
     }
    ],
    "collect": "once",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "95315005",
+     "display": "Uterine leiomyoma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0042133",
+     "display": "Uterine leiomyoma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2586,8 +3471,26 @@
     }
    ],
    "collect": "once",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "237055002",
+     "display": "Polycystic ovary syndrome",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0032460",
+     "display": "Polycystic ovary syndrome",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2625,8 +3528,26 @@
     }
    ],
    "collect": "once",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "784314006",
+     "display": "Uterine adenomyosis",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C5574708",
+     "display": "Uterine adenomyosis",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2658,7 +3579,7 @@
    "max": 70,
    "collect": "once",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2697,7 +3618,7 @@
    ],
    "collect": "once",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "UMLS 2026AA has LOINC codes for oral contraceptives only, not for all hormonal birth control.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2734,7 +3655,7 @@
    },
    "collect": "once",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2784,8 +3705,26 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "161715007",
+     "display": "Usual duration of menstrual flow",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0425944",
+     "display": "Usual duration of menstrual flow",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2836,7 +3775,7 @@
    ],
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "No LOINC or SNOMED CT code for usual menstrual flow amount was found in UMLS 2026AA.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2866,8 +3805,26 @@
    "min": 0,
    "max": 24,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "92656-8",
+     "display": "Number of menstrual periods per year",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C5144556",
+     "display": "Number of menstrual periods per year",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2906,7 +3863,7 @@
    ],
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2952,8 +3909,26 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "301345002",
+     "display": "Difficulty sleeping",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0235162",
+     "display": "Difficulty sleeping",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2999,8 +3974,35 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "57676002",
+     "display": "Pain of joint",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "SNOMED CT",
+     "code": "68962001",
+     "display": "Muscle pain",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0003862",
+     "display": "Pain of joint",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -3046,8 +4048,26 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "84229001",
+     "display": "Fatigue",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0015672",
+     "display": "Fatigue",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -3093,8 +4113,35 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "26329005",
+     "display": "Poor concentration",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "SNOMED CT",
+     "code": "386807006",
+     "display": "Memory impairment",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0233417",
+     "display": "Poor concentration",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -3163,8 +4210,26 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "55929007",
+     "display": "Feeling irritable",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0022107",
+     "display": "Feeling irritable",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -3210,8 +4275,26 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "18963009",
+     "display": "Mood swings",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0085633",
+     "display": "Mood swings",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -3257,8 +4340,26 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "8357008",
+     "display": "Reduced libido",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0011124",
+     "display": "Reduced libido",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -3304,8 +4405,26 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "70531008",
+     "display": "Vulvovaginal discomfort",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0520587",
+     "display": "Vulvovaginal discomfort",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -3357,8 +4476,26 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "49650001",
+     "display": "Dysuria",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0013428",
+     "display": "Dysuria",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -3410,8 +4547,26 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "165232002",
+     "display": "Urinary incontinence",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0042024",
+     "display": "Urinary incontinence",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -3441,8 +4596,26 @@
    "min": 0,
    "max": 15,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "139394000",
+     "display": "Nocturia",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0028734",
+     "display": "Nocturia",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -3472,8 +4645,26 @@
    "min": 0,
    "max": 30,
    "collect": "yearly",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "68566005",
+     "display": "Urinary tract infectious disease",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0042029",
+     "display": "Urinary tract infectious disease",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -3519,8 +4710,35 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "386692008",
+     "display": "Menorrhagia",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "SNOMED CT",
+     "code": "80182007",
+     "display": "Irregular periods",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0025323",
+     "display": "Menorrhagia",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -3566,8 +4784,26 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "262286000",
+     "display": "Weight increased",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0043094",
+     "display": "Weight increased",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -3614,7 +4850,7 @@
    ],
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -3661,7 +4897,7 @@
    ],
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -3732,7 +4968,7 @@
    ],
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -3770,7 +5006,7 @@
     "holder": "Sunnybrook Health Sciences Centre; distributed by Mapi Research Trust"
    },
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "No LOINC or SNOMED CT code for this instrument was found in UMLS 2026AA.",
    "source": {
     "wording": "none",
     "name": "Named and cited only; items not reproduced",
@@ -3815,7 +5051,7 @@
     "holder": "ZEG Berlin"
    },
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "No LOINC or SNOMED CT code for this instrument was found in UMLS 2026AA.",
    "source": {
     "wording": "none",
     "name": "Named and cited only; items not reproduced",
@@ -3856,7 +5092,7 @@
     "holder": "RWS Life Sciences"
    },
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "No LOINC or SNOMED CT code for this instrument was found in UMLS 2026AA.",
    "source": {
     "wording": "none",
     "name": "Named and cited only; items not reproduced",
@@ -3896,7 +5132,7 @@
     "holder": "Janet S. Carpenter (author)"
    },
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "No LOINC or SNOMED CT code for this instrument was found in UMLS 2026AA.",
    "source": {
     "wording": "none",
     "name": "Named and cited only; items not reproduced",
@@ -3938,7 +5174,7 @@
     "holder": "Reilly Associates"
    },
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "No LOINC or SNOMED CT code for this instrument was found in UMLS 2026AA.",
    "source": {
     "wording": "none",
     "name": "Named and cited only; items not reproduced",
@@ -3979,7 +5215,7 @@
     "holder": "Bayer AG, Zonagen, Inc. and Target Health Inc."
    },
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "No LOINC or SNOMED CT code for this instrument was found in UMLS 2026AA.",
    "source": {
     "wording": "none",
     "name": "Named and cited only; items not reproduced",
@@ -4022,7 +5258,7 @@
     "holder": "Leonard R. Derogatis and the American Foundation for Urological Disease"
    },
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "No LOINC or SNOMED CT code for this instrument was found in UMLS 2026AA.",
    "source": {
     "wording": "none",
     "name": "Named and cited only; items not reproduced",
@@ -4062,7 +5298,7 @@
     "holder": "The authors (University of California, San Francisco)"
    },
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "No LOINC or SNOMED CT code for this instrument was found in UMLS 2026AA.",
    "source": {
     "wording": "none",
     "name": "Named and cited only; items not reproduced",
@@ -4108,8 +5344,26 @@
     "recall": "past month",
     "holder": "US Department of Veterans Affairs, National Center for PTSD"
    },
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "102010-6",
+     "display": "The Primary Care PTSD Screen for DSM-5 [PC-PTSD-5]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C5832561",
+     "display": "The Primary Care PTSD Screen for DSM-5 [PC-PTSD-5]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Named and cited only; items not reproduced",
@@ -4151,8 +5405,26 @@
     "items": "10 or 4 items",
     "holder": "Sheldon Cohen, Carnegie Mellon University"
    },
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "106875-8",
+     "display": "Perceived stress scale-10 [PSS-10]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C5976141",
+     "display": "Perceived stress scale-10 [PSS-10]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Named and cited only; items not reproduced",
@@ -4193,8 +5465,26 @@
    "min": 0,
    "max": 30,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "66578-6",
+     "display": "Now thinking about your mental health, which includes stress, depression, and problems with emotions, for how many days during the past 30 days was your mental health not good [HRQOL]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3259498",
+     "display": "Now thinking about your mental health, which includes stress, depression, and problems with emotions, for how many days during the past 30 days was your mental health not good [HRQOL]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "verbatim",
     "name": "BRFSS 2024 Questionnaire, CDC",
@@ -4230,8 +5520,26 @@
    "min": 100,
    "max": 230,
    "collect": "yearly",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "8302-2",
+     "display": "Body height",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0487985",
+     "display": "Body height",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -4262,8 +5570,26 @@
    "min": 25,
    "max": 350,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "29463-7",
+     "display": "Body weight",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0944911",
+     "display": "Body weight",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -4315,8 +5641,26 @@
     "redcap_calc": "round([mcde_s49] / (([mcde_s48] / 100) ^ 2), 1)"
    },
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "39156-5",
+     "display": "Body mass index (BMI) [Ratio]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C1542867",
+     "display": "Body mass index (BMI) [Ratio]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -4361,8 +5705,26 @@
    "min": 40,
    "max": 250,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "276361009",
+     "display": "Waist circumference",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0455829",
+     "display": "Waist circumference",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -4393,8 +5755,26 @@
    "min": 60,
    "max": 260,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "8480-6",
+     "display": "Systolic blood pressure",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0488055",
+     "display": "Systolic blood pressure",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -4425,8 +5805,26 @@
    "min": 30,
    "max": 160,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "8462-4",
+     "display": "Diastolic blood pressure",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0488052",
+     "display": "Diastolic blood pressure",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -4465,8 +5863,26 @@
     }
    ],
    "collect": "once",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "38341003",
+     "display": "Hypertensive disorder",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0020538",
+     "display": "Hypertensive disorder",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "verbatim",
     "name": "NHANES August 2021-August 2023, Blood Pressure and Cholesterol (BPQ_L)",
@@ -4517,7 +5933,7 @@
    },
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "verbatim",
     "name": "NHANES August 2021-August 2023, Blood Pressure and Cholesterol (BPQ_L)",
@@ -4554,8 +5970,26 @@
    "min": 0,
    "max": 2000,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "2093-3",
+     "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0364708",
+     "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -4586,8 +6020,26 @@
    "min": 0,
    "max": 2000,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "2085-9",
+     "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0364221",
+     "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -4618,8 +6070,35 @@
    "min": 0,
    "max": 2000,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "13457-7",
+     "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "LOINC",
+     "code": "18262-6",
+     "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0550264",
+     "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -4650,8 +6129,26 @@
    "min": 0,
    "max": 2000,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "2571-8",
+     "display": "Triglyceride [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0364714",
+     "display": "Triglyceride [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -4691,7 +6188,7 @@
    ],
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "adapted",
     "name": "NHANES August 2021-August 2023, Blood Pressure and Cholesterol (BPQ_L)",
@@ -4728,8 +6225,26 @@
    "min": 3,
    "max": 20,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "4548-4",
+     "display": "Hemoglobin A1c/Hemoglobin.total in Blood",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0366781",
+     "display": "Hemoglobin A1c/Hemoglobin.total in Blood",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -4768,8 +6283,26 @@
     }
    ],
    "collect": "once",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "73211009",
+     "display": "Diabetes mellitus",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0011849",
+     "display": "Diabetes mellitus",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "adapted",
     "name": "NHANES August 2021-August 2023, Diabetes (DIQ_L)",
@@ -4806,8 +6339,26 @@
    "min": 0,
    "max": 200,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "98979-8",
+     "display": "Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C5570062",
+     "display": "Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -4844,8 +6395,26 @@
    "min": 3,
    "max": 25,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "718-7",
+     "display": "Hemoglobin [Mass/volume] in Blood",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0362923",
+     "display": "Hemoglobin [Mass/volume] in Blood",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -4885,8 +6454,26 @@
     }
    ],
    "collect": "once",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "63581-3",
+     "display": "Smoked at least 100 cigarettes in entire life",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3172644",
+     "display": "Smoked at least 100 cigarettes in entire life",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "verbatim",
     "name": "BRFSS 2024 Questionnaire, CDC",
@@ -4939,8 +6526,26 @@
     "value": 1
    },
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "72166-2",
+     "display": "Tobacco smoking status",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3496611",
+     "display": "Tobacco smoking status",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "verbatim",
     "name": "BRFSS 2024 Questionnaire, CDC",
@@ -4977,7 +6582,7 @@
    "max": 100,
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -5015,8 +6620,26 @@
    "min": 0,
    "max": 10000,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "450360000",
+     "display": "Coronary artery calcium score",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C2825178",
+     "display": "Coronary artery calcium score",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -5055,8 +6678,26 @@
     }
    ],
    "collect": "once",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "73430006",
+     "display": "Sleep apnea",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0037315",
+     "display": "Sleep apnea",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -5086,8 +6727,26 @@
    "min": -6,
    "max": 6,
    "collect": "yearly",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "440050006",
+     "display": "Femoral neck dual energy X-ray photon absorptiometry scan T score",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C2584873",
+     "display": "Femoral neck dual energy X-ray photon absorptiometry scan T score",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -5132,8 +6791,26 @@
    "min": 0,
    "max": 300,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "15067-2",
+     "display": "Follitropin [Units/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0798239",
+     "display": "Follitropin [Units/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -5170,8 +6847,26 @@
    "min": 0,
    "max": 300,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "10501-5",
+     "display": "Lutropin [Units/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0484796",
+     "display": "Lutropin [Units/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -5202,8 +6897,26 @@
    "min": 0,
    "max": 5000,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "2243-4",
+     "display": "Estradiol (E2) [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0364378",
+     "display": "Estradiol (E2) [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -5234,8 +6947,26 @@
    "min": 0,
    "max": 100,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "2839-9",
+     "display": "Progesterone [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0364982",
+     "display": "Progesterone [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -5266,8 +6997,26 @@
    "min": 0,
    "max": 2000,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "2986-8",
+     "display": "Testosterone [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0365137",
+     "display": "Testosterone [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -5298,8 +7047,26 @@
    "min": 0,
    "max": 500,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "2991-8",
+     "display": "Testosterone Free [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0365135",
+     "display": "Testosterone Free [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -5330,8 +7097,26 @@
    "min": 0,
    "max": 500,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "13967-5",
+     "display": "Sex hormone binding globulin [Moles/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0797155",
+     "display": "Sex hormone binding globulin [Moles/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -5362,8 +7147,26 @@
    "min": 0,
    "max": 50,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "38476-8",
+     "display": "Mullerian inhibiting substance [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C1526477",
+     "display": "Mullerian inhibiting substance [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -5400,8 +7203,26 @@
    "min": 0,
    "max": 1000,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "34319-4",
+     "display": "Inhibin B [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C1316782",
+     "display": "Inhibin B [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -5439,7 +7260,7 @@
    "max": 100,
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "No LOINC or SNOMED CT code for antral follicle count was found in UMLS 2026AA.",
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -5484,8 +7305,26 @@
     }
    ],
    "collect": "once",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "429087003",
+     "display": "History of malignant neoplasm of breast",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C1997028",
+     "display": "History of malignant neoplasm of breast",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -5523,8 +7362,26 @@
     }
    ],
    "collect": "once",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "122548005",
+     "display": "Biopsy of breast",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0405352",
+     "display": "Biopsy of breast",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -5566,7 +7423,7 @@
    },
    "collect": "once",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -5615,8 +7472,26 @@
     "value": 1
    },
    "collect": "once",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "369462000",
+     "display": "Atypical hyperplasia of breast",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C1297929",
+     "display": "Atypical hyperplasia of breast",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -5648,19 +7523,63 @@
    "answers": [
     {
      "value": 1,
-     "label": "Almost entirely fatty"
+     "label": "Almost entirely fatty",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "129716005",
+       "display": "Almost entirely fat breast composition",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 2,
-     "label": "Scattered areas of fibroglandular density"
+     "label": "Scattered areas of fibroglandular density",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "129717001",
+       "display": "Scattered fibroglandular densities",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 3,
-     "label": "Heterogeneously dense"
+     "label": "Heterogeneously dense",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "129718006",
+       "display": "Heterogeneously dense breast composition",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 4,
-     "label": "Extremely dense"
+     "label": "Extremely dense",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "129719003",
+       "display": "Extremely dense breast composition",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+       }
+      }
+     ]
     },
     {
      "value": 0,
@@ -5672,8 +7591,26 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "129793001",
+     "display": "Mammographic breast density",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C1268717",
+     "display": "Mammographic breast density",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -5703,8 +7640,26 @@
    "min": 0,
    "max": 20,
    "collect": "yearly",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "430292006",
+     "display": "Family history of malignant neoplasm of breast in first degree relative",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C2317320",
+     "display": "Family history of malignant neoplasm of breast in first degree relative",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -5752,8 +7707,26 @@
     }
    ],
    "collect": "yearly",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "2301000119106",
+     "display": "Family history of malignant neoplasm of ovary in first degree relative",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C4509832",
+     "display": "Family history of malignant neoplasm of ovary in first degree relative",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -5798,7 +7771,7 @@
    ],
    "collect": "once",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -5846,7 +7819,7 @@
    },
    "collect": "once",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -5877,7 +7850,7 @@
    "max": 100,
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -5935,7 +7908,7 @@
    },
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -5989,7 +7962,7 @@
    ],
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -6021,7 +7994,7 @@
    "max": 60,
    "collect": "yearly",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -6108,7 +8081,7 @@
    ],
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -6147,7 +8120,7 @@
    ],
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -6207,7 +8180,7 @@
    ],
    "collect": "yearly",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -6258,7 +8231,7 @@
    ],
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -6312,7 +8285,7 @@
    ],
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -6362,7 +8335,7 @@
    ],
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "No LOINC code for this BRFSS exercise question was found in UMLS 2026AA.",
    "source": {
     "wording": "verbatim",
     "name": "BRFSS 2024 Questionnaire, CDC",
@@ -6398,8 +8371,35 @@
     "recall": "last 7 days",
     "holder": "IPAQ group"
    },
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "77582-5",
+     "display": "International Physical Activity Questionnaire Self-Administered Short Form [IPAQ]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "SNOMED CT",
+     "code": "1382098002",
+     "display": "International Physical Activity Questionnaire",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C4482402",
+     "display": "International Physical Activity Questionnaire Self-Administered Short Form [IPAQ]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Named and cited only; items not reproduced",
@@ -6440,8 +8440,26 @@
    "min": 0,
    "max": 24,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "93832-4",
+     "display": "Sleep duration",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C5203606",
+     "display": "Sleep duration",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -6471,8 +8489,26 @@
    "min": 0,
    "max": 30,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "63597-9",
+     "display": "During the past 30 days, on how many days did you drink one or more drinks of an alcoholic beverage [PhenX]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3171819",
+     "display": "During the past 30 days, on how many days did you drink one or more drinks of an alcoholic beverage [PhenX]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -6503,7 +8539,7 @@
    "max": 30,
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -6554,7 +8590,7 @@
    ],
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "adapted",
     "name": "BRFSS 2024 Questionnaire, CDC",
@@ -6612,7 +8648,7 @@
    ],
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "adapted",
     "name": "BRFSS 2024 Questionnaire, CDC",
@@ -6663,7 +8699,7 @@
    ],
    "collect": "yearly",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "verbatim",
     "name": "BRFSS 2024 Questionnaire, CDC",
@@ -6709,7 +8745,7 @@
    ],
    "collect": "yearly",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "verbatim",
     "name": "BRFSS 2024 Questionnaire, CDC",
@@ -6755,7 +8791,7 @@
    ],
    "collect": "yearly",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -6795,7 +8831,7 @@
    ],
    "collect": "yearly",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -6860,7 +8896,7 @@
    },
    "collect": "yearly",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -6916,7 +8952,7 @@
    ],
    "collect": "once",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "verbatim",
     "name": "OMB Statistical Policy Directive No. 15 (2024), 89 FR 22182",
@@ -6973,8 +9009,26 @@
     }
    ],
    "collect": "once",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "82589-3",
+     "display": "Highest level of education",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C4298598",
+     "display": "Highest level of education",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "verbatim",
     "name": "BRFSS 2024 Questionnaire, CDC",
@@ -7039,8 +9093,26 @@
     }
    ],
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "67875-5",
+     "display": "Employment status - current",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3261397",
+     "display": "Employment status - current",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "adapted",
     "name": "BRFSS 2024 Questionnaire, CDC",
@@ -7087,8 +9159,26 @@
     }
    ],
    "collect": "once",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "68507-3",
+     "display": "Did you ever serve on active duty in the armed forces of the U.S. [SAMHSA]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3262394",
+     "display": "Did you ever serve on active duty in the armed forces of the U.S. [SAMHSA]",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "verbatim",
     "name": "BRFSS 2024 Questionnaire, CDC",
@@ -7139,8 +9229,26 @@
     "value": 1
    },
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "702348006",
+     "display": "Active duty military",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3831794",
+     "display": "Active duty military",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -7186,7 +9294,7 @@
    },
    "collect": "yearly",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -7226,8 +9334,26 @@
     }
    ],
    "collect": "yearly",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "69856-3",
+     "display": "Are you deaf, or do you have serious difficulty hearing",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3481911",
+     "display": "Are you deaf, or do you have serious difficulty hearing",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "adapted",
     "name": "BRFSS 2024 Questionnaire, CDC",
@@ -7273,8 +9399,26 @@
     }
    ],
    "collect": "yearly",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "69857-1",
+     "display": "Are you blind, or do you have serious difficulty seeing, even when wearing glasses",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3481913",
+     "display": "Are you blind, or do you have serious difficulty seeing, even when wearing glasses",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "verbatim",
     "name": "BRFSS 2024 Questionnaire, CDC",
@@ -7319,8 +9463,26 @@
     }
    ],
    "collect": "yearly",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "69858-9",
+     "display": "Because of a physical, mental, or emotional condition, do you have serious difficulty concentrating, remembering, or making decisions",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3481915",
+     "display": "Because of a physical, mental, or emotional condition, do you have serious difficulty concentrating, remembering, or making decisions",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "verbatim",
     "name": "BRFSS 2024 Questionnaire, CDC",
@@ -7365,8 +9527,26 @@
     }
    ],
    "collect": "yearly",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "69859-7",
+     "display": "Do you have serious difficulty walking or climbing stairs",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3481917",
+     "display": "Do you have serious difficulty walking or climbing stairs",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "verbatim",
     "name": "BRFSS 2024 Questionnaire, CDC",
@@ -7411,8 +9591,26 @@
     }
    ],
    "collect": "yearly",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "69860-5",
+     "display": "Do you have difficulty dressing or bathing",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3481919",
+     "display": "Do you have difficulty dressing or bathing",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "verbatim",
     "name": "BRFSS 2024 Questionnaire, CDC",
@@ -7457,8 +9655,26 @@
     }
    ],
    "collect": "yearly",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "69861-3",
+     "display": "Because of a physical, mental, or emotional condition, do you have difficulty doing errands alone such as visiting a physician's office or shopping",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3481921",
+     "display": "Because of a physical, mental, or emotional condition, do you have difficulty doing errands alone such as visiting a physician's office or shopping",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "verbatim",
     "name": "BRFSS 2024 Questionnaire, CDC",
@@ -7496,8 +9712,35 @@
    "min": 0,
    "max": 50,
    "collect": "daily",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "198436008",
+     "display": "Menopausal flushing",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "SNOMED CT",
+     "code": "42984000",
+     "display": "Night sweats",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0600142",
+     "display": "Menopausal flushing",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -7569,8 +9812,26 @@
     }
    ],
    "collect": "daily",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "198436008",
+     "display": "Menopausal flushing",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0600142",
+     "display": "Menopausal flushing",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -7628,8 +9889,26 @@
     }
    ],
    "collect": "daily",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "198436008",
+     "display": "Menopausal flushing",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0600142",
+     "display": "Menopausal flushing",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -7687,8 +9966,26 @@
     }
    ],
    "collect": "daily",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "301345002",
+     "display": "Difficulty sleeping",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0235162",
+     "display": "Difficulty sleeping",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -7746,8 +10043,26 @@
     }
    ],
    "collect": "daily",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "SNOMED CT",
+     "code": "26329005",
+     "display": "Poor concentration",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0233417",
+     "display": "Poor concentration",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -7810,7 +10125,7 @@
    ],
    "collect": "daily",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -7842,7 +10157,7 @@
    "max": 5,
    "collect": "daily",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "UMLS 2026AA has skin temperature codes but none for change from a personal baseline.",
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -7892,8 +10207,26 @@
    "min": 0,
    "max": 1440,
    "collect": "daily",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "93832-4",
+     "display": "Sleep duration",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C5203606",
+     "display": "Sleep duration",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -7919,7 +10252,7 @@
    "type": "text",
    "collect": "once",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -7950,8 +10283,26 @@
    "min": 25,
    "max": 350,
    "collect": "daily",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "29463-7",
+     "display": "Body weight",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0944911",
+     "display": "Body weight",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -8005,7 +10356,7 @@
    ],
    "collect": "once",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -8045,7 +10396,7 @@
    ],
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -8071,7 +10422,7 @@
    "type": "file",
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -8104,7 +10455,7 @@
    "max": 100,
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -8160,7 +10511,7 @@
    "max": 2000,
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -8193,7 +10544,7 @@
    "max": 2000,
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -8225,8 +10576,26 @@
    "min": 20,
    "max": 600,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "97507-8",
+     "display": "Average glucose [Mass/volume] in Interstitial fluid during Reporting Period",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C5452325",
+     "display": "Average glucose [Mass/volume] in Interstitial fluid during Reporting Period",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -8258,8 +10627,26 @@
    "min": 0,
    "max": 100,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "97510-2",
+     "display": "Glucose measurements in range out of Total glucose measurements during reporting period",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C5452326",
+     "display": "Glucose measurements in range out of Total glucose measurements during reporting period",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -8291,8 +10678,26 @@
    "min": 0,
    "max": 5000,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "41171-0",
+     "display": "Collagen crosslinked C-telopeptide [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C1545099",
+     "display": "Collagen crosslinked C-telopeptide [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -8337,8 +10742,26 @@
    "min": 0,
    "max": 1000,
    "collect": "each-visit",
-   "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "47255-5",
+     "display": "Procollagen type I.N-terminal propeptide [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C1831323",
+     "display": "Procollagen type I.N-terminal propeptide [Mass/volume] in Serum or Plasma",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-11-30"
+     }
+    }
+   ],
    "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",
@@ -8401,7 +10824,7 @@
    ],
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "Codes not yet looked up.",
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
