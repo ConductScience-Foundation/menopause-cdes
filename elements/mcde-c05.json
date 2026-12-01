@@ -30,11 +30,12 @@
   "codes_note": "No LOINC or SNOMED CT code for 60 days or more without a period was found in UMLS 2026AA.",
   "source": {
     "wording": "ours",
-    "name": "Written for this project",
+    "name": "Written for this project; not yet tested with respondents",
     "license": {
       "status": "cc-by-4.0",
       "terms_url": "https://creativecommons.org/licenses/by/4.0/"
-    }
+    },
+    "note": "Asks the STRAW+10 late transition (-1): 60 days or more without a period. No public domain question found for this: the NHANES reproductive health files (1999-2000 to August 2021-August 2023), the NHIS 2025 menopause items and PhenX protocols 70501 and 101101 ask about regular periods, the last period or typical cycle length, not a change of 7 days or a gap of 60 days."
   },
   "rfi_topics": [
     "priority-domains",

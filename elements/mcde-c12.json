@@ -3,16 +3,16 @@
   "tier": "core",
   "module": "core",
   "domain": "symptoms",
-  "label": "Hot flashes or night sweats per day",
-  "question": "In the past 2 weeks, on a typical day, how many hot flashes or night sweats did you have?",
-  "help": "A hot flash is a sudden feeling of heat, often with sweating or flushing. Enter 0 if none.",
+  "label": "Hot flashes or night sweats in the past 7 days",
+  "question": "In the past 7 days, how many hot flashes or night sweats did you have in all?",
+  "help": "Count day and night. A hot flash is a sudden feeling of heat, often with sweating or flushing. Enter 0 if none.",
   "type": "integer",
   "unit": {
-    "ucum": "/d",
-    "label": "per day"
+    "ucum": "/wk",
+    "label": "per week"
   },
   "min": 0,
-  "max": 50,
+  "max": 350,
   "collect": "each-visit",
   "codes": [
     {
@@ -49,7 +49,8 @@
     "license": {
       "status": "cc-by-4.0",
       "terms_url": "https://creativecommons.org/licenses/by/4.0/"
-    }
+    },
+    "note": "A count for the week, so a few a week are not rounded to 0 as a per-day count would be. It is the unit of the daily check-in summed over 7 days (mcde-x01, all levels; mcde-x01d, moderate to severe) and of FDA's draft guidance (January 2003, lines 100 to 102, https://www.fda.gov/media/71359/download), which enrolls women with 7 to 8 moderate to severe hot flushes per day, or 50 to 60 per week. This question counts all levels. Of COMMA's six core outcomes for hot flashes (Lensen 2021: frequency, severity, bother, sleep, satisfaction with treatment, side effects), the core asks frequency here, bother in mcde-c13 and sleep in mcde-c14, each as one question; severity is in the daily check-in, HFRDIS (COMMA's 2024 choice for bother and sleep) is named in mcde-s40, and satisfaction and side effects are not in the core."
   },
   "rfi_topics": [
     "priority-domains",
