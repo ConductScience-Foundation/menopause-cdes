@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Downloads | Open Menopause Data Elements</title>
+<meta name="description" content="The menopause data elements as a REDCap data dictionary, FHIR R4 Questionnaires, a CSV catalog and a JSON bundle.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-brand" href="index.html">Open Menopause Data Elements</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="browse.html">Browse</a>
+      <a href="calculator.html">Calculator</a>
+      <a href="evidence/">Evidence</a>
+      <a href="reach/">Reach</a>
+      <a href="downloads.html" aria-current="page">Downloads</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page">
+<h1>Downloads</h1>
+<p class="lede">Every file is generated from the element files in the repository by <code>scripts/build.py</code>.
+  Version <span data-version>0.0.0</span>.</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th scope="col">File</th><th scope="col">What it is</th><th scope="col">Size</th></tr></thead>
+  <tbody>
+    <tr><td><a href="downloads/redcap/menopause-cdes-redcap.csv">menopause-cdes-redcap.csv</a></td>
+      <td>REDCap data dictionary, one instrument per module, with branching logic. Licensed questionnaires are not included.</td>
+      <td class="n" data-size="downloads/redcap/menopause-cdes-redcap.csv"></td></tr>
+    <tr><td><a href="downloads/fhir/menopause-cdes-core.json">menopause-cdes-core.json</a></td>
+      <td>FHIR R4 Questionnaire, core tier.</td><td class="n" data-size="downloads/fhir/menopause-cdes-core.json"></td></tr>
+    <tr><td><a href="downloads/fhir/menopause-cdes-supplemental.json">menopause-cdes-supplemental.json</a></td>
+      <td>FHIR R4 Questionnaire, supplemental tier.</td><td class="n" data-size="downloads/fhir/menopause-cdes-supplemental.json"></td></tr>
+    <tr><td><a href="downloads/fhir/menopause-cdes-exploratory.json">menopause-cdes-exploratory.json</a></td>
+      <td>FHIR R4 Questionnaire, exploratory tier.</td><td class="n" data-size="downloads/fhir/menopause-cdes-exploratory.json"></td></tr>
+    <tr><td><a href="downloads/menopause-cdes-catalog.csv">menopause-cdes-catalog.csv</a></td>
+      <td>One row per element, including licensed questionnaires named as references.</td>
+      <td class="n" data-size="downloads/menopause-cdes-catalog.csv"></td></tr>
+    <tr><td><a href="downloads/menopause-cdes.json">menopause-cdes.json</a></td>
+      <td>Every element with all its fields in one JSON file.</td><td class="n" data-size="downloads/menopause-cdes.json"></td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>REDCap</h2>
+<ul>
+  <li>Upload it in Project Setup, Data Dictionary. The first field, <code>record_id</code>, is the record ID.</li>
+  <li>REDCap has no month and year field, so month and year questions are date fields: enter the 1st as the day.</li>
+  <li>Stage, reasons, type, age at menopause and years since menopause (mcde-k01 to mcde-k04) are read-only fields
+    hidden on surveys. Fill them from the <a href="calculator.html">stage calculator</a> code. The PHQ-2, GAD-2 and BMI
+    scores are REDCap calculated fields.</li>
+  <li>Branching logic only refers to earlier fields in the same instrument.</li>
+</ul>
+
+<h2>FHIR R4</h2>
+<ul>
+  <li>Each item carries its LOINC, SNOMED CT and UMLS codes, answer options as codings and enableWhen conditions.</li>
+  <li>The files pass a structural check of the R4 Questionnaire rules (<code>scripts/check_fhir.py</code>). They have not
+    been run through the HL7 FHIR validator.</li>
+</ul>
+
+<h2>Codes and notices</h2>
+<p>The files contain content from LOINC, SNOMED CT and the UMLS under their own terms. The notices are in
+  <a href="https://github.com/ConductScience-Foundation/menopause-cdes/blob/main/LICENSES/THIRD-PARTY.md">LICENSES/THIRD-PARTY.md</a>.</p>
+<script type="module">
+  for (const el of document.querySelectorAll("[data-size]")) {
+    fetch(el.dataset.size, { method: "HEAD" }).then((r) => {
+      const n = +r.headers.get("content-length");
+      if (r.ok && n) el.textContent = n < 1024 * 1024 ? Math.round(n / 1024) + " KB" : (n / 1048576).toFixed(1) + " MB";
+    }).catch(() => {});
+  }
+</script>
+</main>
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p>Version <span data-version>0.0.0</span>. Draft for review, not for clinical use.</p>
+    <p>Data and text CC BY 4.0, code Apache 2.0. LOINC, SNOMED CT and UMLS content stays under its own terms.</p>
+    <p><a href="about.html">About and license</a> &middot; <a href="https://github.com/ConductScience-Foundation/menopause-cdes">Source on GitHub</a></p>
+  </div>
+</footer>
+<script type="module" src="js/site.js"></script>
+</body>
+</html>
