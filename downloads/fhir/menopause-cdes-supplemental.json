@@ -11,7 +11,7 @@
     "Patient"
   ],
   "publisher": "ConductScience",
-  "description": "Draft supplemental tier of an open set of menopause common data elements, made in response to NIH RFI NOT-OD-26-111. Licensed instruments are named in the catalog and not reproduced here.",
+  "description": "Draft supplemental tier of an open set of menopause common data elements, made in response to NIH RFI NOT-OD-26-111. Licensed instruments are named in the catalog and not reproduced here. Item text and answers carry a Spanish translation (FHIR translation extension) where one exists; see translations/es.json for which wording is official and which is a draft, not yet cognitively tested.",
   "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
   "item": [
     {
@@ -5811,28 +5811,96 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s170",
                 "code": "1",
-                "display": "English"
+                "display": "English",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Inglés"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s170",
                 "code": "2",
-                "display": "Spanish"
+                "display": "Spanish",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Español"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s170",
                 "code": "3",
-                "display": "Sign language"
+                "display": "Sign language",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Lengua de señas"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s170",
                 "code": "4",
-                "display": "Another language"
+                "display": "Another language",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Otro idioma"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             }
           ],
@@ -5840,9 +5908,43 @@
             {
               "linkId": "mcde_s170_help",
               "text": "Sign language counts as a language.",
-              "type": "display"
+              "type": "display",
+              "_text": {
+                "extension": [
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                    "extension": [
+                      {
+                        "url": "lang",
+                        "valueCode": "es"
+                      },
+                      {
+                        "url": "content",
+                        "valueString": "La lengua de señas cuenta como idioma."
+                      }
+                    ]
+                  }
+                ]
+              }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "Cuando ve a un médico u otro profesional de la salud, ¿cuál idioma usa con más frecuencia?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_s170a",
@@ -5864,9 +5966,43 @@
             {
               "linkId": "mcde_s170a_help",
               "text": "Record it as a language tag (IETF BCP 47, RFC 5646), the standard USCDI names, for example vi for Vietnamese.",
-              "type": "display"
+              "type": "display",
+              "_text": {
+                "extension": [
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                    "extension": [
+                      {
+                        "url": "lang",
+                        "valueCode": "es"
+                      },
+                      {
+                        "url": "content",
+                        "valueString": "Anótelo como etiqueta de idioma (IETF BCP 47, RFC 5646), el estándar que usa USCDI; por ejemplo, vi para vietnamita."
+                      }
+                    ]
+                  }
+                ]
+              }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "¿Qué idioma?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_s171",
@@ -5890,24 +6026,92 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s171",
                 "code": "1",
-                "display": "Yes"
+                "display": "Yes",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Sí"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s171",
                 "code": "0",
-                "display": "No"
+                "display": "No",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s171",
                 "code": "99",
-                "display": "Don't know"
+                "display": "Don't know",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No sé"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "¿Necesita un intérprete para hablar con su médico, enfermera u otro personal de salud?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_s172",
@@ -5931,56 +6135,192 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s172",
                 "code": "1",
-                "display": "None/Uninsured"
+                "display": "None/Uninsured",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Ninguno/Sin seguro"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s172",
                 "code": "2",
-                "display": "Medicaid (Title XIX)"
+                "display": "Medicaid (Title XIX)",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Medicaid (Título XIX)"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s172",
                 "code": "3",
-                "display": "CHIP Medicaid"
+                "display": "CHIP Medicaid",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "CHIP de Medicaid"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s172",
                 "code": "4",
-                "display": "Medicare"
+                "display": "Medicare",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Medicare"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s172",
                 "code": "5",
-                "display": "Dually Eligible (Medicare and Medicaid)"
+                "display": "Dually Eligible (Medicare and Medicaid)",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Doble elegibilidad (Medicare y Medicaid)"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s172",
                 "code": "6",
-                "display": "Other Public Insurance (Non-CHIP)"
+                "display": "Other Public Insurance (Non-CHIP)",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Otro seguro público (no CHIP)"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s172",
                 "code": "7",
-                "display": "Other Public Insurance CHIP"
+                "display": "Other Public Insurance CHIP",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Otro seguro público CHIP"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s172",
                 "code": "8",
-                "display": "Private Insurance"
+                "display": "Private Insurance",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Seguro privado"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             }
           ],
@@ -5988,9 +6328,43 @@
             {
               "linkId": "mcde_s172_help",
               "text": "Take it from registration or ask the patient. Medicare Advantage counts as Medicare; Medicaid managed care counts as Medicaid; a plan bought on an exchange counts as private unless Medicaid pays for it.",
-              "type": "display"
+              "type": "display",
+              "_text": {
+                "extension": [
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                    "extension": [
+                      {
+                        "url": "lang",
+                        "valueCode": "es"
+                      },
+                      {
+                        "url": "content",
+                        "valueString": "Tómelo del registro o pregúntele al paciente. Medicare Advantage cuenta como Medicare; la atención administrada de Medicaid cuenta como Medicaid; un plan comprado en un mercado de seguros cuenta como privado, a menos que Medicaid lo pague."
+                      }
+                    ]
+                  }
+                ]
+              }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "¿Cuál era el seguro médico principal del paciente en el momento de su última visita?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_s173",
@@ -6014,35 +6388,120 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s173",
                 "code": "1",
-                "display": "100% and below"
+                "display": "100% and below",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "100% o menos"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s173",
                 "code": "2",
-                "display": "101-150%"
+                "display": "101-150%",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "101-150%"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s173",
                 "code": "3",
-                "display": "151-200%"
+                "display": "151-200%",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "151-200%"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s173",
                 "code": "4",
-                "display": "Over 200%"
+                "display": "Over 200%",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Más de 200%"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s173",
                 "code": "99",
-                "display": "Unknown"
+                "display": "Unknown",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Desconocido"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             }
           ],
@@ -6050,9 +6509,43 @@
             {
               "linkId": "mcde_s173_help",
               "text": "From the most recent household income and household size on file, collected at or within 12 months of the last visit, compared with the HHS poverty guidelines for that year. Unknown if not collected in that time.",
-              "type": "display"
+              "type": "display",
+              "_text": {
+                "extension": [
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                    "extension": [
+                      {
+                        "url": "lang",
+                        "valueCode": "es"
+                      },
+                      {
+                        "url": "content",
+                        "valueString": "Según los ingresos y el tamaño del hogar más recientes en el expediente, obtenidos en la última visita o dentro de los 12 meses anteriores, comparados con las pautas de pobreza del HHS de ese año. Desconocido si no se obtuvieron en ese plazo."
+                      }
+                    ]
+                  }
+                ]
+              }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "Ingresos del hogar como porcentaje de las pautas federales de pobreza"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_s174",
@@ -6080,7 +6573,24 @@
               "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
               "valueInteger": 30
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "Contándose a usted, ¿cuántas personas viven en su hogar y comparten sus ingresos?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_s175",
@@ -6109,45 +6619,164 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s175",
                 "code": "1",
-                "display": "Lesbian or gay"
+                "display": "Lesbian or gay",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Lesbiana o gay"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s175",
                 "code": "2",
-                "display": "Straight, that is, not lesbian or gay"
+                "display": "Straight, that is, not lesbian or gay",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Heterosexual, o sea no lesbiana o gay"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s175",
                 "code": "3",
-                "display": "Bisexual"
+                "display": "Bisexual",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Bisexual"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s175",
                 "code": "4",
-                "display": "Something else"
+                "display": "Something else",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Otra cosa"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s175",
                 "code": "5",
-                "display": "I don't know the answer"
+                "display": "I don't know the answer",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No sabe la respuesta"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s175",
                 "code": "97",
-                "display": "Prefer not to answer"
+                "display": "Prefer not to answer",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Prefiero no responder"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "¿Se considera usted lesbiana o gay; no lesbiana o gay, o sea, heterosexual; bisexual; otra cosa; o no sabe la respuesta?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_s176",
@@ -6176,45 +6805,164 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s176",
                 "code": "1",
-                "display": "Yes, Transgender, male-to-female"
+                "display": "Yes, Transgender, male-to-female",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Sí, transgénero, de masculino a femenino"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s176",
                 "code": "2",
-                "display": "Yes, Transgender, female to male"
+                "display": "Yes, Transgender, female to male",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Sí, transgénero, de femenino a masculino"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s176",
                 "code": "3",
-                "display": "Yes, Transgender, gender nonconforming"
+                "display": "Yes, Transgender, gender nonconforming",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Sí, transgénero, género no conforme"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s176",
                 "code": "4",
-                "display": "No"
+                "display": "No",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s176",
                 "code": "99",
-                "display": "Don't know"
+                "display": "Don't know",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No sé"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s176",
                 "code": "97",
-                "display": "Prefer not to answer"
+                "display": "Prefer not to answer",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Prefiero no responder"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "¿Usted se considera una persona transgénero?"
+                  }
+                ]
+              }
+            ]
+          }
         }
       ]
     }
