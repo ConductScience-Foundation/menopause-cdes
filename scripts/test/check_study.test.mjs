@@ -70,13 +70,14 @@ test("reads REDCap, dbGaP XML, dbGaP tab-separated and plain CSV dictionaries", 
 
 test("the project's own REDCap dictionary finds every core question with the same answers", () => {
   const r = M.checkStudy(index, M.readDictionary(REDCAP).variables);
-  assert.deepEqual(r.coverage, { found: 31, total: 31 });
+  assert.deepEqual(r.coverage, { found: 32, total: 32 });
   for (const e of elements.filter((x) => x.tier === "core" && x.type !== "computed")) assert.equal(r.status.get(e.id), "same", e.id);
 });
 
-test("demo files: NHANES 2017-2018 finds 8 of 31, MESA Exam 1 finds 6 of 31", () => {
+test("demo files: NHANES 2017-2018 finds 9 of 32, MESA Exam 1 finds 6 of 32", () => {
   const nh = M.checkStudy(index, M.readDictionary(read("site/check/examples/nhanes-2017-2018-rhq_j.csv")).variables);
-  assert.equal(nh.coverage.found, 8);
+  assert.equal(nh.coverage.found, 9);
+  assert.equal(nh.byElement.get("mcde-c22")[0].variable.name, "RHQ060");
   assert.equal(nh.byElement.get("mcde-c02")[0].variable.name, "RHQ031");
   const mesa = M.checkStudy(index, M.readDictionary(read("site/check/examples/mesa-exam1-main.data_dict.xml")).variables);
   assert.equal(mesa.coverage.found, 6);

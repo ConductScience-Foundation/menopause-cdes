@@ -1,5 +1,5 @@
 // Headless check of the "Check your study" page with results on screen, at 375, 768 and 1440 px:
-// every example button and a picked file (the project's own REDCap dictionary, which must cover 31 of 31) render a
+// every example button and a picked file (the project's own REDCap dictionary, which must cover 32 of 32) render a
 // result (MESA once more with "Show weak matches" ticked), every control is at least 44 px and labelled, nothing scrolls
 // sideways, weak matches appear only when asked for, the downloads are local blob links,
 // and no request leaves this site after the page has loaded. No dependencies beyond Node 22+.
@@ -122,7 +122,7 @@ for (const width of [375, 768, 1440]) {
     a.unlabeled.forEach((x) => fail(where, "control without a label: " + x));
     if (!a.downloads || a.blobs !== a.downloads) fail(where, `downloads ${a.blobs} of ${a.downloads} are local blob links`);
     if (a.weak !== name.includes("weak")) fail(where, a.weak ? "weak matches shown without asking" : "weak matches not shown");
-    if (!click && a.coverage !== "31 of 31") fail(where, `the project's own REDCap dictionary covers ${a.coverage}, not 31 of 31`);
+    if (!click && a.coverage !== "32 of 32") fail(where, `the project's own REDCap dictionary covers ${a.coverage}, not 32 of 32`);
     console.log(`${where}: ${a.coverage}`);
     if (shots) {
       fs.mkdirSync(shots, { recursive: true });
