@@ -1,0 +1,64 @@
+{
+  "id": "mcde-s139",
+  "tier": "supplemental",
+  "module": "nhis-menopause",
+  "domain": "symptoms",
+  "label": "Any menopause symptoms in the past 12 months",
+  "question": "The next questions are about menopause. Symptoms commonly associated with menopause include hot flashes, night sweats, insomnia or sleep disturbances, irregular vaginal bleeding or menstrual cycles, and vaginal dryness. In the past 12 months, have you experienced any of these symptoms associated with menopause?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Yes"
+    },
+    {
+      "value": 0,
+      "label": "No"
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    }
+  ],
+  "collect": "yearly",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "verbatim",
+    "name": "NHIS 2025 Adult Questionnaire, CDC (content sponsored by NIH, Office of Research on Women's Health)",
+    "item": "MNPSYMP_A (MNP.0010.00.3)",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Survey_Questionnaires/NHIS/2025/NHIS-English-Questionnaire.pdf",
+    "read_on": "2026-11-30",
+    "note": "NHIS 2025 asks its menopause items of women 40 to 70 who have not had a hysterectomy or ovaries removed, are not pregnant and have not given birth in the past 12 months. Codebook page 390; NHIS codes No as 2.",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-11-30"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "crosswalk": [
+    {
+      "source": "NHIS",
+      "variables": [
+        "MNPSYMP_A"
+      ],
+      "note": "",
+      "cycles": [
+        {
+          "cycle": "2025",
+          "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2025/Adult-codebook.pdf",
+          "variables": [
+            "MNPSYMP_A"
+          ],
+          "note": "Same wording."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "mcde-s140",
+  "tier": "supplemental",
+  "module": "nhis-menopause",
+  "domain": "treatments",
+  "label": "Prescription medicine for menopause symptoms",
+  "question": "Are you currently taking any prescription medication to treat symptoms associated with menopause?",
+  "help": "Examples of medication to treat symptoms associated with menopause may include Veozah and paroxetine, also known as Brisdelle, estrogen hormone therapy such as Premarin as tablets or cream, or birth control.",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Yes"
+    },
+    {
+      "value": 0,
+      "label": "No"
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    }
+  ],
+  "show_if": {
+    "q": "mcde-s139",
+    "op": "=",
+    "value": 1
+  },
+  "collect": "yearly",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "adapted",
+    "name": "NHIS 2025 Adult Questionnaire, CDC (content sponsored by NIH, Office of Research on Women's Health)",
+    "item": "MNPRXMED_A (MNP.0020.00.3)",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Survey_Questionnaires/NHIS/2025/NHIS-English-Questionnaire.pdf",
+    "read_on": "2026-11-30",
+    "note": "Capitals for emphasis on 'prescription' dropped; help is the read-if-necessary text without the pronunciation guides. Broader than mcde-c09 and mcde-c11: it counts birth control and any prescription medicine. Codebook page 391; NHIS codes No as 2.",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-11-30"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "crosswalk": [
+    {
+      "source": "NHIS",
+      "variables": [
+        "MNPRXMED_A"
+      ],
+      "note": "",
+      "cycles": [
+        {
+          "cycle": "2025",
+          "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2025/Adult-codebook.pdf",
+          "variables": [
+            "MNPRXMED_A"
+          ],
+          "note": "Same item; asked only after a yes to MNPSYMP_A."
+        }
+      ]
+    }
+  ]
+}

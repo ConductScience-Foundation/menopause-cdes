@@ -1,0 +1,45 @@
+{
+  "id": "mcde-x01e",
+  "tier": "exploratory",
+  "module": "daily-check-in",
+  "domain": "symptoms",
+  "label": "Hot flash severity score, past 24 hours",
+  "question": "Mean severity of hot flashes or night sweats in the past 24 hours (1 mild to 3 severe)",
+  "type": "computed",
+  "result": "decimal",
+  "min": 1,
+  "max": 3,
+  "computed": {
+    "from": [
+      "mcde-x01a",
+      "mcde-x01b",
+      "mcde-x01c"
+    ],
+    "method": "(mild x 1 + moderate x 2 + severe x 3) / (mild + moderate + severe). Blank on a day with none.",
+    "redcap_calc": "if(([mcde_x01a] + [mcde_x01b] + [mcde_x01c]) > 0, ([mcde_x01a] * 1 + [mcde_x01b] * 2 + [mcde_x01c] * 3) / ([mcde_x01a] + [mcde_x01b] + [mcde_x01c]), '')"
+  },
+  "collect": "daily",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "none",
+    "name": "FDA clinical review of fezolinetant, NDA 216578, 2023",
+    "item": "Severity score formula, PDF page 32",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/216578Orig1s000MedR.pdf",
+    "read_on": "2026-11-30",
+    "note": "FDA's formula as quoted in the review: [(number of mild hot flashes/day x 1) + (number of moderate hot flashes/day x 2) + (number of severe hot flashes/day x 3)]/total number of daily (or weekly) mild/moderate/severe hot flashes.",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-11-30"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "implementation",
+    "standards"
+  ],
+  "crosswalk": null
+}

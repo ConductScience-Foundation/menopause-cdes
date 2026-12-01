@@ -4,15 +4,24 @@
   "module": "daily-check-in",
   "domain": "symptoms",
   "label": "Hot flashes or night sweats, past 24 hours",
-  "question": "In the past 24 hours, how many hot flashes or night sweats did you have?",
-  "help": "Enter 0 if none.",
-  "type": "integer",
+  "question": "Hot flashes or night sweats in the past 24 hours, all levels",
+  "type": "computed",
+  "result": "integer",
   "unit": {
     "ucum": "{#}",
     "label": "hot flashes"
   },
   "min": 0,
-  "max": 50,
+  "max": 150,
+  "computed": {
+    "from": [
+      "mcde-x01a",
+      "mcde-x01b",
+      "mcde-x01c"
+    ],
+    "method": "Sum of the mild, moderate and severe counts.",
+    "redcap_calc": "[mcde_x01a] + [mcde_x01b] + [mcde_x01c]"
+  },
   "collect": "daily",
   "codes": [
     {
@@ -44,11 +53,17 @@
     }
   ],
   "source": {
-    "wording": "ours",
-    "name": "Written for this project",
+    "wording": "none",
+    "name": "FDA draft guidance, January 2003: Estrogen and Estrogen/Progestin Drug Products to Treat Vasomotor Symptoms and Vulvar and Vaginal Atrophy Symptoms, Recommendations for Clinical Evaluation",
+    "item": "Severity definitions, lines 61 to 66",
+    "url": "https://www.fda.gov/media/71359/download",
+    "read_on": "2026-11-30",
+    "note": "Until 0.2.0 this element was a single count; it is now the sum of the three counts by level. A draft guidance marked 'Not for implementation. Contains non-binding recommendations.' FDA's 2023 review of fezolinetant (NDA 216578) still applied it.",
     "license": {
-      "status": "cc-by-4.0",
-      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-11-30"
     }
   },
   "rfi_topics": [
@@ -65,24 +80,6 @@
     {
       "pmid": "38688464",
       "cite": "Lensen S, Menopause, 2024"
-    }
-  ],
-  "rodent": [
-    {
-      "measure": "Tail skin temperature rise, an analog of hot flashes",
-      "model": "OVX rats",
-      "how": "Tail skin temperature by thermistor or telemetry, often with estradiol replacement as a contrast",
-      "status": "future",
-      "references": [
-        {
-          "pmid": "10749773",
-          "cite": "Kobayashi T, Am J Physiol Regul Integr Comp Physiol, 2000"
-        },
-        {
-          "pmid": "20861232",
-          "cite": "Williams H, Endocrinology, 2010"
-        }
-      ]
     }
   ],
   "crosswalk": null

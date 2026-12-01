@@ -1,0 +1,50 @@
+{
+  "id": "mcde-x01a",
+  "tier": "exploratory",
+  "module": "daily-check-in",
+  "domain": "symptoms",
+  "label": "Mild hot flashes, past 24 hours",
+  "question": "In the past 24 hours, how many mild hot flashes or night sweats did you have?",
+  "help": "Mild: sensation of heat without sweating. Enter 0 if none.",
+  "type": "integer",
+  "unit": {
+    "ucum": "{#}",
+    "label": "hot flashes"
+  },
+  "min": 0,
+  "max": 50,
+  "collect": "daily",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "adapted",
+    "name": "FDA draft guidance, January 2003: Estrogen and Estrogen/Progestin Drug Products to Treat Vasomotor Symptoms and Vulvar and Vaginal Atrophy Symptoms, Recommendations for Clinical Evaluation",
+    "item": "Severity definitions, lines 61 to 66",
+    "url": "https://www.fda.gov/media/71359/download",
+    "read_on": "2026-11-30",
+    "note": "Question written for this project; the help text is FDA's definition of this level word for word. A draft guidance marked 'Not for implementation. Contains non-binding recommendations.' FDA's 2023 review of fezolinetant (NDA 216578) still applied it.",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-11-30"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "implementation",
+    "standards"
+  ],
+  "crosswalk": null,
+  "references": [
+    {
+      "pmid": "33906204",
+      "cite": "Lensen S, Menopause, 2021"
+    },
+    {
+      "pmid": "38688464",
+      "cite": "Lensen S, Menopause, 2024"
+    }
+  ]
+}

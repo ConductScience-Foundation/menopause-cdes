@@ -37,6 +37,7 @@
     },
     "note": "Asks for month and year where NHANES RHQ060 asks age at last period, so time since menopause can be worked out."
   },
+  "survey_module": true,
   "rfi_topics": [
     "priority-domains",
     "data-tiering",

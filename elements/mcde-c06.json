@@ -89,7 +89,6 @@
     },
     "note": "Categories of PhenX 70501 (natural; chemotherapy, medication induced; surgery on reproductive organs; other) and NHANES RHQ_L RHD043 (pregnancy; breast feeding; hysterectomy; menopause/change of life; other), split so each cause that changes bleeding can be told apart."
   },
-  "survey_module": true,
   "rfi_topics": [
     "priority-domains",
     "data-tiering",
@@ -102,5 +101,23 @@
       "cite": "Harlow SD, Menopause, 2012"
     }
   ],
-  "crosswalk": null
+  "crosswalk": [
+    {
+      "source": "NHIS",
+      "variables": [
+        "MNPSTPMED_A"
+      ],
+      "note": "NHIS asks yes or no whether treatment for irregular bleeding stopped periods; answers 4, 6 and 7 here overlap it. See mcde-s141.",
+      "cycles": [
+        {
+          "cycle": "2025",
+          "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2025/Adult-codebook.pdf",
+          "variables": [
+            "MNPSTPMED_A"
+          ],
+          "note": "Codebook page 393."
+        }
+      ]
+    }
+  ]
 }

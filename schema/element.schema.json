@@ -95,7 +95,7 @@
       "properties": {
         "from": { "type": "array", "items": { "type": "string", "pattern": "^mcde-[cksx][0-9]{2,3}[a-z]?$" }, "minItems": 1 },
         "method": { "type": "string" },
-        "redcap_calc": { "type": "string", "description": "A REDCap calculation, when the method is a plain sum." }
+        "redcap_calc": { "type": "string", "description": "A REDCap calculation that gives the same result, when REDCap can express it." }
       }
     },
     "collect": { "enum": ["once", "each-visit", "yearly", "daily"] },

@@ -5488,6 +5488,125 @@
           ]
         }
       ]
+    },
+    {
+      "linkId": "nhis-menopause",
+      "text": "NHIS menopause items",
+      "type": "group",
+      "item": [
+        {
+          "linkId": "mcde_s139",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s139",
+          "text": "The next questions are about menopause. Symptoms commonly associated with menopause include hot flashes, night sweats, insomnia or sleep disturbances, irregular vaginal bleeding or menstrual cycles, and vaginal dryness. In the past 12 months, have you experienced any of these symptoms associated with menopause?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s139",
+                "code": "1",
+                "display": "Yes"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s139",
+                "code": "0",
+                "display": "No"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s139",
+                "code": "99",
+                "display": "Don't know"
+              }
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_s140",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s140",
+          "text": "Are you currently taking any prescription medication to treat symptoms associated with menopause?",
+          "type": "choice",
+          "enableWhen": [
+            {
+              "question": "mcde_s139",
+              "operator": "=",
+              "answerCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s139",
+                "code": "1",
+                "display": "Yes"
+              }
+            }
+          ],
+          "answerOption": [
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s140",
+                "code": "1",
+                "display": "Yes"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s140",
+                "code": "0",
+                "display": "No"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s140",
+                "code": "99",
+                "display": "Don't know"
+              }
+            }
+          ],
+          "item": [
+            {
+              "linkId": "mcde_s140_help",
+              "text": "Examples of medication to treat symptoms associated with menopause may include Veozah and paroxetine, also known as Brisdelle, estrogen hormone therapy such as Premarin as tablets or cream, or birth control.",
+              "type": "display"
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_s141",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s141",
+          "text": "Has your menstrual period stopped because you received medical treatment for irregular vaginal bleeding, such as an IUD, uterine ablation, birth control pills, or other hormone treatment?",
+          "type": "choice",
+          "answerOption": [
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s141",
+                "code": "1",
+                "display": "Yes"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s141",
+                "code": "0",
+                "display": "No"
+              }
+            },
+            {
+              "valueCoding": {
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s141",
+                "code": "99",
+                "display": "Don't know"
+              }
+            }
+          ],
+          "item": [
+            {
+              "linkId": "mcde_s141_help",
+              "text": "NHIS asks this only when the answer to mcde-c02 (any period in the past 12 months) is No.",
+              "type": "display"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

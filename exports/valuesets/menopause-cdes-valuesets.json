@@ -4552,6 +4552,117 @@
    }
   },
   {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s139",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s139",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s139",
+    "version": "0.2.0",
+    "name": "McdeS139",
+    "title": "Any menopause symptoms in the past 12 months: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s139: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s139",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s140",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s140",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s140",
+    "version": "0.2.0",
+    "name": "McdeS140",
+    "title": "Prescription medicine for menopause symptoms: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s140: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s140",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s141",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s141",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s141",
+    "version": "0.2.0",
+    "name": "McdeS141",
+    "title": "Periods stopped by treatment for irregular bleeding: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s141: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s141",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
    "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-x02",
    "resource": {
     "resourceType": "ValueSet",
@@ -4572,19 +4683,19 @@
        "concept": [
         {
          "code": "0",
-         "display": "I had none"
+         "display": "None"
         },
         {
          "code": "1",
-         "display": "Mild: warmth without sweating"
+         "display": "Mild"
         },
         {
          "code": "2",
-         "display": "Moderate: warmth with sweating, I kept doing what I was doing"
+         "display": "Moderate"
         },
         {
          "code": "3",
-         "display": "Severe: warmth with sweating that made me stop what I was doing"
+         "display": "Severe"
         }
        ]
       }

@@ -322,8 +322,8 @@ def catalog_rows(elements):
 
 
 def crosswalk_text(x):
-    if x["source"] == "NHANES":
-        return "NHANES " + " ".join(x["variables"])
+    if x["source"] in ("NHANES", "NHIS"):
+        return x["source"] + " " + " ".join(x["variables"])
     if x["source"] == "PhenX":
         return "PhenX %s item %s" % (x["protocol"], x["item"])
     return "dbGaP %s: %s variables in %s studies" % (x["concept"], x["variables"], x["studies"])
@@ -342,7 +342,7 @@ def _text(s):
 
 
 def add_crosswalk(elements):
-    """Fill each element's crosswalk from the evidence workstream's file, when it is present."""
+    """Add the evidence workstream's crosswalk rows to each element's own, when that file is present."""
     path = mcde.ROOT / CROSSWALK
     if not path.exists():
         return
@@ -351,7 +351,7 @@ def add_crosswalk(elements):
         c = found.get(e["id"])
         if not c:
             continue
-        rows = []
+        rows = list(e.get("crosswalk") or [])  # rows kept in the element file itself, such as NHIS
         n = c.get("nhanes") or {}
         if n.get("variables"):
             rows.append({"source": "NHANES", "variables": n["variables"], "note": n.get("note", ""),

@@ -64,11 +64,56 @@
     },
     "note": "Comma added after hysterectomy; {you/SP} resolved."
   },
+  "survey_module": true,
   "rfi_topics": [
     "priority-domains",
     "data-tiering",
     "standards",
     "populations"
   ],
-  "crosswalk": null
+  "crosswalk": [
+    {
+      "source": "NHIS",
+      "variables": [
+        "HYSTEV_A",
+        "HYSTEV1_A",
+        "HYSTEV2_A"
+      ],
+      "note": "Same meaning; asked in odd years.",
+      "cycles": [
+        {
+          "cycle": "2019",
+          "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2019/adult-codebook.pdf",
+          "variables": [
+            "HYSTEV_A"
+          ],
+          "note": "'Have you had a hysterectomy?'"
+        },
+        {
+          "cycle": "2021",
+          "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2021/adult-codebook.pdf",
+          "variables": [
+            "HYSTEV1_A"
+          ],
+          "note": "Wording from 2021: 'A hysterectomy is when the uterus or womb is removed, this is different from having your tubes tied. Have you had a hysterectomy?'"
+        },
+        {
+          "cycle": "2023",
+          "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2023/adult-codebook.pdf",
+          "variables": [
+            "HYSTEV2_A"
+          ],
+          "note": "Same wording as 2021, now asked of all women."
+        },
+        {
+          "cycle": "2025",
+          "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2025/Adult-codebook.pdf",
+          "variables": [
+            "HYSTEV1_A"
+          ],
+          "note": "Same wording as 2021. Codebook page 381."
+        }
+      ]
+    }
+  ]
 }
