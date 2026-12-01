@@ -78,12 +78,12 @@ def check_elements(elements):
             if target["module"] != e["module"]:
                 errors.append("%s: show_if refers to %s in another module (REDCap readers drop cross-form rules)" % (e["id"], c["q"]))
             if target["type"] in ("single", "multiple"):
-                if c["op"] not in ("=", "answered"):
+                if c["op"] not in ("=", "answered", "unanswered"):
                     errors.append("%s: show_if uses %s on a choice question" % (e["id"], c["op"]))
                 if c["op"] == "=" and c["value"] not in [a["value"] for a in target["answers"]]:
                     errors.append("%s: show_if value %s is not an answer of %s" % (e["id"], c["value"], c["q"]))
             elif target["type"] not in ("integer", "decimal"):
-                if c["op"] != "answered":
+                if c["op"] not in ("answered", "unanswered"):
                     errors.append("%s: show_if on a %s question can only test answered" % (e["id"], target["type"]))
         for src in e.get("computed", {}).get("from", []):
             if src not in by_id:

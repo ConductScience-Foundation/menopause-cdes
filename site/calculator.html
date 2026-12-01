@@ -48,25 +48,48 @@
     <a href="https://pubmed.ncbi.nlm.nih.gov/22343510/">PubMed 22343510</a>): a persistent change of 7 days or more
     in cycle length is the early transition (-2); 60 days or more without a period is the late transition (-1).</li>
   <li>The final period is the last one before 12 months with none. Time since it gives +1b (1 to 2 years), +1c (2 to
-    5 years), and +2 (later). From 5 to 8 years the result is "+1c or +2", because STRAW+10 lets +1c last 3 to 6 years.</li>
+    5 years), and +2 (later). From 5 to 8 years the result is "+1c or +2", because STRAW+10 lets +1c last 3 to 6 years.
+    A last period 11 calendar months back, with no period in 12 months, counts as 12 months: by day, both can be
+    true.</li>
+  <li>If the month of the last period is not known, the age at it is asked instead (from NHANES), and years since it
+    are counted in whole years of age.</li>
   <li>Order of events: removal of both ovaries, a hysterectomy or the start of hormone therapy that came 12 months or
     more after the last period did not end or hide it, so that period is the final period. Ages are in whole years,
     so the calculator counts an event only when its earliest possible month is 12 months or more after the last
-    period.</li>
+    period. With only the age at the last period, the event must be at least 2 years of age later.</li>
   <li>Removal of both ovaries before that gives surgical menopause at the age of surgery, with no STRAW+10
-    substage.</li>
+    substage. Removal after periods had already ended for another reason (such as a hysterectomy), at or past the
+    age convention's age below, is not counted as surgical: the type and age are not known.</li>
+  <li>STRAW+10 does not use age, but says women with primary ovarian insufficiency do not fit its model and its
+    bleeding criteria do not apply to polycystic ovary syndrome or hypothalamic amenorrhea. So before age 40, a cycle
+    change, a 60-day gap or 12 months without a period is not staged; the result flags possible primary ovarian
+    insufficiency. If natural menopause was given as the cause, the type and age at menopause are still shown.</li>
   <li>After a hysterectomy with ovaries kept, endometrial ablation, hormonal birth control or IUD (bleeding on these is
     not a period, so they count whatever the bleeding pattern), hormone therapy begun before the periods stopped,
     medicines that stop periods, chemotherapy or radiation, or during pregnancy or breastfeeding, bleeding cannot be
-    used, and the result says which reason applies. STRAW+10 then relies on supportive criteria such as FSH, AMH
-    and antral follicle count, which this calculator does not use.</li>
-  <li>Periods that stop after chemotherapy, radiation or medicines are not counted as menopause and get no age at
-    menopause: STRAW+10 notes that after cancer treatment periods can return even after 12 months without one.</li>
-  <li>A reason of "Other" or "Don't know" is not taken as natural.</li>
-  <li>After a hysterectomy with ovaries kept, or when no reason is given, the result also shows the Nurses' Health
-    Study age convention, kept apart from the STRAW+10 stage: postmenopausal from age 56, or 54 for current
-    smokers (Cho E and others, Br J Cancer, 2010;
-    <a href="https://pubmed.ncbi.nlm.nih.gov/20051955/">PubMed 20051955</a>). The calculator uses 56.</li>
+    used, and the result says which reason applies.</li>
+  <li>Estrogen used only in the vagina is read as low-dose, which does not change bleeding: low-dose vaginal estrogen
+    keeps blood estradiol in the postmenopausal range (Santen RJ, Climacteric, 2015;
+    <a href="https://pubmed.ncbi.nlm.nih.gov/25327484/">PubMed 25327484</a>) and needs no progestogen (NAMS 2020;
+    <a href="https://pubmed.ncbi.nlm.nih.gov/32852449/">PubMed 32852449</a>). The form does not ask the dose.</li>
+  <li>FSH is not used. STRAW+10 gives an FSH cut point only for the late transition, and says a single FSH sample
+    after a hysterectomy may mislead and a repeat is often needed; the set records one value with no date.</li>
+  <li>Periods that stop after chemotherapy or radiation can return even after 12 months without one (STRAW+10), so
+    at first they get no age at menopause. By a labeled convention, 24 months without a period count as menopause at
+    the age of the last period: after 2 years, about 1 in 10 women bled again and none had regular cycles
+    (<a href="https://pubmed.ncbi.nlm.nih.gov/20564648/">PubMed 20564648</a>,
+    <a href="https://pubmed.ncbi.nlm.nih.gov/34315890/">PubMed 34315890</a>). Periods stopped by medicines are not
+    counted as menopause.</li>
+  <li>A reason of "Other" or "Don't know" is not taken as natural. If the hysterectomy, ovary and hormone therapy
+    questions were all answered, 12 months without a period still mark the final period, so the stage is given and the
+    type is "Undetermined".</li>
+  <li>Whenever bleeding cannot show menopausal status, the result also shows an age convention, kept apart from the
+    STRAW+10 stage: postmenopausal from age 56, or 54 for current smokers, the ages by which 90% of the Nurses'
+    Health Study had a natural menopause (Cho E and others, Br J Cancer, 2010;
+    <a href="https://pubmed.ncbi.nlm.nih.gov/20051955/">PubMed 20051955</a>). Another cohort used the same rule for
+    any unknown status, bleeding on hormones included (Couto E and others, PLoS One, 2013;
+    <a href="https://pubmed.ncbi.nlm.nih.gov/23390532/">PubMed 23390532</a>). If smoking is not answered, 56 is used
+    and the result says so.</li>
 </ul>
 <noscript><div class="note"><p>The calculator needs JavaScript.</p></div></noscript>
 </main>

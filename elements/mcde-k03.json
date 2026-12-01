@@ -1,11 +1,11 @@
 {
   "id": "mcde-k03",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "tier": "core",
   "module": "core",
   "domain": "menopausal-status",
   "label": "Age at menopause",
-  "definition": "The person's age at menopause in whole years: age at the final menstrual period for natural menopause, or age when both ovaries were removed for surgical menopause. Empty for other types. Worked out from the answers.",
+  "definition": "The person's age at menopause in whole years: age at the final menstrual period for natural menopause (before age 40 too) or, from age 40, when no cause was named; age at the last period after chemotherapy or radiation once the 24-month convention is met; or age when both ovaries were removed for surgical menopause. Empty otherwise. Worked out from the answers.",
   "question": "Age at menopause: age at the final period, or age when both ovaries were removed if no final period came 12 months or more before",
   "type": "computed",
   "result": "integer",
@@ -26,11 +26,15 @@
       "mcde-c08",
       "mcde-c08a",
       "mcde-c09",
+      "mcde-c10",
       "mcde-c20",
-      "mcde-c21"
+      "mcde-c21",
+      "mcde-c22",
+      "mcde-s65",
+      "mcde-s66"
     ],
-    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period.",
-    "fhirpath": "iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '2', %resource.repeat(item).where(linkId='mcde_c08a').answer.value, iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '1', ((%resource.repeat(item).where(linkId='mcde_c03_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c03_month').answer.value) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12, {}))"
+    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period (its month, or the age at it), with a floor at age 40 and labeled conventions for status by age and for menopause after chemotherapy or radiation.",
+    "fhirpath": "iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '2', %resource.repeat(item).where(linkId='mcde_c08a').answer.value, iif((%resource.repeat(item).where(linkId='mcde_k02').answer.value.code in ('1' | '6') or (%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '4' and %resource.repeat(item).where(linkId='mcde_k01').answer.value.code in ('4' | '5' | '6' | '7' | '8'))), iif(%resource.repeat(item).where(linkId='mcde_c03_year').answer.value.exists(), ((%resource.repeat(item).where(linkId='mcde_c03_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c03_month').answer.value) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12, %resource.repeat(item).where(linkId='mcde_c22').answer.value), {}))"
   },
   "collect": "each-visit",
   "codes": [

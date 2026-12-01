@@ -119,8 +119,12 @@ def redcap_logic(show_if, by_id):
     parts = []
     for c in conds:
         v, t = mcde.var(c["q"]), kind(by_id[c["q"]])
+        if t == "date-month":
+            v += "_year"  # REDCap holds month and year in two fields
         if c["op"] == "answered":
             parts.append("[%s] <> ''" % v)
+        elif c["op"] == "unanswered":
+            parts.append("[%s] = ''" % v)
         elif t == "multiple":
             parts.append("[%s(%d)] = '1'" % (v, c["value"]))
         elif t == "single":
@@ -132,7 +136,8 @@ def redcap_logic(show_if, by_id):
 
 def text_logic(show_if):
     behavior, conds = mcde.conditions(show_if)
-    parts = [c["q"] + (" is answered" if c["op"] == "answered" else " %s %d" % (c["op"], c["value"])) for c in conds]
+    word = {"answered": " is answered", "unanswered": " is not answered"}
+    parts = [c["q"] + (word.get(c["op"]) or " %s %d" % (c["op"], c["value"])) for c in conds]
     return (" or " if behavior == "any" else " and ").join(parts)
 
 
@@ -270,9 +275,9 @@ def fhir_item(e, by_id):
         ew = []
         for c in conds:
             target = by_id[c["q"]]
-            w = {"question": mcde.var(c["q"])}
-            if c["op"] == "answered":
-                w.update(operator="exists", answerBoolean=True)
+            w = {"question": mcde.var(c["q"]) + ("_year" if target["type"] == "date-month" else "")}
+            if c["op"] in ("answered", "unanswered"):
+                w.update(operator="exists", answerBoolean=c["op"] == "answered")
             elif kind(target) in ("single", "multiple"):
                 w.update(operator="=", answerCoding=answer_coding(target, c["value"]))
             elif kind(target) == "integer":

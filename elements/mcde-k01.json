@@ -1,6 +1,6 @@
 {
   "id": "mcde-k01",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "tier": "core",
   "module": "core",
   "domain": "menopausal-status",
@@ -119,7 +119,7 @@
     {
       "value": 8,
       "label": "Postmenopause, time since final period not known",
-      "definition": "No period in the past 12 months, but the month of the last period was not given.",
+      "definition": "No period in the past 12 months, but neither the month nor the age of the last period was given.",
       "codes": [
         {
           "system": "SNOMED CT",
@@ -160,7 +160,7 @@
     {
       "value": 10,
       "label": "Cannot be determined from bleeding",
-      "definition": "Bleeding cannot be used for staging because of surgery, ablation, hormones, other treatment or pregnancy; mcde-k01a records why."
+      "definition": "Bleeding cannot be used for staging because of surgery, ablation, hormones, other treatment, pregnancy, a cause not asked about, or periods that changed or stopped before age 40; mcde-k01a records why."
     },
     {
       "value": 11,
@@ -181,10 +181,14 @@
       "mcde-c08",
       "mcde-c08a",
       "mcde-c09",
+      "mcde-c10",
       "mcde-c20",
-      "mcde-c21"
+      "mcde-c21",
+      "mcde-c22",
+      "mcde-s65",
+      "mcde-s66"
     ],
-    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period."
+    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period (its month, or the age at it), with a floor at age 40 and labeled conventions for status by age and for menopause after chemotherapy or radiation."
   },
   "collect": "each-visit",
   "codes": [],
@@ -196,7 +200,7 @@
       "status": "cc-by-4.0",
       "terms_url": "https://creativecommons.org/licenses/by/4.0/"
     },
-    "note": "Stage names and boundaries from STRAW+10. Reproductive stages -5 to -3a cannot be told apart from bleeding answers alone."
+    "note": "Stage names and boundaries from STRAW+10. Reproductive stages -5 to -3a cannot be told apart from bleeding answers alone. STRAW+10 'does not use age as a criterion', but says women meeting the criteria for primary ovarian insufficiency (under 40 with 4 months without a period and two menopausal FSH levels) 'do not easily fit into this model' and that its menstrual criteria 'are not applicable' to polycystic ovary syndrome or hypothalamic amenorrhea; so a cycle change, a 60-day gap or 12 months without a period before age 40 is not staged. Estrogen used only in the vagina is read as low-dose local therapy that does not hide bleeding: low-dose vaginal estrogen keeps plasma estradiol within the normal postmenopausal range (Santen 2015) and needs no progestogen (NAMS 2020); mcde-c10 does not record dose, and higher vaginal doses reach premenopausal levels (Santen 2015). The FSH value (mcde-s71) is not used: STRAW+10 gives an FSH cut point only for the late transition (above 25 IU/L), and after a hysterectomy says 'a single sample for measurement of FSH and estradiol may be ambiguous or misleading, and at least one repeated measurement is often required', which one undated value cannot meet."
   },
   "rfi_topics": [
     "priority-domains",
@@ -209,6 +213,14 @@
     {
       "pmid": "22343510",
       "cite": "Harlow SD, Menopause, 2012"
+    },
+    {
+      "pmid": "25327484",
+      "cite": "Santen RJ, Climacteric, 2015"
+    },
+    {
+      "pmid": "32852449",
+      "cite": "The NAMS 2020 GSM Position Statement Editorial Panel, Menopause, 2020"
     }
   ],
   "rodent": [

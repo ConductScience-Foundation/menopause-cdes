@@ -23,8 +23,9 @@ const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");
 const json = (p) => JSON.parse(read(p));
 const csvObjects = (p) => { const [h, ...rows] = parseCSV(read(p)); return rows.map((r) => Object.fromEntries(h.map((k, i) => [k, r[i] ?? ""]))); };
 
-// The crosswalk records age at hysterectomy and age at ovary removal under the yes or no element.
-const COLLAPSE = { "mcde-c07a": "mcde-c07", "mcde-c08a": "mcde-c08" };
+// The crosswalk records age at hysterectomy and age at ovary removal under the yes or no element, and age at the last
+// period (NHANES RHQ060, now element c22) under age at menopause.
+const COLLAPSE = { "mcde-c07a": "mcde-c07", "mcde-c08a": "mcde-c08", "mcde-c22": "mcde-k03" };
 const AGE_OF = { "mcde-c07": "mcde-c07a", "mcde-c08": "mcde-c08a" };
 const family = (id) => COLLAPSE[id] || id;
 // PhenX items the crosswalk gives as the same question (101101 items 1 and 5 are related, not the same).
@@ -65,7 +66,8 @@ export function items() {
   for (const r of csvObjects("evidence/crosswalk/nhanes_crosswalk.csv")) {
     if (!r.variable) continue;
     const k = r.cycle + "|" + r.variable;
-    (key.get(k) || key.set(k, new Set()).get(k)).add(r.element);
+    // RHQ060 is element c22 word for word; the crosswalk files it under age at menopause, which it stands for.
+    (key.get(k) || key.set(k, new Set()).get(k)).add(r.variable === "RHQ060" && r.element === "mcde-k03" ? "mcde-c22" : r.element);
   }
   json("evidence/crosswalk/nhanes_rhq_variables.json").cycles.forEach((c) => {
     for (const v of c.variables) {
@@ -150,11 +152,19 @@ function phenxExemplars() {
   return out;
 }
 
+// NHANES RHQ060 is element c22 word for word: its question alone, like the PhenX items. "Age at final menstrual
+// period", an age at menopause, has the same words, so without it a field worded as c22 reads as age at menopause.
+function nhanesSameExemplars() {
+  const cycles = json("evidence/crosswalk/nhanes_rhq_variables.json").cycles.filter((c) => c.variables.some((v) => v.name === "RHQ060"));
+  const v = cycles[0].variables.find((x) => x.name === "RHQ060");
+  return [["mcde-c22", "", v.text, cycles.map((c) => c.cycle).sort()]];
+}
+
 // Shipped knowledge, with each exemplar's groups: every tuning variable except the MESA demo file, which the page
 // should meet unseen.
 export function shippedExemplars(all = items()) {
   const tune = all.filter((it) => !it.excluded && it.half === "tune" && it.dataset !== "pht001116");
-  return [...exemplarsOf(tune), ...phenxExemplars()];
+  return [...exemplarsOf(tune), ...phenxExemplars(), ...nhanesSameExemplars()];
 }
 
 const round = (x) => Math.round(x * 10000) / 10000;

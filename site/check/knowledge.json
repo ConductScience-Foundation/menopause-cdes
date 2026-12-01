@@ -42,7 +42,7 @@
    "When did SP have last period? When did {you/SP} have {your/her} last period? PROBE: How many years or months ago was {your/her} last period?"
   ],
   [
-   "mcde-k03",
+   "mcde-c22",
    "RHQ060",
    "Age at last menstrual period About how old {were you/was SP} when {you/SP} had {your/her} last menstrual period?"
   ],
@@ -5040,6 +5040,11 @@
    "mcde-k03",
    "",
    "How old were you when your periods stopped?"
+  ],
+  [
+   "mcde-c22",
+   "",
+   "About how old {were you/was SP} when {you/SP} had {your/her} last menstrual period?"
   ]
  ]
 }

@@ -1,0 +1,84 @@
+{
+  "id": "mcde-c22",
+  "version": "1.0.0",
+  "tier": "core",
+  "module": "core",
+  "domain": "menstrual-history",
+  "label": "Age at last menstrual period",
+  "definition": "The person's age, in whole years, at their most recent menstrual period, asked when they have had no period in the past 12 months and do not know its month and year.",
+  "question": "About how old were you when you had your last menstrual period?",
+  "help": "Answer only if you do not know the month and year.",
+  "type": "integer",
+  "unit": {
+    "ucum": "a",
+    "label": "years"
+  },
+  "min": 10,
+  "max": 90,
+  "show_if": {
+    "all": [
+      {
+        "q": "mcde-c02",
+        "op": "=",
+        "value": 0
+      },
+      {
+        "q": "mcde-c03",
+        "op": "unanswered"
+      }
+    ]
+  },
+  "collect": "each-visit",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "63890-8",
+      "display": "Age at last menstrual period",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C3173160",
+      "display": "Age at last menstrual period",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+      }
+    }
+  ],
+  "source": {
+    "wording": "verbatim",
+    "name": "NHANES August 2021-August 2023, Reproductive Health (RHQ_L)",
+    "item": "RHQ060",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm",
+    "read_on": "2026-12-01",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-12-01"
+    },
+    "note": "NHANES reads 'About how old {were you/was SP} when {you/SP} had {your/her} last menstrual period?'; the respondent fill is resolved to the self-report form and the help line is ours. A fallback for mcde-c03: with whole-year ages, the stage calculator counts a surgery or the start of hormone therapy as after the final period only when it came 2 or more years of age later."
+  },
+  "survey_module": true,
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "22343510",
+      "cite": "Harlow SD, Menopause, 2012"
+    }
+  ],
+  "crosswalk": null
+}

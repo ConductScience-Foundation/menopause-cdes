@@ -17,6 +17,7 @@
   "mcde-c01",
   "mcde-c02",
   "mcde-c03",
+  "mcde-c22",
   "mcde-c04",
   "mcde-c05",
   "mcde-c06",
@@ -162,63 +163,125 @@
   },
   "mcde-c03": {
    "1999-2000": {
-    "status": "recoded",
-    "note": "No month or year of the last period: days since it for periods in the past 2 months, and age at the last period, in whole years, for women without one in the past year.",
-    "variables": "RHD080, RHQ060"
+    "status": "missing",
+    "note": "No month or year of the last period: days since it for periods in the past 2 months only. Women without a period in the past year give their age at it instead (c22).",
+    "variables": "RHD080"
    },
    "2001-2002": {
-    "status": "recoded",
-    "note": "No month or year of the last period: days since it for periods in the past 2 months, and age at the last period, in whole years, for women without one in the past year.",
-    "variables": "RHD080, RHQ060"
+    "status": "missing",
+    "note": "No month or year of the last period: days since it for periods in the past 2 months only. Women without a period in the past year give their age at it instead (c22).",
+    "variables": "RHD080"
    },
    "2003-2004": {
-    "status": "recoded",
-    "note": "No month or year of the last period: days since it for periods in the past 2 months, and age at the last period, in whole years, for women without one in the past year.",
-    "variables": "RHD080, RHQ060"
+    "status": "missing",
+    "note": "No month or year of the last period: days since it for periods in the past 2 months only. Women without a period in the past year give their age at it instead (c22).",
+    "variables": "RHD080"
    },
    "2005-2006": {
-    "status": "recoded",
-    "note": "No month or year of the last period: days since it for periods in the past 2 months, and age at the last period, in whole years, for women without one in the past year.",
-    "variables": "RHD080, RHQ060"
+    "status": "missing",
+    "note": "No month or year of the last period: days since it for periods in the past 2 months only. Women without a period in the past year give their age at it instead (c22).",
+    "variables": "RHD080"
    },
    "2007-2008": {
-    "status": "recoded",
-    "note": "No month or year of the last period. Women without a period in the past year give their age at the last period, in whole years.",
+    "status": "missing",
+    "note": "No month or year of the last period. Women without a period in the past year give their age at it instead (c22).",
+    "variables": ""
+   },
+   "2009-2010": {
+    "status": "missing",
+    "note": "No month or year of the last period. Women without a period in the past year give their age at it instead (c22).",
+    "variables": ""
+   },
+   "2011-2012": {
+    "status": "missing",
+    "note": "No month or year of the last period. Women without a period in the past year give their age at it instead (c22).",
+    "variables": ""
+   },
+   "2013-2014": {
+    "status": "missing",
+    "note": "No month or year of the last period. Women without a period in the past year give their age at it instead (c22).",
+    "variables": ""
+   },
+   "2015-2016": {
+    "status": "missing",
+    "note": "No month or year of the last period. Women without a period in the past year give their age at it instead (c22).",
+    "variables": ""
+   },
+   "2017-2018": {
+    "status": "missing",
+    "note": "No month or year of the last period. Women without a period in the past year give their age at it instead (c22).",
+    "variables": ""
+   },
+   "2017-March 2020 (pre-pandemic)": {
+    "status": "missing",
+    "note": "No month or year of the last period. Women without a period in the past year give their age at it instead (c22).",
+    "variables": ""
+   },
+   "August 2021-August 2023": {
+    "status": "missing",
+    "note": "No month or year of the last period. Women without a period in the past year give their age at it instead (c22).",
+    "variables": ""
+   }
+  },
+  "mcde-c22": {
+   "1999-2000": {
+    "status": "same",
+    "note": "Same question, asked of women without a period in the past year.",
+    "variables": "RHQ060"
+   },
+   "2001-2002": {
+    "status": "same",
+    "note": "Same question, asked of women without a period in the past year.",
+    "variables": "RHQ060"
+   },
+   "2003-2004": {
+    "status": "same",
+    "note": "Same question, asked of women without a period in the past year.",
+    "variables": "RHQ060"
+   },
+   "2005-2006": {
+    "status": "same",
+    "note": "Same question, asked of women without a period in the past year.",
+    "variables": "RHQ060"
+   },
+   "2007-2008": {
+    "status": "same",
+    "note": "Same question, asked of women without a period in the past year.",
     "variables": "RHQ060"
    },
    "2009-2010": {
-    "status": "recoded",
-    "note": "No month or year of the last period. Women without a period in the past year give their age at the last period, in whole years.",
+    "status": "same",
+    "note": "Same question, asked of women without a period in the past year.",
     "variables": "RHQ060"
    },
    "2011-2012": {
-    "status": "recoded",
-    "note": "No month or year of the last period. Women without a period in the past year give their age at the last period, in whole years.",
+    "status": "same",
+    "note": "Same question, asked of women without a period in the past year.",
     "variables": "RHQ060"
    },
    "2013-2014": {
-    "status": "recoded",
-    "note": "No month or year of the last period. Women without a period in the past year give their age at the last period, in whole years.",
+    "status": "same",
+    "note": "Same question, asked of women without a period in the past year.",
     "variables": "RHQ060"
    },
    "2015-2016": {
     "status": "recoded",
-    "note": "No month or year of the last period. Women without a period in the past year give their age at the last period, in whole years.",
+    "note": "Same question; top-coded: 19 or under, 60 or older.",
     "variables": "RHQ060"
    },
    "2017-2018": {
     "status": "recoded",
-    "note": "No month or year of the last period. Women without a period in the past year give their age at the last period, in whole years.",
+    "note": "Same question; top-coded: 19 or under, 60 or older.",
     "variables": "RHQ060"
    },
    "2017-March 2020 (pre-pandemic)": {
     "status": "recoded",
-    "note": "No month or year of the last period. Women without a period in the past year give their age at the last period, in whole years.",
+    "note": "Same question; top-coded: 19 or under, 60 or older.",
     "variables": "RHQ060"
    },
    "August 2021-August 2023": {
     "status": "recoded",
-    "note": "No month or year of the last period. Women without a period in the past year give their age at the last period, in whole years.",
+    "note": "Same question; top-coded: 19 or under, 60 or older.",
     "variables": "RHQ060"
    }
   },
@@ -1217,62 +1280,62 @@
   "mcde-k07": {
    "1999-2000": {
     "status": "recoded",
-    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "note": "Given whenever bleeding cannot show menopausal status: age 56 or older. Smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
     "variables": ""
    },
    "2001-2002": {
     "status": "recoded",
-    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "note": "Given whenever bleeding cannot show menopausal status: age 56 or older. Smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
     "variables": ""
    },
    "2003-2004": {
     "status": "recoded",
-    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "note": "Given whenever bleeding cannot show menopausal status: age 56 or older. Smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
     "variables": ""
    },
    "2005-2006": {
     "status": "recoded",
-    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "note": "Given whenever bleeding cannot show menopausal status: age 56 or older. Smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
     "variables": ""
    },
    "2007-2008": {
     "status": "recoded",
-    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "note": "Given whenever bleeding cannot show menopausal status: age 56 or older. Smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
     "variables": ""
    },
    "2009-2010": {
     "status": "recoded",
-    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "note": "Given whenever bleeding cannot show menopausal status: age 56 or older. Smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
     "variables": ""
    },
    "2011-2012": {
     "status": "recoded",
-    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "note": "Given whenever bleeding cannot show menopausal status: age 56 or older. Smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
     "variables": ""
    },
    "2013-2014": {
     "status": "recoded",
-    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "note": "Given whenever bleeding cannot show menopausal status: age 56 or older. Smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
     "variables": ""
    },
    "2015-2016": {
     "status": "recoded",
-    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "note": "Given whenever bleeding cannot show menopausal status: age 56 or older. Smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
     "variables": ""
    },
    "2017-2018": {
     "status": "recoded",
-    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "note": "Given whenever bleeding cannot show menopausal status: age 56 or older. Smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
     "variables": ""
    },
    "2017-March 2020 (pre-pandemic)": {
     "status": "recoded",
-    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "note": "Given whenever bleeding cannot show menopausal status: age 56 or older. Smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
     "variables": ""
    },
    "August 2021-August 2023": {
     "status": "recoded",
-    "note": "Age 56 or older; smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
+    "note": "Given whenever bleeding cannot show menopausal status: age 56 or older. Smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.",
     "variables": ""
    }
   }

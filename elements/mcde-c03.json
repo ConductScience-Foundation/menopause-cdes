@@ -1,6 +1,6 @@
 {
   "id": "mcde-c03",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "tier": "core",
   "module": "core",
   "domain": "menstrual-history",
@@ -42,7 +42,7 @@
       "status": "cc-by-4.0",
       "terms_url": "https://creativecommons.org/licenses/by/4.0/"
     },
-    "note": "Asks for month and year where NHANES RHQ060 asks age at last period, so time since menopause can be worked out."
+    "note": "Asks for month and year where NHANES RHQ060 asks age at last period, so time since menopause can be worked out. When the month and year are not known, mcde-c22 asks the age instead."
   },
   "survey_module": true,
   "rfi_topics": [

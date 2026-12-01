@@ -27,9 +27,9 @@ LABELS = [c[0] for c in CYCLES]
 EARLY, MID = LABELS[:2], LABELS[2:7]  # 1999-2002; 2003-2012
 TOPCODED = LABELS[8:]  # 2015-2016 on: ages 19 and 60 mean "19 or under" and "60 or older"
 
-# Elements in the file, in order. c01 and c03 are calendar months, which NHANES does not release: `age` and
-# `age_at_last_period` carry what it does release, and the calculator uses them.
-ELEMENTS = ["mcde-c02", "mcde-c04", "mcde-c05", "mcde-c06", "mcde-c07", "mcde-c07a", "mcde-c08", "mcde-c08a",
+# Elements in the file, in order. c01 and c03 are calendar months, which NHANES does not release: `age` carries the
+# age in whole years and c22 the age at the last period, and the calculator uses them.
+ELEMENTS = ["mcde-c02", "mcde-c22", "mcde-c04", "mcde-c05", "mcde-c06", "mcde-c07", "mcde-c07a", "mcde-c08", "mcde-c08a",
             "mcde-c09", "mcde-c10", "mcde-c11", "mcde-c20", "mcde-c21"]
 COMPUTED = ["mcde-k01", "mcde-k01a", "mcde-k02", "mcde-k03", "mcde-k04", "mcde-k07"]
 
@@ -51,11 +51,13 @@ def coverage():
     put("mcde-c02", EARLY, "recoded", "Asks about regular periods; a period in the past year is read from when the "
         "last period was.", "RHQ030, RHQ050")
     put("mcde-c02", LABELS[2:], "same", "At least one period in the past 12 months.", "RHQ031")
-    put("mcde-c03", LABELS, "recoded", "No month or year of the last period. Women without a period in the past "
-        "year give their age at the last period, in whole years.", "RHQ060")
-    put("mcde-c03", EARLY + MID[:2], "recoded", "No month or year of the last period: days since it for periods in "
-        "the past 2 months, and age at the last period, in whole years, for women without one in the past year.",
-        "RHD080, RHQ060")
+    put("mcde-c03", LABELS, "missing", "No month or year of the last period. Women without a period in the past "
+        "year give their age at it instead (c22).")
+    put("mcde-c03", EARLY + MID[:2], "missing", "No month or year of the last period: days since it for periods in "
+        "the past 2 months only. Women without a period in the past year give their age at it instead (c22).",
+        "RHD080")
+    put("mcde-c22", LABELS[:8], "same", "Same question, asked of women without a period in the past year.", "RHQ060")
+    put("mcde-c22", TOPCODED, "recoded", "Same question; top-coded: 19 or under, 60 or older.", "RHQ060")
     for el in ("mcde-c04", "mcde-c05", "mcde-c11"):
         put(el, LABELS, "missing", "Never asked.")
     put("mcde-c06", EARLY, "recoded", "One reason only, and no hysterectomy answer; \"periods usually irregular\" "
@@ -104,8 +106,8 @@ def coverage():
         "ages.")
     put("mcde-k03", LABELS, "recoded", "Age at the last period, or at removal of both ovaries, in whole years.")
     put("mcde-k04", LABELS, "recoded", "Age now minus age at menopause, in whole years.")
-    put("mcde-k07", LABELS, "recoded", "Age 56 or older; smoking is not read here, so the Nurses' Health Study's "
-        "54 for current smokers is not used.")
+    put("mcde-k07", LABELS, "recoded", "Given whenever bleeding cannot show menopausal status: age 56 or older. "
+        "Smoking is not read here, so the Nurses' Health Study's 54 for current smokers is not used.")
     return c
 
 
@@ -146,6 +148,7 @@ def harmonize(label, demo, rhq):
     else:
         v["mcde-c06"] = d.RHD043.map({1: "9", 2: "9", 3: "2", 7: "1", 9: "10", 99: "99"})
 
+    v["mcde-c22"] = age(d.RHQ060)
     v["mcde-c07"] = hyst
     v["mcde-c07a"] = age(g("RHQ290").fillna(g("RHQ291"))).where(hyst == 1)
 
@@ -190,7 +193,7 @@ def harmonize(label, demo, rhq):
         status = cov[el][label]["status"]
         flag[el] = v[el].notna().map({True: status, False: "missing"})
     # Per-value exceptions: only a top code is a recode; ovaries "both" and "don't know" carry over unchanged.
-    for el in ("mcde-c07a", "mcde-c08a"):
+    for el in ("mcde-c07a", "mcde-c08a", "mcde-c22"):
         if label in TOPCODED:
             flag[el] = flag[el].mask(v[el].notna() & ~v[el].isin([19, 60]), "same")
     if label not in span("1999-2000", "2005-2006"):
@@ -204,7 +207,6 @@ def harmonize(label, demo, rhq):
         "weight_mec_4yr": g("WTMEC4YR").round(4),
         "SDMVSTRA": d.SDMVSTRA.astype(int),
         "SDMVPSU": d.SDMVPSU.astype(int),
-        "age_at_last_period": age(d.RHQ060),
     })
     for el in ELEMENTS:
         out[el] = v[el]
@@ -214,7 +216,7 @@ def harmonize(label, demo, rhq):
 
 def computed(rows):
     """Run site/js/stage.js on every row through scripts/pooled/stage_rows.mjs."""
-    keep = ["age", "age_at_last_period"] + ELEMENTS
+    keep = ["age"] + ELEMENTS
     payload = rows[keep].astype(object).where(rows[keep].notna(), None).to_dict("records")
     r = subprocess.run(["node", str(ROOT / "scripts" / "pooled" / "stage_rows.mjs")], input=json.dumps(payload),
                        capture_output=True, text=True, check=True, encoding="utf-8")

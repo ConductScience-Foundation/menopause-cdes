@@ -1,6 +1,6 @@
 {
   "id": "mcde-c20",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "tier": "core",
   "module": "core",
   "domain": "treatments",
@@ -59,7 +59,7 @@
       "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
       "read_on": "2026-12-01"
     },
-    "note": "NHANES asks 'How old {were you/was SP} when {you/she} first started taking pills containing estrogen only?' (RHQ556) and the same for each kind of pill and patch; one question here covers every kind. With the month of the last period, it tells the stage calculator whether therapy began 12 months or more after the final period."
+    "note": "NHANES asks 'How old {were you/was SP} when {you/she} first started taking pills containing estrogen only?' (RHQ556) and the same for each kind of pill and patch; one question here covers every kind. With the last period (its month, or the age at it in mcde-c22), it tells the stage calculator whether therapy began 12 months or more after the final period. No stop age is asked: this age plus total years of use (mcde-s93) gives only the earliest the therapy could have stopped, because use may have paused, so it cannot show that therapy ended before the last period."
   },
   "rfi_topics": [
     "priority-domains",

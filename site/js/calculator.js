@@ -1,8 +1,9 @@
 import { data, esc, fail } from "./site.js";
 import { stage } from "./stage.js";
 
-const IDS = ["mcde-c01", "mcde-c02", "mcde-c03", "mcde-c04", "mcde-c05", "mcde-c06", "mcde-c07", "mcde-c07a", "mcde-c08",
-  "mcde-c08a", "mcde-c09", "mcde-c20", "mcde-c21"];
+// Display order: c22 (age at the last period) follows c03, which it stands in for; smoking sets the age convention.
+const IDS = ["mcde-c01", "mcde-c02", "mcde-c03", "mcde-c22", "mcde-c04", "mcde-c05", "mcde-c06", "mcde-c07", "mcde-c07a",
+  "mcde-c08", "mcde-c08a", "mcde-c09", "mcde-c10", "mcde-c20", "mcde-c21", "mcde-s65", "mcde-s66"];
 const form = document.getElementById("calc");
 const out = document.getElementById("result");
 const now = new Date();
@@ -35,7 +36,8 @@ function read(e) {
 
 function test(c, answers) {
   const v = answers[c.q];
-  if (c.op === "answered") return v !== undefined && !(Array.isArray(v) && !v.length);
+  const given = v !== undefined && !(Array.isArray(v) && !v.length);
+  if (c.op === "answered" || c.op === "unanswered") return given === (c.op === "answered");
   if (Array.isArray(v)) return c.op === "=" && v.includes(c.value);
   if (v === undefined) return false;
   return { "=": v === c.value, ">=": v >= c.value, "<=": v <= c.value, ">": v > c.value, "<": v < c.value }[c.op];
