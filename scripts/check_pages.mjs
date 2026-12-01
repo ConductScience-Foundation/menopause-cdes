@@ -134,7 +134,7 @@ const AUDIT = `(() => {
 
 const pages = ["index.html", "browse.html", "browse.html?tier=core", "element.html?id=mcde-c02", "element.html?id=mcde-k01",
   "element.html?id=mcde-s37", "element.html?id=mcde-s50", "element.html?id=mcde-x13", "element.html?id=nope",
-  "calculator.html", "downloads.html", "about.html"];
+  "calculator.html", "downloads.html", "about.html", "check/"];
 const skipped = [];
 for (const o of OPTIONAL) (fs.existsSync(path.join(SITE, o, "index.html")) ? pages.push(o) : skipped.push(o));
 

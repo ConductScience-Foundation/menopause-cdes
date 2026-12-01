@@ -1,0 +1,45 @@
+[
+ {
+  "file": "site/check/examples/mesa-exam1-main.data_dict.xml",
+  "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000209/phs000209.v13.p3/pheno_variable_summaries/phs000209.v13.pht001116.v10.MESA_Exam1Main.data_dict.xml",
+  "retrieved": "2026-11-30",
+  "sha256": "0d955cf35a9cf2c9e32a3c1eb586242a42316fb4dcadb96946069b0fc44adb7d"
+ },
+ {
+  "file": "scripts/check_study/data/aric-hhxb.data_dict.xml",
+  "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000280/phs000280.v9.p3/pheno_variable_summaries/phs000280.v9.pht004103.v4.HHXB.data_dict.xml",
+  "retrieved": "2026-11-30",
+  "sha256": "fdc8c61946045b2de89db09615a83538202edc309890b8a91aeaf3389eaf4d57"
+ },
+ {
+  "file": "scripts/check_study/data/aric-rhxa.data_dict.xml",
+  "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000280/phs000280.v9.p3/pheno_variable_summaries/phs000280.v9.pht004151.v4.RHXA.data_dict.xml",
+  "retrieved": "2026-11-30",
+  "sha256": "6baa1e6fed34ab8cd71d49d5255b6e2058b916f7a08b7e279f1693e4ccfe8c33"
+ },
+ {
+  "file": "scripts/check_study/data/aric-geneva-subject-phenotypes.data_dict.xml",
+  "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000280/phs000280.v9.p3/pheno_variable_summaries/phs000280.v9.pht000114.v5.GENEVA_ARIC_Subject_Phenotypes.data_dict.xml",
+  "retrieved": "2026-11-30",
+  "sha256": "8e9b09099e615fbcbe84aa1be2a6cdfc81c9826deda778c40c6f49c1b3f02d19"
+ },
+ {
+  "file": "scripts/check_study/data/jhs-analysis1.data_dict.xml",
+  "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000286/phs000286.v7.p2/pheno_variable_summaries/phs000286.v7.pht008729.v2.analysis1.data_dict.xml",
+  "retrieved": "2026-11-30",
+  "sha256": "49654d8436dbbecfb184f360a80ff96e91c28f508b03a9c1eaf6b59439bbf591"
+ },
+ {
+  "file": "scripts/check_study/data/nhanes_mcq_j.json",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm",
+  "retrieved": "2026-11-30",
+  "sha256": "46e21d2184592135585af1999e603ce47b5685abbeb828858bb429fbe6f8ae44"
+ },
+ {
+  "file": "site/check/examples/nhanes-2017-2018-rhq_j.csv",
+  "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/RHQ_J.htm",
+  "retrieved": "2026-11-30",
+  "sha256": "ff09bd30160388cc43e5d3837fab274b3808afce649565a24f9dee44d0bbf943",
+  "note": "Written from evidence/crosswalk/nhanes_rhq_variables.json"
+ }
+]

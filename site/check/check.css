@@ -1,0 +1,25 @@
+/* Check your study page; tokens and shared components come from ../styles.css. */
+.drop { margin: 24px 0; }
+.drop h2 { margin-top: 0; }
+.drop.over { outline: 3px dashed var(--link); outline-offset: 4px; }
+.page input[type="file"] {
+  min-height: 44px; width: 100%; max-width: 32rem; padding: 0; font: 15px var(--font); color: var(--ink);
+}
+.page input[type="file"]::file-selector-button {
+  min-height: 44px; margin-right: 12px; padding: 0 20px; border-radius: 999px; border: 1px solid var(--link);
+  background: var(--link); color: var(--link-ink); font: 600 15px var(--font); cursor: pointer;
+}
+.examples-h { margin: 8px 0 0; font-weight: 600; }
+.out h2:focus { outline: none; }
+.summary { margin: 16px 0; }
+.summary p:last-child { margin: 0; }
+.tag.st-same { color: var(--supplemental); }
+.tag.st-different { color: var(--exploratory); }
+.tag.st-missing { color: var(--muted); }
+.check-list .vars { list-style: none; padding: 0; margin: 4px 0 0; }
+.check-list .vars li { border: 0; padding: 0; }
+.check-list .var { margin: 4px 0; overflow-wrap: anywhere; }
+.check-list details { margin: 0 0 8px; }
+.check-list .table-wrap { margin: 4px 0 8px; }
+.check-list table { font-size: 14px; }
+.drop .btn, .out .btn { line-height: 1.3; padding: 8px 20px; text-align: center; }
