@@ -107,9 +107,8 @@ function render(d, e) {
 
   if (e.rodent?.length) {
     body += `<h2>Rodent twin</h2>` + e.rodent.map((r) => `<div class="card" style="margin:16px 0">
-      <h3>${esc(r.measure)} <span class="tag tag-plain">${r.status === "live" ? "Tool available" : "Future"}</span></h3>
+      <h3>${esc(r.measure)}</h3>
       <dl class="kv"><dt>Model</dt><dd>${esc(r.model)}</dd><dt>How collected</dt><dd>${esc(r.how)}</dd>
-      ${r.tool ? `<dt>Tool</dt><dd>${esc(r.tool)}</dd>` : ""}
       <dt>References</dt><dd>${r.references.map(pubmed).join("<br>")}</dd></dl></div>`).join("");
   }
   if (e.crosswalk?.length) body += `<h2>How public studies record it</h2>${crosswalk(e.crosswalk)}<p class="small"><a href="evidence/">More on the evidence page</a></p>`;
