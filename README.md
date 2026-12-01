@@ -3,7 +3,7 @@
 A working first draft of menopause common data elements: standard questions with fixed allowed answers, so studies,
 clinics and health systems record menopause the same way and their data can be combined.
 
-Version 0.4.0. Status: working draft for comment. Nothing here is validated for clinical use.
+Version 0.4.1. Status: working draft for comment. Nothing here is validated for clinical use.
 
 Browse it: https://conductscience-foundation.github.io/menopause-cdes/
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.1, 2026-12-01
+
+- Check a study: weak matches sit under "Show weak matches" and no longer appear by default. Matching weighs words
+  about periods, menopause, the uterus, ovaries and hormones more, and an age element needs an age word. Scored once on
+  a fresh set of 6 public dbGaP data dictionaries from 5 studies it had never seen: 4 of 4 known matches found, none
+  wrong (a small set). The earlier held-out test (182 of 205 found, 3.7% wrong) stays in `site/check/accuracy.json`.
+
 ## 0.4.0, 2026-12-01
 
 - NIH topics (`coverage/notice-concepts.json`, `site/coverage.html`): all 234 concepts named in NOT-OD-26-111's

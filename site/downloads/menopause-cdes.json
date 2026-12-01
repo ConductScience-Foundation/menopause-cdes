@@ -1,6 +1,6 @@
 {
  "name": "Open menopause data elements",
- "version": "0.4.0",
+ "version": "0.4.1",
  "license": "Data and text CC BY 4.0; code Apache-2.0; LOINC, SNOMED CT and UMLS under their own terms (LICENSES/THIRD-PARTY.md)",
  "rfi": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-111.html",
  "tiers": [

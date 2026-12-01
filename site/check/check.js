@@ -24,11 +24,12 @@ let last = null;
 
 ready.then(([d, , acc]) => {
   document.querySelectorAll("[data-version]").forEach((el) => (el.textContent = d.version));
-  const h = acc.heldout, f = acc.fresh_set;
-  $("accuracy").textContent = `On ${f.files} public dbGaP data dictionaries from ${new Set(f.studies).size} studies it was never ` +
-    `tuned on, counting only the matches shown by default, it found ${h.found} of ${h.known_matches} known matches ` +
-    `(${pct(h.recall)}), and ${h.wrong} of its ${h.suggestions} suggestions were wrong (${pct(h.wrong / (h.suggestions || 1))}). ` +
-    `The target is at least 90% found and at most 10% wrong.`;
+  const h = acc.heldout, f = acc.fresh_set, r2 = acc.history.find((r) => r.run === 2);
+  // Run 2 is the large held-out test; run 3 (the current matcher) was scored on a small fresh set.
+  $("accuracy").textContent = `Tested on data it was not tuned on: ${Math.round(r2.recall * r2.known_matches)} of ` +
+    `${r2.known_matches} known matches found (${pct(r2.recall)}), ${pct(1 - r2.precision)} of suggestions wrong. After a ` +
+    `last tuning round, on ${f.files} new dbGaP data dictionaries from ${new Set(f.studies).size} more studies, it found ` +
+    `${h.found} of ${h.known_matches} known matches with ${h.wrong} wrong, a small set. Details: accuracy.json.`;
 }).catch((err) => show(`<div class="note"><p>${esc(err.message)}. Reload the page to try again.</p></div>`));
 
 function show(html) { $("out").innerHTML = html; }
