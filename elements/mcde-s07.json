@@ -1,0 +1,63 @@
+{
+  "id": "mcde-s07",
+  "tier": "supplemental",
+  "module": "reproductive-history",
+  "domain": "reproductive-history",
+  "label": "Pregnancy complications",
+  "question": "During or after any pregnancy, did a doctor or other health professional tell you that you had any of these? Choose all that apply.",
+  "type": "multiple",
+  "answers": [
+    {
+      "value": 0,
+      "label": "None of these",
+      "exclusive": true
+    },
+    {
+      "value": 1,
+      "label": "Diabetes during pregnancy (gestational diabetes)"
+    },
+    {
+      "value": 2,
+      "label": "High blood pressure during pregnancy"
+    },
+    {
+      "value": 3,
+      "label": "Preeclampsia or eclampsia"
+    },
+    {
+      "value": 4,
+      "label": "A baby born more than 3 weeks early (preterm birth)"
+    },
+    {
+      "value": 5,
+      "label": "Other"
+    },
+    {
+      "value": 99,
+      "label": "Don't know",
+      "exclusive": true
+    }
+  ],
+  "show_if": {
+    "q": "mcde-s02",
+    "op": "=",
+    "value": 1
+  },
+  "collect": "once",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "populations"
+  ],
+  "crosswalk": null
+}

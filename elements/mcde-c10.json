@@ -1,0 +1,99 @@
+{
+  "id": "mcde-c10",
+  "tier": "core",
+  "module": "core",
+  "domain": "treatments",
+  "label": "Route of hormone therapy",
+  "question": "How do you take your hormone therapy? Choose all that apply.",
+  "type": "multiple",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Pill by mouth"
+    },
+    {
+      "value": 2,
+      "label": "Skin patch"
+    },
+    {
+      "value": 3,
+      "label": "Gel, cream or spray on the skin"
+    },
+    {
+      "value": 4,
+      "label": "In the vagina: cream, tablet, ring or insert"
+    },
+    {
+      "value": 5,
+      "label": "Injection"
+    },
+    {
+      "value": 6,
+      "label": "Implant or pellet under the skin"
+    },
+    {
+      "value": 7,
+      "label": "Other"
+    },
+    {
+      "value": 99,
+      "label": "Don't know",
+      "exclusive": true
+    }
+  ],
+  "show_if": {
+    "any": [
+      {
+        "q": "mcde-c09",
+        "op": "=",
+        "value": 1
+      },
+      {
+        "q": "mcde-c09",
+        "op": "=",
+        "value": 2
+      },
+      {
+        "q": "mcde-c09",
+        "op": "=",
+        "value": 3
+      },
+      {
+        "q": "mcde-c09",
+        "op": "=",
+        "value": 4
+      }
+    ]
+  },
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "rodent": [
+    {
+      "measure": "Estradiol replacement dose, route and schedule",
+      "model": "OVX rats or mice given 17-beta-estradiol",
+      "how": "Dose, route (pellet, capsule, injection, drinking water) and dates recorded per animal",
+      "tool": "ConductColony records dosing as procedures",
+      "status": "live",
+      "references": [
+        {
+          "pmid": "22710371",
+          "cite": "Ström JO, J Vis Exp, 2012"
+        }
+      ]
+    }
+  ],
+  "crosswalk": null
+}

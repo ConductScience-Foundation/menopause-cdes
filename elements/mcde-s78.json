@@ -1,0 +1,38 @@
+{
+  "id": "mcde-s78",
+  "tier": "supplemental",
+  "module": "hormone-tests",
+  "domain": "biomarkers",
+  "label": "Anti-Müllerian hormone (AMH)",
+  "question": "Anti-Müllerian hormone (AMH) in serum or plasma",
+  "type": "decimal",
+  "unit": {
+    "ucum": "ng/mL",
+    "label": "ng/mL"
+  },
+  "min": 0,
+  "max": 50,
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "22343510",
+      "cite": "Harlow SD, Menopause, 2012"
+    }
+  ],
+  "crosswalk": null
+}

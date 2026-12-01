@@ -1,0 +1,61 @@
+{
+  "id": "mcde-c12",
+  "tier": "core",
+  "module": "core",
+  "domain": "symptoms",
+  "label": "Hot flashes or night sweats per day",
+  "question": "In the past 2 weeks, on a typical day, how many hot flashes or night sweats did you have?",
+  "help": "A hot flash is a sudden feeling of heat, often with sweating or flushing. Enter 0 if none.",
+  "type": "integer",
+  "unit": {
+    "ucum": "/d",
+    "label": "per day"
+  },
+  "min": 0,
+  "max": 50,
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "33906204",
+      "cite": "Lensen S, Menopause, 2021"
+    },
+    {
+      "pmid": "38688464",
+      "cite": "Lensen S, Menopause, 2024"
+    }
+  ],
+  "rodent": [
+    {
+      "measure": "Tail skin temperature rise, an analog of hot flashes",
+      "model": "OVX rats",
+      "how": "Tail skin temperature by thermistor or telemetry, often with estradiol replacement as a contrast",
+      "status": "future",
+      "references": [
+        {
+          "pmid": "10749773",
+          "cite": "Kobayashi T, Am J Physiol Regul Integr Comp Physiol, 2000"
+        },
+        {
+          "pmid": "20861232",
+          "cite": "Williams H, Endocrinology, 2010"
+        }
+      ]
+    }
+  ],
+  "crosswalk": null
+}

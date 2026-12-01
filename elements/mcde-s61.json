@@ -1,0 +1,32 @@
+{
+  "id": "mcde-s61",
+  "tier": "supplemental",
+  "module": "body-heart-bone",
+  "domain": "outcomes",
+  "label": "Hemoglobin A1c",
+  "question": "Hemoglobin A1c",
+  "type": "decimal",
+  "unit": {
+    "ucum": "%",
+    "label": "%"
+  },
+  "min": 3,
+  "max": 20,
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "crosswalk": null
+}

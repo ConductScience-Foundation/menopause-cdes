@@ -1,0 +1,55 @@
+{
+  "id": "mcde-x02",
+  "tier": "exploratory",
+  "module": "daily-check-in",
+  "domain": "symptoms",
+  "label": "Worst hot flash, past 24 hours",
+  "question": "In the past 24 hours, how strong was your worst hot flash or night sweat?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 0,
+      "label": "I had none"
+    },
+    {
+      "value": 1,
+      "label": "Mild: warmth without sweating"
+    },
+    {
+      "value": 2,
+      "label": "Moderate: warmth with sweating, I kept doing what I was doing"
+    },
+    {
+      "value": 3,
+      "label": "Severe: warmth with sweating that made me stop what I was doing"
+    }
+  ],
+  "collect": "daily",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "implementation",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "33906204",
+      "cite": "Lensen S, Menopause, 2021"
+    },
+    {
+      "pmid": "38688464",
+      "cite": "Lensen S, Menopause, 2024"
+    }
+  ],
+  "crosswalk": null
+}

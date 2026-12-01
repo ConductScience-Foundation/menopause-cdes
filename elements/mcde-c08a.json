@@ -1,0 +1,44 @@
+{
+  "id": "mcde-c08a",
+  "tier": "core",
+  "module": "core",
+  "domain": "reproductive-history",
+  "label": "Age when last ovary removed",
+  "question": "How old were you when you had your ovaries removed or last ovary removed if removed at different times?",
+  "type": "integer",
+  "unit": {
+    "ucum": "a",
+    "label": "years"
+  },
+  "min": 10,
+  "max": 90,
+  "show_if": {
+    "q": "mcde-c08",
+    "op": "=",
+    "value": 2
+  },
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "verbatim",
+    "name": "NHANES August 2021-August 2023, Reproductive Health (RHQ_L)",
+    "item": "RHQ332",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm",
+    "read_on": "2026-11-30",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-11-30"
+    },
+    "note": "{you/SP} resolved."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations"
+  ],
+  "crosswalk": null
+}

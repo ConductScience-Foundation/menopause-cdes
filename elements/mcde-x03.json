@@ -1,0 +1,59 @@
+{
+  "id": "mcde-x03",
+  "tier": "exploratory",
+  "module": "daily-check-in",
+  "domain": "symptoms",
+  "label": "Bother from hot flashes today",
+  "question": "Today, how much did hot flashes or night sweats bother you?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 0,
+      "label": "Not at all"
+    },
+    {
+      "value": 1,
+      "label": "A little bit"
+    },
+    {
+      "value": 2,
+      "label": "Somewhat"
+    },
+    {
+      "value": 3,
+      "label": "Quite a bit"
+    },
+    {
+      "value": 4,
+      "label": "Very much"
+    }
+  ],
+  "collect": "daily",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "implementation",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "33906204",
+      "cite": "Lensen S, Menopause, 2021"
+    },
+    {
+      "pmid": "38688464",
+      "cite": "Lensen S, Menopause, 2024"
+    }
+  ],
+  "crosswalk": null
+}

@@ -1,0 +1,71 @@
+{
+  "id": "mcde-x05",
+  "tier": "exploratory",
+  "module": "daily-check-in",
+  "domain": "symptoms",
+  "label": "Trouble concentrating today",
+  "question": "Today, how much trouble did you have concentrating or remembering things?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 0,
+      "label": "Not at all"
+    },
+    {
+      "value": 1,
+      "label": "A little bit"
+    },
+    {
+      "value": 2,
+      "label": "Somewhat"
+    },
+    {
+      "value": 3,
+      "label": "Quite a bit"
+    },
+    {
+      "value": 4,
+      "label": "Very much"
+    }
+  ],
+  "collect": "daily",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "implementation"
+  ],
+  "rodent": [
+    {
+      "measure": "Spatial and recognition memory",
+      "model": "OVX or VCD females with intact controls",
+      "how": "Water maze, Y maze and novel object recognition",
+      "tool": "Maze Engineers apparatus for each test",
+      "status": "live",
+      "references": [
+        {
+          "pmid": "17406317",
+          "cite": "Vorhees CV, Nat Protoc, 2006"
+        },
+        {
+          "pmid": "30535688",
+          "cite": "Kraeuter AK, Methods Mol Biol, 2019"
+        },
+        {
+          "pmid": "24263092",
+          "cite": "Leger M, Nat Protoc, 2013"
+        }
+      ]
+    }
+  ],
+  "crosswalk": null
+}

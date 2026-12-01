@@ -1,0 +1,51 @@
+{
+  "id": "mcde-s85",
+  "tier": "supplemental",
+  "module": "breast-cancer-risk",
+  "domain": "breast-cancer-risk",
+  "label": "Breast density on most recent mammogram",
+  "question": "What did your most recent mammogram report say about breast density?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Almost entirely fatty"
+    },
+    {
+      "value": 2,
+      "label": "Scattered areas of fibroglandular density"
+    },
+    {
+      "value": 3,
+      "label": "Heterogeneously dense"
+    },
+    {
+      "value": 4,
+      "label": "Extremely dense"
+    },
+    {
+      "value": 0,
+      "label": "I have never had a mammogram"
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    }
+  ],
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "crosswalk": null
+}

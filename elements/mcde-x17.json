@@ -1,0 +1,33 @@
+{
+  "id": "mcde-x17",
+  "tier": "exploratory",
+  "module": "emerging-biomarkers",
+  "domain": "biomarkers",
+  "label": "Mean glucose (continuous glucose monitor)",
+  "question": "Mean glucose over the monitoring period, from a continuous glucose monitor",
+  "type": "decimal",
+  "unit": {
+    "ucum": "mg/dL",
+    "label": "mg/dL"
+  },
+  "min": 20,
+  "max": 600,
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "implementation"
+  ],
+  "crosswalk": null
+}

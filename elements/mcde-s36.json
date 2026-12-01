@@ -1,0 +1,78 @@
+{
+  "id": "mcde-s36",
+  "tier": "supplemental",
+  "module": "symptom-detail",
+  "domain": "patient-reported-outcomes",
+  "label": "Most bothersome symptom",
+  "question": "Which one symptom bothers you most right now?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Hot flashes or night sweats"
+    },
+    {
+      "value": 2,
+      "label": "Trouble sleeping"
+    },
+    {
+      "value": 3,
+      "label": "Vaginal dryness or discomfort"
+    },
+    {
+      "value": 4,
+      "label": "Pain with sex"
+    },
+    {
+      "value": 5,
+      "label": "Urinary symptoms"
+    },
+    {
+      "value": 6,
+      "label": "Mood, anxiety or irritability"
+    },
+    {
+      "value": 7,
+      "label": "Trouble concentrating or remembering"
+    },
+    {
+      "value": 8,
+      "label": "Joint or muscle pain"
+    },
+    {
+      "value": 9,
+      "label": "Tiredness"
+    },
+    {
+      "value": 10,
+      "label": "Something else"
+    },
+    {
+      "value": 0,
+      "label": "No symptoms bother me"
+    }
+  ],
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "38743907",
+      "cite": "Paramanandam VS, Menopause, 2024"
+    }
+  ],
+  "crosswalk": null
+}

@@ -1,0 +1,42 @@
+{
+  "id": "mcde-s06",
+  "tier": "supplemental",
+  "module": "reproductive-history",
+  "domain": "reproductive-history",
+  "label": "Age at first birth",
+  "question": "How old were you when you first gave birth?",
+  "type": "integer",
+  "unit": {
+    "ucum": "a",
+    "label": "years"
+  },
+  "min": 10,
+  "max": 60,
+  "show_if": {
+    "q": "mcde-s04",
+    "op": ">=",
+    "value": 1
+  },
+  "collect": "once",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "adapted",
+    "name": "PhenX Toolkit protocol 70501, Ovulation History",
+    "item": "Age at first birth",
+    "url": "https://phenxtoolkit.org/protocols/view/70501",
+    "read_on": "2026-11-30",
+    "license": {
+      "status": "free-use-stated",
+      "terms_url": "https://phenxtoolkit.org/protocols/view/70501",
+      "quote": "This protocol is freely available; permission not required for use.",
+      "read_on": "2026-11-30"
+    },
+    "note": "Turned from a label into a question."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "crosswalk": null
+}

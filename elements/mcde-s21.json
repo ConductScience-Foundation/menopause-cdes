@@ -1,0 +1,47 @@
+{
+  "id": "mcde-s21",
+  "tier": "supplemental",
+  "module": "symptom-detail",
+  "domain": "symptoms",
+  "label": "Bother from joint or muscle pain",
+  "question": "In the past 2 weeks, how much has joint or muscle pain bothered you?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 0,
+      "label": "Not at all"
+    },
+    {
+      "value": 1,
+      "label": "A little bit"
+    },
+    {
+      "value": 2,
+      "label": "Somewhat"
+    },
+    {
+      "value": 3,
+      "label": "Quite a bit"
+    },
+    {
+      "value": 4,
+      "label": "Very much"
+    }
+  ],
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "crosswalk": null
+}

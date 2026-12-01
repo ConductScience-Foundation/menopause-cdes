@@ -1,0 +1,69 @@
+{
+  "id": "mcde-c02",
+  "tier": "core",
+  "module": "core",
+  "domain": "menstrual-history",
+  "label": "Any period in the past 12 months",
+  "question": "Have you had at least one menstrual period in the past 12 months?",
+  "help": "Please do not include bleedings caused by medical conditions, hormone therapy, or surgeries.",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Yes"
+    },
+    {
+      "value": 0,
+      "label": "No"
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    }
+  ],
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "verbatim",
+    "name": "NHANES August 2021-August 2023, Reproductive Health (RHQ_L)",
+    "item": "RHQ031",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm",
+    "read_on": "2026-11-30",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-11-30"
+    },
+    "note": "Respondent fill {you/SP} resolved to the self-report form."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "rodent": [
+    {
+      "measure": "Estrous cycle stage and regularity",
+      "model": "Intact females; VCD (4-vinylcyclohexene diepoxide) model for the transition to ovarian failure",
+      "how": "Daily vaginal cytology (lavage or smear, stained and staged)",
+      "status": "future",
+      "references": [
+        {
+          "pmid": "22514749",
+          "cite": "Byers SL, PLoS One, 2012"
+        },
+        {
+          "pmid": "25739587",
+          "cite": "Cora MC, Toxicol Pathol, 2015"
+        },
+        {
+          "pmid": "27252160",
+          "cite": "Brooks HL, Physiology (Bethesda), 2016"
+        }
+      ]
+    }
+  ],
+  "crosswalk": null
+}

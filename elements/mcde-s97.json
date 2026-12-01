@@ -1,0 +1,62 @@
+{
+  "id": "mcde-s97",
+  "tier": "supplemental",
+  "module": "treatment-detail",
+  "domain": "treatments",
+  "label": "Satisfaction with menopause treatment",
+  "question": "How satisfied are you with your current treatment for menopause symptoms?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Very satisfied"
+    },
+    {
+      "value": 2,
+      "label": "Satisfied"
+    },
+    {
+      "value": 3,
+      "label": "Neither satisfied nor dissatisfied"
+    },
+    {
+      "value": 4,
+      "label": "Dissatisfied"
+    },
+    {
+      "value": 5,
+      "label": "Very dissatisfied"
+    },
+    {
+      "value": 98,
+      "label": "I am not using any treatment"
+    }
+  ],
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "33906204",
+      "cite": "Lensen S, Menopause, 2021"
+    },
+    {
+      "pmid": "38688464",
+      "cite": "Lensen S, Menopause, 2024"
+    }
+  ],
+  "crosswalk": null
+}

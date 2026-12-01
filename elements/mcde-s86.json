@@ -1,0 +1,41 @@
+{
+  "id": "mcde-s86",
+  "tier": "supplemental",
+  "module": "breast-cancer-risk",
+  "domain": "breast-cancer-risk",
+  "label": "First-degree relatives with breast cancer",
+  "question": "How many of your first-degree relatives (mother, sisters, daughters) have had breast cancer?",
+  "type": "integer",
+  "unit": {
+    "ucum": "{#}",
+    "label": "relatives"
+  },
+  "min": 0,
+  "max": 20,
+  "collect": "yearly",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "references": [
+    {
+      "pmid": "2593165",
+      "cite": "Gail MH, J Natl Cancer Inst, 1989"
+    },
+    {
+      "pmid": "15057881",
+      "cite": "Tyrer J, Stat Med, 2004"
+    }
+  ],
+  "crosswalk": null
+}

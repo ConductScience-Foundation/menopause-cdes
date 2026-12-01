@@ -1,0 +1,69 @@
+{
+  "id": "mcde-c11",
+  "tier": "core",
+  "module": "core",
+  "domain": "treatments",
+  "label": "Current non-hormonal treatment for menopause symptoms",
+  "question": "In the past month, have you used any of these for menopause symptoms? Choose all that apply.",
+  "type": "multiple",
+  "answers": [
+    {
+      "value": 0,
+      "label": "None of these",
+      "exclusive": true
+    },
+    {
+      "value": 1,
+      "label": "An antidepressant (SSRI or SNRI), for example paroxetine or venlafaxine"
+    },
+    {
+      "value": 2,
+      "label": "Gabapentin"
+    },
+    {
+      "value": 3,
+      "label": "A neurokinin receptor medicine, for example fezolinetant or elinzanetant"
+    },
+    {
+      "value": 4,
+      "label": "Clonidine"
+    },
+    {
+      "value": 5,
+      "label": "Oxybutynin"
+    },
+    {
+      "value": 6,
+      "label": "Vaginal moisturizer or lubricant"
+    },
+    {
+      "value": 7,
+      "label": "A supplement or herbal product, for example black cohosh or soy"
+    },
+    {
+      "value": 8,
+      "label": "Other"
+    },
+    {
+      "value": 99,
+      "label": "Don't know",
+      "exclusive": true
+    }
+  ],
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "crosswalk": null
+}

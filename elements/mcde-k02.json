@@ -1,0 +1,82 @@
+{
+  "id": "mcde-k02",
+  "tier": "core",
+  "module": "core",
+  "domain": "menopausal-status",
+  "label": "Menopause type",
+  "question": "Menopause type",
+  "type": "computed",
+  "result": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Natural"
+    },
+    {
+      "value": 2,
+      "label": "Surgical: both ovaries removed"
+    },
+    {
+      "value": 3,
+      "label": "Medical: periods stopped after chemotherapy, radiation or medicines"
+    },
+    {
+      "value": 4,
+      "label": "Undetermined"
+    },
+    {
+      "value": 5,
+      "label": "Not yet reached"
+    }
+  ],
+  "computed": {
+    "from": [
+      "mcde-c02",
+      "mcde-c03",
+      "mcde-c04",
+      "mcde-c05",
+      "mcde-c06",
+      "mcde-c07",
+      "mcde-c08",
+      "mcde-c09"
+    ],
+    "method": "Stage calculator (site/js/stage.js), STRAW+10 bleeding criteria."
+  },
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "populations",
+    "implementation"
+  ],
+  "rodent": [
+    {
+      "measure": "Removal of both ovaries (ovariectomy, OVX)",
+      "model": "Surgical ovariectomy in rats or mice",
+      "how": "Surgery date, method and animal recorded as a procedure",
+      "tool": "ConductColony records procedures",
+      "status": "live",
+      "references": [
+        {
+          "pmid": "1773131",
+          "cite": "Kalu DN, Bone Miner, 1991"
+        },
+        {
+          "pmid": "22710371",
+          "cite": "Ström JO, J Vis Exp, 2012"
+        }
+      ]
+    }
+  ],
+  "crosswalk": null
+}

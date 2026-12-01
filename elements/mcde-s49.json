@@ -1,0 +1,46 @@
+{
+  "id": "mcde-s49",
+  "tier": "supplemental",
+  "module": "body-heart-bone",
+  "domain": "physiological-changes",
+  "label": "Weight",
+  "question": "Weight",
+  "type": "decimal",
+  "unit": {
+    "ucum": "kg",
+    "label": "kg"
+  },
+  "min": 25,
+  "max": 350,
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "rodent": [
+    {
+      "measure": "Body weight and fat gain after loss of ovarian hormones",
+      "model": "OVX rats and mice",
+      "how": "Weekly body weight; body composition at end of study",
+      "status": "future",
+      "references": [
+        {
+          "pmid": "20067798",
+          "cite": "Witte MM, Gen Comp Endocrinol, 2010"
+        }
+      ]
+    }
+  ],
+  "crosswalk": null
+}

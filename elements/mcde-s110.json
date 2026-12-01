@@ -1,0 +1,65 @@
+{
+  "id": "mcde-s110",
+  "tier": "supplemental",
+  "module": "care-access",
+  "domain": "contextual-factors",
+  "label": "Barriers to menopause care",
+  "question": "What got in the way? Choose all that apply.",
+  "type": "multiple",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Cost"
+    },
+    {
+      "value": 2,
+      "label": "No provider nearby"
+    },
+    {
+      "value": 3,
+      "label": "Could not get an appointment"
+    },
+    {
+      "value": 4,
+      "label": "Provider did not take my symptoms seriously"
+    },
+    {
+      "value": 5,
+      "label": "Transportation"
+    },
+    {
+      "value": 6,
+      "label": "Time off work or caregiving"
+    },
+    {
+      "value": 7,
+      "label": "Did not know where to go"
+    },
+    {
+      "value": 8,
+      "label": "Other"
+    }
+  ],
+  "show_if": {
+    "q": "mcde-s109",
+    "op": "=",
+    "value": 1
+  },
+  "collect": "yearly",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "populations"
+  ],
+  "crosswalk": null
+}

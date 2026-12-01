@@ -1,0 +1,46 @@
+{
+  "id": "mcde-x19",
+  "tier": "exploratory",
+  "module": "emerging-biomarkers",
+  "domain": "biomarkers",
+  "label": "C-terminal telopeptide (CTX)",
+  "question": "Collagen type I C-terminal telopeptide (CTX) in serum or plasma, a bone resorption marker",
+  "type": "decimal",
+  "unit": {
+    "ucum": "pg/mL",
+    "label": "pg/mL"
+  },
+  "min": 0,
+  "max": 5000,
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "rodent": [
+    {
+      "measure": "Bone loss after loss of ovarian hormones",
+      "model": "OVX rat",
+      "how": "Bone mineral density by DXA or micro-CT",
+      "status": "future",
+      "references": [
+        {
+          "pmid": "1773131",
+          "cite": "Kalu DN, Bone Miner, 1991"
+        }
+      ]
+    }
+  ],
+  "crosswalk": null
+}

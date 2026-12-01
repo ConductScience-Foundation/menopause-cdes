@@ -1,0 +1,67 @@
+{
+  "id": "mcde-s113",
+  "tier": "supplemental",
+  "module": "background",
+  "domain": "contextual-factors",
+  "label": "Employment status",
+  "question": "Are you currently...?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Employed for wages"
+    },
+    {
+      "value": 2,
+      "label": "Self-employed"
+    },
+    {
+      "value": 3,
+      "label": "Out of work for 1 year or more"
+    },
+    {
+      "value": 4,
+      "label": "Out of work for less than 1 year"
+    },
+    {
+      "value": 5,
+      "label": "Homemaker"
+    },
+    {
+      "value": 6,
+      "label": "Student"
+    },
+    {
+      "value": 7,
+      "label": "Retired"
+    },
+    {
+      "value": 8,
+      "label": "Unable to work"
+    }
+  ],
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "adapted",
+    "name": "BRFSS 2024 Questionnaire, CDC",
+    "item": "CDEM.13 (EMPLOY1)",
+    "url": "https://www.cdc.gov/brfss/questionnaires/pdf-ques/2024-BRFSS-Questionnaire-508.pdf",
+    "read_on": "2026-11-30",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-11-30"
+    },
+    "note": "Stem 'Are you currently...?' kept; 'A' dropped from Homemaker and Student labels."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations"
+  ],
+  "crosswalk": null
+}

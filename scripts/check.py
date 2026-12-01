@@ -1,0 +1,161 @@
+"""Every check in one command.
+
+    py -3.12 scripts/check.py            (Windows)
+    python3 scripts/check.py             (elsewhere)
+
+Options: --no-pages skips the headless page check; --codes also re-checks every code against UMLS
+(needs MCDE_UMLS_META or MCDE_UMLS_SSH and MCDE_UMLS_META; see scripts/check_codes.py).
+"""
+import hashlib
+import json
+import pathlib
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import mcde  # noqa: E402
+
+ROOT = mcde.ROOT
+
+
+def check_elements(elements):
+    from jsonschema import Draft202012Validator
+
+    schema = json.loads((ROOT / "schema" / "element.schema.json").read_text(encoding="utf-8"))
+    Draft202012Validator.check_schema(schema)
+    validator = Draft202012Validator(schema)
+    errors = []
+    by_id = {}
+    order = {}
+    for i, e in enumerate(elements):
+        for err in validator.iter_errors(mcde.clean(e)):
+            errors.append("%s: schema: %s at %s" % (e["_file"], err.message, "/".join(map(str, err.absolute_path))))
+        if e.get("id") + ".json" != e["_file"]:
+            errors.append("%s: file name does not match id %s" % (e["_file"], e.get("id")))
+        if e["id"] in by_id:
+            errors.append("%s: duplicate id" % e["id"])
+        by_id[e["id"]] = e
+        order[e["id"]] = i
+        tier_letter = mcde.ID_RE.match(e["id"]).group(1)
+        expected = {"c": "core", "k": "core", "s": "supplemental", "x": "exploratory"}[tier_letter]
+        if e["tier"] != expected:
+            errors.append("%s: id letter says %s, tier is %s" % (e["id"], expected, e["tier"]))
+        if tier_letter == "k" and e["type"] != "computed":
+            errors.append("%s: k ids are computed elements" % e["id"])
+        values = [a["value"] for a in e.get("answers", [])]
+        if len(values) != len(set(values)):
+            errors.append("%s: answer values repeat" % e["id"])
+        if e["type"] not in ("single", "multiple", "computed") and "answers" in e:
+            errors.append("%s: %s elements have no answers" % (e["id"], e["type"]))
+        for c in e.get("codes", []) + [c for a in e.get("answers", []) for c in a.get("codes", [])]:
+            if not c.get("verified_in", {}).get("source") or not c["verified_in"].get("date"):
+                errors.append("%s: code %s %s has no verified_in" % (e["id"], c.get("system"), c.get("code")))
+        if e["type"] == "reference" and ("question" in e or "answers" in e or "help" in e):
+            errors.append("%s: reference elements carry no question, help or answers" % e["id"])
+
+    for e in elements:
+        _, conds = mcde.conditions(e.get("show_if"))
+        for c in conds:
+            target = by_id.get(c["q"])
+            if not target:
+                errors.append("%s: show_if refers to unknown %s" % (e["id"], c["q"]))
+                continue
+            if order[c["q"]] >= order[e["id"]]:
+                errors.append("%s: show_if refers to %s, which is not earlier" % (e["id"], c["q"]))
+            if target["module"] != e["module"]:
+                errors.append("%s: show_if refers to %s in another module (REDCap readers drop cross-form rules)" % (e["id"], c["q"]))
+            if target["type"] in ("single", "multiple"):
+                if c["op"] not in ("=", "answered"):
+                    errors.append("%s: show_if uses %s on a choice question" % (e["id"], c["op"]))
+                if c["op"] == "=" and c["value"] not in [a["value"] for a in target["answers"]]:
+                    errors.append("%s: show_if value %s is not an answer of %s" % (e["id"], c["value"], c["q"]))
+            elif target["type"] not in ("integer", "decimal"):
+                if c["op"] != "answered":
+                    errors.append("%s: show_if on a %s question can only test answered" % (e["id"], target["type"]))
+        for src in e.get("computed", {}).get("from", []):
+            if src not in by_id:
+                errors.append("%s: computed from unknown %s" % (e["id"], src))
+    return errors
+
+
+def _norm(text):
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", text.lower())).strip().split()
+
+
+def check_licensed_text(elements):
+    lines = (ROOT / "scripts" / "licensed_shingles.txt").read_text(encoding="utf-8").splitlines()
+    guard = {l.strip() for l in lines if l.strip() and not l.startswith("#")}
+    errors = []
+    for e in elements:
+        texts = [e.get("question", ""), e.get("help", ""), e.get("group", {}).get("stem", "")]
+        texts += [a["label"] for a in e.get("answers", [])]
+        for t in texts:
+            w = _norm(t)
+            for i in range(len(w) - 3):
+                if hashlib.sha256(" ".join(w[i:i + 4]).encode()).hexdigest()[:16] in guard:
+                    errors.append("%s: text matches licensed item wording: %r" % (e["id"], t))
+                    break
+    return errors
+
+
+def check_exports():
+    """Regenerate every export into a temporary folder and compare byte for byte."""
+    build = ROOT / "scripts" / "build.py"
+    if not build.exists():
+        return ["scripts/build.py missing"]
+    tmp = pathlib.Path(tempfile.mkdtemp(prefix="mcde-build-"))
+    try:
+        r = subprocess.run([sys.executable, str(build), "--out", str(tmp)], capture_output=True, text=True)
+        if r.returncode:
+            return ["build failed: " + (r.stderr or r.stdout)[-2000:]]
+        errors = []
+        for f in sorted(p for p in tmp.rglob("*") if p.is_file()):
+            rel = f.relative_to(tmp)
+            committed = ROOT / rel
+            if not committed.exists():
+                errors.append("%s is not committed; run scripts/build.py" % rel.as_posix())
+            elif committed.read_bytes() != f.read_bytes():
+                errors.append("%s differs from a fresh build; run scripts/build.py" % rel.as_posix())
+        return errors
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def run(cmd):
+    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    out = (r.stdout + r.stderr).strip()
+    return [] if r.returncode == 0 else [" ".join(cmd) + " failed:\n" + out[-4000:]]
+
+
+def main():
+    args = sys.argv[1:]
+    elements = mcde.load()
+    checks = [
+        ("elements: schema, ids, branching, codes", lambda: check_elements(elements)),
+        ("no licensed item wording", lambda: check_licensed_text(elements)),
+        ("exports regenerate byte-identical", check_exports),
+        ("stage calculator tests", lambda: run(["node", "--test", "scripts/test/"])),
+        ("PubMed IDs and cites", lambda: run([sys.executable, "scripts/check_pmids.py"])),
+    ]
+    if "--no-pages" not in args:
+        checks.append(("pages at 375, 768 and 1440 px", lambda: run(["node", "scripts/check_pages.mjs"])))
+    if "--codes" in args:
+        checks.append(("codes against UMLS", lambda: run([sys.executable, "scripts/check_codes.py"])))
+    failed = 0
+    for name, fn in checks:
+        errs = fn()
+        print(("PASS  " if not errs else "FAIL  ") + name)
+        for e in errs[:40]:
+            print("      " + e)
+        if len(errs) > 40:
+            print("      ... %d more" % (len(errs) - 40))
+        failed += bool(errs)
+    print("%d element files; %d of %d checks failed" % (len(elements), failed, len(checks)))
+    sys.exit(1 if failed else 0)
+
+
+if __name__ == "__main__":
+    main()

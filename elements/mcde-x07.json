@@ -1,0 +1,51 @@
+{
+  "id": "mcde-x07",
+  "tier": "exploratory",
+  "module": "devices",
+  "domain": "physiological-changes",
+  "label": "Night skin temperature change from baseline (wearable)",
+  "question": "Nightly skin temperature difference from personal baseline",
+  "type": "decimal",
+  "unit": {
+    "ucum": "Cel",
+    "label": "°C"
+  },
+  "min": -5,
+  "max": 5,
+  "collect": "daily",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "note": "From a wearable that reports nightly skin temperature relative to the wearer's own baseline."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "implementation"
+  ],
+  "rodent": [
+    {
+      "measure": "Tail skin temperature rise, an analog of hot flashes",
+      "model": "OVX rats",
+      "how": "Tail skin temperature by thermistor or telemetry, often with estradiol replacement as a contrast",
+      "status": "future",
+      "references": [
+        {
+          "pmid": "10749773",
+          "cite": "Kobayashi T, Am J Physiol Regul Integr Comp Physiol, 2000"
+        },
+        {
+          "pmid": "20861232",
+          "cite": "Williams H, Endocrinology, 2010"
+        }
+      ]
+    }
+  ],
+  "crosswalk": null
+}

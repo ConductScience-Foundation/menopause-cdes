@@ -1,0 +1,32 @@
+{
+  "id": "mcde-x08",
+  "tier": "exploratory",
+  "module": "devices",
+  "domain": "physiological-changes",
+  "label": "Sleep duration (wearable)",
+  "question": "Total sleep time last night, from a wearable",
+  "type": "integer",
+  "unit": {
+    "ucum": "min",
+    "label": "minutes"
+  },
+  "min": 0,
+  "max": 1440,
+  "collect": "daily",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "implementation"
+  ],
+  "crosswalk": null
+}

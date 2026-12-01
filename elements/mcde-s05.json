@@ -1,0 +1,37 @@
+{
+  "id": "mcde-s05",
+  "tier": "supplemental",
+  "module": "reproductive-history",
+  "domain": "reproductive-history",
+  "label": "Number of miscarriages",
+  "question": "How many of your pregnancies ended in a miscarriage?",
+  "help": "A miscarriage is a pregnancy loss before 20 weeks.",
+  "type": "integer",
+  "unit": {
+    "ucum": "{#}",
+    "label": "pregnancies"
+  },
+  "min": 0,
+  "max": 30,
+  "show_if": {
+    "q": "mcde-s02",
+    "op": "=",
+    "value": 1
+  },
+  "collect": "once",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "crosswalk": null
+}

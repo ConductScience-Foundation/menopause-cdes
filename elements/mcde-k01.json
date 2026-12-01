@@ -1,0 +1,117 @@
+{
+  "id": "mcde-k01",
+  "tier": "core",
+  "module": "core",
+  "domain": "menopausal-status",
+  "label": "Menopause stage (STRAW+10)",
+  "question": "Menopause stage by STRAW+10 bleeding criteria",
+  "type": "computed",
+  "result": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Reproductive (STRAW+10 -5 to -3a)"
+    },
+    {
+      "value": 2,
+      "label": "Early menopausal transition (-2)"
+    },
+    {
+      "value": 3,
+      "label": "Late menopausal transition (-1)"
+    },
+    {
+      "value": 4,
+      "label": "Early postmenopause (+1b), 1 to 2 years after the final period"
+    },
+    {
+      "value": 5,
+      "label": "Early postmenopause (+1c), 2 to 5 years after the final period"
+    },
+    {
+      "value": 6,
+      "label": "Early or late postmenopause (+1c or +2), 5 to 8 years after the final period"
+    },
+    {
+      "value": 7,
+      "label": "Late postmenopause (+2), 8 or more years after the final period"
+    },
+    {
+      "value": 8,
+      "label": "Postmenopause, time since final period not known"
+    },
+    {
+      "value": 9,
+      "label": "Postmenopause after removal of both ovaries"
+    },
+    {
+      "value": 10,
+      "label": "Cannot be determined from bleeding"
+    },
+    {
+      "value": 11,
+      "label": "Not enough answers"
+    }
+  ],
+  "computed": {
+    "from": [
+      "mcde-c02",
+      "mcde-c03",
+      "mcde-c04",
+      "mcde-c05",
+      "mcde-c06",
+      "mcde-c07",
+      "mcde-c08",
+      "mcde-c09"
+    ],
+    "method": "Stage calculator (site/js/stage.js), STRAW+10 bleeding criteria."
+  },
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "note": "Stage names and boundaries from STRAW+10. Reproductive stages -5 to -3a cannot be told apart from bleeding answers alone."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "implementation",
+    "populations"
+  ],
+  "references": [
+    {
+      "pmid": "22343510",
+      "cite": "Harlow SD, Menopause, 2012"
+    }
+  ],
+  "rodent": [
+    {
+      "measure": "Ovarian status: cycling, transition (irregular cycles) or acyclic",
+      "model": "VCD model (gradual follicle loss with ovaries kept) and OVX (abrupt loss)",
+      "how": "Estrous cycle cytology over time, with follicle counts at the end of study",
+      "status": "future",
+      "references": [
+        {
+          "pmid": "27252160",
+          "cite": "Brooks HL, Physiology (Bethesda), 2016"
+        },
+        {
+          "pmid": "14998904",
+          "cite": "Mayer LP, Biol Reprod, 2004"
+        },
+        {
+          "pmid": "25739587",
+          "cite": "Cora MC, Toxicol Pathol, 2015"
+        }
+      ]
+    }
+  ],
+  "crosswalk": null
+}

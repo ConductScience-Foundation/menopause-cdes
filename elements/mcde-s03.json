@@ -1,0 +1,36 @@
+{
+  "id": "mcde-s03",
+  "tier": "supplemental",
+  "module": "reproductive-history",
+  "domain": "reproductive-history",
+  "label": "Number of pregnancies",
+  "question": "How many times have you been pregnant?",
+  "type": "integer",
+  "unit": {
+    "ucum": "{#}",
+    "label": "pregnancies"
+  },
+  "min": 1,
+  "max": 30,
+  "show_if": {
+    "q": "mcde-s02",
+    "op": "=",
+    "value": 1
+  },
+  "collect": "once",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "crosswalk": null
+}

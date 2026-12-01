@@ -1,0 +1,31 @@
+{
+  "id": "mcde-s18",
+  "tier": "supplemental",
+  "module": "menstrual-detail",
+  "domain": "menstrual-history",
+  "label": "Number of periods in past 12 months",
+  "question": "How many periods have you had in the past 12 months?",
+  "type": "integer",
+  "unit": {
+    "ucum": "{#}",
+    "label": "periods"
+  },
+  "min": 0,
+  "max": 24,
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "crosswalk": null
+}

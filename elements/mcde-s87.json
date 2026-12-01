@@ -1,0 +1,45 @@
+{
+  "id": "mcde-s87",
+  "tier": "supplemental",
+  "module": "breast-cancer-risk",
+  "domain": "breast-cancer-risk",
+  "label": "Family history of ovarian cancer",
+  "question": "Has your mother, a sister or a daughter had ovarian cancer?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Yes"
+    },
+    {
+      "value": 0,
+      "label": "No"
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    }
+  ],
+  "collect": "yearly",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "references": [
+    {
+      "pmid": "15057881",
+      "cite": "Tyrer J, Stat Med, 2004"
+    }
+  ],
+  "crosswalk": null
+}

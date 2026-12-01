@@ -1,0 +1,42 @@
+{
+  "id": "mcde-s46",
+  "tier": "supplemental",
+  "module": "mental-health",
+  "domain": "outcomes",
+  "label": "PSS",
+  "type": "reference",
+  "collect": "each-visit",
+  "instrument": {
+    "name": "PSS",
+    "full_name": "Perceived Stress Scale (PSS-10 or PSS-4)",
+    "purpose": "Perceived stress",
+    "items": "10 or 4 items",
+    "holder": "Sheldon Cohen, Carnegie Mellon University"
+  },
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "none",
+    "name": "Named and cited only; items not reproduced",
+    "license": {
+      "status": "license-required",
+      "terms_url": "https://www.cmu.edu/dietrich/psychology/stress-immunity-disease-lab/scales/index.html",
+      "quote": "Please submit permission requests to use the Perceived Stress Scale (PSS) through the ePROVIDE platform of MAPI RESEARCH TRUST ... Submitting a request for permission to use the PSS is completely free of charge",
+      "read_on": "2026-11-30"
+    },
+    "url": "https://www.cmu.edu/dietrich/psychology/stress-immunity-disease-lab/scales/index.html",
+    "note": "The cited paper introduced the 14-item version."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "6668417",
+      "cite": "Cohen S, J Health Soc Behav, 1983"
+    }
+  ],
+  "crosswalk": null
+}

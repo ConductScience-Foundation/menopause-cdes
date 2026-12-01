@@ -1,0 +1,32 @@
+{
+  "id": "mcde-s51",
+  "tier": "supplemental",
+  "module": "body-heart-bone",
+  "domain": "physiological-changes",
+  "label": "Waist circumference",
+  "question": "Waist circumference",
+  "type": "decimal",
+  "unit": {
+    "ucum": "cm",
+    "label": "cm"
+  },
+  "min": 40,
+  "max": 250,
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "crosswalk": null
+}

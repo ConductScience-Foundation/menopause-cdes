@@ -1,0 +1,58 @@
+{
+  "id": "mcde-c15",
+  "tier": "core",
+  "module": "core",
+  "domain": "symptoms",
+  "label": "Bother from vaginal dryness",
+  "question": "In the past 2 weeks, how much has vaginal dryness bothered you?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 0,
+      "label": "Not at all"
+    },
+    {
+      "value": 1,
+      "label": "A little bit"
+    },
+    {
+      "value": 2,
+      "label": "Somewhat"
+    },
+    {
+      "value": 3,
+      "label": "Quite a bit"
+    },
+    {
+      "value": 4,
+      "label": "Very much"
+    }
+  ],
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "25160739",
+      "cite": "Portman DJ, Menopause, 2014"
+    },
+    {
+      "pmid": "38743907",
+      "cite": "Paramanandam VS, Menopause, 2024"
+    }
+  ],
+  "crosswalk": null
+}

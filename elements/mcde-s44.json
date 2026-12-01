@@ -1,0 +1,47 @@
+{
+  "id": "mcde-s44",
+  "tier": "supplemental",
+  "module": "sexual-health-instruments",
+  "domain": "patient-reported-outcomes",
+  "label": "DIVA",
+  "type": "reference",
+  "collect": "each-visit",
+  "instrument": {
+    "name": "DIVA",
+    "full_name": "Day-to-Day Impact of Vaginal Aging questionnaire",
+    "purpose": "How vaginal symptoms affect daily functioning and well-being after menopause",
+    "items": "19 items, plus 4 for sexually active women",
+    "recall": "past 4 weeks",
+    "holder": "The authors (University of California, San Francisco)"
+  },
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "none",
+    "name": "Named and cited only; items not reproduced",
+    "license": {
+      "status": "free-use-stated",
+      "terms_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4280352/",
+      "quote": "Although the DIVA questionnaire is copyrighted, it is available without charge from the authors, and no written permission is required for its use, provided that the following conditions are followed",
+      "read_on": "2026-11-30"
+    },
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4280352/",
+    "note": "Conditions: use the full name, cite the paper and say what was changed. COMMA (2024) recommends DIVA for distress, bother or interference from genitourinary symptoms. Items are not reproduced here in this release."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "24983271",
+      "cite": "Huang AJ, Menopause, 2015"
+    },
+    {
+      "pmid": "38743907",
+      "cite": "Paramanandam VS, Menopause, 2024"
+    }
+  ],
+  "crosswalk": null
+}

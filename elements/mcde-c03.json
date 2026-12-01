@@ -1,0 +1,28 @@
+{
+  "id": "mcde-c03",
+  "tier": "core",
+  "module": "core",
+  "domain": "menstrual-history",
+  "label": "Month and year of last menstrual period",
+  "question": "In what month and year did your last menstrual period start?",
+  "help": "If you are not sure, give your best estimate.",
+  "type": "date-month",
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "note": "Asks for month and year where NHANES RHQ060 asks age at last period, so time since menopause can be worked out."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "crosswalk": null
+}

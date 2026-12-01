@@ -1,0 +1,38 @@
+{
+  "id": "mcde-s80",
+  "tier": "supplemental",
+  "module": "hormone-tests",
+  "domain": "biomarkers",
+  "label": "Antral follicle count",
+  "question": "Antral follicle count, both ovaries, by transvaginal ultrasound",
+  "type": "integer",
+  "unit": {
+    "ucum": "{#}",
+    "label": "follicles"
+  },
+  "min": 0,
+  "max": 100,
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "22343510",
+      "cite": "Harlow SD, Menopause, 2012"
+    }
+  ],
+  "crosswalk": null
+}

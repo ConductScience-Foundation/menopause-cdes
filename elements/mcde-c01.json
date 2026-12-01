@@ -1,0 +1,26 @@
+{
+  "id": "mcde-c01",
+  "tier": "core",
+  "module": "core",
+  "domain": "contextual-factors",
+  "label": "Month and year of birth",
+  "question": "What is your month and year of birth?",
+  "help": "Used with the date of your last period to work out age at menopause.",
+  "type": "date-month",
+  "collect": "once",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "crosswalk": null
+}

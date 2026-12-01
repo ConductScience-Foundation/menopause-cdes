@@ -1,0 +1,31 @@
+{
+  "id": "mcde-s101",
+  "tier": "supplemental",
+  "module": "lifestyle",
+  "domain": "contextual-factors",
+  "label": "Usual hours of sleep",
+  "question": "On a usual night, how many hours of sleep do you get?",
+  "type": "decimal",
+  "unit": {
+    "ucum": "h",
+    "label": "hours"
+  },
+  "min": 0,
+  "max": 24,
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "crosswalk": null
+}

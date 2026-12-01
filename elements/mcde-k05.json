@@ -1,0 +1,49 @@
+{
+  "id": "mcde-k05",
+  "tier": "core",
+  "module": "core",
+  "domain": "outcomes",
+  "label": "PHQ-2 score",
+  "question": "PHQ-2 score (0 to 6)",
+  "type": "computed",
+  "result": "integer",
+  "min": 0,
+  "max": 6,
+  "computed": {
+    "from": [
+      "mcde-c19a",
+      "mcde-c19b"
+    ],
+    "method": "Sum of the two items.",
+    "redcap_calc": "[mcde_c19a] + [mcde_c19b]"
+  },
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "verbatim",
+    "name": "Pfizer PHQ and GAD-7 screeners",
+    "item": "PHQ-2 score: sum of items 1 and 2, 0 to 6",
+    "url": "https://www.phqscreeners.com/images/sites/g/files/g10060481/f/201412/PHQ-9_English.pdf",
+    "read_on": "2026-11-30",
+    "note": "Item text and answers as in the Pfizer form; the same words ConductExperience's scale library holds.",
+    "license": {
+      "status": "free-use-stated",
+      "terms_url": "https://www.phqscreeners.com/select-screener",
+      "quote": "All PHQ, GAD-7 screeners and translations are downloadable from this website and no permission is required to reproduce, translate, display or distribute them.",
+      "read_on": "2026-11-30"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "14583691",
+      "cite": "Kroenke K, Med Care, 2003"
+    }
+  ],
+  "crosswalk": null
+}

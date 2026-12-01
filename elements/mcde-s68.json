@@ -1,0 +1,32 @@
+{
+  "id": "mcde-s68",
+  "tier": "supplemental",
+  "module": "body-heart-bone",
+  "domain": "outcomes",
+  "label": "Coronary artery calcium score",
+  "question": "Coronary artery calcium (CAC) score, Agatston units, from CT",
+  "type": "integer",
+  "unit": {
+    "ucum": "{Agatston}",
+    "label": "Agatston units"
+  },
+  "min": 0,
+  "max": 10000,
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "crosswalk": null
+}

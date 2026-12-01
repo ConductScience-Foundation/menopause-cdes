@@ -1,0 +1,41 @@
+{
+  "id": "mcde-s41",
+  "tier": "supplemental",
+  "module": "symptom-instruments",
+  "domain": "patient-reported-outcomes",
+  "label": "WPAI",
+  "type": "reference",
+  "collect": "each-visit",
+  "instrument": {
+    "name": "WPAI",
+    "full_name": "Work Productivity and Activity Impairment Questionnaire",
+    "purpose": "Work time missed, lower output at work and limits on daily activities",
+    "holder": "Reilly Associates"
+  },
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "none",
+    "name": "Named and cited only; items not reproduced",
+    "license": {
+      "status": "free-use-stated",
+      "terms_url": "http://www.reillyassociates.net/WPAI_General.html",
+      "quote": "Written permission is neither required nor provided to researchers using the WPAI; there are no fees to use the WPAI or the translations on this website.",
+      "read_on": "2026-11-30"
+    },
+    "url": "http://www.reillyassociates.net/WPAI_General.html",
+    "note": "The holder's page also limits changes to the wording; read it before adapting the WPAI."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "10146874",
+      "cite": "Reilly MC, Pharmacoeconomics, 1993"
+    }
+  ],
+  "crosswalk": null
+}

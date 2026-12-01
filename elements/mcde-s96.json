@@ -1,0 +1,60 @@
+{
+  "id": "mcde-s96",
+  "tier": "supplemental",
+  "module": "treatment-detail",
+  "domain": "treatments",
+  "label": "Treatment for heavy or irregular periods",
+  "question": "In the past 12 months, have you had any of these for heavy or irregular periods? Choose all that apply.",
+  "type": "multiple",
+  "answers": [
+    {
+      "value": 0,
+      "label": "None of these",
+      "exclusive": true
+    },
+    {
+      "value": 1,
+      "label": "Tranexamic acid"
+    },
+    {
+      "value": 2,
+      "label": "A hormonal IUD"
+    },
+    {
+      "value": 3,
+      "label": "Birth control pills or other hormones"
+    },
+    {
+      "value": 4,
+      "label": "Endometrial ablation"
+    },
+    {
+      "value": 5,
+      "label": "Surgery or a procedure for fibroids"
+    },
+    {
+      "value": 6,
+      "label": "Hysterectomy"
+    },
+    {
+      "value": 7,
+      "label": "Other"
+    }
+  ],
+  "collect": "yearly",
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "crosswalk": null
+}

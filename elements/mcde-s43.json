@@ -1,0 +1,40 @@
+{
+  "id": "mcde-s43",
+  "tier": "supplemental",
+  "module": "sexual-health-instruments",
+  "domain": "patient-reported-outcomes",
+  "label": "FSDS-R",
+  "type": "reference",
+  "collect": "each-visit",
+  "instrument": {
+    "name": "FSDS-R",
+    "full_name": "Female Sexual Distress Scale-Revised",
+    "purpose": "Distress about sexual function",
+    "items": "13 items",
+    "recall": "past 30 days",
+    "holder": "Leonard R. Derogatis and the American Foundation for Urological Disease"
+  },
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "none",
+    "name": "Named and cited only; items not reproduced",
+    "license": {
+      "status": "terms-not-found",
+      "read_on": "2026-11-30"
+    },
+    "note": "No terms page from the holder could be read on 2026-11-30; treat as permission required."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "18042215",
+      "cite": "Derogatis L, J Sex Med, 2008"
+    }
+  ],
+  "crosswalk": null
+}

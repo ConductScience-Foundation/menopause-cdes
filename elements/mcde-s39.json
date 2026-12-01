@@ -1,0 +1,40 @@
+{
+  "id": "mcde-s39",
+  "tier": "supplemental",
+  "module": "symptom-instruments",
+  "domain": "symptoms",
+  "label": "Greene Climacteric Scale",
+  "type": "reference",
+  "collect": "each-visit",
+  "instrument": {
+    "name": "Greene Climacteric Scale",
+    "full_name": "Greene Climacteric Scale",
+    "purpose": "Climacteric symptom score: psychological, somatic, vasomotor and sexual",
+    "holder": "RWS Life Sciences"
+  },
+  "codes": [],
+  "codes_note": "Codes not yet looked up.",
+  "source": {
+    "wording": "none",
+    "name": "Named and cited only; items not reproduced",
+    "license": {
+      "status": "free-non-commercial",
+      "terms_url": "https://lifesciences.rws.com/greeneclimactericscale/faqs",
+      "quote": "The Greene Climacteric Scale is available to academic researchers without fee. Pharmaceutical companies wishing to use the instrument will be charged",
+      "read_on": "2026-11-30"
+    },
+    "url": "https://lifesciences.rws.com/greeneclimactericscale/faqs"
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "9643514",
+      "cite": "Greene JG, Maturitas, 1998"
+    }
+  ],
+  "crosswalk": null
+}
