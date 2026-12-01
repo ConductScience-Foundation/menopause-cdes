@@ -114,13 +114,27 @@ def compute():
     m = views[0][1] & answered & d.age.between(55, 59) & (k01 == 10)
     w = pd.Series(pooled_w, index=d.index)[m]
     why = d.loc[m, "mcde-k01a"].fillna("").str.split(";")
-    cannot = {"hysterectomy_or_hormones": round(100 * w[why.map(lambda x: "1" in x or "4" in x)].sum() / w.sum(), 1)}
+    cannot = {"hysterectomy_or_hormones": round(100 * w[why.map(lambda x: "1" in x or "4" in x)].sum() / w.sum(), 1),
+              "before_40": round(100 * w[why.map(lambda x: "10" in x)].sum() / w.sum(), 1)}
+    # From 2007-2008 age at first hormone therapy (c20) is not asked, so a past or current user is not staged. Those
+    # barred by nothing else are the most c20 could add back, in points of all women 55 to 59; the 1999-2006 share of
+    # such users whose therapy began after the final period gives the likely part.
+    all5559 = pd.Series(pooled_w, index=d.index)[views[0][1] & answered & d.age.between(55, 59)].sum()
+    gap = why.map(lambda x: x == ["4"]) & d.loc[m, "cycle"].isin(cycles[4:HT_CYCLES])
+    e = views[0][1] & answered & d.age.between(55, 59) & d.cycle.isin(cycles[:4]) & d["mcde-c09"].isin([1, 2, 3, 4, 5])
+    e_why = d.loc[e, "mcde-k01a"].fillna("").str.split(";")
+    e_staged = d.loc[e, "mcde-k01"].between(4, 8)
+    e_w = pd.Series(pooled_w, index=d.index)[e]
+    rate = e_w[e_staged].sum() / e_w[e_staged | e_why.map(lambda x: x == ["4"])].sum()
+    cannot["no_c20_at_most"] = round(100 * w[gap].sum() / all5559, 1)
+    cannot["no_c20_likely"] = round(100 * rate * w[gap].sum() / all5559, 1)
 
     # Order of events, counted over distinct women (2017-2018 is inside the 2017-March 2020 file).
     u = d[d.cycle != "2017-2018"]
     hyst65 = u[(u.age >= 65) & (u["mcde-c07"] == 1) & (u["mcde-c08"] != 2)]
     order = {
-        "ovaries_removed_after_final_period": int(((u["mcde-c08"] == 2) & (u["mcde-k02"] == 1)).sum()),
+        "ovaries_removed_after_final_period": int(((u["mcde-c08"] == 2) & (u["mcde-k02"] == 1) &
+                                                   u["mcde-k01"].between(4, 8)).sum()),
         "hysterectomy_65_plus": int(len(hyst65)),
         "hysterectomy_65_plus_staged": int(hyst65["mcde-k01"].between(4, 8).sum()),
         "hysterectomy_65_plus_not_staged": int((hyst65["mcde-k01"] == 10).sum()),
@@ -255,7 +269,9 @@ def page(r):
         hrows="".join(hrows), axis=axis, validation=validation, vrows=vrows,
         legend=legend, options="".join(opts), blocks="".join(blocks),
         bleed5559="%.0f" % s5559[0], cannot5559="%.0f" % s5559[5],
-        why5559="%.0f" % r["cannot_55_59"]["hysterectomy_or_hormones"], repo=REPO,
+        why5559="%.0f" % r["cannot_55_59"]["hysterectomy_or_hormones"], early5559="%.0f" % r["cannot_55_59"]["before_40"],
+        c20_most="%.1f" % r["cannot_55_59"]["no_c20_at_most"], c20_likely="%.1f" % r["cannot_55_59"]["no_c20_likely"],
+        repo=REPO,
         **{k: "{:,}".format(v) for k, v in r["order"].items()},
     )
 
@@ -431,7 +447,11 @@ TEMPLATE = """<!doctype html>
   <h2 id="st-h">Menopause stage by age</h2>
   <p>Stage from the site's <a href="../calculator.html">stage calculator</a>, run on every woman. In 1999-2000 to
     2011-2012 combined, {bleed5559}% of women 55 to 59 still had periods and {cannot5559}% could not be staged from
-    bleeding, {why5559}% of them after a hysterectomy or with hormone therapy that may hide the final period.</p>
+    bleeding: {why5559}% of them after a hysterectomy or with hormone therapy that may hide the final period, and
+    {early5559}% because periods stopped before age 40, which STRAW+10 does not stage. From 2007-2008 NHANES does not ask
+    age at first hormone therapy (c20), so no woman who ever used it is staged; that accounts for at most {c20_most}
+    points of the {cannot5559}%, and about {c20_likely} by the 1999-2006 share of users who began after the final
+    period.</p>
   <p>The calculator reads the order of events. Across all cycles, {ovaries_removed_after_final_period} women whose
     ovaries were removed 12 months or more after a natural final period are staged from that period. Of
     {hysterectomy_65_plus} women 65 and over with a hysterectomy and their ovaries kept,
@@ -458,8 +478,9 @@ TEMPLATE = """<!doctype html>
       <a href="https://pubmed.ncbi.nlm.nih.gov/39331372/">PubMed 39331372</a>).</li>
     <li>Stage from 2013-2014: without current hormone therapy, women whose bleeding comes from hormones cannot be
       set aside, so the stage figure stops at 2011-2012. The file still carries the calculator's result.</li>
-    <li>Month and year of birth (c01) and of the last period (c03): not released. Ages are in whole years, so the
-      years since the last period, and the +1b and +1c stages, can be off by up to a year.</li>
+    <li>Month and year of birth (c01) and of the last period (c03): not released; age at the last period (c22) is.
+      Ages are in whole years, so the years since the last period, and the +1b and +1c stages, can be off by up to a
+      year.</li>
     <li>Non-hormonal treatment (c11): never asked. One ovary removed (c08): not recorded from 2007-2008. Age at
       hysterectomy (c07a): not in the 2017-March 2020 or August 2021-August 2023 public files.</li>
   </ul>

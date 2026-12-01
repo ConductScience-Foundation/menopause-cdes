@@ -37,7 +37,7 @@ def test_1999_2000():
         RHQ330=[N, 40, N, N, N, N], RHQ340=[N, 44, N, N, N, N], RHQ540=[1, 2, 1, 1, 2, N], **hormones)
     o = by_seqn(harmonize("1999-2000", demo, rhq))
     assert list(o.index) == [1, 2, 3, 4], "women 40 and over only"
-    assert (o.loc[1, "mcde-c02"], o.loc[1, "mcde-c06"], o.loc[1, "age_at_last_period"]) == (0, "1", 50)
+    assert (o.loc[1, "mcde-c02"], o.loc[1, "mcde-c06"], o.loc[1, "mcde-c22"], o.loc[1, "mcde-c22_q"]) == (0, "1", 50, "same")
     assert (o.loc[2, "mcde-c02"], o.loc[2, "mcde-c06"]) == (1, "10"), "irregular periods, last 3-5 months ago"
     assert (o.loc[2, "mcde-c08"], o.loc[2, "mcde-c08a"], o.loc[2, "mcde-c08_q"]) == (2, 44, "same")
     assert (o.loc[3, "mcde-c07"], o.loc[3, "mcde-c07a"], o.loc[3, "mcde-c09"]) == (1, 40, 99)
@@ -78,6 +78,11 @@ def test_2009_2010_and_2017_2018():
     o = by_seqn(harmonize("2017-2018", demo, rhq))
     assert (o.loc[1, "mcde-c06"], o.loc[1, "mcde-c07a"], o.loc[1, "mcde-c07a_q"]) == ("2", 60, "recoded")
     assert (o.loc[1, "mcde-c08a_q"], o.loc[1, "mcde-c09_q"]) == ("same", "missing")
+
+    demo, rhq = frames([(1, 2, 70), (2, 2, 66)], RHQ031=[2, 2], RHD043=[7, 7], RHQ060=[60, 52], RHD280=[2, 2],
+                       RHQ291=[N, N], RHQ305=[2, 2], RHQ332=[N, N])
+    o = by_seqn(harmonize("2017-2018", demo, rhq))
+    assert list(o["mcde-c22_q"]) == ["recoded", "same"], "only the top code 60 is a recode"
 
 
 def test_prop():

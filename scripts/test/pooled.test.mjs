@@ -6,34 +6,39 @@ import { readFileSync } from "node:fs";
 import { computed } from "../pooled/stage_rows.mjs";
 
 const read = (p) => readFileSync(new URL("../../" + p, import.meta.url), "utf8");
-const row = (extra) => ({ age: 55, age_at_last_period: null, "mcde-c02": null, "mcde-c06": null, "mcde-c07": 0,
+const row = (extra) => ({ age: 55, "mcde-c22": null, "mcde-c02": null, "mcde-c06": null, "mcde-c07": 0,
   "mcde-c08": 0, "mcde-c08a": null, "mcde-c09": 0, ...extra });
 
 test("natural postmenopause from whole-year ages", () => {
-  const k = computed(row({ "mcde-c02": 0, "mcde-c06": "1", age_at_last_period: 51 }));
+  const k = computed(row({ "mcde-c02": 0, "mcde-c06": "1", "mcde-c22": 51 }));
   assert.equal(k["mcde-k01"], 5); // 4 years: +1c
   assert.equal(k["mcde-k02"], 1);
   assert.equal(k["mcde-k03"], 51);
   assert.equal(k["mcde-k04"], 4);
-  assert.equal(computed(row({ "mcde-c02": 0, "mcde-c06": "1", age_at_last_period: 54 }))["mcde-k01"], 4); // 1 year: +1b
-  assert.equal(computed(row({ "mcde-c02": 0, "mcde-c06": "1", age_at_last_period: 45 }))["mcde-k01"], 7); // 10 years: +2
+  assert.equal(computed(row({ "mcde-c02": 0, "mcde-c06": "1", "mcde-c22": 54 }))["mcde-k01"], 4); // 1 year: +1b
+  assert.equal(computed(row({ "mcde-c02": 0, "mcde-c06": "1", "mcde-c22": 45 }))["mcde-k01"], 7); // 10 years: +2
   assert.equal(computed(row({ "mcde-c02": 0, "mcde-c06": "1" }))["mcde-k01"], 8); // no age at last period
-  assert.equal(computed(row({ "mcde-c02": 0, age_at_last_period: 45 }))["mcde-k01"], 11); // no reason given
-  assert.equal(computed(row({ "mcde-c02": 0, "mcde-c06": "10", age_at_last_period: 45 }))["mcde-k01a"], "9");
+  assert.equal(computed(row({ "mcde-c02": 0, "mcde-c22": 45 }))["mcde-k01"], 11); // no reason given
+  // Other, with hysterectomy, ovary and hormone questions answered: staged from bleeding, type undetermined.
+  const other = computed(row({ "mcde-c02": 0, "mcde-c06": "10", "mcde-c22": 45 }));
+  assert.deepEqual([other["mcde-k01"], other["mcde-k02"], other["mcde-k03"], other["mcde-k07"]], [7, 4, 45, null]);
+  // Other, hormone therapy not asked (2013-2014 on): not staged, and the age convention is given.
+  const unasked = computed(row({ "mcde-c02": 0, "mcde-c06": "10", "mcde-c09": null, "mcde-c22": 45 }));
+  assert.deepEqual([unasked["mcde-k01"], unasked["mcde-k01a"], unasked["mcde-k07"]], [10, "9", 0]);
 });
 
 test("order of events: ages at surgery and first hormone therapy reach the calculator", () => {
-  const late = computed(row({ age: 70, "mcde-c02": 0, "mcde-c06": "2", "mcde-c07": 1, "mcde-c07a": 62, age_at_last_period: 50 }));
+  const late = computed(row({ age: 70, "mcde-c02": 0, "mcde-c06": "2", "mcde-c07": 1, "mcde-c07a": 62, "mcde-c22": 50 }));
   assert.deepEqual([late["mcde-k01"], late["mcde-k02"], late["mcde-k03"], late["mcde-k07"]], [7, 1, 50, null]);
-  const early = computed(row({ age: 70, "mcde-c02": 0, "mcde-c06": "2", "mcde-c07": 1, "mcde-c07a": 45, age_at_last_period: 45 }));
+  const early = computed(row({ age: 70, "mcde-c02": 0, "mcde-c06": "2", "mcde-c07": 1, "mcde-c07a": 45, "mcde-c22": 45 }));
   assert.deepEqual([early["mcde-k01"], early["mcde-k01a"], early["mcde-k07"]], [10, "1", 1]);
-  const hrt = computed(row({ age: 70, "mcde-c02": 0, "mcde-c06": "1", "mcde-c09": 5, "mcde-c20": 55, age_at_last_period: 50 }));
+  const hrt = computed(row({ age: 70, "mcde-c02": 0, "mcde-c06": "1", "mcde-c09": 5, "mcde-c20": 55, "mcde-c22": 50 }));
   assert.equal(hrt["mcde-k01"], 7);
   assert.equal(computed(row({ age: 45, "mcde-c02": 1, "mcde-c21": 1 }))["mcde-k01a"], "3");
 });
 
 test("no period in the past year but last period at the current age: answers disagree", () => {
-  const k = computed(row({ "mcde-c02": 0, age_at_last_period: 55 }));
+  const k = computed(row({ "mcde-c02": 0, "mcde-c22": 55 }));
   assert.equal(k["mcde-k01"], 10);
   assert.equal(k["mcde-k01a"], "8");
 });
@@ -41,8 +46,8 @@ test("no period in the past year but last period at the current age: answers dis
 test("surgical, hysterectomy and hormone therapy", () => {
   const s = computed(row({ "mcde-c02": 0, "mcde-c08": 2, "mcde-c08a": 47 }));
   assert.deepEqual([s["mcde-k01"], s["mcde-k02"], s["mcde-k03"], s["mcde-k04"]], [9, 2, 47, 8]);
-  assert.equal(computed(row({ "mcde-c02": 0, "mcde-c07": 1, age_at_last_period: 44 }))["mcde-k01a"], "1");
-  assert.equal(computed(row({ "mcde-c02": 0, "mcde-c06": "1", "mcde-c09": 2, age_at_last_period: 50 }))["mcde-k01a"], "4");
+  assert.equal(computed(row({ "mcde-c02": 0, "mcde-c07": 1, "mcde-c22": 44 }))["mcde-k01a"], "1");
+  assert.equal(computed(row({ "mcde-c02": 0, "mcde-c06": "1", "mcde-c09": 2, "mcde-c22": 50 }))["mcde-k01a"], "4");
 });
 
 test("still bleeding: transition stage needs c04 and c05", () => {

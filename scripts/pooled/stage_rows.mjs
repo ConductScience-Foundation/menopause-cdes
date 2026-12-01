@@ -2,12 +2,12 @@
 //
 //   node scripts/pooled/stage_rows.mjs < rows.json > computed.json
 //
-// Input: a JSON array of rows with age, age_at_last_period and element values (numbers, or ';'-joined lists for
-// multiple choice). Output: the same number of objects with mcde-k01 to mcde-k04 and mcde-k07.
+// Input: a JSON array of rows with age and element values (numbers, or ';'-joined lists for multiple choice).
+// Output: the same number of objects with mcde-k01 to mcde-k04 and mcde-k07.
 //
-// NHANES releases age in whole years and age at the last period in whole years, not calendar months. The calculator
-// takes months, so each woman is placed on a fixed reference month with her birth and last period at the middle of
-// the year of age. Only differences between months matter to the calculator, so the reference month changes nothing.
+// NHANES releases age in whole years, not a birth month, so each woman is placed on a fixed reference month with her
+// birth at the middle of the year of age; her age then reads back unchanged. The age at the last period goes in as
+// mcde-c22, as the calculator asks it when the month is not known.
 import { pathToFileURL } from "node:url";
 import { stage, computedValues } from "../../site/js/stage.js";
 
@@ -19,12 +19,10 @@ const list = (v) => (v === null || v === undefined || v === "" ? undefined : Str
 export function answers(row) {
   const birth = index(AS_OF) - (row.age * 12 + 6);
   const a = { "mcde-c01": month(birth) };
-  for (const id of ["mcde-c02", "mcde-c07", "mcde-c07a", "mcde-c08", "mcde-c08a", "mcde-c09", "mcde-c20", "mcde-c21"]) {
+  for (const id of ["mcde-c02", "mcde-c07", "mcde-c07a", "mcde-c08", "mcde-c08a", "mcde-c09", "mcde-c20", "mcde-c21", "mcde-c22"]) {
     if (row[id] !== null && row[id] !== undefined && row[id] !== "") a[id] = Number(row[id]);
   }
-  if (list(row["mcde-c06"])) a["mcde-c06"] = list(row["mcde-c06"]);
-  const last = row.age_at_last_period;
-  if (last !== null && last !== undefined && last !== "") a["mcde-c03"] = month(birth + Number(last) * 12 + 6);
+  for (const id of ["mcde-c06", "mcde-c10"]) if (list(row[id])) a[id] = list(row[id]);
   return a;
 }
 

@@ -10,8 +10,8 @@ under new respondent numbers). Element ids follow `elements/`; NHANES variables 
 ## Findings
 
 - No cycle asks about a change in cycle length (`mcde-c04`) or a gap of 60 days or more (`mcde-c05`), so no cycle
-  can separate the reproductive years from the early and late menopausal transition. 3 of the 20 elements mapped
-  here are missing in 1999-2000 and 8 in August 2021-August 2023; elements asked the same way fall from 4 to 2.
+  can separate the reproductive years from the early and late menopausal transition. 4 of the 21 elements mapped
+  here are missing in 1999-2000 and 9 in August 2021-August 2023; elements asked the same way fall from 5 to 2.
 - Current use of menopausal hormone pills or patches among women 50 to 64, survey-weighted:
 
   | Cycle | Percent (95% CI) | Women | Using |
@@ -35,13 +35,16 @@ under new respondent numbers). Element ids follow `elements/`; NHANES variables 
   Sprague BL, Trentham-Dietz A, Cronin KA. A sustained decline in postmenopausal hormone use: results from the
   National Health and Nutrition Examination Survey, 1999-2010. Obstet Gynecol 2012;120(3):595-603. PubMed 22914469
   (checked in NCBI E-utilities on 2026-11-30), Table 2, read from PubMed Central PMC3607288.
-- Stage by age, 1999-2000 to 2011-2012 combined: 4.5% of women 55 to 59 still had periods and 36.3% could not be
-  staged from bleeding, 96.7% of them after a hysterectomy or with hormone therapy that may hide the final period.
-- Order of events: across all cycles (distinct women), 266 women whose ovaries were removed 12 months or more after
+- Stage by age, 1999-2000 to 2011-2012 combined: 4.5% of women 55 to 59 still had periods and 37.4% could not be
+  staged from bleeding: 94.0% of them after a hysterectomy or with hormone therapy that may hide the final period,
+  and 4.8% because periods stopped before age 40, which STRAW+10 does not stage. From 2007-2008 age at first hormone
+  therapy (`mcde-c20`) is not asked, so no woman who ever used it is staged: that is at most 8.2 of the 37.4 points
+  (users barred by nothing else, 2007-2012), and about 0.9 if the 1999-2006 share of such users whose therapy began
+  after the final period held.
+- Order of events: across all cycles (distinct women), 221 women whose ovaries were removed 12 months or more after
   a natural final period are staged from that period. Of 1,488 women 65 and over with a hysterectomy and ovaries
-  kept, 131 are staged from a final period that came first; 1,325 of the other 1,357 are postmenopausal by the
-  Nurses' Health Study age convention (`mcde-k07`), kept apart from the STRAW+10 stage. All numbers:
-  `results.json`.
+  kept, 115 are staged from a final period that came first; all 1,373 others are postmenopausal by the Nurses'
+  Health Study age convention (`mcde-k07`), kept apart from the STRAW+10 stage. All numbers: `results.json`.
 
 ## What cannot be computed
 
@@ -54,8 +57,9 @@ under new respondent numbers). Element ids follow `elements/`; NHANES variables 
 - Age at first hormone therapy (`mcde-c20`) is asked only in 1999-2000 to 2005-2006, so from 2007-2008 the final
   period of a woman who ever used hormone therapy cannot be confirmed and she is not staged from bleeding. Current
   birth control (`mcde-c21`) covers pills and injectables, 1999-2000 to 2011-2012 only.
-- Month and year of birth (`mcde-c01`) and of the last period (`mcde-c03`): not released. Ages are whole years, so
-  years since the last period, and the +1b and +1c stages, can be off by up to a year.
+- Month and year of birth (`mcde-c01`) and of the last period (`mcde-c03`): not released; age at the last period
+  (`mcde-c22`) is. Ages are whole years, so years since the last period, and the +1b and +1c stages, can be off by up
+  to a year.
 - Non-hormonal treatment (`mcde-c11`): never asked. One ovary removed (`mcde-c08`): not recorded from 2007-2008. Age
   at hysterectomy (`mcde-c07a`): not in the 2017-March 2020 or August 2021-August 2023 public files.
 - The symptom, mood and general health elements (`mcde-c12` to `mcde-c19d`) are outside the reproductive health
@@ -80,8 +84,7 @@ under new respondent numbers). Element ids follow `elements/`; NHANES variables 
 | `weight_mec` | The cycle's MEC examination weight: `WTMEC2YR`, or `WTMECPRP` for 2017-March 2020 |
 | `weight_mec_4yr` | `WTMEC4YR`, 1999-2000 and 2001-2002 only |
 | `SDMVSTRA`, `SDMVPSU` | Masked variance strata and primary sampling units |
-| `age_at_last_period` | Age at the last period (`RHQ060`), asked of women without a period in the past year |
-| `mcde-c02` to `mcde-c21`, `mcde-k01` to `mcde-k07` | Element values, coded as the element's answers. Multiple choice values are joined with `;` |
+| `mcde-c02` to `mcde-c22`, `mcde-k01` to `mcde-k07` | Element values, coded as the element's answers. Multiple choice values are joined with `;` |
 | `<element>_q` | `same`, `recoded` or `missing` for that value |
 
 `same`: NHANES asks the same fact with the same answers, perhaps renumbered or from two questions. `recoded`: the
@@ -89,8 +92,8 @@ value comes from a related question, with the loss named in `coverage.json` (for
 2007-2008 also holds women with one ovary removed). `missing`: no value, because the question was not asked, did not
 apply, was refused or is not released. In top-coded cycles only the values 19 and 60 are flagged `recoded`.
 
-There is no column for `mcde-c01` or `mcde-c03`, which are calendar months; `age` and `age_at_last_period` hold what
-NHANES releases in their place.
+There is no column for `mcde-c01` or `mcde-c03`, which are calendar months; `age` and `mcde-c22` (age at the last
+period) hold what NHANES releases in their place.
 
 ## Method
 
@@ -104,10 +107,12 @@ NHANES releases in their place.
   patches (`RHQ558`, `RHQ566`, `RHQ574`, `RHQ584`, `RHQ600`), with ever use and none current as past use;
   `mcde-c10` from which of those is current; `mcde-c20` from the youngest age at first use of a pill or patch
   (`RHQ556`, `RHQ564`, `RHQ572`, `RHQ582`, `RHQ598`); `mcde-c21` from birth control pills now (`RHQ420`, `RHD440`,
-  `RHD442`) and injectables now (`RHQ510`, `RHQ520`).
+  `RHD442`) and injectables now (`RHQ510`, `RHQ520`); `mcde-c22` from `RHQ060`, asked of women without a period in
+  the past year (top-coded at 19 and 60 from 2015-2016).
 - Computed elements: `scripts/pooled/stage_rows.mjs` runs `site/js/stage.js`, the site's calculator, on every row.
-  NHANES gives whole years, so each woman's birth and last period are placed at the middle of the year of age on a
-  fixed reference month; only differences between months reach the calculator.
+  NHANES gives whole years, so each woman's birth is placed at the middle of the year of age on a fixed reference
+  month, and her age at the last period goes in as `mcde-c22`, the question the calculator asks when the month is not
+  known.
 - Weights: the reproductive health codebooks say MEC examination weights should be used, so this file carries those,
   not interview weights. One cycle: `weight_mec`. 2017-March 2020: its own `WTMECPRP`, never combined with
   2017-2018. Combining cycles, per the NHANES weighting tutorial
