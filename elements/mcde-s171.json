@@ -1,0 +1,70 @@
+{
+  "id": "mcde-s171",
+  "tier": "supplemental",
+  "module": "health-center",
+  "domain": "contextual-factors",
+  "label": "Needs an interpreter",
+  "question": "Do you need an interpreter to talk with your doctor, nurse or other health care staff?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Yes",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "315594003",
+          "display": "Interpreter needed",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
+    },
+    {
+      "value": 0,
+      "label": "No"
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    }
+  ],
+  "collect": "yearly",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "54588-9",
+      "display": "Interpreter needed",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C2707341",
+      "display": "Interpreter needed",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+      }
+    }
+  ],
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "note": "Written for this project to fill the USCDI v7 data element Interpreter Needed, defined there as 'Indication of whether a person needs language interpretation services.' UDS Table 3B line 12 counts patients served through an interpreter."
+  },
+  "rfi_topics": [
+    "standards",
+    "populations",
+    "implementation"
+  ],
+  "crosswalk": null
+}

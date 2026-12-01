@@ -1,0 +1,86 @@
+{
+  "id": "mcde-s172",
+  "tier": "supplemental",
+  "module": "health-center",
+  "domain": "contextual-factors",
+  "label": "Primary medical insurance",
+  "question": "What was the patient's primary medical insurance at the time of the last visit?",
+  "help": "Take it from registration or ask the patient. Medicare Advantage counts as Medicare; Medicaid managed care counts as Medicaid; a plan bought on an exchange counts as private unless Medicaid pays for it.",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "None/Uninsured"
+    },
+    {
+      "value": 2,
+      "label": "Medicaid (Title XIX)"
+    },
+    {
+      "value": 3,
+      "label": "CHIP Medicaid"
+    },
+    {
+      "value": 4,
+      "label": "Medicare"
+    },
+    {
+      "value": 5,
+      "label": "Dually Eligible (Medicare and Medicaid)"
+    },
+    {
+      "value": 6,
+      "label": "Other Public Insurance (Non-CHIP)"
+    },
+    {
+      "value": 7,
+      "label": "Other Public Insurance CHIP"
+    },
+    {
+      "value": 8,
+      "label": "Private Insurance"
+    }
+  ],
+  "collect": "yearly",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "76437-3",
+      "display": "Primary insurance",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C4019133",
+      "display": "Primary insurance",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+      }
+    }
+  ],
+  "source": {
+    "name": "HRSA Uniform Data System, 2026 UDS Manual",
+    "url": "https://bphc.hrsa.gov/sites/default/files/bphc/compliance/2026-uds-manual.pdf",
+    "wording": "adapted",
+    "item": "Table 4, lines 7 to 11, Primary Third-Party Medical Insurance",
+    "read_on": "2026-12-01",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-12-01"
+    },
+    "note": "Answers are the Table 4 line names, one per line; Medicare means Medicare without Medicaid, so UDS line 9 (all Medicare) is answers 4 and 5 together. UDS has no Unknown insurance line. The question restates the manual's instruction to report the primary medical insurance patients had at the time of their last visit."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "standards",
+    "populations",
+    "implementation"
+  ],
+  "crosswalk": null
+}

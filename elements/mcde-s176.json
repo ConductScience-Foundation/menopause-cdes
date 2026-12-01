@@ -1,0 +1,136 @@
+{
+  "id": "mcde-s176",
+  "tier": "supplemental",
+  "module": "health-center",
+  "domain": "contextual-factors",
+  "label": "Transgender",
+  "question": "Do you consider yourself to be transgender?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Yes, Transgender, male-to-female",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA22881-9",
+          "display": "Male-to-female transsexual",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        },
+        {
+          "system": "SNOMED CT",
+          "code": "407376001",
+          "display": "Male-to-female transsexual",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
+    },
+    {
+      "value": 2,
+      "label": "Yes, Transgender, female to male",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA22880-1",
+          "display": "Female-to-male transsexual",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        },
+        {
+          "system": "SNOMED CT",
+          "code": "407377005",
+          "display": "Female-to-male transsexual",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
+    },
+    {
+      "value": 3,
+      "label": "Yes, Transgender, gender nonconforming",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA22882-7",
+          "display": "Identifies as non-conforming",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
+    },
+    {
+      "value": 4,
+      "label": "No"
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    },
+    {
+      "value": 97,
+      "label": "Prefer not to answer"
+    }
+  ],
+  "collect": "once",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "76691-5",
+      "display": "Gender identity",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "system": "SNOMED CT",
+      "code": "33821000087103",
+      "display": "Gender identity",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C0017249",
+      "display": "Gender identity",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+      }
+    }
+  ],
+  "source": {
+    "wording": "adapted",
+    "name": "BRFSS 2023 Questionnaire, CDC",
+    "item": "Module 22, Sexual Orientation and Gender Identity, MSOGI.03 (TRNSGNDR)",
+    "url": "https://www.cdc.gov/brfss/questionnaires/pdf-ques/2023-BRFSS-Questionnaire-508.pdf",
+    "read_on": "2026-12-01",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-12-01"
+    },
+    "note": "'Don't know/not sure' shown as Don't know and Refused as Prefer not to answer. HRSA removed gender identity from UDS reporting from calendar year 2025 (Program Assistance Letter 2025-03), USCDI removed it in the v5 errata of March 2025, and BRFSS dropped this question after 2023, so this is the most recent federal survey wording."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "standards",
+    "populations"
+  ],
+  "crosswalk": null
+}

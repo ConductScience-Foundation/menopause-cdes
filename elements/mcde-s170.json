@@ -1,0 +1,130 @@
+{
+  "id": "mcde-s170",
+  "tier": "supplemental",
+  "module": "health-center",
+  "domain": "contextual-factors",
+  "label": "Language used with health care providers",
+  "question": "When you see a doctor or other health care professional, which language do you use most often?",
+  "help": "Sign language counts as a language.",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "English",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA43-5",
+          "display": "English",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        },
+        {
+          "system": "SNOMED CT",
+          "code": "297487008",
+          "display": "English language",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
+    },
+    {
+      "value": 2,
+      "label": "Spanish",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA44-3",
+          "display": "Spanish",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        },
+        {
+          "system": "SNOMED CT",
+          "code": "297510001",
+          "display": "Spanish language",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
+    },
+    {
+      "value": 3,
+      "label": "Sign language",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "442389001",
+          "display": "Sign language",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
+    },
+    {
+      "value": 4,
+      "label": "Another language"
+    }
+  ],
+  "collect": "yearly",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "54899-0",
+      "display": "Preferred language",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "system": "SNOMED CT",
+      "code": "428996008",
+      "display": "Language preference",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C1997593",
+      "display": "Language preference",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+      }
+    }
+  ],
+  "source": {
+    "wording": "adapted",
+    "name": "NHIS 2026 Adult Questionnaire, CDC",
+    "item": "LNG.0060.00.4 (LANGDOC_A)",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Survey_Questionnaires/NHIS/2026/englishquest.pdf",
+    "read_on": "2026-12-01",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-12-01"
+    },
+    "note": "Question word for word; NHIS answers English or Other language, split here into Spanish, sign language and another language, and NHIS asks it only of adults who speak a language other than English at home. It fills the USCDI v7 data element Preferred Language (coded with IETF BCP 47 tags) and UDS Table 3B line 12 (2026 UDS Manual): an answer other than English, or needing an interpreter (mcde-s171), counts as limited English proficiency, including those best served in sign language. UDS and USCDI give no question wording."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "standards",
+    "populations",
+    "implementation"
+  ],
+  "crosswalk": null
+}

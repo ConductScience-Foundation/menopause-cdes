@@ -1,0 +1,31 @@
+{
+  "id": "mcde-s170a",
+  "tier": "supplemental",
+  "module": "health-center",
+  "domain": "contextual-factors",
+  "label": "Which other language",
+  "question": "Which language?",
+  "help": "Record it as a language tag (IETF BCP 47, RFC 5646), the standard USCDI names, for example vi for Vietnamese.",
+  "type": "text",
+  "show_if": {
+    "q": "mcde-s170",
+    "op": "=",
+    "value": 4
+  },
+  "collect": "yearly",
+  "codes": [],
+  "codes_note": "The answer is coded with an IETF BCP 47 language tag, the USCDI standard for Preferred Language; the question's codes are on mcde-s170.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "standards",
+    "populations"
+  ],
+  "crosswalk": null
+}

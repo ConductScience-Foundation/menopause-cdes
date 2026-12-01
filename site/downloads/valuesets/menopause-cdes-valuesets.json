@@ -4782,6 +4782,391 @@
    }
   },
   {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s170",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s170",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s170",
+    "version": "0.4.1",
+    "name": "McdeS170",
+    "title": "Language used with health care providers: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s170: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s170",
+       "concept": [
+        {
+         "code": "1",
+         "display": "English"
+        },
+        {
+         "code": "2",
+         "display": "Spanish"
+        },
+        {
+         "code": "3",
+         "display": "Sign language"
+        },
+        {
+         "code": "4",
+         "display": "Another language"
+        }
+       ]
+      },
+      {
+       "system": "http://loinc.org",
+       "concept": [
+        {
+         "code": "LA43-5",
+         "display": "English"
+        },
+        {
+         "code": "LA44-3",
+         "display": "Spanish"
+        }
+       ]
+      },
+      {
+       "system": "http://snomed.info/sct",
+       "concept": [
+        {
+         "code": "297487008",
+         "display": "English language"
+        },
+        {
+         "code": "297510001",
+         "display": "Spanish language"
+        },
+        {
+         "code": "442389001",
+         "display": "Sign language"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s171",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s171",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s171",
+    "version": "0.4.1",
+    "name": "McdeS171",
+    "title": "Needs an interpreter: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s171: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s171",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      },
+      {
+       "system": "http://snomed.info/sct",
+       "concept": [
+        {
+         "code": "315594003",
+         "display": "Interpreter needed"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s172",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s172",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s172",
+    "version": "0.4.1",
+    "name": "McdeS172",
+    "title": "Primary medical insurance: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s172: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s172",
+       "concept": [
+        {
+         "code": "1",
+         "display": "None/Uninsured"
+        },
+        {
+         "code": "2",
+         "display": "Medicaid (Title XIX)"
+        },
+        {
+         "code": "3",
+         "display": "CHIP Medicaid"
+        },
+        {
+         "code": "4",
+         "display": "Medicare"
+        },
+        {
+         "code": "5",
+         "display": "Dually Eligible (Medicare and Medicaid)"
+        },
+        {
+         "code": "6",
+         "display": "Other Public Insurance (Non-CHIP)"
+        },
+        {
+         "code": "7",
+         "display": "Other Public Insurance CHIP"
+        },
+        {
+         "code": "8",
+         "display": "Private Insurance"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s173",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s173",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s173",
+    "version": "0.4.1",
+    "name": "McdeS173",
+    "title": "Income as a percentage of the federal poverty guidelines: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s173: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s173",
+       "concept": [
+        {
+         "code": "1",
+         "display": "100% and below"
+        },
+        {
+         "code": "2",
+         "display": "101-150%"
+        },
+        {
+         "code": "3",
+         "display": "151-200%"
+        },
+        {
+         "code": "4",
+         "display": "Over 200%"
+        },
+        {
+         "code": "99",
+         "display": "Unknown"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s175",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s175",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s175",
+    "version": "0.4.1",
+    "name": "McdeS175",
+    "title": "Sexual orientation: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s175: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s175",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Lesbian or gay"
+        },
+        {
+         "code": "2",
+         "display": "Straight, that is, not lesbian or gay"
+        },
+        {
+         "code": "3",
+         "display": "Bisexual"
+        },
+        {
+         "code": "4",
+         "display": "Something else"
+        },
+        {
+         "code": "5",
+         "display": "I don't know the answer"
+        },
+        {
+         "code": "97",
+         "display": "Prefer not to answer"
+        }
+       ]
+      },
+      {
+       "system": "http://loinc.org",
+       "concept": [
+        {
+         "code": "LA22875-1",
+         "display": "Homosexual"
+        },
+        {
+         "code": "LA22876-9",
+         "display": "Heterosexual"
+        },
+        {
+         "code": "LA22877-7",
+         "display": "Bisexual"
+        },
+        {
+         "code": "LA16253-9",
+         "display": "Something else"
+        }
+       ]
+      },
+      {
+       "system": "http://snomed.info/sct",
+       "concept": [
+        {
+         "code": "38628009",
+         "display": "Gay"
+        },
+        {
+         "code": "20430005",
+         "display": "Heterosexual"
+        },
+        {
+         "code": "42035005",
+         "display": "Bisexual"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s176",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s176",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s176",
+    "version": "0.4.1",
+    "name": "McdeS176",
+    "title": "Transgender: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s176: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s176",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes, Transgender, male-to-female"
+        },
+        {
+         "code": "2",
+         "display": "Yes, Transgender, female to male"
+        },
+        {
+         "code": "3",
+         "display": "Yes, Transgender, gender nonconforming"
+        },
+        {
+         "code": "4",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        },
+        {
+         "code": "97",
+         "display": "Prefer not to answer"
+        }
+       ]
+      },
+      {
+       "system": "http://loinc.org",
+       "concept": [
+        {
+         "code": "LA22881-9",
+         "display": "Male-to-female transsexual"
+        },
+        {
+         "code": "LA22880-1",
+         "display": "Female-to-male transsexual"
+        },
+        {
+         "code": "LA22882-7",
+         "display": "Identifies as non-conforming"
+        }
+       ]
+      },
+      {
+       "system": "http://snomed.info/sct",
+       "concept": [
+        {
+         "code": "407376001",
+         "display": "Male-to-female transsexual"
+        },
+        {
+         "code": "407377005",
+         "display": "Female-to-male transsexual"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
    "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-x02",
    "resource": {
     "resourceType": "ValueSet",
