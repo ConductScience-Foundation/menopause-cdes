@@ -1,4 +1,5 @@
 import { data, esc, tierTag, fail } from "./site.js";
+import { spanish } from "./translation.js";
 
 const root = document.getElementById("element");
 const WORDING = { verbatim: "Used word for word", adapted: "Adapted", ours: "Written for this project", none: "No wording (named instrument)" };
@@ -70,6 +71,7 @@ function render(d, e) {
     if (e.answers) {
       body += `<h3>Answers</h3><ul class="answers">${e.answers.map((a) => `<li><span class="v">${esc(a.value)}</span> ${esc(a.label)}${a.exclusive ? ' <span class="muted small">(only answer)</span>' : ""}${(a.codes || []).map((c) => ` <span class="muted small">${esc(c.system)} ${esc(c.code)}</span>`).join("")}</li>`).join("")}</ul>`;
     }
+    body += `<div id="spanish"></div>`;
   }
 
   body += `<h2>How to collect</h2><dl class="kv">
@@ -124,5 +126,6 @@ data()
       return;
     }
     render(d, e);
+    spanish(document.getElementById("spanish"), e).catch((err) => console.error(err));
   })
   .catch((err) => fail(root, err));
