@@ -24,10 +24,11 @@ let last = null;
 
 ready.then(([d, , acc]) => {
   document.querySelectorAll("[data-version]").forEach((el) => (el.textContent = d.version));
-  const h = acc.heldout;
-  $("accuracy").textContent = `On public data dictionaries it was not tuned on, it found ${pct(h.recall)} of ${h.known_matches} ` +
-    `known matches, and ${pct(h.wrong / h.suggestions)} of its ${h.suggestions} suggestions were wrong (target: at least 90% ` +
-    `found, at most 10% wrong).`;
+  const h = acc.heldout, f = acc.fresh_set;
+  $("accuracy").textContent = `On ${f.files} public dbGaP data dictionaries from ${new Set(f.studies).size} studies it was never ` +
+    `tuned on, counting only the matches shown by default, it found ${h.found} of ${h.known_matches} known matches ` +
+    `(${pct(h.recall)}), and ${h.wrong} of its ${h.suggestions} suggestions were wrong (${pct(h.wrong / (h.suggestions || 1))}). ` +
+    `The target is at least 90% found and at most 10% wrong.`;
 }).catch((err) => show(`<div class="note"><p>${esc(err.message)}. Reload the page to try again.</p></div>`));
 
 function show(html) { $("out").innerHTML = html; }
@@ -44,11 +45,11 @@ async function run(text, name) {
       a dbGaP data dictionary, or a CSV with a column of variable names and a column of labels.</p></div>`);
     return;
   }
-  render(checkStudy(indexes[all], variables), { name, format, n: variables.length, redcap, all });
+  render(checkStudy(indexes[all], variables), { name, format, n: variables.length, redcap, all, weak: $("weak").checked });
 }
 
 function matchLine(m) {
-  const weak = m.confidence < 0.6 ? ", weak: check it" : "";
+  const weak = m.weak ? ", weak: check it" : "";
   const recode = m.recode.length ? `<details><summary>Answers of ${esc(m.variable.name)}</summary>
     <div class="table-wrap"><table><thead><tr><th>Code</th><th>Your answer</th><th>Element value</th><th>Element answer</th></tr></thead>
     <tbody>${m.recode.map((r) => `<tr><td class="n">${esc(r.from)}</td><td>${esc(r.fromLabel)}</td><td class="n">${esc(r.to || "")}</td><td>${esc(r.toLabel)}</td></tr>`).join("")}</tbody></table></div></details>` : "";
@@ -63,7 +64,7 @@ function elementItem(e, status, list) {
     ${list.length ? `<ul class="vars">${list.map(matchLine).join("")}</ul>` : ""}</li>`;
 }
 
-function render(res, { name, format, n, redcap, all }) {
+function render(res, { name, format, n, redcap, all, weak }) {
   urls.forEach((u) => URL.revokeObjectURL(u));
   urls = [];
   const index = indexes[all];
@@ -90,19 +91,25 @@ function render(res, { name, format, n, redcap, all }) {
         ${res.coverage.total - res.coverage.found} not collected.</p>
     </div>
     <div class="btn-row">
-      ${link(mappingCSV(res), base + "-cde-mapping.csv", "Download the mapping (CSV)")}
+      ${link(mappingCSV(res, weak), base + "-cde-mapping.csv", "Download the mapping (CSV)")}
       ${miss ? link(miss.csv, base + "-missing-core-redcap.csv", "Download the missing core questions (REDCap)") : ""}
     </div>
     ${miss?.cleared.length ? `<p class="small muted">In the REDCap file, branching on a question your study already asks was
       removed from ${miss.cleared.map((f) => `<span class="mono">${esc(f)}</span>`).join(", ")}; set it to your own variable.</p>` : ""}
-    <p class="small muted">Suggestions are a starting point. Check each one, and every recode marked "?", against your codebook.</p>
+    <p class="small muted">Suggestions are a starting point. Check each one, and every recode marked "?", against your codebook.
+      ${res.weak.length && !weak ? `${res.weak.length} weak ${res.weak.length > 1 ? "matches are" : "match is"} hidden; tick "Show weak matches" to see them.` : ""}</p>
     <h3>Core questions</h3>
     <ul class="results check-list">${questions.map(item).join("")}</ul>
     <h3>Computed core elements</h3>
     <p class="small muted">The site works these out from the questions. A match here means your study records the result directly.</p>
     <ul class="results check-list">${computed.map(item).join("")}</ul>
     ${all ? `<h3>Supplemental and exploratory elements found</h3>
-      ${other.length ? `<ul class="results check-list">${other.map(item).join("")}</ul>` : `<p class="muted">None found.</p>`}` : ""}`);
+      ${other.length ? `<ul class="results check-list">${other.map(item).join("")}</ul>` : `<p class="muted">None found.</p>`}` : ""}
+    ${weak ? `<h3>Weak matches</h3>
+      <p class="small muted">These scored under ${index.params.threshold.toFixed(2)}, so each needs a check against your codebook.
+        They do not count toward the score or the REDCap file, and the mapping file marks them "weak".</p>
+      ${res.weak.length ? `<ul class="results check-list">${res.weak.map((m) => `<li><div class="head"><a href="../element.html?id=${esc(m.element.id)}">${esc(m.element.label)}</a>
+        <span class="muted small">${esc(m.element.id)}</span></div><ul class="vars">${matchLine(m)}</ul></li>`).join("")}</ul>` : `<p class="muted">None found.</p>`}` : ""}`);
   $("out").querySelector("h2").focus({ preventScroll: false });
 }
 
@@ -110,7 +117,7 @@ async function load(file) {
   try { await run(await file.text(), file.name); } catch (err) { show(`<div class="note"><p>${esc(err.message)}</p></div>`); }
 }
 
-$("all").addEventListener("change", () => last && run(last.text, last.name));
+for (const id of ["all", "weak"]) $(id).addEventListener("change", () => last && run(last.text, last.name));
 $("file").addEventListener("change", (e) => e.target.files[0] && load(e.target.files[0]));
 for (const b of document.querySelectorAll("[data-example]")) {
   b.addEventListener("click", async () => {

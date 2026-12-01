@@ -3,7 +3,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import * as M from "../../site/check/match.js";
-import { build, items, stringify } from "../check_study/build.mjs";
+import { build, items, stringify, FRESH } from "../check_study/build.mjs";
 
 const read = (p) => readFileSync(new URL("../../" + p, import.meta.url), "utf8");
 const elements = JSON.parse(read("site/data/menopause-cdes.json")).elements;
@@ -18,18 +18,26 @@ test("committed knowledge.json and accuracy.json match a fresh build", () => {
   assert.equal(read("site/check/accuracy.json"), stringify(fresh.accuracy), "run node scripts/check_study/build.mjs");
 });
 
-test("tuning and held-out halves share no cycle or study", () => {
+test("the fresh held-out set: at least 3 new studies, none used for tuning or in the crosswalk", () => {
   const all = items();
   const tune = new Set(all.filter((x) => x.half === "tune").map((x) => x.group));
-  const test = new Set(all.filter((x) => x.half === "test").map((x) => x.group));
-  assert.deepEqual([...tune].filter((g) => test.has(g)), []);
-  assert.ok(all.some((x) => x.half === "test" && x.key) && all.some((x) => x.half === "test" && !x.key && !x.excluded));
+  const fresh = new Set(all.filter((x) => x.half === "fresh").map((x) => x.group));
+  assert.ok(fresh.size >= 3);
+  assert.deepEqual([...fresh].filter((g) => tune.has(g)), []);
+  const crosswalk = read("evidence/crosswalk/dbgap_menopause_variables.csv");
+  for (const s of fresh) assert.ok(!crosswalk.includes(s + "."), s + " is in the crosswalk");
+  // Every hand label names a variable that exists in its file.
+  for (const f of FRESH) for (const name of Object.keys(f.key))
+    assert.ok(all.some((x) => x.half === "fresh" && x.group === f.study && x.v.name === name && x.key), name);
 });
 
 test("accuracy.json holds the numbers the page states", () => {
   const a = JSON.parse(read("site/check/accuracy.json"));
   for (const k of ["known_matches", "suggestions", "wrong", "recall", "precision"]) assert.equal(typeof a.heldout[k], "number");
-  assert.ok(a.heldout.known_matches > 100 && a.heldout.non_matches > 1000);
+  assert.deepEqual(a.fresh_set.studies, [...new Set(FRESH.map((f) => f.study))]);
+  assert.equal(a.heldout.known_matches, FRESH.reduce((n, f) => n + Object.keys(f.key).length, 0));
+  assert.deepEqual(a.history.map((r) => r.run), [1, 2, 3]);
+  assert.equal(a.history[2].recall, a.heldout.recall);
   assert.equal(a.met, a.heldout.recall >= 0.9 && a.heldout.precision >= 0.9);
   assert.equal(a.heldout.wrong, a.heldout.suggestions - Math.round(a.heldout.precision * a.heldout.suggestions));
 });
@@ -64,12 +72,16 @@ test("the project's own REDCap dictionary finds every core question with the sam
   for (const e of elements.filter((x) => x.tier === "core" && x.type !== "computed")) assert.equal(r.status.get(e.id), "same", e.id);
 });
 
-test("demo files: NHANES 2017-2018 finds 8 of 24, MESA Exam 1 finds 6 of 24", () => {
+test("demo files: NHANES 2017-2018 finds 8 of 24, MESA Exam 1 finds 7 of 24", () => {
   const nh = M.checkStudy(index, M.readDictionary(read("site/check/examples/nhanes-2017-2018-rhq_j.csv")).variables);
   assert.equal(nh.coverage.found, 8);
   assert.equal(nh.byElement.get("mcde-c02")[0].variable.name, "RHQ031");
   const mesa = M.checkStudy(index, M.readDictionary(read("site/check/examples/mesa-exam1-main.data_dict.xml")).variables);
-  assert.equal(mesa.coverage.found, 6);
+  assert.equal(mesa.coverage.found, 7);
+  // Breast cancer is not a menopause stage, and age at exam is not age at menopause: neither is shown by default.
+  const shown = new Set(mesa.matches.map((m) => m.variable.name + " " + m.element.id));
+  assert.ok(!shown.has("brstcn1 mcde-k01") && !shown.has("age1c mcde-k03"));
+  assert.ok(mesa.weak.every((m) => m.confidence <= index.params.threshold && m.confidence >= index.params.weakFloor - 0.005));
 });
 
 test("answers: NHANES yes/no recodes to the element's values", () => {

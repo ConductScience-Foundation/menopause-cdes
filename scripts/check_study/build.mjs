@@ -2,15 +2,16 @@
 // (how well it matches on public data dictionaries it was not tuned on).
 //
 //   node scripts/check_study/build.mjs           write both files
-//   node scripts/check_study/build.mjs --tune    print tuning-half results and errors only (for development)
+//   node scripts/check_study/build.mjs --tune    print tuning results and errors only (for development; never
+//                                                reads the fresh held-out set)
 //
-// Answer key: the crosswalk's checked mappings. NHANES: every variable the crosswalk maps to an element, per cycle.
+// Tuning key: the crosswalk's checked mappings. NHANES: every variable the crosswalk maps to an element, per cycle.
 // dbGaP: variables of the concepts the crosswalk marks as reviewed by hand, mapped to elements through
 // crosswalk_by_element.json. Negatives: the other variables of the NHANES reproductive health codebooks, and the
-// non-menopause variables of four more public dictionaries (scripts/check_study/fetch.py). Variables that may hold a
+// non-menopause variables of five more public dictionaries (scripts/check_study/fetch.py). Variables that may hold a
 // core element the key does not cover are left out of scoring rather than counted as negatives (SCREEN below).
-// Split: NHANES by cycle (alternate cycles from 1999-2000), dbGaP by study (even parent accession number tunes, odd
-// is held out). Thresholds are tuned on the tuning half only, scoring each tuning group against the others.
+// Settings are tuned on this key only, scoring each NHANES cycle and dbGaP study against all the others.
+// Runs 1 and 2 held out half of this key; from run 3 all of it tunes and FRESH below is the held-out set.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -37,8 +38,24 @@ const SCREEN = { rhq: OUT_OF_KEY, other: new RegExp(OUT_OF_KEY.source + "|" + ME
 const nhanesAnswers = (values) => values.filter((x) => x.code !== "." && x.label !== "Range of Values").map((x) => ({ code: x.code, label: x.label }));
 const nhanesVariable = (v) => ({ name: v.name, label: v.label, question: v.text, type: "", units: "", answers: nhanesAnswers(v.values) });
 const dbgapFamily = (row) => (row.parent_study || row.study).split(".")[0];
-const halfOf = (fam) => (parseInt(fam.slice(3), 10) % 2 ? "test" : "tune");
 const textOf = (v) => [v.label, v.question].filter(Boolean).join(" ");
+
+// Fresh held-out set for run 3, fixed on 2026-11-30 before any matching change. The rule: every public dbGaP phenotype
+// dictionary under 3 MB on the dbGaP download site (all 3418 study folders read) that mentions menopause anywhere, from
+// a study no earlier step used: not in the crosswalk, not fetched before, and not the same trial or cohort as a
+// crosswalk study under another accession (that left out WECARE phs004204, CALGB 40601 phs004251 and CALGB 40603
+// phs003801 and phs004883). Known matches were labelled by hand with the key's rule for its two reviewed concepts:
+// menopausal status -> mcde-k01, age at menopause -> mcde-k03. Other menopause content is left out, as in the tuning
+// dictionaries, and every other variable is a known non-match.
+export const FRESH = [
+  { file: "scripts/check_study/data/fresh/hmp-crohns-diet.data_dict.xml", study: "phs000252", key: {} },
+  { file: "scripts/check_study/data/fresh/gecco-pmh-ccfr-subject.data_dict.xml", study: "phs001078", key: {} },
+  { file: "scripts/check_study/data/fresh/gecco-pmh-ccfr-sample.data_dict.xml", study: "phs001078", key: {} },
+  { file: "scripts/check_study/data/fresh/apollo-4c.data_dict.xml", study: "phs003636",
+    key: { DX_MENOPAUSAL_STATUS: "mcde-k01", MENOPAUSE_AGE: "mcde-k03" } },
+  { file: "scripts/check_study/data/fresh/e2112-d1.data_dict.xml", study: "phs004252", key: { menopause_stat: "mcde-k01" } },
+  { file: "scripts/check_study/data/fresh/ovarian-profiling.data_dict.xml", study: "phs004702", key: { MENOPAUSE_STATE: "mcde-k01" } },
+];
 
 export function items() {
   const crosswalk = json("evidence/crosswalk/crosswalk_by_element.json").elements;
@@ -50,11 +67,11 @@ export function items() {
     const k = r.cycle + "|" + r.variable;
     (key.get(k) || key.set(k, new Set()).get(k)).add(r.element);
   }
-  json("evidence/crosswalk/nhanes_rhq_variables.json").cycles.forEach((c, i) => {
+  json("evidence/crosswalk/nhanes_rhq_variables.json").cycles.forEach((c) => {
     for (const v of c.variables) {
       if (!v.label && !v.text) continue;
       const k = key.get(c.cycle + "|" + v.name);
-      out.push({ source: "NHANES", dataset: c.file, group: c.cycle, half: i % 2 ? "test" : "tune", v: nhanesVariable(v),
+      out.push({ source: "NHANES", dataset: c.file, group: c.cycle, half: "tune", v: nhanesVariable(v),
         key: k ? [...k] : null, excluded: !k && SCREEN.rhq.test(v.label + " " + v.text) });
     }
   });
@@ -65,7 +82,7 @@ export function items() {
   for (const r of dbgap) {
     if (!reviewed.has(r.concept)) continue;
     const fam = dbgapFamily(r);
-    out.push({ source: "dbGaP", dataset: r.dataset.split(".")[0], group: fam, half: halfOf(fam), key: [reviewed.get(r.concept)],
+    out.push({ source: "dbGaP", dataset: r.dataset.split(".")[0], group: fam, half: "tune", key: [reviewed.get(r.concept)],
       v: { name: r.name, label: r.description, question: "", type: r.type, units: r.units, answers: parseAnswers(r.answers) } });
   }
   // Full public dictionaries for negatives.
@@ -82,14 +99,23 @@ export function items() {
     for (const v of readDictionary(text).variables) {
       const concept = tagged.get(pht + "|" + v.name);
       if (reviewed.has(concept)) continue; // already scored above
-      out.push({ source: "dbGaP", dataset: pht, group: fam, half: halfOf(fam), v, key: null,
+      out.push({ source: "dbGaP", dataset: pht, group: fam, half: "tune", v, key: null,
         excluded: Boolean(concept) || SCREEN.other.test(textOf(v)) });
+    }
+  }
+  for (const { file, study, key } of FRESH) {
+    const text = read(file);
+    const pht = /<data_table id="(pht\d+)/.exec(text)[1];
+    for (const v of readDictionary(text).variables) {
+      const el = key[v.name];
+      out.push({ source: "dbGaP", dataset: pht, group: study, half: "fresh", v, key: el ? [el] : null,
+        excluded: !el && SCREEN.other.test(textOf(v)) });
     }
   }
   const mcq = json("scripts/check_study/data/nhanes_mcq_j.json");
   for (const v of mcq.variables) {
     if (!v.label && !v.text) continue;
-    out.push({ source: "NHANES", dataset: mcq.file, group: mcq.cycle, half: "test", v: nhanesVariable(v), key: null,
+    out.push({ source: "NHANES", dataset: mcq.file, group: mcq.cycle, half: "tune", v: nhanesVariable(v), key: null,
       excluded: SCREEN.other.test(v.label + " " + v.text) });
   }
   return out;
@@ -135,15 +161,30 @@ function score(results) {
     wrong: suggested - right, recall: round(found / (pos.length || 1)), precision: round(right / (suggested || 1)) };
 }
 
+// Weak matches: from this score up to the tuned threshold, shown only on request and never counted in the headline.
+const WEAK_FLOOR = 0.25;
+const TOLERANCE = 0.01;
+// Every look at a held-out set, oldest first. Run 3 is filled in from the fresh set below.
+const HISTORY = [
+  { run: 1, date: "2026-11-30", heldout: "odd half of the key (6 NHANES cycles, MESA Exam 1, odd dbGaP studies)",
+    recall: 0.8927, precision: 0.8097, known_matches: 205, suggestions: 226,
+    note: "Tuned with two dbGaP dictionaries (ARIC HHXB and RHXA). Its dbGaP suggestions were often wrong, so two more " +
+      "tuning-half dictionaries (ARIC derived variables, Jackson Heart Study visit 1) were added and settings re-tuned; " +
+      "held-out errors were not read." },
+  { run: 2, date: "2026-11-30", heldout: "odd half of the key, as run 1", recall: 0.8878, precision: 0.963,
+    known_matches: 205, suggestions: 189,
+    note: "Every suggestion counted, including weak ones. Its dbGaP misses (status and age at menopause in a study's own " +
+      "words) led to run 3, which tunes on the whole key and is scored on a fresh set." },
+];
+
 export function build({ log = false } = {}) {
   const elements = json("site/data/menopause-cdes.json").elements;
   const all = items();
   const scored = all.filter((it) => !it.excluded);
   const tune = scored.filter((it) => it.half === "tune");
-  const test = scored.filter((it) => it.half === "test");
   const phenx = phenxExemplars();
 
-  // Score every variable once per name bonus; thresholds are then a cheap search.
+  // Score every variable once per index setting; thresholds are then a cheap search.
   const run = (list, knowledge, loo) => {
     const index = buildIndex(knowledge, elements);
     const byDataset = new Map();
@@ -160,18 +201,24 @@ export function build({ log = false } = {}) {
   };
 
   const tuneKnowledge = (params) => ({ params, exemplars: [...exemplarsOf(tune), ...phenx] });
-  let bestParams = null, bestF = -1, bestTune = null;
-  for (const nameBonus of [0.1, 0.2, 0.3]) for (const unknown of [0.5, 1]) {
-    const { index, out } = run(tune, tuneKnowledge({ nameBonus, unknown, threshold: 0, margin: 0 }), true);
-    for (let t = 4; t <= 80; t += 2) for (let m = -10; m <= 20; m += 2) {
-      const params = { nameBonus, unknown, threshold: t / 100, margin: m / 100 };
+  // Best tuning F1 at each threshold, over the other settings.
+  const atThreshold = new Map();
+  for (const nameBonus of [0.1, 0.2, 0.3]) for (const unknown of [0.5, 1]) for (const boost of [1, 2, 3, 4, 6]) for (const offTopic of [0.5, 1]) {
+    const { index, out } = run(tune, tuneKnowledge({ nameBonus, unknown, boost, offTopic, threshold: 0, margin: 0 }), true);
+    for (let t = 16; t <= 80; t += 2) for (let m = -10; m <= 20; m += 2) {
+      const params = { nameBonus, unknown, boost, offTopic, threshold: t / 100, margin: m / 100 };
       const res = out.map((r) => ({ it: r.it, pick: decide(index, r.s, params) }));
       const sc = score(res);
       const f = (2 * sc.recall * sc.precision) / (sc.recall + sc.precision || 1);
-      // Ties go to the higher threshold: the same tuning result with fewer weak suggestions.
-      if (f > bestF + 1e-9 || (f > bestF - 1e-9 && params.threshold > bestParams.threshold)) { bestF = f; bestParams = params; bestTune = { sc, res }; }
+      if (!(atThreshold.get(t)?.f >= f)) atThreshold.set(t, { f, params, sc, res });
     }
   }
+  // Tuning F1 is nearly flat over a wide range of thresholds, so take the highest one within 0.01 of the best: the
+  // same tuning result with fewer, stronger suggestions shown by default. Lower scores, down to WEAK_FLOOR, are weak.
+  const topF = Math.max(...[...atThreshold.values()].map((x) => x.f));
+  const chosen = [...atThreshold.entries()].filter(([, x]) => x.f >= topF - TOLERANCE).sort((a, b) => b[0] - a[0])[0][1];
+  const bestF = chosen.f, bestTune = chosen;
+  const bestParams = { ...chosen.params, weakFloor: WEAK_FLOOR };
   if (log) {
     console.log("tuning", JSON.stringify(bestParams), JSON.stringify(bestTune.sc));
     for (const r of bestTune.res) {
@@ -182,35 +229,41 @@ export function build({ log = false } = {}) {
     return null;
   }
 
-  // Held-out half: knowledge from the whole tuning half, thresholds fixed above.
-  const { index, out } = run(test, tuneKnowledge(bestParams), false);
-  const res = out.map((r) => ({ it: r.it, pick: decide(index, r.s, bestParams) }));
-  const heldout = score(res);
-  heldout.by_source = Object.fromEntries(["NHANES", "dbGaP"].map((s) => [s, score(res.filter((r) => r.it.source === s))]));
+  // Shipped knowledge: every tuning variable except the MESA demo file, which the page should meet unseen.
+  const shipped = [...exemplarsOf(tune.filter((it) => it.dataset !== "pht001116")), ...phenx];
+  // Fresh held-out set, scored once with exactly what the page ships.
+  const fresh = scored.filter((it) => it.half === "fresh");
+  const { index, out } = run(fresh, { params: bestParams, exemplars: shipped }, false);
+  const shown = out.map((r) => ({ it: r.it, pick: decide(index, r.s, bestParams) }));
+  const withWeak = out.map((r) => ({ it: r.it, pick: decide(index, r.s, { ...bestParams, threshold: WEAK_FLOOR }) }));
+  const heldout = { ...score(shown), counted: "matches shown by default (score at or above the threshold)",
+    with_weak_matches: score(withWeak) };
   const count = (half) => ({ scored: scored.filter((x) => x.half === half).length, left_out: all.filter((x) => x.half === half && x.excluded).length });
   const accuracy = {
     matcher: MATCHER_VERSION,
     target: { recall: 0.9, precision: 0.9 },
     met: heldout.recall >= 0.9 && heldout.precision >= 0.9,
     params: bestParams,
-    tuning: { ...bestTune.sc, f1: round(bestF) },
+    tuning: { ...bestTune.sc, f1: round(bestF),
+      by_source: Object.fromEntries(["NHANES", "dbGaP"].map((s) => [s, score(bestTune.res.filter((r) => r.it.source === s))])) },
     heldout,
-    variables: { tuning: count("tune"), heldout: count("test") },
-    // Kept so the record shows every look at the held-out half.
-    earlier_runs: [{ run: 1, date: "2026-11-30", recall: 0.8927, precision: 0.8097, known_matches: 205, suggestions: 226,
-      note: "Tuned with two dbGaP dictionaries (ARIC HHXB and RHXA). Its dbGaP suggestions were often wrong, so two more " +
-        "tuning-half dictionaries (ARIC derived variables, Jackson Heart Study visit 1) were added and thresholds re-tuned; " +
-        "held-out errors were not read." }],
-    split: "NHANES by cycle, alternate cycles from 1999-2000 tune and the others are held out; dbGaP by study, even parent " +
-      "accession numbers tune and odd ones are held out. Held-out dictionaries: NHANES reproductive health 2001-2002, " +
-      "2005-2006, 2009-2010, 2013-2014, 2017-2018 and 2021-2023, NHANES medical conditions 2017-2018, and MESA Exam 1.",
+    fresh_set: { fixed: "2026-11-30, before any matching change", files: FRESH.length,
+      studies: [...new Set(FRESH.map((f) => f.study))], datasets: [...new Set(fresh.map((x) => x.dataset))] },
+    variables: { tuning: count("tune"), heldout: count("fresh") },
+    history: [...HISTORY, { run: 3, date: "2026-11-30", heldout: `fresh set: ${FRESH.length} dbGaP dictionaries from ` +
+      `${new Set(FRESH.map((f) => f.study)).size} new studies`, recall: heldout.recall, precision: heldout.precision,
+      known_matches: heldout.known_matches, suggestions: heldout.suggestions,
+      note: "Tuned on the whole key of runs 1 and 2. Counts only matches shown by default; weak matches are in " +
+        "heldout.with_weak_matches. Last run: no further tuning." }],
+    split: "Tuning: all of the key used by runs 1 and 2 (12 NHANES reproductive health cycles, NHANES medical conditions " +
+      "2017-2018, the crosswalk's dbGaP studies, ARIC, Jackson Heart Study and MESA Exam 1), each cycle or study scored " +
+      "against the others. Held out: the fresh set, never used for tuning.",
     key: "Known matches are the crosswalk's checked mappings: NHANES variables per element and cycle, and dbGaP variables " +
-      "of the two hand-reviewed concepts (menopausal status, age at menopause). Rule-tagged dbGaP concepts and " +
-      "variables that may hold a core question the key does not cover are left out of scoring.",
+      "of the two hand-reviewed concepts (menopausal status, age at menopause); the fresh set is labelled by hand with " +
+      "the same two concepts. Rule-tagged dbGaP concepts and variables that may hold a core question the key does not " +
+      "cover are left out of scoring.",
   };
-  // Shipped knowledge: every scored variable except the MESA demo file, which the page should meet unseen.
-  const knowledge = { matcher: MATCHER_VERSION, params: bestParams,
-    exemplars: [...exemplarsOf(scored.filter((it) => it.dataset !== "pht001116")), ...phenx].map(([el, name, text]) => [el, name, text]) };
+  const knowledge = { matcher: MATCHER_VERSION, params: bestParams, exemplars: shipped.map(([el, name, text]) => [el, name, text]) };
   return { knowledge, accuracy };
 }
 
