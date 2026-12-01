@@ -1,6 +1,7 @@
 // Headless check of the "Check your study" page with results on screen, at 375, 768 and 1440 px:
 // both example buttons and a picked file (the project's own REDCap dictionary, which must cover 24 of 24) render a
-// result, every control is at least 44 px and labelled, nothing scrolls sideways, the downloads are local blob links,
+// result (MESA once more with "Show weak matches" ticked), every control is at least 44 px and labelled, nothing scrolls
+// sideways, weak matches appear only when asked for, the downloads are local blob links,
 // and no request leaves this site after the page has loaded. No dependencies beyond Node 22+.
 //
 //   node scripts/check_study/check_page.mjs [--shots DIR]
@@ -77,6 +78,7 @@ const AUDIT = `(() => {
   }
   for (const a of document.querySelectorAll("a[download]")) { out.downloads++; if (a.href.startsWith("blob:")) out.blobs++; }
   out.coverage = document.querySelector("#out .num")?.textContent || "";
+  out.weak = [...document.querySelectorAll("#out h3")].some((h) => h.textContent === "Weak matches");
   return out;
 })()`;
 
@@ -87,6 +89,7 @@ const runs = [
   ["NHANES example", `document.querySelectorAll("[data-example]")[0].click()`],
   ["MESA example", `document.querySelectorAll("[data-example]")[1].click()`],
   ["picked REDCap file", null],
+  ["MESA with weak matches", `document.getElementById("weak").checked = true; document.querySelectorAll("[data-example]")[1].click()`],
 ];
 for (const width of [375, 768, 1440]) {
   await s("Emulation.setDeviceMetricsOverride", { width, height: 900, deviceScaleFactor: 1, mobile: width < 768 });
@@ -117,6 +120,7 @@ for (const width of [375, 768, 1440]) {
     a.small.forEach((x) => fail(where, "target under 44 px: " + x));
     a.unlabeled.forEach((x) => fail(where, "control without a label: " + x));
     if (!a.downloads || a.blobs !== a.downloads) fail(where, `downloads ${a.blobs} of ${a.downloads} are local blob links`);
+    if (a.weak !== name.includes("weak")) fail(where, a.weak ? "weak matches shown without asking" : "weak matches not shown");
     if (!click && a.coverage !== "24 of 24") fail(where, `the project's own REDCap dictionary covers ${a.coverage}, not 24 of 24`);
     console.log(`${where}: ${a.coverage}`);
     if (shots) {

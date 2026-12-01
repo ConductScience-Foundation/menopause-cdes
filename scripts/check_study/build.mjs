@@ -163,6 +163,7 @@ function score(results) {
 
 // Weak matches: from this score up to the tuned threshold, shown only on request and never counted in the headline.
 const WEAK_FLOOR = 0.25;
+const TOLERANCE = 0.01;
 // Every look at a held-out set, oldest first. Run 3 is filled in from the fresh set below.
 const HISTORY = [
   { run: 1, date: "2026-11-30", heldout: "odd half of the key (6 NHANES cycles, MESA Exam 1, odd dbGaP studies)",
@@ -200,19 +201,24 @@ export function build({ log = false } = {}) {
   };
 
   const tuneKnowledge = (params) => ({ params, exemplars: [...exemplarsOf(tune), ...phenx] });
-  let bestParams = null, bestF = -1, bestTune = null;
-  for (const nameBonus of [0.1, 0.2, 0.3]) for (const unknown of [0.5, 1]) for (const boost of [1, 2, 3]) for (const offTopic of [0.5, 1]) {
+  // Best tuning F1 at each threshold, over the other settings.
+  const atThreshold = new Map();
+  for (const nameBonus of [0.1, 0.2, 0.3]) for (const unknown of [0.5, 1]) for (const boost of [1, 2, 3, 4, 6]) for (const offTopic of [0.5, 1]) {
     const { index, out } = run(tune, tuneKnowledge({ nameBonus, unknown, boost, offTopic, threshold: 0, margin: 0 }), true);
-    for (let t = 30; t <= 80; t += 2) for (let m = -10; m <= 20; m += 2) {
+    for (let t = 16; t <= 80; t += 2) for (let m = -10; m <= 20; m += 2) {
       const params = { nameBonus, unknown, boost, offTopic, threshold: t / 100, margin: m / 100 };
       const res = out.map((r) => ({ it: r.it, pick: decide(index, r.s, params) }));
       const sc = score(res);
       const f = (2 * sc.recall * sc.precision) / (sc.recall + sc.precision || 1);
-      // Ties go to the higher threshold: the same tuning result with fewer weak suggestions.
-      if (f > bestF + 1e-9 || (f > bestF - 1e-9 && params.threshold > bestParams.threshold)) { bestF = f; bestParams = params; bestTune = { sc, res }; }
+      if (!(atThreshold.get(t)?.f >= f)) atThreshold.set(t, { f, params, sc, res });
     }
   }
-  bestParams = { ...bestParams, weakFloor: WEAK_FLOOR };
+  // Tuning F1 is nearly flat over a wide range of thresholds, so take the highest one within 0.01 of the best: the
+  // same tuning result with fewer, stronger suggestions shown by default. Lower scores, down to WEAK_FLOOR, are weak.
+  const topF = Math.max(...[...atThreshold.values()].map((x) => x.f));
+  const chosen = [...atThreshold.entries()].filter(([, x]) => x.f >= topF - TOLERANCE).sort((a, b) => b[0] - a[0])[0][1];
+  const bestF = chosen.f, bestTune = chosen;
+  const bestParams = { ...chosen.params, weakFloor: WEAK_FLOOR };
   if (log) {
     console.log("tuning", JSON.stringify(bestParams), JSON.stringify(bestTune.sc));
     for (const r of bestTune.res) {
@@ -238,7 +244,8 @@ export function build({ log = false } = {}) {
     target: { recall: 0.9, precision: 0.9 },
     met: heldout.recall >= 0.9 && heldout.precision >= 0.9,
     params: bestParams,
-    tuning: { ...bestTune.sc, f1: round(bestF) },
+    tuning: { ...bestTune.sc, f1: round(bestF),
+      by_source: Object.fromEntries(["NHANES", "dbGaP"].map((s) => [s, score(bestTune.res.filter((r) => r.it.source === s))])) },
     heldout,
     fresh_set: { fixed: "2026-11-30, before any matching change", files: FRESH.length,
       studies: [...new Set(FRESH.map((f) => f.study))], datasets: [...new Set(fresh.map((x) => x.dataset))] },

@@ -1,6 +1,6 @@
 // Check your study: read a data dictionary, match its variables to the menopause data elements and compare answers.
 // Pure functions with no DOM and no network, shared by the page (check.js) and the accuracy test (scripts/test/).
-export const MATCHER_VERSION = "0.1.0";
+export const MATCHER_VERSION = "0.2.0";
 
 /* ---------- Reading files ---------- */
 
@@ -180,6 +180,13 @@ export function features(text, name = "") {
 
 const variableText = (v) => [v.label, v.question].filter(Boolean).join(" ");
 
+// Words about the topic itself. They count params.boost times more than context words (a form, a visit, a disease),
+// and a variable with none of them scores params.offTopic times less against an element whose label has one. Elements
+// whose label says "age" likewise need an age word (or a year, for a number).
+const DOMAIN = new Set(["menopause", "period", "bleeding", "straw", "hysterectomy", "uterus", "ovary", "hormone", "estrogen", "progestin"]);
+const isDomain = (t) => t.split("_").some((w) => DOMAIN.has(w));
+const AGE = new Set(["age", "old"]);
+
 /* ---------- Answers ---------- */
 
 const MISSING = /\b(refus\w*|don'?t know|dont know|do not know|unknown|missing|not applicable|not asked|not sure|prefer not|skip\w*|blank|no answer|not ascertained|range of values)\b|^\s*(dk|na|n\/a|\.|man|male|men)\s*$/i;
@@ -279,7 +286,8 @@ export function buildIndex(knowledge, elements, { all = false } = {}) {
   const ex = list.map(([el, name, text, groups]) => ({ el, name: String(name).toUpperCase(), f: features(text), groups }));
   const df = new Map();
   for (const x of ex) for (const t of x.f) df.set(t, (df.get(t) || 0) + 1);
-  const idf = new Map([...df].map(([t, n]) => [t, Math.log((ex.length + 1) / (n + 1)) + 1]));
+  const boost = knowledge.params.boost ?? 1;
+  const idf = new Map([...df].map(([t, n]) => [t, (Math.log((ex.length + 1) / (n + 1)) + 1) * (isDomain(t) ? boost : 1)]));
   const idfMax = Math.log(ex.length + 1) + 1;
   const inv = new Map(), byName = new Map();
   ex.forEach((x, i) => {
@@ -290,7 +298,10 @@ export function buildIndex(knowledge, elements, { all = false } = {}) {
   });
   const byId = new Map(targets.map((e) => [e.id, e]));
   const kinds = new Map(targets.map((e) => [e.id, kindOfElement(e)]));
-  return { ex, idf, idfMax, inv, byName, byId, kinds, params: knowledge.params };
+  const own = targets.map((e) => [e.id, features(e.label)]);
+  const topical = new Set(own.filter(([, f]) => [...f].some((t) => DOMAIN.has(t))).map(([id]) => id));
+  const ages = new Set(own.filter(([, f]) => [...f].some((t) => AGE.has(t))).map(([id]) => id));
+  return { ex, idf, idfMax, inv, byName, byId, kinds, topical, ages, params: knowledge.params };
 }
 
 // Words found in more than a quarter of a file's variables (form names, visit labels) count for less.
@@ -314,6 +325,9 @@ export function scoreVariable(index, v, f, weights, { exclude, nameBonus = index
   const named = new Set(index.byName.get(String(v.name).toUpperCase()) || []);
   for (const i of named) if (!acc.has(i)) acc.set(i, 0);
   const vk = kindOfVariable(v);
+  const offTopic = index.params.offTopic ?? 1;
+  const noDomain = ![...f].some((t) => DOMAIN.has(t));
+  const noAge = ![...f].some((t) => AGE.has(t)) && !(vk !== "yesno" && vk !== "coded" && f.has("year"));
   const best = new Map();
   let neg = 0;
   for (const [i, dot] of acc) {
@@ -322,6 +336,7 @@ export function scoreVariable(index, v, f, weights, { exclude, nameBonus = index
     let s = Math.min(1, dot / (norm * x.norm) + (named.has(i) ? nameBonus : 0));
     if (!x.el) { neg = Math.max(neg, s); continue; }
     s *= kindFactor(index.kinds.get(x.el), vk);
+    if ((noDomain && index.topical.has(x.el)) || (noAge && index.ages.has(x.el))) s *= offTopic;
     const b = best.get(x.el);
     if (!b || s > b.score) best.set(x.el, { element: x.el, score: s, byName: named.has(i) });
   }
@@ -337,30 +352,34 @@ export function decide(index, scored, { threshold = index.params.threshold, marg
   return null;
 }
 
+// Matches at or above the threshold count; weak ones (from params.weakFloor) are listed apart and never counted.
 export function checkStudy(index, variables) {
   const fs = variables.map((v) => features(variableText(v), v.name));
   const weights = fileWeights(fs);
-  const matches = [];
+  const matches = [], weak = [];
   variables.forEach((v, i) => {
-    const c = decide(index, scoreVariable(index, v, fs[i], weights));
+    const c = decide(index, scoreVariable(index, v, fs[i], weights), { threshold: index.params.weakFloor ?? index.params.threshold });
     if (!c) return;
     const e = index.byId.get(c.element);
-    matches.push({ variable: v, element: e, confidence: Math.round(c.score * 100) / 100,
-      matchType: c.byName ? "known name" : "label", ...compareAnswers(e, v) });
+    const m = { variable: v, element: e, confidence: Math.round(c.score * 100) / 100, weak: c.score < index.params.threshold,
+      matchType: c.byName ? "known name" : "label", ...compareAnswers(e, v) };
+    (m.weak ? weak : matches).push(m);
   });
   const byElement = new Map([...index.byId.keys()].map((id) => [id, []]));
   for (const m of matches) byElement.get(m.element.id).push(m);
   for (const list of byElement.values()) list.sort((a, b) => b.confidence - a.confidence);
   const status = new Map([...byElement].map(([id, list]) => [id, !list.length ? "missing" : list.some((m) => m.result === "same") ? "same" : "different"]));
   const questions = [...index.byId.values()].filter((e) => e.tier === "core" && e.type !== "computed");
-  return { matches, byElement, status, coverage: { found: questions.filter((e) => status.get(e.id) !== "missing").length, total: questions.length } };
+  weak.sort((a, b) => b.confidence - a.confidence);
+  return { matches, weak, byElement, status, coverage: { found: questions.filter((e) => status.get(e.id) !== "missing").length, total: questions.length } };
 }
 
 /* ---------- Downloads ---------- */
 
-export function mappingCSV(result) {
+export function mappingCSV(result, withWeak = false) {
   return toCSV([["source_variable", "source_label", "element_id", "element_label", "match_type", "confidence", "answers", "recode"],
-    ...result.matches.map((m) => [m.variable.name, variableText(m.variable), m.element.id, m.element.label, m.matchType,
+    ...[...result.matches, ...(withWeak ? result.weak : [])].map((m) => [m.variable.name, variableText(m.variable), m.element.id,
+      m.element.label, m.weak ? "weak, check it" : m.matchType,
       m.confidence.toFixed(2), m.result === "same" ? "same" : "different", recodeText(m.recode)])]);
 }
 
