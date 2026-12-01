@@ -11,7 +11,7 @@
     "Patient"
   ],
   "publisher": "ConductScience",
-  "description": "Draft core tier of an open set of menopause common data elements, made in response to NIH RFI NOT-OD-26-111. Licensed instruments are named in the catalog and not reproduced here.",
+  "description": "Draft core tier of an open set of menopause common data elements, made in response to NIH RFI NOT-OD-26-111. Licensed instruments are named in the catalog and not reproduced here. Item text and answers carry a Spanish translation (FHIR translation extension) where one exists; see translations/es.json for which wording is official and which is a draft, not yet cognitively tested.",
   "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
   "item": [
     {
@@ -45,9 +45,43 @@
             {
               "linkId": "mcde_c01_help",
               "text": "Used with the date of your last period to work out age at menopause.",
-              "type": "display"
+              "type": "display",
+              "_text": {
+                "extension": [
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                    "extension": [
+                      {
+                        "url": "lang",
+                        "valueCode": "es"
+                      },
+                      {
+                        "url": "content",
+                        "valueString": "Se usa con la fecha de su último período menstrual para calcular la edad a la que llegó la menopausia."
+                      }
+                    ]
+                  }
+                ]
+              }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "¿En qué mes y año nació?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_c02",
@@ -71,21 +105,72 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c02",
                 "code": "1",
-                "display": "Yes"
+                "display": "Yes",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Sí"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c02",
                 "code": "0",
-                "display": "No"
+                "display": "No",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c02",
                 "code": "99",
-                "display": "Don't know"
+                "display": "Don't know",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No sé"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             }
           ],
@@ -93,9 +178,43 @@
             {
               "linkId": "mcde_c02_help",
               "text": "Please do not include bleedings caused by medical conditions, hormone therapy, or surgeries.",
-              "type": "display"
+              "type": "display",
+              "_text": {
+                "extension": [
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                    "extension": [
+                      {
+                        "url": "lang",
+                        "valueCode": "es"
+                      },
+                      {
+                        "url": "content",
+                        "valueString": "Por favor, no incluya sangrados causados por problemas médicos, terapia hormonal o cirugías."
+                      }
+                    ]
+                  }
+                ]
+              }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "¿Ha tenido al menos un período menstrual en los últimos 12 meses?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_c03",
@@ -118,9 +237,43 @@
             {
               "linkId": "mcde_c03_help",
               "text": "If you are not sure, give your best estimate.",
-              "type": "display"
+              "type": "display",
+              "_text": {
+                "extension": [
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                    "extension": [
+                      {
+                        "url": "lang",
+                        "valueCode": "es"
+                      },
+                      {
+                        "url": "content",
+                        "valueString": "Si no lo sabe con certeza, dé su mejor cálculo."
+                      }
+                    ]
+                  }
+                ]
+              }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "¿En qué mes y año empezó su último período menstrual?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_c04",
@@ -143,21 +296,72 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c04",
                 "code": "1",
-                "display": "Yes"
+                "display": "Yes",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Sí"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c04",
                 "code": "0",
-                "display": "No"
+                "display": "No",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c04",
                 "code": "99",
-                "display": "Don't know"
+                "display": "Don't know",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No sé"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             }
           ],
@@ -165,9 +369,43 @@
             {
               "linkId": "mcde_c04_help",
               "text": "For example, a 28-day cycle followed by a 36-day cycle, and then another change like it.",
-              "type": "display"
+              "type": "display",
+              "_text": {
+                "extension": [
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                    "extension": [
+                      {
+                        "url": "lang",
+                        "valueCode": "es"
+                      },
+                      {
+                        "url": "content",
+                        "valueString": "Por ejemplo, un ciclo de 28 días seguido de un ciclo de 36 días, y luego otro cambio parecido."
+                      }
+                    ]
+                  }
+                ]
+              }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "En los últimos 12 meses, ¿el tiempo entre el inicio de un período y el inicio del siguiente ha cambiado 7 días o más, más de una vez?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_c05",
@@ -190,24 +428,92 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c05",
                 "code": "1",
-                "display": "Yes"
+                "display": "Yes",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Sí"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c05",
                 "code": "0",
-                "display": "No"
+                "display": "No",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c05",
                 "code": "99",
-                "display": "Don't know"
+                "display": "Don't know",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No sé"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "En los últimos 12 meses, ¿ha pasado 60 días o más sin tener un período?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_c06",
@@ -250,77 +556,264 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
                 "code": "1",
-                "display": "Natural: menopause or the change of life"
+                "display": "Natural: menopause or the change of life",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Natural: menopausia o cambio de vida"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
                 "code": "2",
-                "display": "Uterus removed (hysterectomy)"
+                "display": "Uterus removed (hysterectomy)",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Me quitaron el útero (histerectomía)"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
                 "code": "3",
-                "display": "Both ovaries removed"
+                "display": "Both ovaries removed",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Me quitaron los dos ovarios"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
                 "code": "4",
-                "display": "Procedure to remove the lining of the uterus (endometrial ablation)"
+                "display": "Procedure to remove the lining of the uterus (endometrial ablation)",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Procedimiento para quitar el revestimiento del útero (ablación endometrial)"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
                 "code": "5",
-                "display": "Chemotherapy or radiation"
+                "display": "Chemotherapy or radiation",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Quimioterapia o radiación"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
                 "code": "6",
-                "display": "Medicines that stop periods, for example for endometriosis, fibroids or breast cancer"
+                "display": "Medicines that stop periods, for example for endometriosis, fibroids or breast cancer",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Medicamentos que detienen los períodos, por ejemplo, para la endometriosis, los fibromas o el cáncer de mama"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
                 "code": "7",
-                "display": "Hormonal birth control or a hormonal IUD"
+                "display": "Hormonal birth control or a hormonal IUD",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Anticonceptivos hormonales o un DIU hormonal"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
                 "code": "8",
-                "display": "Menopausal hormone therapy"
+                "display": "Menopausal hormone therapy",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Terapia hormonal para la menopausia"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
                 "code": "9",
-                "display": "Pregnancy or breastfeeding"
+                "display": "Pregnancy or breastfeeding",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Embarazo o lactancia"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
                 "code": "10",
-                "display": "Other"
+                "display": "Other",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Otra razón"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
                 "code": "99",
-                "display": "Don't know"
+                "display": "Don't know",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No sé"
+                        }
+                      ]
+                    }
+                  ]
+                }
               },
               "extension": [
                 {
@@ -329,7 +822,24 @@
                 }
               ]
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "¿Por qué razón sus períodos se detuvieron o cambiaron? Marque todas las que correspondan."
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_c07",
@@ -358,24 +868,92 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c07",
                 "code": "1",
-                "display": "Yes"
+                "display": "Yes",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Sí"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c07",
                 "code": "0",
-                "display": "No"
+                "display": "No",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c07",
                 "code": "99",
-                "display": "Don't know"
+                "display": "Don't know",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No sé"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "¿Le han hecho una histerectomía, es decir, una cirugía para quitarle el útero o matriz?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_c07a",
@@ -410,7 +988,24 @@
                 "display": "Yes"
               }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "¿Qué edad tenía cuando le quitaron el útero?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_c08",
@@ -434,31 +1029,116 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c08",
                 "code": "0",
-                "display": "No"
+                "display": "No",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c08",
                 "code": "1",
-                "display": "Yes, one ovary"
+                "display": "Yes, one ovary",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Sí, un ovario"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c08",
                 "code": "2",
-                "display": "Yes, both ovaries"
+                "display": "Yes, both ovaries",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Sí, los dos ovarios"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c08",
                 "code": "99",
-                "display": "Don't know"
+                "display": "Don't know",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No sé"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "¿Le han quitado uno o los dos ovarios (ya sea cuando le quitaron el útero o en otro momento)?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_c08a",
@@ -493,7 +1173,24 @@
                 "display": "Yes, both ovaries"
               }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "¿Qué edad tenía cuando le quitaron los ovarios, o el último ovario si se los quitaron en momentos distintos?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_c09",
@@ -517,42 +1214,144 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
                 "code": "0",
-                "display": "No"
+                "display": "No",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
                 "code": "1",
-                "display": "Yes, estrogen alone"
+                "display": "Yes, estrogen alone",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Sí, solo estrógeno"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
                 "code": "2",
-                "display": "Yes, estrogen with a progestogen (progesterone or a progestin)"
+                "display": "Yes, estrogen with a progestogen (progesterone or a progestin)",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Sí, estrógeno con un progestágeno (progesterona o una progestina)"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
                 "code": "3",
-                "display": "Yes, another hormone, for example testosterone, tibolone or DHEA"
+                "display": "Yes, another hormone, for example testosterone, tibolone or DHEA",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Sí, otra hormona, por ejemplo, testosterona, tibolona o DHEA"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
                 "code": "4",
-                "display": "Yes, but not sure which"
+                "display": "Yes, but not sure which",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Sí, pero no sé cuál"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
                 "code": "99",
-                "display": "Don't know"
+                "display": "Don't know",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No sé"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             }
           ],
@@ -560,9 +1359,43 @@
             {
               "linkId": "mcde_c09_help",
               "text": "Count pills, patches, gels, sprays, vaginal products, injections and implants. Do not count birth control.",
-              "type": "display"
+              "type": "display",
+              "_text": {
+                "extension": [
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                    "extension": [
+                      {
+                        "url": "lang",
+                        "valueCode": "es"
+                      },
+                      {
+                        "url": "content",
+                        "valueString": "Cuente pastillas, parches, geles, aerosoles, productos vaginales, inyecciones e implantes. No cuente los anticonceptivos."
+                      }
+                    ]
+                  }
+                ]
+              }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "¿Usa ahora terapia hormonal para la menopausia o sus síntomas?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_c10",
@@ -614,56 +1447,192 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c10",
                 "code": "1",
-                "display": "Pill by mouth"
+                "display": "Pill by mouth",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Pastilla por la boca"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c10",
                 "code": "2",
-                "display": "Skin patch"
+                "display": "Skin patch",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Parche en la piel"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c10",
                 "code": "3",
-                "display": "Gel, cream or spray on the skin"
+                "display": "Gel, cream or spray on the skin",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Gel, crema o aerosol en la piel"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c10",
                 "code": "4",
-                "display": "In the vagina: cream, tablet, ring or insert"
+                "display": "In the vagina: cream, tablet, ring or insert",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "En la vagina: crema, tableta, anillo u óvulo"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c10",
                 "code": "5",
-                "display": "Injection"
+                "display": "Injection",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Inyección"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c10",
                 "code": "6",
-                "display": "Implant or pellet under the skin"
+                "display": "Implant or pellet under the skin",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Implante o pellet debajo de la piel"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c10",
                 "code": "7",
-                "display": "Other"
+                "display": "Other",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Otra forma"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c10",
                 "code": "99",
-                "display": "Don't know"
+                "display": "Don't know",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No sé"
+                        }
+                      ]
+                    }
+                  ]
+                }
               },
               "extension": [
                 {
@@ -672,7 +1641,24 @@
                 }
               ]
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "¿Cómo usa su terapia hormonal? Marque todas las que correspondan."
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_c11",
@@ -685,7 +1671,24 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
                 "code": "0",
-                "display": "None of these"
+                "display": "None of these",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Ninguno de estos"
+                        }
+                      ]
+                    }
+                  ]
+                }
               },
               "extension": [
                 {
@@ -698,63 +1701,216 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
                 "code": "1",
-                "display": "An antidepressant (SSRI or SNRI), for example paroxetine or venlafaxine"
+                "display": "An antidepressant (SSRI or SNRI), for example paroxetine or venlafaxine",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Un antidepresivo (ISRS o IRSN), por ejemplo, paroxetina o venlafaxina"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
                 "code": "2",
-                "display": "Gabapentin"
+                "display": "Gabapentin",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Gabapentina"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
                 "code": "3",
-                "display": "A neurokinin receptor medicine, for example fezolinetant or elinzanetant"
+                "display": "A neurokinin receptor medicine, for example fezolinetant or elinzanetant",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Un medicamento que actúa sobre los receptores de neuroquinina, por ejemplo, fezolinetant o elinzanetant"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
                 "code": "4",
-                "display": "Clonidine"
+                "display": "Clonidine",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Clonidina"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
                 "code": "5",
-                "display": "Oxybutynin"
+                "display": "Oxybutynin",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Oxibutinina"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
                 "code": "6",
-                "display": "Vaginal moisturizer or lubricant"
+                "display": "Vaginal moisturizer or lubricant",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Hidratante o lubricante vaginal"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
                 "code": "7",
-                "display": "A supplement or herbal product, for example black cohosh or soy"
+                "display": "A supplement or herbal product, for example black cohosh or soy",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Un suplemento o producto de hierbas, por ejemplo, cimicífuga (black cohosh) o soya"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
                 "code": "8",
-                "display": "Other"
+                "display": "Other",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Otro"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
                 "code": "99",
-                "display": "Don't know"
+                "display": "Don't know",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No sé"
+                        }
+                      ]
+                    }
+                  ]
+                }
               },
               "extension": [
                 {
@@ -763,7 +1919,24 @@
                 }
               ]
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "En el último mes, ¿ha usado alguno de estos para los síntomas de la menopausia? Marque todos los que correspondan."
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_c12",
@@ -809,9 +1982,43 @@
             {
               "linkId": "mcde_c12_help",
               "text": "A hot flash is a sudden feeling of heat, often with sweating or flushing. Enter 0 if none.",
-              "type": "display"
+              "type": "display",
+              "_text": {
+                "extension": [
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                    "extension": [
+                      {
+                        "url": "lang",
+                        "valueCode": "es"
+                      },
+                      {
+                        "url": "content",
+                        "valueString": "Un bochorno es una sensación repentina de calor, a menudo con sudor o enrojecimiento de la piel. Escriba 0 si no tuvo ninguno."
+                      }
+                    ]
+                  }
+                ]
+              }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "En las últimas 2 semanas, en un día típico, ¿cuántos bochornos (sofocos) o sudores nocturnos tuvo?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_c13",
@@ -842,38 +2049,140 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c13",
                 "code": "0",
-                "display": "Not at all"
+                "display": "Not at all",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Nada"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c13",
                 "code": "1",
-                "display": "A little bit"
+                "display": "A little bit",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Un poco"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c13",
                 "code": "2",
-                "display": "Somewhat"
+                "display": "Somewhat",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Algo"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c13",
                 "code": "3",
-                "display": "Quite a bit"
+                "display": "Quite a bit",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Mucho"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c13",
                 "code": "4",
-                "display": "Very much"
+                "display": "Very much",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Muchísimo"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "En las últimas 2 semanas, ¿cuánto le molestaron los bochornos o los sudores nocturnos?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_c14",
@@ -897,38 +2206,140 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c14",
                 "code": "0",
-                "display": "Not at all"
+                "display": "Not at all",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Nada"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c14",
                 "code": "1",
-                "display": "A little bit"
+                "display": "A little bit",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Un poco"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c14",
                 "code": "2",
-                "display": "Somewhat"
+                "display": "Somewhat",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Algo"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c14",
                 "code": "3",
-                "display": "Quite a bit"
+                "display": "Quite a bit",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Mucho"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c14",
                 "code": "4",
-                "display": "Very much"
+                "display": "Very much",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Muchísimo"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "En las últimas 2 semanas, ¿cuánto alteraron su sueño los síntomas de la menopausia, como los bochornos o los sudores nocturnos?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_c15",
@@ -952,38 +2363,140 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c15",
                 "code": "0",
-                "display": "Not at all"
+                "display": "Not at all",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Nada"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c15",
                 "code": "1",
-                "display": "A little bit"
+                "display": "A little bit",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Un poco"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c15",
                 "code": "2",
-                "display": "Somewhat"
+                "display": "Somewhat",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Algo"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c15",
                 "code": "3",
-                "display": "Quite a bit"
+                "display": "Quite a bit",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Mucho"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c15",
                 "code": "4",
-                "display": "Very much"
+                "display": "Very much",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Muchísimo"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "En las últimas 2 semanas, ¿cuánto le ha molestado la sequedad vaginal?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_c16",
@@ -1007,52 +2520,188 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c16",
                 "code": "0",
-                "display": "Not at all"
+                "display": "Not at all",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Nada"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c16",
                 "code": "1",
-                "display": "A little bit"
+                "display": "A little bit",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Un poco"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c16",
                 "code": "2",
-                "display": "Somewhat"
+                "display": "Somewhat",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Algo"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c16",
                 "code": "3",
-                "display": "Quite a bit"
+                "display": "Quite a bit",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Mucho"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c16",
                 "code": "4",
-                "display": "Very much"
+                "display": "Very much",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Muchísimo"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c16",
                 "code": "98",
-                "display": "I have not been sexually active in the past 2 weeks"
+                "display": "I have not been sexually active in the past 2 weeks",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "No he tenido actividad sexual en las últimas 2 semanas"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c16",
                 "code": "97",
-                "display": "Prefer not to answer"
+                "display": "Prefer not to answer",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Prefiero no responder"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "En las últimas 2 semanas, ¿cuánto le ha molestado el dolor durante la actividad sexual?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_c17",
@@ -1076,38 +2725,140 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c17",
                 "code": "0",
-                "display": "Not at all"
+                "display": "Not at all",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Nada"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c17",
                 "code": "1",
-                "display": "A little bit"
+                "display": "A little bit",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Un poco"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c17",
                 "code": "2",
-                "display": "Somewhat"
+                "display": "Somewhat",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Algo"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c17",
                 "code": "3",
-                "display": "Quite a bit"
+                "display": "Quite a bit",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Mucho"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c17",
                 "code": "4",
-                "display": "Very much"
+                "display": "Very much",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Muchísimo"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "En las últimas 2 semanas, ¿cuánto le ha molestado una necesidad repentina y fuerte de orinar?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_c18",
@@ -1131,38 +2882,140 @@
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c18",
                 "code": "1",
-                "display": "Excellent"
+                "display": "Excellent",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Excelente"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c18",
                 "code": "2",
-                "display": "Very good"
+                "display": "Very good",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Muy bueno"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c18",
                 "code": "3",
-                "display": "Good"
+                "display": "Good",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Bueno"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c18",
                 "code": "4",
-                "display": "Fair"
+                "display": "Fair",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Regular"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c18",
                 "code": "5",
-                "display": "Poor"
+                "display": "Poor",
+                "_display": {
+                  "extension": [
+                    {
+                      "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                      "extension": [
+                        {
+                          "url": "lang",
+                          "valueCode": "es"
+                        },
+                        {
+                          "url": "content",
+                          "valueString": "Malo"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "¿Diría usted que su estado de salud en general es...?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "phq2",
@@ -1191,31 +3044,116 @@
                   "valueCoding": {
                     "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19a",
                     "code": "0",
-                    "display": "Not at all"
+                    "display": "Not at all",
+                    "_display": {
+                      "extension": [
+                        {
+                          "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                          "extension": [
+                            {
+                              "url": "lang",
+                              "valueCode": "es"
+                            },
+                            {
+                              "url": "content",
+                              "valueString": "Ningún día"
+                            }
+                          ]
+                        }
+                      ]
+                    }
                   }
                 },
                 {
                   "valueCoding": {
                     "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19a",
                     "code": "1",
-                    "display": "Several days"
+                    "display": "Several days",
+                    "_display": {
+                      "extension": [
+                        {
+                          "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                          "extension": [
+                            {
+                              "url": "lang",
+                              "valueCode": "es"
+                            },
+                            {
+                              "url": "content",
+                              "valueString": "Varios días"
+                            }
+                          ]
+                        }
+                      ]
+                    }
                   }
                 },
                 {
                   "valueCoding": {
                     "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19a",
                     "code": "2",
-                    "display": "More than half the days"
+                    "display": "More than half the days",
+                    "_display": {
+                      "extension": [
+                        {
+                          "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                          "extension": [
+                            {
+                              "url": "lang",
+                              "valueCode": "es"
+                            },
+                            {
+                              "url": "content",
+                              "valueString": "Más de la mitad de los días"
+                            }
+                          ]
+                        }
+                      ]
+                    }
                   }
                 },
                 {
                   "valueCoding": {
                     "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19a",
                     "code": "3",
-                    "display": "Nearly every day"
+                    "display": "Nearly every day",
+                    "_display": {
+                      "extension": [
+                        {
+                          "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                          "extension": [
+                            {
+                              "url": "lang",
+                              "valueCode": "es"
+                            },
+                            {
+                              "url": "content",
+                              "valueString": "Casi todos los días"
+                            }
+                          ]
+                        }
+                      ]
+                    }
                   }
                 }
-              ]
+              ],
+              "_text": {
+                "extension": [
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                    "extension": [
+                      {
+                        "url": "lang",
+                        "valueCode": "es"
+                      },
+                      {
+                        "url": "content",
+                        "valueString": "Poco interés o placer en hacer cosas"
+                      }
+                    ]
+                  }
+                ]
+              }
             },
             {
               "linkId": "mcde_c19b",
@@ -1239,33 +3177,135 @@
                   "valueCoding": {
                     "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19b",
                     "code": "0",
-                    "display": "Not at all"
+                    "display": "Not at all",
+                    "_display": {
+                      "extension": [
+                        {
+                          "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                          "extension": [
+                            {
+                              "url": "lang",
+                              "valueCode": "es"
+                            },
+                            {
+                              "url": "content",
+                              "valueString": "Ningún día"
+                            }
+                          ]
+                        }
+                      ]
+                    }
                   }
                 },
                 {
                   "valueCoding": {
                     "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19b",
                     "code": "1",
-                    "display": "Several days"
+                    "display": "Several days",
+                    "_display": {
+                      "extension": [
+                        {
+                          "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                          "extension": [
+                            {
+                              "url": "lang",
+                              "valueCode": "es"
+                            },
+                            {
+                              "url": "content",
+                              "valueString": "Varios días"
+                            }
+                          ]
+                        }
+                      ]
+                    }
                   }
                 },
                 {
                   "valueCoding": {
                     "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19b",
                     "code": "2",
-                    "display": "More than half the days"
+                    "display": "More than half the days",
+                    "_display": {
+                      "extension": [
+                        {
+                          "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                          "extension": [
+                            {
+                              "url": "lang",
+                              "valueCode": "es"
+                            },
+                            {
+                              "url": "content",
+                              "valueString": "Más de la mitad de los días"
+                            }
+                          ]
+                        }
+                      ]
+                    }
                   }
                 },
                 {
                   "valueCoding": {
                     "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19b",
                     "code": "3",
-                    "display": "Nearly every day"
+                    "display": "Nearly every day",
+                    "_display": {
+                      "extension": [
+                        {
+                          "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                          "extension": [
+                            {
+                              "url": "lang",
+                              "valueCode": "es"
+                            },
+                            {
+                              "url": "content",
+                              "valueString": "Casi todos los días"
+                            }
+                          ]
+                        }
+                      ]
+                    }
                   }
                 }
-              ]
+              ],
+              "_text": {
+                "extension": [
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                    "extension": [
+                      {
+                        "url": "lang",
+                        "valueCode": "es"
+                      },
+                      {
+                        "url": "content",
+                        "valueString": "Se ha sentido decaído(a), deprimido(a) o sin esperanzas"
+                      }
+                    ]
+                  }
+                ]
+              }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "Durante las últimas 2 semanas, ¿qué tan seguido ha tenido molestias debido a los siguientes problemas?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "gad2",
@@ -1294,31 +3334,116 @@
                   "valueCoding": {
                     "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19c",
                     "code": "0",
-                    "display": "Not at all"
+                    "display": "Not at all",
+                    "_display": {
+                      "extension": [
+                        {
+                          "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                          "extension": [
+                            {
+                              "url": "lang",
+                              "valueCode": "es"
+                            },
+                            {
+                              "url": "content",
+                              "valueString": "Ningún día"
+                            }
+                          ]
+                        }
+                      ]
+                    }
                   }
                 },
                 {
                   "valueCoding": {
                     "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19c",
                     "code": "1",
-                    "display": "Several days"
+                    "display": "Several days",
+                    "_display": {
+                      "extension": [
+                        {
+                          "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                          "extension": [
+                            {
+                              "url": "lang",
+                              "valueCode": "es"
+                            },
+                            {
+                              "url": "content",
+                              "valueString": "Varios días"
+                            }
+                          ]
+                        }
+                      ]
+                    }
                   }
                 },
                 {
                   "valueCoding": {
                     "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19c",
                     "code": "2",
-                    "display": "More than half the days"
+                    "display": "More than half the days",
+                    "_display": {
+                      "extension": [
+                        {
+                          "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                          "extension": [
+                            {
+                              "url": "lang",
+                              "valueCode": "es"
+                            },
+                            {
+                              "url": "content",
+                              "valueString": "Más de la mitad de los días"
+                            }
+                          ]
+                        }
+                      ]
+                    }
                   }
                 },
                 {
                   "valueCoding": {
                     "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19c",
                     "code": "3",
-                    "display": "Nearly every day"
+                    "display": "Nearly every day",
+                    "_display": {
+                      "extension": [
+                        {
+                          "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                          "extension": [
+                            {
+                              "url": "lang",
+                              "valueCode": "es"
+                            },
+                            {
+                              "url": "content",
+                              "valueString": "Casi todos los días"
+                            }
+                          ]
+                        }
+                      ]
+                    }
                   }
                 }
-              ]
+              ],
+              "_text": {
+                "extension": [
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                    "extension": [
+                      {
+                        "url": "lang",
+                        "valueCode": "es"
+                      },
+                      {
+                        "url": "content",
+                        "valueString": "Se ha sentido nervioso(a), ansioso(a) o con los nervios de punta"
+                      }
+                    ]
+                  }
+                ]
+              }
             },
             {
               "linkId": "mcde_c19d",
@@ -1342,33 +3467,135 @@
                   "valueCoding": {
                     "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19d",
                     "code": "0",
-                    "display": "Not at all"
+                    "display": "Not at all",
+                    "_display": {
+                      "extension": [
+                        {
+                          "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                          "extension": [
+                            {
+                              "url": "lang",
+                              "valueCode": "es"
+                            },
+                            {
+                              "url": "content",
+                              "valueString": "Ningún día"
+                            }
+                          ]
+                        }
+                      ]
+                    }
                   }
                 },
                 {
                   "valueCoding": {
                     "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19d",
                     "code": "1",
-                    "display": "Several days"
+                    "display": "Several days",
+                    "_display": {
+                      "extension": [
+                        {
+                          "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                          "extension": [
+                            {
+                              "url": "lang",
+                              "valueCode": "es"
+                            },
+                            {
+                              "url": "content",
+                              "valueString": "Varios días"
+                            }
+                          ]
+                        }
+                      ]
+                    }
                   }
                 },
                 {
                   "valueCoding": {
                     "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19d",
                     "code": "2",
-                    "display": "More than half the days"
+                    "display": "More than half the days",
+                    "_display": {
+                      "extension": [
+                        {
+                          "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                          "extension": [
+                            {
+                              "url": "lang",
+                              "valueCode": "es"
+                            },
+                            {
+                              "url": "content",
+                              "valueString": "Más de la mitad de los días"
+                            }
+                          ]
+                        }
+                      ]
+                    }
                   }
                 },
                 {
                   "valueCoding": {
                     "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19d",
                     "code": "3",
-                    "display": "Nearly every day"
+                    "display": "Nearly every day",
+                    "_display": {
+                      "extension": [
+                        {
+                          "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                          "extension": [
+                            {
+                              "url": "lang",
+                              "valueCode": "es"
+                            },
+                            {
+                              "url": "content",
+                              "valueString": "Casi todos los días"
+                            }
+                          ]
+                        }
+                      ]
+                    }
                   }
                 }
-              ]
+              ],
+              "_text": {
+                "extension": [
+                  {
+                    "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                    "extension": [
+                      {
+                        "url": "lang",
+                        "valueCode": "es"
+                      },
+                      {
+                        "url": "content",
+                        "valueString": "No ha sido capaz de parar o controlar su preocupación"
+                      }
+                    ]
+                  }
+                ]
+              }
             }
-          ]
+          ],
+          "_text": {
+            "extension": [
+              {
+                "url": "http://hl7.org/fhir/StructureDefinition/translation",
+                "extension": [
+                  {
+                    "url": "lang",
+                    "valueCode": "es"
+                  },
+                  {
+                    "url": "content",
+                    "valueString": "Durante las últimas 2 semanas, ¿qué tan seguido ha tenido molestias debido a los siguientes problemas?"
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "linkId": "mcde_k01",

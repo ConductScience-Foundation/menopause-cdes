@@ -20,7 +20,7 @@ ANSWER_KEYS = {"answerBoolean", "answerDecimal", "answerInteger", "answerDate", 
                "answerString", "answerCoding", "answerQuantity", "answerReference"}
 ITEM_KEYS = {"id", "extension", "modifierExtension", "linkId", "definition", "code", "prefix", "text", "type",
              "enableWhen", "enableBehavior", "required", "repeats", "readOnly", "maxLength", "answerValueSet",
-             "answerOption", "initial", "item"}
+             "answerOption", "initial", "item", "_text"}
 
 
 def walk(items, out):

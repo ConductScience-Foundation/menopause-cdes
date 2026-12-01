@@ -52,7 +52,10 @@ codes (`scripts/check_codes.py`) needs your own UMLS license and copy of the rel
   (17 U.S.C. 105).
 - PhenX Toolkit protocols: the toolkit states that its protocols are freely available.
 - PHQ-2 and GAD-2 items: the holder states that no permission is required to reproduce, translate, display or
-  distribute them (https://www.phqscreeners.com/select-screener).
+  distribute them (https://www.phqscreeners.com/select-screener). The Spanish items in `translations/es.json` are the
+  holder's own Spanish for the USA forms, covered by the same statement.
+- HRSA's UDS Manual and the USCDI (ASTP/ONC) are works of the US government (17 U.S.C. 105). Spanish taken from the
+  NHIS and BRFSS Spanish questionnaires is public domain like the English.
 
 Each element records its source, the item it came from, the license status, the page that states the terms and the
 date that page was read.
