@@ -2,7 +2,7 @@
  "resourceType": "StructureDefinition",
  "id": "element-definition",
  "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
- "version": "0.4.1",
+ "version": "0.5.0",
  "name": "ElementDefinition",
  "title": "Data element definition",
  "status": "draft",
