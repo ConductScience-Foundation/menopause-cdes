@@ -1,0 +1,101 @@
+[
+  {
+    "id": "menqol",
+    "name": "Menopause-Specific Quality of Life Questionnaire",
+    "short": "MENQOL",
+    "named_in_rfi": true,
+    "pubmed": "MENQOL[tiab] OR \"Menopause-Specific Quality of Life Questionnaire\"[tiab]",
+    "ctgov": "MENQOL OR \"Menopause-Specific Quality of Life Questionnaire\"",
+    "regex": "MENQOL|menopause[- ]specific quality[- ]of[- ]life questionnaire"
+  },
+  {
+    "id": "mrs",
+    "name": "Menopause Rating Scale",
+    "short": "MRS",
+    "named_in_rfi": true,
+    "pubmed": "\"Menopause Rating Scale\"[tiab] OR \"Menopausal Rating Scale\"[tiab]",
+    "ctgov": "\"Menopause Rating Scale\" OR \"Menopausal Rating Scale\"",
+    "regex": "menopaus(e|al) rating scale"
+  },
+  {
+    "id": "greene",
+    "name": "Greene Climacteric Scale",
+    "short": "Greene",
+    "named_in_rfi": true,
+    "pubmed": "\"Greene Climacteric\"[tiab] OR \"Greene's Climacteric\"[tiab] OR (\"Greene scale\"[tiab] AND (menopaus*[tiab] OR climacteric[tiab]))",
+    "ctgov": "\"Greene Climacteric\" OR \"Greene's Climacteric\" OR \"Greene scale\"",
+    "regex": "greene'?s? (climacteric|scale)"
+  },
+  {
+    "id": "hfrdis",
+    "name": "Hot Flash Related Daily Interference Scale",
+    "short": "HFRDIS",
+    "named_in_rfi": true,
+    "pubmed": "HFRDIS[tiab] OR \"Hot Flash Related Daily Interference\"[tiab] OR \"Hot Flush Related Daily Interference\"[tiab] OR \"hot flash interference\"[tiab] OR \"hot flush interference\"[tiab]",
+    "ctgov": "HFRDIS OR \"Hot Flash Related Daily Interference\" OR \"Hot Flush Related Daily Interference\" OR \"hot flash interference\" OR \"hot flush interference\"",
+    "regex": "HFRDIS|hot[- ]fl(ash|ush)[- ]related daily interference|hot[- ]fl(ash|ush) interference"
+  },
+  {
+    "id": "fsfi",
+    "name": "Female Sexual Function Index",
+    "short": "FSFI",
+    "named_in_rfi": true,
+    "pubmed": "FSFI[tiab] OR \"Female Sexual Function Index\"[tiab]",
+    "ctgov": "FSFI OR \"Female Sexual Function Index\"",
+    "regex": "FSFI|female sexual function index"
+  },
+  {
+    "id": "fsds",
+    "name": "Female Sexual Distress Scale (FSDS, FSDS-R)",
+    "short": "FSDS",
+    "named_in_rfi": true,
+    "pubmed": "FSDS[tiab] OR FSDS-R[tiab] OR \"Female Sexual Distress Scale\"[tiab]",
+    "ctgov": "FSDS OR \"FSDS-R\" OR \"Female Sexual Distress Scale\"",
+    "regex": "FSDS|female sexual distress scale"
+  },
+  {
+    "id": "diva",
+    "name": "Day-to-Day Impact of Vaginal Aging questionnaire",
+    "short": "DIVA",
+    "named_in_rfi": true,
+    "pubmed": "\"Day-to-Day Impact of Vaginal Aging\"[tiab] OR (DIVA[tiab] AND (\"vaginal aging\"[tiab] OR vaginal[tiab] OR vulvovaginal[tiab] OR menopaus*[tiab]))",
+    "ctgov": "\"Day-to-Day Impact of Vaginal Aging\" OR (DIVA AND (vaginal OR vulvovaginal OR menopause))",
+    "regex": "day[- ]to[- ]day impact of vaginal ag(e)?ing|\\bDIVA\\b"
+  },
+  {
+    "id": "kupperman",
+    "name": "Kupperman Index",
+    "short": "Kupperman",
+    "named_in_rfi": false,
+    "pubmed": "Kupperman[tiab] OR \"Kuppermann index\"[tiab] OR \"Kuppermann menopausal\"[tiab] OR \"Kuppermann score\"[tiab]",
+    "ctgov": "Kupperman OR \"Kuppermann index\" OR \"Kuppermann menopausal\" OR \"Kuppermann score\"",
+    "regex": "kupperman\\b|kuppermann'?s? (index|menopausal|score)"
+  },
+  {
+    "id": "hotflash",
+    "name": "Hot flash diary or Hot Flash Score",
+    "short": "Hot flash diary",
+    "named_in_rfi": false,
+    "pubmed": "\"hot flash diary\"[tiab] OR \"hot flash diaries\"[tiab] OR \"hot flush diary\"[tiab] OR \"hot flush diaries\"[tiab] OR \"hot flash score\"[tiab] OR \"hot flush score\"[tiab] OR \"hot flash composite score\"[tiab] OR \"hot flush composite score\"[tiab]",
+    "ctgov": "\"hot flash diary\" OR \"hot flash diaries\" OR \"hot flush diary\" OR \"hot flush diaries\" OR \"hot flash score\" OR \"hot flush score\" OR \"hot flash composite score\" OR \"hot flush composite score\"",
+    "regex": "hot[- ]fl(ash|ush) (diary|diaries|score|composite score)"
+  },
+  {
+    "id": "whq",
+    "name": "Women's Health Questionnaire",
+    "short": "WHQ",
+    "named_in_rfi": false,
+    "pubmed": "\"Women's Health Questionnaire\"[tiab] OR \"Womens Health Questionnaire\"[tiab]",
+    "ctgov": "\"Women's Health Questionnaire\" OR \"Womens Health Questionnaire\"",
+    "regex": "women'?s'? health questionnaire"
+  },
+  {
+    "id": "utian",
+    "name": "Utian Quality of Life Scale",
+    "short": "Utian QoL",
+    "named_in_rfi": false,
+    "pubmed": "\"Utian Quality of Life\"[tiab] OR UQOL[tiab]",
+    "ctgov": "\"Utian Quality of Life\" OR UQOL OR Utian",
+    "regex": "utian|UQOL"
+  }
+]
