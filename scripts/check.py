@@ -41,7 +41,8 @@ def check_elements(elements):
         order[e["id"]] = i
         tier_letter = mcde.ID_RE.match(e["id"]).group(1)
         expected = {"c": "core", "k": "core", "s": "supplemental", "x": "exploratory"}[tier_letter]
-        if e["tier"] != expected:
+        # Ids are never reused or renamed, so a supplemental element moved up to the core keeps its s id.
+        if e["tier"] != expected and not (tier_letter == "s" and e["tier"] == "core"):
             errors.append("%s: id letter says %s, tier is %s" % (e["id"], expected, e["tier"]))
         if tier_letter == "k" and e["type"] != "computed":
             errors.append("%s: k ids are computed elements" % e["id"])

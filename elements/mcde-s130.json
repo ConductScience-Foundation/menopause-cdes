@@ -1,7 +1,7 @@
 {
   "id": "mcde-s130",
-  "tier": "supplemental",
-  "module": "mental-health",
+  "tier": "core",
+  "module": "core",
   "domain": "outcomes",
   "label": "Stress in the past 30 days",
   "question": "Stress means a situation in which a person feels tense, restless, nervous or anxious or is unable to sleep at night because their mind is troubled all the time. Within the last 30 days, how often have you felt this kind of stress?",
