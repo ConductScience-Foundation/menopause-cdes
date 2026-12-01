@@ -143,6 +143,7 @@ def main():
     ]
     if "--no-pages" not in args:
         checks.append(("pages at 375, 768 and 1440 px", lambda: run(["node", "scripts/check_pages.mjs"])))
+        checks.append(("Check a study page, end to end", lambda: run(["node", "scripts/check_study/check_page.mjs"])))
     if "--codes" in args:
         checks.append(("codes against UMLS", lambda: run([sys.executable, "scripts/check_codes.py"])))
     failed = 0

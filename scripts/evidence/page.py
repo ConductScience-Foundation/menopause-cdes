@@ -208,6 +208,7 @@ def main() -> None:
       <a href="../index.html">Home</a>
       <a href="../browse.html">Browse</a>
       <a href="../calculator.html">Calculator</a>
+      <a href="../check/">Check a study</a>
       <a href="../evidence/" aria-current="page">Evidence</a>
       <a href="../reach/">Reach</a>
       <a href="../downloads.html">Downloads</a>
