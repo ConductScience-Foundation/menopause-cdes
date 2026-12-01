@@ -1,9 +1,11 @@
 {
   "id": "mcde-s93",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "treatment-detail",
   "domain": "treatments",
   "label": "Years of menopausal hormone therapy",
+  "definition": "The total number of years the person has used menopausal hormone therapy.",
   "question": "In total, for how many years have you used menopausal hormone therapy?",
   "help": "Enter 0 if never or less than a year.",
   "type": "integer",

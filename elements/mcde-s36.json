@@ -1,9 +1,11 @@
 {
   "id": "mcde-s36",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-detail",
   "domain": "patient-reported-outcomes",
   "label": "Most bothersome symptom",
+  "definition": "The one symptom that bothers the person most at the time of the visit, or that no symptom bothers them.",
   "question": "Which one symptom bothers you most right now?",
   "type": "single",
   "answers": [
@@ -58,6 +60,11 @@
       "system": "LOINC",
       "code": "94074-2",
       "display": "Most bothersome concern",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

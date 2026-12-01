@@ -1,9 +1,11 @@
 {
   "id": "mcde-s108",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "care-access",
   "domain": "contextual-factors",
   "label": "Talked with a provider about menopause",
+  "definition": "Whether the person talked with a health care provider about menopause or its symptoms in the past 12 months.",
   "question": "In the past 12 months, have you talked with a health care provider about menopause or menopause symptoms?",
   "type": "single",
   "answers": [

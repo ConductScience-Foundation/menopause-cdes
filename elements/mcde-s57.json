@@ -1,9 +1,11 @@
 {
   "id": "mcde-s57",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "body-heart-bone",
   "domain": "outcomes",
   "label": "HDL cholesterol",
+  "definition": "HDL cholesterol concentration in serum or plasma, in mg/dL.",
   "question": "HDL cholesterol in serum or plasma",
   "type": "decimal",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "2085-9",
       "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

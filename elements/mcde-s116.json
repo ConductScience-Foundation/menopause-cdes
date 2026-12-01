@@ -1,9 +1,11 @@
 {
   "id": "mcde-s116",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "background",
   "domain": "contextual-factors",
   "label": "Health care from the VA",
+  "definition": "Whether the person got any health care from the Department of Veterans Affairs (VA) in the past 12 months.",
   "question": "In the past 12 months, did you get any of your health care from the Department of Veterans Affairs (VA)?",
   "type": "single",
   "answers": [

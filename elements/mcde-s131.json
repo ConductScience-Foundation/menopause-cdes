@@ -1,9 +1,11 @@
 {
   "id": "mcde-s131",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-instruments",
   "domain": "patient-reported-outcomes",
   "label": "VA Whole Health Personal Health Inventory",
+  "definition": "Names the VA Whole Health Personal Health Inventory, short form (VA IB 10-930), which measures self-rated physical, mental and day-to-day well-being and what matters most to the person. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
   "type": "reference",
   "collect": "each-visit",
   "instrument": {

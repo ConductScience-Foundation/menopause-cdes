@@ -1,9 +1,11 @@
 {
   "id": "mcde-s55",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "body-heart-bone",
   "domain": "treatments",
   "label": "Taking blood pressure medicine",
+  "definition": "Whether the person is now taking medicine prescribed for high blood pressure.",
   "question": "Are you now taking any medication prescribed by a doctor for your high blood pressure?",
   "type": "single",
   "answers": [

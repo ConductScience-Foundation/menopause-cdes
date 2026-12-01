@@ -1,9 +1,11 @@
 {
   "id": "mcde-x18",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "emerging-biomarkers",
   "domain": "biomarkers",
   "label": "Time in range 70 to 180 mg/dL (continuous glucose monitor)",
+  "definition": "The percentage of monitored time with glucose from 70 to 180 mg/dL, from a continuous glucose monitor.",
   "question": "Percent of time with glucose from 70 to 180 mg/dL",
   "type": "decimal",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "97510-2",
       "display": "Glucose measurements in range out of Total glucose measurements during reporting period",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

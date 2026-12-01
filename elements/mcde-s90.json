@@ -1,9 +1,11 @@
 {
   "id": "mcde-s90",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "breast-cancer-risk",
   "domain": "breast-cancer-risk",
   "label": "Calculated lifetime breast cancer risk",
+  "definition": "The person's calculated lifetime risk of breast cancer, in percent, when a risk tool has been used.",
   "question": "Lifetime breast cancer risk, if calculated",
   "type": "decimal",
   "unit": {

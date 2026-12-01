@@ -1,9 +1,11 @@
 {
   "id": "mcde-s31",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-detail",
   "domain": "symptoms",
   "label": "Urinary tract infections in past 12 months",
+  "definition": "The number of urinary tract (bladder) infections the person had in the past 12 months.",
   "question": "In the past 12 months, how many urinary tract infections (bladder infections) have you had?",
   "type": "integer",
   "unit": {

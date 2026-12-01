@@ -1,9 +1,11 @@
 {
   "id": "mcde-s103",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "lifestyle",
   "domain": "contextual-factors",
   "label": "Days with cannabis, past 30 days",
+  "definition": "The number of days in the past 30 on which the person used cannabis (marijuana).",
   "question": "In the past 30 days, on how many days did you use cannabis (marijuana)?",
   "type": "integer",
   "unit": {

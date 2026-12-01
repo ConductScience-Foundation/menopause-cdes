@@ -1,9 +1,11 @@
 {
   "id": "mcde-s26",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-detail",
   "domain": "symptoms",
   "label": "Bother from low interest in sex",
+  "definition": "How much low interest in sex bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
   "question": "In the past 2 weeks, how much has low interest in sex bothered you?",
   "type": "single",
   "answers": [

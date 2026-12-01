@@ -1,9 +1,11 @@
 {
   "id": "mcde-s137",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "reproductive-history",
   "domain": "reproductive-history",
   "label": "Told periods stopped from low energy",
+  "definition": "Whether a health professional has ever told the person that their periods stopped because of low body weight, a lot of exercise or not eating enough.",
   "question": "Has a doctor or other health professional ever told you that your periods stopped because of low body weight, a lot of exercise or not eating enough?",
   "type": "single",
   "answers": [

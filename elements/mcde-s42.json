@@ -1,9 +1,11 @@
 {
   "id": "mcde-s42",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "sexual-health-instruments",
   "domain": "patient-reported-outcomes",
   "label": "FSFI",
+  "definition": "Names the Female Sexual Function Index (FSFI), which measures sexual function in six domains. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
   "type": "reference",
   "collect": "each-visit",
   "instrument": {

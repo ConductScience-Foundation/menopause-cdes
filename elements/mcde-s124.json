@@ -1,9 +1,11 @@
 {
   "id": "mcde-s124",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "background",
   "domain": "contextual-factors",
   "label": "Exposures at work or where you live",
+  "definition": "Which exposures the person has regularly had at work or where they live, such as night or rotating shifts, heavy physical work, chemicals, dust or fumes, heat, noise or military burn pits.",
   "question": "At work or where you live, have you been regularly exposed to any of these? Choose all that apply.",
   "type": "multiple",
   "answers": [
@@ -14,7 +16,8 @@
     },
     {
       "value": 1,
-      "label": "Night or rotating shift work"
+      "label": "Night or rotating shift work",
+      "definition": "Regular work at night, or on shifts that rotate between day and night."
     },
     {
       "value": 2,
@@ -38,7 +41,8 @@
     },
     {
       "value": 7,
-      "label": "Burn pits or other airborne hazards during military service"
+      "label": "Burn pits or other airborne hazards during military service",
+      "definition": "Smoke from open-air burning of waste at military sites, and other airborne hazards during military service."
     },
     {
       "value": 8,

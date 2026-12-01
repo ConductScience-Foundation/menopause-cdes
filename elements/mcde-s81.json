@@ -1,9 +1,11 @@
 {
   "id": "mcde-s81",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "breast-cancer-risk",
   "domain": "breast-cancer-risk",
   "label": "Personal history of breast cancer",
+  "definition": "Whether a health professional has ever told the person that they had breast cancer.",
   "question": "Has a doctor or other health professional ever told you that you had breast cancer?",
   "type": "single",
   "answers": [

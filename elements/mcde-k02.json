@@ -1,16 +1,19 @@
 {
   "id": "mcde-k02",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "menopausal-status",
   "label": "Menopause type",
+  "definition": "Whether the person's menopause was natural or surgical (both ovaries removed), whether periods stopped after chemotherapy or radiation (which may be temporary), or whether the type cannot be determined or menopause has not yet happened. Worked out from the answers.",
   "question": "Menopause type",
   "type": "computed",
   "result": "single",
   "answers": [
     {
       "value": 1,
-      "label": "Natural"
+      "label": "Natural",
+      "definition": "Twelve months without a period, with no surgical or medical cause."
     },
     {
       "value": 2,
@@ -24,20 +27,32 @@
             "source": "UMLS 2026AA",
             "date": "2026-11-30"
           }
+        },
+        {
+          "system": "ICD-10-CM",
+          "code": "E89.4",
+          "display": "Postprocedural ovarian failure",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
         }
       ]
     },
     {
       "value": 3,
-      "label": "Periods stopped after chemotherapy or radiation; may be temporary"
+      "label": "Periods stopped after chemotherapy or radiation; may be temporary",
+      "definition": "Periods stopped after chemotherapy or radiation. They can come back, even after 12 months, so no age at menopause is given."
     },
     {
       "value": 4,
-      "label": "Undetermined"
+      "label": "Undetermined",
+      "definition": "The type cannot be worked out, for example after a hysterectomy with the ovaries kept, while using hormones, or when periods stopped with medicines."
     },
     {
       "value": 5,
-      "label": "Not yet reached"
+      "label": "Not yet reached",
+      "definition": "The person has not reached menopause."
     }
   ],
   "computed": {
@@ -64,6 +79,11 @@
       "system": "LOINC",
       "code": "63891-6",
       "display": "Cause of menopause [PhenX]",
+      "status": {
+        "value": "TRIAL",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -118,6 +138,22 @@
     {
       "pmid": "22343510",
       "cite": "Harlow SD, Menopause, 2012"
+    }
+  ],
+  "cde_repository": [
+    {
+      "tiny_id": "cw7bCMmA8p5",
+      "name": "Post-menopausal cause type",
+      "steward": "NINDS",
+      "match": "close",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "QkXMO9s3og",
+      "name": "Cause of menopause PhenX",
+      "steward": "LOINC",
+      "match": "related",
+      "checked": "2026-12-01"
     }
   ]
 }

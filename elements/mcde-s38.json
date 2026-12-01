@@ -1,9 +1,11 @@
 {
   "id": "mcde-s38",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-instruments",
   "domain": "symptoms",
   "label": "MRS",
+  "definition": "Names the Menopause Rating Scale (MRS), which measures the severity of menopause symptoms in somatic, psychological and urogenital domains. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
   "type": "reference",
   "collect": "each-visit",
   "instrument": {

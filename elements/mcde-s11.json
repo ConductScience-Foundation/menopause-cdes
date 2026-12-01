@@ -1,16 +1,29 @@
 {
   "id": "mcde-s11",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "reproductive-history",
   "domain": "reproductive-history",
   "label": "Told had polyendocrine metabolic ovarian syndrome (formerly polycystic ovary syndrome)",
+  "definition": "Whether a health professional has ever told the person that they had polycystic ovary syndrome (PCOS), now also called polyendocrine metabolic ovarian syndrome.",
   "question": "Has a doctor or other health professional ever told you that you had polycystic ovary syndrome (PCOS)?",
   "help": "PCOS is also called polyendocrine metabolic ovarian syndrome (PMOS).",
   "type": "single",
   "answers": [
     {
       "value": 1,
-      "label": "Yes"
+      "label": "Yes",
+      "codes": [
+        {
+          "system": "ICD-10-CM",
+          "code": "E28.2",
+          "display": "Polycystic ovarian syndrome",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
     },
     {
       "value": 0,
@@ -54,5 +67,14 @@
     "priority-domains",
     "data-tiering"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "mkGB_DF6pL",
+      "name": "Polycystic ovary syndrome indicator",
+      "steward": "NINDS",
+      "match": "close",
+      "checked": "2026-12-01"
+    }
+  ]
 }

@@ -1,9 +1,11 @@
 {
   "id": "mcde-s73",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "hormone-tests",
   "domain": "biomarkers",
   "label": "Estradiol",
+  "definition": "Estradiol concentration in serum or plasma, in pg/mL.",
   "question": "Estradiol in serum or plasma",
   "type": "decimal",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "2243-4",
       "display": "Estradiol (E2) [Mass/volume] in Serum or Plasma",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -46,5 +53,14 @@
     "data-tiering",
     "standards"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "QyZ1udt6aI",
+      "name": "Estradiol test result value",
+      "steward": "NINDS",
+      "match": "same",
+      "checked": "2026-12-01"
+    }
+  ]
 }

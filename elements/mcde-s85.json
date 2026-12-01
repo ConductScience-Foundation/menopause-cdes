@@ -1,15 +1,18 @@
 {
   "id": "mcde-s85",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "breast-cancer-risk",
   "domain": "breast-cancer-risk",
   "label": "Breast density on most recent mammogram",
+  "definition": "The breast density category on the report of the person's most recent mammogram, or that they have never had a mammogram.",
   "question": "What did your most recent mammogram report say about breast density?",
   "type": "single",
   "answers": [
     {
       "value": 1,
       "label": "Almost entirely fatty",
+      "definition": "BI-RADS breast density category a: the breasts are almost entirely fatty.",
       "codes": [
         {
           "system": "SNOMED CT",
@@ -25,6 +28,7 @@
     {
       "value": 2,
       "label": "Scattered areas of fibroglandular density",
+      "definition": "BI-RADS breast density category b: scattered areas of fibroglandular density.",
       "codes": [
         {
           "system": "SNOMED CT",
@@ -40,6 +44,7 @@
     {
       "value": 3,
       "label": "Heterogeneously dense",
+      "definition": "BI-RADS breast density category c: heterogeneously dense, which may hide small masses.",
       "codes": [
         {
           "system": "SNOMED CT",
@@ -55,6 +60,7 @@
     {
       "value": 4,
       "label": "Extremely dense",
+      "definition": "BI-RADS breast density category d: extremely dense, which lowers the sensitivity of mammography.",
       "codes": [
         {
           "system": "SNOMED CT",

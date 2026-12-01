@@ -1,9 +1,11 @@
 {
   "id": "mcde-s128",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "background",
   "domain": "contextual-factors",
   "label": "Military sexual trauma: sexual contact against your will",
+  "definition": "Whether the person had sexual contact against their will, or when unable to say no, while in the military. The second of two military sexual trauma screening items.",
   "question": "Did you have sexual contact against your will or when you were unable to say no (for example, after being forced or threatened or to avoid other consequences)?",
   "help": "Asked right after the question above, about time in the military.",
   "type": "single",

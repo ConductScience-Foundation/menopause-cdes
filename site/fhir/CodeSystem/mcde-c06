@@ -1,0 +1,94 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "mcde-c06",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c06",
+ "version": "1.0.0",
+ "name": "McdeC06Answers",
+ "title": "Why periods stopped or changed: stored answer values",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Stored answer values for draft element mcde-c06 (Why periods stopped or changed), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "caseSensitive": true,
+ "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c06",
+ "content": "complete",
+ "count": 11,
+ "property": [
+  {
+   "code": "standard-code",
+   "description": "The same answer in LOINC, SNOMED CT, RxNorm, ICD-10-CM or CDC Race and Ethnicity, looked up in that code system's source.",
+   "type": "Coding"
+  }
+ ],
+ "concept": [
+  {
+   "code": "1",
+   "display": "Natural menopause (change of life)",
+   "definition": "Periods stopped or changed with age, with no other cause given."
+  },
+  {
+   "code": "2",
+   "display": "Uterus removed (hysterectomy)",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://hl7.org/fhir/sid/icd-10-cm",
+      "code": "Z90.71",
+      "display": "Acquired absence of cervix and uterus"
+     }
+    }
+   ]
+  },
+  {
+   "code": "3",
+   "display": "Both ovaries removed",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://hl7.org/fhir/sid/icd-10-cm",
+      "code": "Z90.722",
+      "display": "Acquired absence of ovaries, bilateral"
+     }
+    }
+   ]
+  },
+  {
+   "code": "4",
+   "display": "Lining of the uterus removed (ablation)",
+   "definition": "A procedure that removes or destroys the lining of the uterus to reduce bleeding."
+  },
+  {
+   "code": "5",
+   "display": "Chemotherapy or radiation"
+  },
+  {
+   "code": "6",
+   "display": "Medicine that stops periods, such as for endometriosis, fibroids or breast cancer",
+   "definition": "Medicines that suppress the ovaries or the lining of the uterus, used for example for endometriosis, fibroids or breast cancer."
+  },
+  {
+   "code": "7",
+   "display": "Hormonal birth control or a hormonal IUD",
+   "definition": "Birth control pills, patch, ring, shot, implant or a hormonal IUD."
+  },
+  {
+   "code": "8",
+   "display": "Hormone therapy for menopause"
+  },
+  {
+   "code": "9",
+   "display": "Pregnancy or breastfeeding"
+  },
+  {
+   "code": "10",
+   "display": "Other"
+  },
+  {
+   "code": "99",
+   "display": "Don't know"
+  }
+ ]
+}

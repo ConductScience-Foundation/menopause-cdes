@@ -1,9 +1,11 @@
 {
   "id": "mcde-s133",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "lifestyle",
   "domain": "contextual-factors",
   "label": "Overall diet",
+  "definition": "The person's rating of how healthy their overall diet is, from excellent to poor.",
   "question": "In general, how healthy is your overall diet?",
   "type": "single",
   "answers": [

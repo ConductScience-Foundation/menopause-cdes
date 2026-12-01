@@ -1,9 +1,11 @@
 {
   "id": "mcde-s140",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "nhis-menopause",
   "domain": "treatments",
   "label": "Prescription medicine for menopause symptoms",
+  "definition": "Whether the person is currently taking any prescription medicine to treat symptoms associated with menopause.",
   "question": "Are you currently taking any prescription medication to treat symptoms associated with menopause?",
   "help": "Examples of medication to treat symptoms associated with menopause may include Veozah and paroxetine, also known as Brisdelle, estrogen hormone therapy such as Premarin as tablets or cream, or birth control.",
   "type": "single",

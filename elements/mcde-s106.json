@@ -1,9 +1,11 @@
 {
   "id": "mcde-s106",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "care-access",
   "domain": "contextual-factors",
   "label": "Has a personal health care provider",
+  "definition": "Whether the person has one person, or more than one, whom they think of as their personal health care provider.",
   "question": "Do you have one person (or a group of doctors) that you think of as your personal health care provider?",
   "type": "single",
   "answers": [

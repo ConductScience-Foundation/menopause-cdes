@@ -1,9 +1,11 @@
 {
   "id": "mcde-s105",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "lifestyle",
   "domain": "contextual-factors",
   "label": "Loneliness",
+  "definition": "How often the person feels lonely, from always to never.",
   "question": "How often do you feel lonely?",
   "type": "single",
   "answers": [

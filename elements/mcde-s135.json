@@ -1,9 +1,11 @@
 {
   "id": "mcde-s135",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "body-heart-bone",
   "domain": "physiological-changes",
   "label": "Body fat percentage",
+  "definition": "Body fat as a percentage of body weight, measured by DXA or bioelectrical impedance.",
   "question": "Body fat as a percentage of body weight, by DXA or bioelectrical impedance",
   "type": "decimal",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "41982-0",
       "display": "Percentage of body fat Measured",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

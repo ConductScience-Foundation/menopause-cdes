@@ -1,9 +1,11 @@
 {
   "id": "mcde-s60",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "body-heart-bone",
   "domain": "treatments",
   "label": "Taking cholesterol medicine",
+  "definition": "Whether the person is now taking medicine prescribed to lower blood cholesterol.",
   "question": "Are you now taking any medication prescribed by a doctor to lower your blood cholesterol?",
   "type": "single",
   "answers": [
@@ -51,5 +53,14 @@
     "data-tiering",
     "standards"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "mJwlSv5s2ix",
+      "name": "Have you ever taken medication for high blood cholesterol?",
+      "steward": "LOINC",
+      "match": "close",
+      "checked": "2026-12-01"
+    }
+  ]
 }

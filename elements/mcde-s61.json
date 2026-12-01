@@ -1,9 +1,11 @@
 {
   "id": "mcde-s61",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "body-heart-bone",
   "domain": "outcomes",
   "label": "Hemoglobin A1c",
+  "definition": "Hemoglobin A1c: the percentage of hemoglobin in whole blood that is glycated.",
   "question": "Hemoglobin A1c",
   "type": "decimal",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "4548-4",
       "display": "Hemoglobin A1c/Hemoglobin.total in Blood",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -46,5 +53,14 @@
     "data-tiering",
     "standards"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "7JXGK79sHR",
+      "name": "Laboratory procedure glycosylated hemoglobin value",
+      "steward": "NINDS",
+      "match": "same",
+      "checked": "2026-12-01"
+    }
+  ]
 }

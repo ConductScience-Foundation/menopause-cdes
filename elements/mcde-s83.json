@@ -1,9 +1,11 @@
 {
   "id": "mcde-s83",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "breast-cancer-risk",
   "domain": "breast-cancer-risk",
   "label": "Number of breast biopsies",
+  "definition": "The number of breast biopsies the person has had.",
   "question": "How many breast biopsies have you had?",
   "type": "integer",
   "unit": {

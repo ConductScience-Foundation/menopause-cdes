@@ -1,0 +1,67 @@
+{
+ "resourceType": "ValueSet",
+ "id": "mcde-s36",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s36",
+ "version": "1.0.0",
+ "name": "McdeS36",
+ "title": "Most bothersome symptom: answers",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Allowed answers for draft element mcde-s36, version 1.0.0: every value in its local code system. The code system lists a standard code for an answer where one exists.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "compose": {
+  "include": [
+   {
+    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s36",
+    "version": "1.0.0",
+    "concept": [
+     {
+      "code": "1",
+      "display": "Hot flashes or night sweats"
+     },
+     {
+      "code": "2",
+      "display": "Trouble sleeping"
+     },
+     {
+      "code": "3",
+      "display": "Vaginal dryness or discomfort"
+     },
+     {
+      "code": "4",
+      "display": "Pain with sex"
+     },
+     {
+      "code": "5",
+      "display": "Urinary symptoms"
+     },
+     {
+      "code": "6",
+      "display": "Mood, anxiety or irritability"
+     },
+     {
+      "code": "7",
+      "display": "Trouble concentrating or remembering"
+     },
+     {
+      "code": "8",
+      "display": "Joint or muscle pain"
+     },
+     {
+      "code": "9",
+      "display": "Tiredness"
+     },
+     {
+      "code": "10",
+      "display": "Something else"
+     },
+     {
+      "code": "0",
+      "display": "No symptoms bother me"
+     }
+    ]
+   }
+  ]
+ }
+}

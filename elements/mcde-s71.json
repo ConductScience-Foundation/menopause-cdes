@@ -1,9 +1,11 @@
 {
   "id": "mcde-s71",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "hormone-tests",
   "domain": "biomarkers",
   "label": "Follicle-stimulating hormone (FSH)",
+  "definition": "Follicle-stimulating hormone (FSH) concentration in serum or plasma, in mIU/mL.",
   "question": "Follicle-stimulating hormone (FSH) in serum or plasma",
   "type": "decimal",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "15067-2",
       "display": "Follitropin [Units/volume] in Serum or Plasma",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

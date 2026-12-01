@@ -1,9 +1,11 @@
 {
   "id": "mcde-s65",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "body-heart-bone",
   "domain": "contextual-factors",
   "label": "Smoked 100 cigarettes",
+  "definition": "Whether the person has smoked at least 100 cigarettes in their life.",
   "question": "Have you smoked at least 100 cigarettes in your entire life?",
   "type": "single",
   "answers": [
@@ -26,6 +28,11 @@
       "system": "LOINC",
       "code": "63581-3",
       "display": "Smoked at least 100 cigarettes in entire life",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -59,5 +66,21 @@
     "data-tiering",
     "standards"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "QkEe6_9j3og",
+      "name": "Smoked 100 Cigs entire life",
+      "steward": "LOINC",
+      "match": "same",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "UUjoD4nCQ90",
+      "name": "Tobacco smoked 100 cigarettes indicator",
+      "steward": "NINDS",
+      "match": "same",
+      "checked": "2026-12-01"
+    }
+  ]
 }

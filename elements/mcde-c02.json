@@ -1,9 +1,11 @@
 {
   "id": "mcde-c02",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "menstrual-history",
   "label": "Any period in the past 12 months",
+  "definition": "Whether the person has had at least one menstrual period in the 12 months before the visit. Bleeding caused by a medical condition, hormone therapy or surgery does not count.",
   "question": "Have you had at least one menstrual period in the past 12 months?",
   "help": "Please do not include bleedings caused by medical conditions, hormone therapy, or surgeries.",
   "type": "single",
@@ -27,6 +29,11 @@
       "system": "LOINC",
       "code": "63889-0",
       "display": "Have you had a menstrual period within the last year [PhenX]",
+      "status": {
+        "value": "TRIAL",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -101,6 +108,15 @@
           "note": "Same wording. Codebook page 392."
         }
       ]
+    }
+  ],
+  "cde_repository": [
+    {
+      "tiny_id": "mJbz_9jhix",
+      "name": "Have you had a menstrual period within the last year [PhenX]",
+      "steward": "LOINC",
+      "match": "same",
+      "checked": "2026-12-01"
     }
   ]
 }

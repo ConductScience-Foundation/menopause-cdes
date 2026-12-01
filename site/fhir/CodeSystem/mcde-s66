@@ -1,0 +1,35 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "mcde-s66",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s66",
+ "version": "1.0.0",
+ "name": "McdeS66Answers",
+ "title": "Smoke cigarettes now: stored answer values",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Stored answer values for draft element mcde-s66 (Smoke cigarettes now), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "caseSensitive": true,
+ "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s66",
+ "content": "complete",
+ "count": 4,
+ "concept": [
+  {
+   "code": "1",
+   "display": "Every day"
+  },
+  {
+   "code": "2",
+   "display": "Some days"
+  },
+  {
+   "code": "3",
+   "display": "Not at all"
+  },
+  {
+   "code": "99",
+   "display": "Don't know"
+  }
+ ]
+}

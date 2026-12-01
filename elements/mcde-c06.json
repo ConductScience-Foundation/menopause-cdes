@@ -1,27 +1,53 @@
 {
   "id": "mcde-c06",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "menopausal-status",
   "label": "Why periods stopped or changed",
+  "definition": "The reasons the person gives for their periods stopping or changing, such as natural menopause, surgery, cancer treatment, medicines, hormones or pregnancy. More than one reason can be recorded.",
   "question": "What is the reason your periods stopped or changed? Choose all that apply.",
   "type": "multiple",
   "answers": [
     {
       "value": 1,
-      "label": "Natural menopause (change of life)"
+      "label": "Natural menopause (change of life)",
+      "definition": "Periods stopped or changed with age, with no other cause given."
     },
     {
       "value": 2,
-      "label": "Uterus removed (hysterectomy)"
+      "label": "Uterus removed (hysterectomy)",
+      "codes": [
+        {
+          "system": "ICD-10-CM",
+          "code": "Z90.71",
+          "display": "Acquired absence of cervix and uterus",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
     },
     {
       "value": 3,
-      "label": "Both ovaries removed"
+      "label": "Both ovaries removed",
+      "codes": [
+        {
+          "system": "ICD-10-CM",
+          "code": "Z90.722",
+          "display": "Acquired absence of ovaries, bilateral",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
     },
     {
       "value": 4,
-      "label": "Lining of the uterus removed (ablation)"
+      "label": "Lining of the uterus removed (ablation)",
+      "definition": "A procedure that removes or destroys the lining of the uterus to reduce bleeding."
     },
     {
       "value": 5,
@@ -29,11 +55,13 @@
     },
     {
       "value": 6,
-      "label": "Medicine that stops periods, such as for endometriosis, fibroids or breast cancer"
+      "label": "Medicine that stops periods, such as for endometriosis, fibroids or breast cancer",
+      "definition": "Medicines that suppress the ovaries or the lining of the uterus, used for example for endometriosis, fibroids or breast cancer."
     },
     {
       "value": 7,
-      "label": "Hormonal birth control or a hormonal IUD"
+      "label": "Hormonal birth control or a hormonal IUD",
+      "definition": "Birth control pills, patch, ring, shot, implant or a hormonal IUD."
     },
     {
       "value": 8,
@@ -118,6 +146,29 @@
           "note": "Codebook page 393."
         }
       ]
+    }
+  ],
+  "cde_repository": [
+    {
+      "tiny_id": "QkXMO9s3og",
+      "name": "Cause of menopause PhenX",
+      "steward": "LOINC",
+      "match": "close",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "71Nz_5o2ol",
+      "name": "Cause of menopause if other",
+      "steward": "LOINC",
+      "match": "related",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "cw7bCMmA8p5",
+      "name": "Post-menopausal cause type",
+      "steward": "NINDS",
+      "match": "related",
+      "checked": "2026-12-01"
     }
   ]
 }

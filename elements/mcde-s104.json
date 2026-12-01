@@ -1,9 +1,11 @@
 {
   "id": "mcde-s104",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "lifestyle",
   "domain": "contextual-factors",
   "label": "Social and emotional support",
+  "definition": "How often the person gets the social and emotional support they need, from always to never.",
   "question": "How often do you get the social and emotional support that you need?",
   "type": "single",
   "answers": [

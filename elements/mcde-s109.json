@@ -1,9 +1,11 @@
 {
   "id": "mcde-s109",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "care-access",
   "domain": "contextual-factors",
   "label": "Wanted menopause care but did not get it",
+  "definition": "Whether there was a time in the past 12 months when the person wanted care for menopause symptoms but did not get it.",
   "question": "In the past 12 months, was there a time you wanted care for menopause symptoms but did not get it?",
   "type": "single",
   "answers": [

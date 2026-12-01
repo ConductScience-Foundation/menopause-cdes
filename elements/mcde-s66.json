@@ -1,9 +1,11 @@
 {
   "id": "mcde-s66",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "body-heart-bone",
   "domain": "contextual-factors",
   "label": "Smoke cigarettes now",
+  "definition": "How often the person smokes cigarettes now: every day, some days or not at all.",
   "question": "Do you now smoke cigarettes every day, some days, or not at all?",
   "type": "single",
   "answers": [
@@ -35,6 +37,11 @@
       "system": "LOINC",
       "code": "72166-2",
       "display": "Tobacco smoking status",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -68,5 +75,21 @@
     "data-tiering",
     "standards"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "Q1Llaucshjg",
+      "name": "Cigarette smoking current PhenX",
+      "steward": "LOINC",
+      "match": "same",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "Jk1u29MIgQ",
+      "name": "Cigarettes Smoking Frequency",
+      "steward": "NINR",
+      "match": "same",
+      "checked": "2026-12-01"
+    }
+  ]
 }

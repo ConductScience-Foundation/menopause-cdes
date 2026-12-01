@@ -1,9 +1,11 @@
 {
   "id": "mcde-s112",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "background",
   "domain": "contextual-factors",
   "label": "Highest grade or year of school",
+  "definition": "The highest grade or year of school the person has completed, in six levels.",
   "question": "What is the highest grade or year of school you completed?",
   "type": "single",
   "answers": [
@@ -38,6 +40,11 @@
       "system": "LOINC",
       "code": "82589-3",
       "display": "Highest level of education",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -72,5 +79,14 @@
     "standards",
     "populations"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "Co2d1RyYS3",
+      "name": "Current Educational Attainment",
+      "steward": "Project 5",
+      "match": "close",
+      "checked": "2026-12-01"
+    }
+  ]
 }

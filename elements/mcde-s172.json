@@ -1,9 +1,11 @@
 {
   "id": "mcde-s172",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "health-center",
   "domain": "contextual-factors",
   "label": "Primary medical insurance",
+  "definition": "The person's primary medical insurance at the time of the last visit, in the categories of the HRSA Uniform Data System (UDS) Table 4.",
   "question": "What was the patient's primary medical insurance at the time of the last visit?",
   "help": "Take it from registration or ask the patient. Medicare Advantage counts as Medicare; Medicaid managed care counts as Medicaid; a plan bought on an exchange counts as private unless Medicaid pays for it.",
   "type": "single",
@@ -18,7 +20,8 @@
     },
     {
       "value": 3,
-      "label": "CHIP Medicaid"
+      "label": "CHIP Medicaid",
+      "definition": "Children's Health Insurance Program (CHIP) coverage run through the state's Medicaid program."
     },
     {
       "value": 4,
@@ -26,15 +29,18 @@
     },
     {
       "value": 5,
-      "label": "Dually Eligible (Medicare and Medicaid)"
+      "label": "Dually Eligible (Medicare and Medicaid)",
+      "definition": "Enrolled in both Medicare and Medicaid."
     },
     {
       "value": 6,
-      "label": "Other Public Insurance (Non-CHIP)"
+      "label": "Other Public Insurance (Non-CHIP)",
+      "definition": "Other government coverage that is not CHIP, such as a state or local program."
     },
     {
       "value": 7,
-      "label": "Other Public Insurance CHIP"
+      "label": "Other Public Insurance CHIP",
+      "definition": "CHIP coverage run as a separate program, not through Medicaid."
     },
     {
       "value": 8,
@@ -47,6 +53,11 @@
       "system": "LOINC",
       "code": "76437-3",
       "display": "Primary insurance",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-12-01"
@@ -82,5 +93,21 @@
     "populations",
     "implementation"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "QkEaFKX8Q8",
+      "name": "Primary insurance",
+      "steward": "NLM",
+      "match": "close",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "30SezEMA6C",
+      "name": "What is the primary kind of health insurance or health care plan that you have now?",
+      "steward": "RADx-UP",
+      "match": "close",
+      "checked": "2026-12-01"
+    }
+  ]
 }

@@ -1,9 +1,11 @@
 {
   "id": "mcde-s132",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-detail",
   "domain": "patient-reported-outcomes",
   "label": "Bother from feelings about how your body looks",
+  "definition": "How much feelings about how their body looks bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
   "question": "In the past 2 weeks, how much have feelings about how your body looks bothered you?",
   "type": "single",
   "answers": [

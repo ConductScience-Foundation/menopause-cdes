@@ -1,9 +1,11 @@
 {
   "id": "mcde-s14",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "reproductive-history",
   "domain": "reproductive-history",
   "label": "Ever used hormonal birth control",
+  "definition": "Whether the person has ever used hormonal birth control, such as the pill, patch, ring, shot, implant or hormonal IUD.",
   "question": "Have you ever used hormonal birth control, such as the pill, patch, ring, shot, implant or hormonal IUD?",
   "type": "single",
   "answers": [
@@ -35,5 +37,14 @@
     "priority-domains",
     "data-tiering"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "JChJxBUm6g",
+      "name": "Medication oral contraceptive current former take indicator",
+      "steward": "NINDS",
+      "match": "related",
+      "checked": "2026-12-01"
+    }
+  ]
 }

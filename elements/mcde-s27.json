@@ -1,9 +1,11 @@
 {
   "id": "mcde-s27",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-detail",
   "domain": "symptoms",
   "label": "Bother from vaginal or vulvar discomfort",
+  "definition": "How much vaginal or vulvar discomfort or irritation bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
   "question": "In the past 2 weeks, how much has vaginal or vulvar discomfort or irritation bothered you?",
   "type": "single",
   "answers": [

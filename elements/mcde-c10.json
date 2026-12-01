@@ -1,9 +1,11 @@
 {
   "id": "mcde-c10",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "treatments",
   "label": "Route of hormone therapy",
+  "definition": "How the person takes their current menopausal hormone therapy: by mouth, through the skin, in the vagina, by injection or by implant. More than one route can be recorded.",
   "question": "How do you take your hormone therapy? Choose all that apply.",
   "type": "multiple",
   "answers": [
@@ -39,18 +41,7 @@
     },
     {
       "value": 3,
-      "label": "Gel, cream or spray on the skin",
-      "codes": [
-        {
-          "system": "SNOMED CT",
-          "code": "45890007",
-          "display": "Transdermal route",
-          "verified_in": {
-            "source": "UMLS 2026AA",
-            "date": "2026-11-30"
-          }
-        }
-      ]
+      "label": "Gel, cream or spray on the skin"
     },
     {
       "value": 4,
@@ -74,6 +65,7 @@
     {
       "value": 6,
       "label": "Implant or pellet under the skin",
+      "definition": "A small implant or pellet placed under the skin that releases hormone over weeks or months.",
       "codes": [
         {
           "system": "SNOMED CT",
@@ -122,7 +114,7 @@
   },
   "collect": "each-visit",
   "codes": [],
-  "codes_note": "No code for this question was found in UMLS 2026AA; answers carry SNOMED CT route codes. Injection has none, since it may be into muscle or under the skin.",
+  "codes_note": "No code for this question was found in UMLS 2026AA; answers carry SNOMED CT route codes. Injection has none, since it may be into muscle or under the skin. Gel, cream or spray on the skin has none: it may act through the skin (SNOMED CT 45890007 Transdermal route, used for the patch) or on the skin, so no single route fits.",
   "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -150,5 +142,21 @@
       ]
     }
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "DjePDd_mYF",
+      "name": "Medication hormone replacement therapy route type",
+      "steward": "NINDS",
+      "match": "close",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "myyxQPqsnil",
+      "name": "Estrogen admin method CTS",
+      "steward": "LOINC",
+      "match": "related",
+      "checked": "2026-12-01"
+    }
+  ]
 }

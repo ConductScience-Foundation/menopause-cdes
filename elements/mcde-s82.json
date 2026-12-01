@@ -1,9 +1,11 @@
 {
   "id": "mcde-s82",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "breast-cancer-risk",
   "domain": "breast-cancer-risk",
   "label": "Ever had a breast biopsy",
+  "definition": "Whether the person has ever had a breast biopsy.",
   "question": "Have you ever had a breast biopsy?",
   "type": "single",
   "answers": [

@@ -1,9 +1,11 @@
 {
   "id": "mcde-s107",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "care-access",
   "domain": "contextual-factors",
   "label": "Could not afford to see a doctor",
+  "definition": "Whether there was a time in the past 12 months when the person needed to see a doctor but could not because of cost.",
   "question": "Was there a time in the past 12 months when you needed to see a doctor but could not because you could not afford it?",
   "type": "single",
   "answers": [

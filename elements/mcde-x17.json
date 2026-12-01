@@ -1,9 +1,11 @@
 {
   "id": "mcde-x17",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "emerging-biomarkers",
   "domain": "biomarkers",
   "label": "Mean glucose (continuous glucose monitor)",
+  "definition": "The mean glucose over the monitoring period from a continuous glucose monitor, in mg/dL.",
   "question": "Mean glucose over the monitoring period, from a continuous glucose monitor",
   "type": "decimal",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "97507-8",
       "display": "Average glucose [Mass/volume] in Interstitial fluid during Reporting Period",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

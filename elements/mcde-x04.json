@@ -1,9 +1,11 @@
 {
   "id": "mcde-x04",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "daily-check-in",
   "domain": "symptoms",
   "label": "Sleep disturbed last night",
+  "definition": "How much hot flashes, night sweats or other menopause symptoms disturbed the person's sleep last night, on a five-point scale from not at all to very much.",
   "question": "Last night, how much did hot flashes, night sweats or other menopause symptoms disturb your sleep?",
   "type": "single",
   "answers": [

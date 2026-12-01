@@ -1,9 +1,11 @@
 {
   "id": "mcde-s78",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "hormone-tests",
   "domain": "biomarkers",
   "label": "Anti-Müllerian hormone (AMH)",
+  "definition": "Anti-Müllerian hormone (AMH) concentration in serum or plasma, in ng/mL.",
   "question": "Anti-Müllerian hormone (AMH) in serum or plasma",
   "type": "decimal",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "38476-8",
       "display": "Mullerian inhibiting substance [Mass/volume] in Serum or Plasma",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

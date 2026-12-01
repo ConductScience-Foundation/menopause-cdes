@@ -1,9 +1,11 @@
 {
   "id": "mcde-s29",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-detail",
   "domain": "symptoms",
   "label": "Bother from leaking urine",
+  "definition": "How much leaking urine bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
   "question": "In the past 2 weeks, how much has leaking urine bothered you?",
   "type": "single",
   "answers": [

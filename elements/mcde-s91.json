@@ -1,19 +1,23 @@
 {
   "id": "mcde-s91",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "breast-cancer-risk",
   "domain": "breast-cancer-risk",
   "label": "Tool used for breast cancer risk",
+  "definition": "Which risk tool calculated the person's lifetime breast cancer risk.",
   "question": "Which tool calculated the risk?",
   "type": "single",
   "answers": [
     {
       "value": 1,
-      "label": "Gail model (Breast Cancer Risk Assessment Tool)"
+      "label": "Gail model (Breast Cancer Risk Assessment Tool)",
+      "definition": "The Gail model, used in the National Cancer Institute's Breast Cancer Risk Assessment Tool."
     },
     {
       "value": 2,
-      "label": "Tyrer-Cuzick (IBIS)"
+      "label": "Tyrer-Cuzick (IBIS)",
+      "definition": "The Tyrer-Cuzick model, from the International Breast Cancer Intervention Study (IBIS)."
     },
     {
       "value": 3,

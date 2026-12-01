@@ -1,9 +1,11 @@
 {
   "id": "mcde-s126",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "background",
   "domain": "contextual-factors",
   "label": "Home ZIP code",
+  "definition": "The ZIP code of the person's home.",
   "question": "What is the ZIP code where you live?",
   "help": "Used to assign a rural or urban setting, for example a Rural-Urban Commuting Area code. In small areas a ZIP code can help identify a person, so store it apart from other answers.",
   "type": "text",
@@ -32,5 +34,21 @@
     "data-tiering",
     "populations"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "eT7V_ETn_6",
+      "name": "Postal Zip Code",
+      "steward": "NIMHD",
+      "match": "same",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "7kijL9i3sx",
+      "name": "Current zip code",
+      "steward": "LOINC",
+      "match": "close",
+      "checked": "2026-12-01"
+    }
+  ]
 }

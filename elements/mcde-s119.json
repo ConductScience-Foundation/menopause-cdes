@@ -1,9 +1,11 @@
 {
   "id": "mcde-s119",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "background",
   "domain": "contextual-factors",
   "label": "Serious difficulty concentrating, remembering or deciding",
+  "definition": "Whether a physical, mental or emotional condition gives the person serious difficulty concentrating, remembering or making decisions.",
   "question": "Because of a physical, mental, or emotional condition, do you have serious difficulty concentrating, remembering, or making decisions?",
   "type": "single",
   "answers": [
@@ -26,6 +28,11 @@
       "system": "LOINC",
       "code": "69858-9",
       "display": "Because of a physical, mental, or emotional condition, do you have serious difficulty concentrating, remembering, or making decisions",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -60,5 +67,14 @@
     "standards",
     "populations"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "JfFcXSGO6T",
+      "name": "Because of a physical, mental, or emotional condition, do you have serious difficulty concentrating, remembering, or making decisions? \n\n(5 years of age or older)",
+      "steward": "RADx-UP",
+      "match": "same",
+      "checked": "2026-12-01"
+    }
+  ]
 }

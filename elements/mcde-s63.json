@@ -1,9 +1,11 @@
 {
   "id": "mcde-s63",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "body-heart-bone",
   "domain": "outcomes",
   "label": "Estimated glomerular filtration rate",
+  "definition": "Estimated glomerular filtration rate from serum creatinine by the CKD-EPI 2021 equation, in mL/min/1.73 m2.",
   "question": "Estimated glomerular filtration rate (eGFR), CKD-EPI 2021 creatinine equation",
   "type": "decimal",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "98979-8",
       "display": "Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

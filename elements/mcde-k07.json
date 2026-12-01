@@ -1,9 +1,11 @@
 {
   "id": "mcde-k07",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "menopausal-status",
   "label": "Postmenopausal by age convention",
+  "definition": "Whether the person counts as postmenopausal by the Nurses' Health Study age convention (age 56 or older, or 54 or older if smoking now), given only when bleeding cannot show menopause: after a hysterectomy with the ovaries kept, or when periods stopped for another or unknown reason.",
   "question": "Postmenopausal by the Nurses' Health Study age convention, when bleeding cannot show it after a hysterectomy with ovaries kept, or when no reason is given for the end of periods",
   "type": "computed",
   "result": "single",
@@ -36,7 +38,7 @@
   },
   "collect": "each-visit",
   "codes": [],
-  "codes_note": "No code added yet: not looked up in UMLS for this draft.",
+  "codes_note": "No code for postmenopausal status by an age convention was found in UMLS 2026AA (searched 2026-12-01). Answer 1 is not coded as SNOMED CT 76498008 Postmenopausal state, because the status is assumed from age, not observed.",
   "source": {
     "wording": "ours",
     "name": "Written for this project",

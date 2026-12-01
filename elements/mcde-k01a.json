@@ -1,9 +1,11 @@
 {
   "id": "mcde-k01a",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "menopausal-status",
   "label": "Why stage cannot be determined from bleeding",
+  "definition": "The reasons the person's bleeding pattern cannot be used to assign a STRAW+10 stage, such as a hysterectomy with the ovaries kept, endometrial ablation or hormone use.",
   "question": "Reasons bleeding cannot be used for staging",
   "type": "computed",
   "result": "multiple",
@@ -38,7 +40,8 @@
     },
     {
       "value": 8,
-      "label": "Answers disagree about the last period"
+      "label": "Answers disagree about the last period",
+      "definition": "The reported month of the last period disagrees with the answer about periods in the past 12 months."
     },
     {
       "value": 9,

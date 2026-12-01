@@ -5,9 +5,15 @@
 
 Options: --no-pages skips the headless page check; --codes also re-checks every code against UMLS
 (needs MCDE_UMLS_META or MCDE_UMLS_SSH and MCDE_UMLS_META; see scripts/check_codes.py).
+
+The official HL7 FHIR validator runs on every FHIR export when MCDE_FHIR_VALIDATOR names validator_cli.jar
+(https://github.com/hapifhir/org.hl7.fhir.core/releases) and Java 17 or later is on PATH or named by MCDE_JAVA. It
+checks codes against https://tx.fhir.org, so it needs the network; the first run downloads FHIR packages. Without the
+jar or Java the check is reported as SKIP, never as passed.
 """
 import hashlib
 import json
+import os
 import pathlib
 import re
 import shutil
@@ -55,6 +61,8 @@ def check_elements(elements):
         for c in e.get("codes", []) + [c for a in e.get("answers", []) for c in a.get("codes", [])]:
             if not c.get("verified_in", {}).get("source") or not c["verified_in"].get("date"):
                 errors.append("%s: code %s %s has no verified_in" % (e["id"], c.get("system"), c.get("code")))
+            if c.get("system") == "LOINC" and not c["code"].startswith("LA") and "status" not in c:
+                errors.append("%s: LOINC %s has no LOINC status" % (e["id"], c["code"]))
         if e["type"] == "reference" and ("question" in e or "answers" in e or "help" in e):
             errors.append("%s: reference elements carry no question, help or answers" % e["id"])
 
@@ -163,6 +171,43 @@ def run(cmd):
     return [] if r.returncode == 0 else [" ".join(cmd) + " failed:\n" + out[-4000:]]
 
 
+def hl7_validator():
+    """Errors from the HL7 FHIR validator on every FHIR export, or a string saying why it could not run."""
+    jar = os.environ.get("MCDE_FHIR_VALIDATOR")
+    java = os.environ.get("MCDE_JAVA") or shutil.which("java")
+    if not jar or not pathlib.Path(jar).is_file():
+        return "MCDE_FHIR_VALIDATOR is not set to validator_cli.jar"
+    if not java:
+        return "no Java found (put java on PATH or set MCDE_JAVA)"
+    files = sorted(str(p) for d in ("fhir", "valuesets") for p in (ROOT / "exports" / d).rglob("*.json"))
+    tmp = pathlib.Path(tempfile.mkdtemp(prefix="mcde-hl7-"))
+    try:
+        # The validator reads a Bundle as one resource, so the local CodeSystems go in one file each; then it checks
+        # every answer code against its CodeSystem.
+        (tmp / "cs").mkdir()
+        bundle = json.loads((ROOT / "exports" / "valuesets" / "menopause-cdes-codesystems.json").read_text(encoding="utf-8"))
+        for entry in bundle["entry"]:
+            (tmp / "cs" / (entry["resource"]["id"] + ".json")).write_text(json.dumps(entry["resource"]), encoding="utf-8")
+        out = tmp / "outcome.json"
+        r = subprocess.run([java, "-jar", jar, *files, "-version", "4.0.1", "-ig", str(ROOT / "exports" / "fhir" / "extensions"),
+                            "-ig", str(tmp / "cs"), "-ig", "hl7.fhir.uv.sdc#3.0.0", "-output", str(out)],
+                           cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        if not out.exists():
+            return ["validator gave no result: " + (r.stdout + r.stderr)[-3000:]]
+        outcome = json.loads(out.read_text(encoding="utf-8"))
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    errors = []
+    for entry in outcome.get("entry", [{"resource": outcome}]):
+        oo = entry["resource"]
+        where = next((x.get("valueString") for x in oo.get("extension", []) if x.get("url", "").endswith("-file")), "")
+        for i in oo.get("issue", []):
+            if i["severity"] in ("error", "fatal"):
+                errors.append("%s %s: %s" % (pathlib.Path(where).name, (i.get("expression") or [""])[0],
+                                              i.get("details", {}).get("text", "")))
+    return errors
+
+
 def main():
     args = sys.argv[1:]
     elements = mcde.load()
@@ -174,7 +219,8 @@ def main():
         ("translations test", lambda: run([sys.executable, "scripts/test/test_translations.py"])),
         ("exports regenerate byte-identical", check_exports),
         ("reading level test", lambda: run([sys.executable, "scripts/test/test_reading_level.py"])),
-        ("FHIR R4 Questionnaire, structural (not HL7-validated)", lambda: run([sys.executable, "scripts/check_fhir.py"])),
+        ("FHIR R4 Questionnaire, structural", lambda: run([sys.executable, "scripts/check_fhir.py"])),
+        ("HL7 FHIR validator, every FHIR export", hl7_validator),
         ("stage calculator tests", lambda: run(["node", "--test", "scripts/test/"])),
         ("PubMed IDs and cites", lambda: run([sys.executable, "scripts/check_pmids.py"])),
         ("pooled NHANES harmonizer tests", lambda: run([sys.executable, "scripts/pooled/test_harmonize.py"])),
@@ -184,16 +230,21 @@ def main():
         checks.append(("Check a study page, end to end", lambda: run(["node", "scripts/check_study/check_page.mjs"])))
     if "--codes" in args:
         checks.append(("codes against UMLS", lambda: run([sys.executable, "scripts/check_codes.py"])))
-    failed = 0
+    failed = skipped = 0
     for name, fn in checks:
         errs = fn()
+        if isinstance(errs, str):  # could not run: say so, never count it as passed
+            print("SKIP  %s: %s" % (name, errs))
+            skipped += 1
+            continue
         print(("PASS  " if not errs else "FAIL  ") + name)
         for e in errs[:40]:
             print("      " + e)
         if len(errs) > 40:
             print("      ... %d more" % (len(errs) - 40))
         failed += bool(errs)
-    print("%d element files; %d of %d checks failed" % (len(elements), failed, len(checks)))
+    print("%d element files; %d of %d checks failed%s" % (len(elements), failed, len(checks) - skipped,
+                                                          "; %d not run (SKIP above)" % skipped if skipped else ""))
     sys.exit(1 if failed else 0)
 
 

@@ -1,9 +1,11 @@
 {
   "id": "mcde-s80",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "hormone-tests",
   "domain": "biomarkers",
   "label": "Antral follicle count",
+  "definition": "The number of antral follicles counted in both ovaries by transvaginal ultrasound.",
   "question": "Antral follicle count, both ovaries, by transvaginal ultrasound",
   "type": "integer",
   "unit": {

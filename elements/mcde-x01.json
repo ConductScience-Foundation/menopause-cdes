@@ -1,9 +1,11 @@
 {
   "id": "mcde-x01",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "daily-check-in",
   "domain": "symptoms",
   "label": "Hot flashes or night sweats, past 24 hours",
+  "definition": "The total number of hot flashes or night sweats in the past 24 hours, all severities: the sum of the mild, moderate and severe counts.",
   "question": "Hot flashes or night sweats in the past 24 hours, all levels",
   "type": "computed",
   "result": "integer",
@@ -20,7 +22,8 @@
       "mcde-x01c"
     ],
     "method": "Sum of the mild, moderate and severe counts.",
-    "redcap_calc": "[mcde_x01a] + [mcde_x01b] + [mcde_x01c]"
+    "redcap_calc": "[mcde_x01a] + [mcde_x01b] + [mcde_x01c]",
+    "fhirpath": "%resource.repeat(item).where(linkId='mcde_x01a').answer.value + %resource.repeat(item).where(linkId='mcde_x01b').answer.value + %resource.repeat(item).where(linkId='mcde_x01c').answer.value"
   },
   "collect": "daily",
   "codes": [

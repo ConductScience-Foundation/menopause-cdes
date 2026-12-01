@@ -1,9 +1,11 @@
 {
   "id": "mcde-c15",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "symptoms",
   "label": "Bother from vaginal dryness",
+  "definition": "How much vaginal dryness bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
   "question": "In the past 2 weeks, how much has vaginal dryness bothered you?",
   "type": "single",
   "answers": [
@@ -72,5 +74,14 @@
       "cite": "Paramanandam VS, Menopause, 2024"
     }
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "mkpuOyO31Xx",
+      "name": "In the past 30 days How much has vaginal dryness affected your satisfaction with your sex life?",
+      "steward": "PROMIS / Neuro-QOL",
+      "match": "related",
+      "checked": "2026-12-01"
+    }
+  ]
 }

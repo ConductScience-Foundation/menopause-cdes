@@ -1,15 +1,28 @@
 {
   "id": "mcde-s69",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "body-heart-bone",
   "domain": "outcomes",
   "label": "Told had sleep apnea",
+  "definition": "Whether a health professional has ever told the person that they have sleep apnea.",
   "question": "Has a doctor or other health professional ever told you that you have sleep apnea?",
   "type": "single",
   "answers": [
     {
       "value": 1,
-      "label": "Yes"
+      "label": "Yes",
+      "codes": [
+        {
+          "system": "ICD-10-CM",
+          "code": "G47.30",
+          "display": "Sleep apnea, unspecified",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
     },
     {
       "value": 0,

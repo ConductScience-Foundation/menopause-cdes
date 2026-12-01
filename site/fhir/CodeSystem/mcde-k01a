@@ -1,0 +1,56 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "mcde-k01a",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01a",
+ "version": "1.0.0",
+ "name": "McdeK01aAnswers",
+ "title": "Why stage cannot be determined from bleeding: stored answer values",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Stored answer values for draft element mcde-k01a (Why stage cannot be determined from bleeding), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "caseSensitive": true,
+ "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k01a",
+ "content": "complete",
+ "count": 9,
+ "concept": [
+  {
+   "code": "1",
+   "display": "Uterus removed, ovaries kept"
+  },
+  {
+   "code": "2",
+   "display": "Endometrial ablation"
+  },
+  {
+   "code": "3",
+   "display": "Hormonal birth control or hormonal IUD"
+  },
+  {
+   "code": "4",
+   "display": "Menopausal hormone therapy"
+  },
+  {
+   "code": "5",
+   "display": "Medicines that stop periods"
+  },
+  {
+   "code": "6",
+   "display": "Chemotherapy or radiation"
+  },
+  {
+   "code": "7",
+   "display": "Pregnancy or breastfeeding"
+  },
+  {
+   "code": "8",
+   "display": "Answers disagree about the last period",
+   "definition": "The reported month of the last period disagrees with the answer about periods in the past 12 months."
+  },
+  {
+   "code": "9",
+   "display": "Periods stopped for another or unknown reason"
+  }
+ ]
+}

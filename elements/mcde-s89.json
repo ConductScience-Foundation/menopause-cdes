@@ -1,9 +1,11 @@
 {
   "id": "mcde-s89",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "breast-cancer-risk",
   "domain": "breast-cancer-risk",
   "label": "Genetic test result",
+  "definition": "The result of the person's genetic test for inherited cancer risk: a gene change that raises risk, no such change, or a change of uncertain meaning.",
   "question": "Did the test find a gene change that raises cancer risk?",
   "type": "single",
   "answers": [
@@ -17,7 +19,8 @@
     },
     {
       "value": 2,
-      "label": "A change of uncertain meaning"
+      "label": "A change of uncertain meaning",
+      "definition": "A variant of uncertain significance: a gene change whose effect on cancer risk is not known."
     },
     {
       "value": 99,

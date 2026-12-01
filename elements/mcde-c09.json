@@ -1,36 +1,44 @@
 {
   "id": "mcde-c09",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "treatments",
   "label": "Current menopausal hormone therapy",
+  "definition": "Whether the person uses hormone therapy for menopause or its symptoms now, used it only in the past, or never used it; for current use, which kind: estrogen alone, estrogen with a progestogen, or another hormone. Birth control does not count.",
   "question": "Are you now using hormone therapy for menopause or its symptoms?",
   "help": "Count pills, patches, gels, sprays, vaginal products, injections and implants. Do not count birth control.",
   "type": "single",
   "answers": [
     {
       "value": 0,
-      "label": "No, never"
+      "label": "No, never",
+      "definition": "Has never used hormone therapy for menopause."
     },
     {
       "value": 1,
-      "label": "Yes, estrogen alone"
+      "label": "Yes, estrogen alone",
+      "definition": "An estrogen without a progestogen."
     },
     {
       "value": 2,
-      "label": "Yes, estrogen with a progestogen (progesterone or a progestin)"
+      "label": "Yes, estrogen with a progestogen (progesterone or a progestin)",
+      "definition": "An estrogen together with a progestogen, in one product or in separate products."
     },
     {
       "value": 3,
-      "label": "Yes, another hormone, for example testosterone, tibolone or DHEA"
+      "label": "Yes, another hormone, for example testosterone, tibolone or DHEA",
+      "definition": "A hormone other than an estrogen or progestogen, used for menopause, such as testosterone, tibolone or DHEA (prasterone)."
     },
     {
       "value": 4,
-      "label": "Yes, but not sure which"
+      "label": "Yes, but not sure which",
+      "definition": "Uses hormone therapy but does not know which kind."
     },
     {
       "value": 5,
-      "label": "No, but I used it in the past"
+      "label": "No, but I used it in the past",
+      "definition": "Does not use hormone therapy now but used it before."
     },
     {
       "value": 99,
@@ -104,6 +112,29 @@
           "note": "Codebook page 391."
         }
       ]
+    }
+  ],
+  "cde_repository": [
+    {
+      "tiny_id": "OmRUOMpBoE",
+      "name": "Menopause treatment type",
+      "steward": "NINDS",
+      "match": "related",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "Q1wmvci3se",
+      "name": "Ever estrogen CTS",
+      "steward": "LOINC",
+      "match": "related",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "71El7Pqs3ie",
+      "name": "Ever progesterone progestin CTS",
+      "steward": "LOINC",
+      "match": "related",
+      "checked": "2026-12-01"
     }
   ]
 }

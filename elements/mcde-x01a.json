@@ -1,9 +1,11 @@
 {
   "id": "mcde-x01a",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "daily-check-in",
   "domain": "symptoms",
   "label": "Mild hot flashes, past 24 hours",
+  "definition": "The number of mild hot flashes or night sweats the person had in the past 24 hours.",
   "question": "In the past 24 hours, how many mild hot flashes or night sweats did you have?",
   "help": "Mild: sensation of heat without sweating. Enter 0 if none.",
   "type": "integer",

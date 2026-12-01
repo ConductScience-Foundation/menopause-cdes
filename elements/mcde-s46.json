@@ -1,9 +1,11 @@
 {
   "id": "mcde-s46",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "mental-health",
   "domain": "outcomes",
   "label": "PSS",
+  "definition": "Names the Perceived Stress Scale (PSS-10 or PSS-4), which measures perceived stress. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
   "type": "reference",
   "collect": "each-visit",
   "instrument": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "106875-8",
       "display": "Perceived stress scale-10 [PSS-10]",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

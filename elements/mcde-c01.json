@@ -1,9 +1,11 @@
 {
   "id": "mcde-c01",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "contextual-factors",
   "label": "Month and year of birth",
+  "definition": "The month and year the person was born, as the person reports them.",
   "question": "What is your month and year of birth?",
   "help": "Used with the date of your last period to work out age at menopause.",
   "type": "date-month",
@@ -13,6 +15,11 @@
       "system": "LOINC",
       "code": "21112-8",
       "display": "Birth date",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -49,5 +56,21 @@
     "priority-domains",
     "data-tiering"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "X1mJv5j3jx",
+      "name": "Birth date",
+      "steward": "LOINC",
+      "match": "close",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "OtsN78xANu1",
+      "name": "Birth date",
+      "steward": "NINDS",
+      "match": "close",
+      "checked": "2026-12-01"
+    }
+  ]
 }

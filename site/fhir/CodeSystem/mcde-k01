@@ -1,0 +1,172 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "mcde-k01",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01",
+ "version": "1.0.0",
+ "name": "McdeK01Answers",
+ "title": "Menopause stage (STRAW+10): stored answer values",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Stored answer values for draft element mcde-k01 (Menopause stage (STRAW+10)), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "caseSensitive": true,
+ "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k01",
+ "content": "complete",
+ "count": 11,
+ "property": [
+  {
+   "code": "standard-code",
+   "description": "The same answer in LOINC, SNOMED CT, RxNorm, ICD-10-CM or CDC Race and Ethnicity, looked up in that code system's source.",
+   "type": "Coding"
+  }
+ ],
+ "concept": [
+  {
+   "code": "1",
+   "display": "Reproductive (STRAW+10 -5 to -3a)",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://snomed.info/sct",
+      "code": "22636003",
+      "display": "Premenopausal state"
+     }
+    }
+   ]
+  },
+  {
+   "code": "2",
+   "display": "Early menopausal transition (-2)",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://snomed.info/sct",
+      "code": "161541000119104",
+      "display": "Perimenopausal state"
+     }
+    }
+   ]
+  },
+  {
+   "code": "3",
+   "display": "Late menopausal transition (-1)",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://snomed.info/sct",
+      "code": "161541000119104",
+      "display": "Perimenopausal state"
+     }
+    }
+   ]
+  },
+  {
+   "code": "4",
+   "display": "Early postmenopause (+1b), 1 to 2 years after the final period",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://snomed.info/sct",
+      "code": "76498008",
+      "display": "Postmenopausal state"
+     }
+    }
+   ]
+  },
+  {
+   "code": "5",
+   "display": "Early postmenopause (+1c), 2 to 5 years after the final period",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://snomed.info/sct",
+      "code": "76498008",
+      "display": "Postmenopausal state"
+     }
+    }
+   ]
+  },
+  {
+   "code": "6",
+   "display": "Early or late postmenopause (+1c or +2), 5 to 8 years after the final period",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://snomed.info/sct",
+      "code": "76498008",
+      "display": "Postmenopausal state"
+     }
+    }
+   ]
+  },
+  {
+   "code": "7",
+   "display": "Late postmenopause (+2), 8 or more years after the final period",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://snomed.info/sct",
+      "code": "76498008",
+      "display": "Postmenopausal state"
+     }
+    }
+   ]
+  },
+  {
+   "code": "8",
+   "display": "Postmenopause, time since final period not known",
+   "definition": "No period in the past 12 months, but the month of the last period was not given.",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://snomed.info/sct",
+      "code": "76498008",
+      "display": "Postmenopausal state"
+     }
+    }
+   ]
+  },
+  {
+   "code": "9",
+   "display": "Postmenopause after removal of both ovaries",
+   "definition": "Both ovaries removed. STRAW+10 stages natural reproductive aging, so no substage is given.",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://snomed.info/sct",
+      "code": "371036001",
+      "display": "Postsurgical menopause"
+     }
+    },
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://hl7.org/fhir/sid/icd-10-cm",
+      "code": "E89.4",
+      "display": "Postprocedural ovarian failure"
+     }
+    }
+   ]
+  },
+  {
+   "code": "10",
+   "display": "Cannot be determined from bleeding",
+   "definition": "Bleeding cannot be used for staging because of surgery, ablation, hormones, other treatment or pregnancy; mcde-k01a records why."
+  },
+  {
+   "code": "11",
+   "display": "Not enough answers",
+   "definition": "Answers needed for staging are missing."
+  }
+ ]
+}

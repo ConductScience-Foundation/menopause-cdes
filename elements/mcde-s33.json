@@ -1,9 +1,11 @@
 {
   "id": "mcde-s33",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-detail",
   "domain": "symptoms",
   "label": "Bother from weight gain",
+  "definition": "How much weight gain bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
   "question": "In the past 2 weeks, how much has weight gain bothered you?",
   "type": "single",
   "answers": [

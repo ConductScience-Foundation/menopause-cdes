@@ -1,0 +1,68 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "mcde-k02",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k02",
+ "version": "1.0.0",
+ "name": "McdeK02Answers",
+ "title": "Menopause type: stored answer values",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Stored answer values for draft element mcde-k02 (Menopause type), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "caseSensitive": true,
+ "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k02",
+ "content": "complete",
+ "count": 5,
+ "property": [
+  {
+   "code": "standard-code",
+   "description": "The same answer in LOINC, SNOMED CT, RxNorm, ICD-10-CM or CDC Race and Ethnicity, looked up in that code system's source.",
+   "type": "Coding"
+  }
+ ],
+ "concept": [
+  {
+   "code": "1",
+   "display": "Natural",
+   "definition": "Twelve months without a period, with no surgical or medical cause."
+  },
+  {
+   "code": "2",
+   "display": "Surgical: both ovaries removed",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://snomed.info/sct",
+      "code": "371036001",
+      "display": "Postsurgical menopause"
+     }
+    },
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://hl7.org/fhir/sid/icd-10-cm",
+      "code": "E89.4",
+      "display": "Postprocedural ovarian failure"
+     }
+    }
+   ]
+  },
+  {
+   "code": "3",
+   "display": "Periods stopped after chemotherapy or radiation; may be temporary",
+   "definition": "Periods stopped after chemotherapy or radiation. They can come back, even after 12 months, so no age at menopause is given."
+  },
+  {
+   "code": "4",
+   "display": "Undetermined",
+   "definition": "The type cannot be worked out, for example after a hysterectomy with the ovaries kept, while using hormones, or when periods stopped with medicines."
+  },
+  {
+   "code": "5",
+   "display": "Not yet reached",
+   "definition": "The person has not reached menopause."
+  }
+ ]
+}

@@ -1,9 +1,11 @@
 {
   "id": "mcde-s45",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "mental-health",
   "domain": "outcomes",
   "label": "PC-PTSD-5",
+  "definition": "Names the Primary Care PTSD Screen for DSM-5 (PC-PTSD-5), which measures probable post-traumatic stress disorder. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
   "type": "reference",
   "collect": "each-visit",
   "instrument": {
@@ -19,6 +21,11 @@
       "system": "LOINC",
       "code": "102010-6",
       "display": "The Primary Care PTSD Screen for DSM-5 [PC-PTSD-5]",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

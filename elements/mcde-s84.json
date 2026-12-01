@@ -1,9 +1,11 @@
 {
   "id": "mcde-s84",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "breast-cancer-risk",
   "domain": "breast-cancer-risk",
   "label": "Biopsy showed atypical hyperplasia",
+  "definition": "Whether any of the person's breast biopsies showed atypical hyperplasia.",
   "question": "Did any breast biopsy show atypical hyperplasia?",
   "type": "single",
   "answers": [

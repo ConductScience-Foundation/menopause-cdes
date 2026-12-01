@@ -1,9 +1,11 @@
 {
   "id": "mcde-s23",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-detail",
   "domain": "symptoms",
   "label": "Bother from trouble concentrating or remembering",
+  "definition": "How much trouble concentrating or remembering things bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
   "question": "In the past 2 weeks, how much has trouble concentrating or remembering things bothered you?",
   "type": "single",
   "answers": [

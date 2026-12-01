@@ -1,9 +1,11 @@
 {
   "id": "mcde-s07",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "reproductive-history",
   "domain": "reproductive-history",
   "label": "Pregnancy complications",
+  "definition": "Which pregnancy complications a health professional told the person they had during or after any pregnancy: gestational diabetes, high blood pressure, preeclampsia or eclampsia, or preterm birth.",
   "question": "During or after any pregnancy, did a doctor or other health professional tell you that you had any of these? Choose all that apply.",
   "type": "multiple",
   "answers": [
@@ -23,6 +25,15 @@
           "verified_in": {
             "source": "UMLS 2026AA",
             "date": "2026-11-30"
+          }
+        },
+        {
+          "system": "ICD-10-CM",
+          "code": "Z86.32",
+          "display": "Personal history of gestational diabetes",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
           }
         }
       ]
@@ -60,6 +71,11 @@
       "system": "LOINC",
       "code": "65869-0",
       "display": "Pregnancy complication",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -79,5 +95,14 @@
     "data-tiering",
     "populations"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "XJsgtw9o2ol",
+      "name": "Diabetes women pregnancy PhenX",
+      "steward": "LOINC",
+      "match": "related",
+      "checked": "2026-12-01"
+    }
+  ]
 }

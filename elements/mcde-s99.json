@@ -1,9 +1,11 @@
 {
   "id": "mcde-s99",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "lifestyle",
   "domain": "contextual-factors",
   "label": "Any exercise in past month",
+  "definition": "Whether the person took part in any physical activity or exercise outside their regular job in the past month.",
   "question": "During the past month, other than your regular job, did you participate in any physical activities or exercises such as running, calisthenics, golf, gardening, or walking for exercise?",
   "type": "single",
   "answers": [

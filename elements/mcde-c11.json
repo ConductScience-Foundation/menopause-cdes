@@ -1,9 +1,11 @@
 {
   "id": "mcde-c11",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "treatments",
   "label": "Current non-hormonal treatment for menopause symptoms",
+  "definition": "Which non-hormonal treatments the person used for menopause symptoms in the past month, including prescription medicines, vaginal products and supplements.",
   "question": "In the past month, have you used any of these for menopause symptoms? Choose all that apply.",
   "type": "multiple",
   "answers": [
@@ -14,7 +16,8 @@
     },
     {
       "value": 1,
-      "label": "An antidepressant, such as paroxetine or venlafaxine"
+      "label": "An antidepressant, such as paroxetine or venlafaxine",
+      "definition": "An antidepressant used for hot flashes, usually a selective serotonin reuptake inhibitor (SSRI) or serotonin-norepinephrine reuptake inhibitor (SNRI)."
     },
     {
       "value": 2,
@@ -28,12 +31,22 @@
             "source": "UMLS 2026AA",
             "date": "2026-11-30"
           }
+        },
+        {
+          "system": "RxNorm",
+          "code": "25480",
+          "display": "gabapentin",
+          "verified_in": {
+            "source": "RxNav",
+            "date": "2026-12-01"
+          }
         }
       ]
     },
     {
       "value": 3,
-      "label": "Fezolinetant or elinzanetant (newer pills for hot flashes)"
+      "label": "Fezolinetant or elinzanetant (newer pills for hot flashes)",
+      "definition": "A neurokinin 3 receptor antagonist such as fezolinetant, or a neurokinin 1 and 3 receptor antagonist such as elinzanetant."
     },
     {
       "value": 4,
@@ -46,6 +59,15 @@
           "verified_in": {
             "source": "UMLS 2026AA",
             "date": "2026-11-30"
+          }
+        },
+        {
+          "system": "RxNorm",
+          "code": "2599",
+          "display": "clonidine",
+          "verified_in": {
+            "source": "RxNav",
+            "date": "2026-12-01"
           }
         }
       ]
@@ -62,12 +84,22 @@
             "source": "UMLS 2026AA",
             "date": "2026-11-30"
           }
+        },
+        {
+          "system": "RxNorm",
+          "code": "32675",
+          "display": "oxybutynin",
+          "verified_in": {
+            "source": "RxNav",
+            "date": "2026-12-01"
+          }
         }
       ]
     },
     {
       "value": 6,
-      "label": "Vaginal moisturizer or lube"
+      "label": "Vaginal moisturizer or lube",
+      "definition": "A non-hormonal product used in the vagina to relieve dryness or to ease sex."
     },
     {
       "value": 7,
@@ -85,7 +117,7 @@
   ],
   "collect": "each-visit",
   "codes": [],
-  "codes_note": "No code for this question was found in UMLS 2026AA; answers carry a code where one fits the answer exactly.",
+  "codes_note": "No code for this question was found in UMLS 2026AA; answers carry a SNOMED CT substance code and an RxNorm ingredient code where the answer names one medicine. Answers that name a class of medicines have none.",
   "source": {
     "wording": "ours",
     "name": "Written for this project",

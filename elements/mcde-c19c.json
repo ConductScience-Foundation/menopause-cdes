@@ -1,9 +1,11 @@
 {
   "id": "mcde-c19c",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "outcomes",
   "label": "GAD-2 item 1: nervous, anxious or on edge",
+  "definition": "GAD-2 item 1: how often in the past 2 weeks the person was bothered by feeling nervous, anxious or on edge, scored 0 to 3.",
   "question": "Feeling nervous, anxious or on edge",
   "group": {
     "id": "gad2",
@@ -78,6 +80,11 @@
       "system": "LOINC",
       "code": "69725-0",
       "display": "Feeling nervous, anxious or on edge in last 2 weeks",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -141,5 +148,21 @@
       ]
     }
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "XkGBBfIlQ",
+      "name": "Feeling nervous",
+      "steward": "NEI",
+      "match": "same",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "m1ufksx5W",
+      "name": "Generalized Anxiety Disorder (GAD-7) - feeling nervous scale",
+      "steward": "NINDS",
+      "match": "same",
+      "checked": "2026-12-01"
+    }
+  ]
 }

@@ -1,9 +1,11 @@
 {
   "id": "mcde-x09",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "devices",
   "domain": "contextual-factors",
   "label": "Wearable or app used",
+  "definition": "The make and model of the wearable device or app that recorded the person's data.",
   "question": "Which wearable device or app recorded these data? Give the make and model.",
   "type": "text",
   "collect": "once",

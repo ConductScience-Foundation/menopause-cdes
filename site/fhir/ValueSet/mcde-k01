@@ -1,0 +1,67 @@
+{
+ "resourceType": "ValueSet",
+ "id": "mcde-k01",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k01",
+ "version": "1.0.0",
+ "name": "McdeK01",
+ "title": "Menopause stage (STRAW+10): answers",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Allowed answers for draft element mcde-k01, version 1.0.0: every value in its local code system. The code system lists a standard code for an answer where one exists.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "compose": {
+  "include": [
+   {
+    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01",
+    "version": "1.0.0",
+    "concept": [
+     {
+      "code": "1",
+      "display": "Reproductive (STRAW+10 -5 to -3a)"
+     },
+     {
+      "code": "2",
+      "display": "Early menopausal transition (-2)"
+     },
+     {
+      "code": "3",
+      "display": "Late menopausal transition (-1)"
+     },
+     {
+      "code": "4",
+      "display": "Early postmenopause (+1b), 1 to 2 years after the final period"
+     },
+     {
+      "code": "5",
+      "display": "Early postmenopause (+1c), 2 to 5 years after the final period"
+     },
+     {
+      "code": "6",
+      "display": "Early or late postmenopause (+1c or +2), 5 to 8 years after the final period"
+     },
+     {
+      "code": "7",
+      "display": "Late postmenopause (+2), 8 or more years after the final period"
+     },
+     {
+      "code": "8",
+      "display": "Postmenopause, time since final period not known"
+     },
+     {
+      "code": "9",
+      "display": "Postmenopause after removal of both ovaries"
+     },
+     {
+      "code": "10",
+      "display": "Cannot be determined from bleeding"
+     },
+     {
+      "code": "11",
+      "display": "Not enough answers"
+     }
+    ]
+   }
+  ]
+ }
+}

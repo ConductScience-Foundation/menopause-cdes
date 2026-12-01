@@ -1,9 +1,11 @@
 {
   "id": "mcde-s64",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "body-heart-bone",
   "domain": "outcomes",
   "label": "Hemoglobin",
+  "definition": "Hemoglobin concentration in blood, in g/dL.",
   "question": "Hemoglobin in blood",
   "type": "decimal",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "718-7",
       "display": "Hemoglobin [Mass/volume] in Blood",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

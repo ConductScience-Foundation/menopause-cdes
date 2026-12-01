@@ -1,9 +1,11 @@
 {
   "id": "mcde-x13",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "devices",
   "domain": "physiological-changes",
   "label": "Voice sample",
+  "definition": "An audio recording of the person reading a short passage aloud for about 30 seconds.",
   "question": "Recording of you reading a short passage aloud for about 30 seconds",
   "type": "file",
   "collect": "each-visit",

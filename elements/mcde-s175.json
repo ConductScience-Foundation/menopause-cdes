@@ -1,9 +1,11 @@
 {
   "id": "mcde-s175",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "health-center",
   "domain": "contextual-factors",
   "label": "Sexual orientation",
+  "definition": "The person's sexual orientation as they describe it: lesbian or gay, straight, bisexual or something else.",
   "question": "Do you think of yourself as lesbian or gay; straight, that is, not lesbian or gay; bisexual; something else; or you don't know the answer?",
   "type": "single",
   "answers": [
@@ -109,6 +111,11 @@
       "system": "LOINC",
       "code": "76690-7",
       "display": "Sexual orientation",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-12-01"
@@ -152,5 +159,14 @@
     "standards",
     "populations"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "X14HAd6pL",
+      "name": "Sexual orientation type",
+      "steward": "NINDS",
+      "match": "close",
+      "checked": "2026-12-01"
+    }
+  ]
 }

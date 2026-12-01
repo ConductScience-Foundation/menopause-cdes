@@ -1,9 +1,11 @@
 {
   "id": "mcde-s77",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "hormone-tests",
   "domain": "biomarkers",
   "label": "Sex hormone-binding globulin (SHBG)",
+  "definition": "Sex hormone-binding globulin (SHBG) concentration in serum or plasma, in nmol/L.",
   "question": "Sex hormone-binding globulin (SHBG) in serum or plasma",
   "type": "decimal",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "13967-5",
       "display": "Sex hormone binding globulin [Moles/volume] in Serum or Plasma",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

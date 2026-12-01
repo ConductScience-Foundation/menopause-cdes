@@ -1,9 +1,11 @@
 {
   "id": "mcde-s37",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-instruments",
   "domain": "patient-reported-outcomes",
   "label": "MENQOL",
+  "definition": "Names the Menopause-Specific Quality of Life Questionnaire (MENQOL), which measures menopause-specific quality of life in vasomotor, psychosocial, physical and sexual domains. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
   "type": "reference",
   "collect": "each-visit",
   "instrument": {

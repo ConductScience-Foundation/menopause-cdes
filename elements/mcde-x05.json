@@ -1,9 +1,11 @@
 {
   "id": "mcde-x05",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "daily-check-in",
   "domain": "symptoms",
   "label": "Trouble concentrating today",
+  "definition": "How much trouble the person had concentrating or remembering things today, on a five-point scale from not at all to very much.",
   "question": "Today, how much trouble did you have concentrating or remembering things?",
   "type": "single",
   "answers": [

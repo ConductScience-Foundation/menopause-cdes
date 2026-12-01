@@ -1,9 +1,11 @@
 {
   "id": "mcde-s115",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "background",
   "domain": "contextual-factors",
   "label": "Now on active duty",
+  "definition": "Whether the person is now serving on active duty in the US Armed Forces.",
   "question": "Are you now serving on active duty?",
   "type": "single",
   "answers": [

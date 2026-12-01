@@ -1,9 +1,11 @@
 {
   "id": "mcde-x19",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "emerging-biomarkers",
   "domain": "biomarkers",
   "label": "C-terminal telopeptide (CTX)",
+  "definition": "C-terminal telopeptide of type I collagen (CTX) in serum or plasma, a marker of bone resorption, in pg/mL.",
   "question": "Collagen type I C-terminal telopeptide (CTX) in serum or plasma, a bone resorption marker",
   "type": "decimal",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "41171-0",
       "display": "Collagen crosslinked C-telopeptide [Mass/volume] in Serum or Plasma",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"

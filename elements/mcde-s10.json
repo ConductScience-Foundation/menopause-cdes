@@ -1,15 +1,28 @@
 {
   "id": "mcde-s10",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "reproductive-history",
   "domain": "reproductive-history",
   "label": "Told had uterine fibroids",
+  "definition": "Whether a health professional has ever told the person that they had uterine fibroids.",
   "question": "Has a doctor or other health professional ever told you that you had uterine fibroids?",
   "type": "single",
   "answers": [
     {
       "value": 1,
-      "label": "Yes"
+      "label": "Yes",
+      "codes": [
+        {
+          "system": "ICD-10-CM",
+          "code": "D25.9",
+          "display": "Leiomyoma of uterus, unspecified",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
     },
     {
       "value": 0,
@@ -53,5 +66,14 @@
     "priority-domains",
     "data-tiering"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "XJqhi9o3oe",
+      "name": "Confirmed by ultrasound/hysterectomy?",
+      "steward": "LOINC",
+      "match": "related",
+      "checked": "2026-12-01"
+    }
+  ]
 }

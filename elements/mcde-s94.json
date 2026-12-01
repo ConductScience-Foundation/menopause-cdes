@@ -1,9 +1,11 @@
 {
   "id": "mcde-s94",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "treatment-detail",
   "domain": "treatments",
   "label": "Non-drug approaches for menopause symptoms",
+  "definition": "Which non-drug approaches the person used to manage menopause symptoms in the past 12 months, such as cognitive behavioral therapy, hypnosis, exercise, yoga or acupuncture.",
   "question": "In the past 12 months, have you used any of these to manage menopause symptoms? Choose all that apply.",
   "type": "multiple",
   "answers": [
@@ -14,11 +16,13 @@
     },
     {
       "value": 1,
-      "label": "Cognitive behavioral therapy"
+      "label": "Cognitive behavioral therapy",
+      "definition": "A structured talking therapy for symptoms, in person, online or in a group."
     },
     {
       "value": 2,
       "label": "Clinical hypnosis",
+      "definition": "Hypnosis led by a trained clinician.",
       "codes": [
         {
           "system": "SNOMED CT",
@@ -60,7 +64,8 @@
     },
     {
       "value": 7,
-      "label": "Tai chi or qigong"
+      "label": "Tai chi or qigong",
+      "definition": "Slow movement and breathing practices from Chinese tradition."
     },
     {
       "value": 8,

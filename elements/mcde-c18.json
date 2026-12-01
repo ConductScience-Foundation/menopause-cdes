@@ -1,9 +1,11 @@
 {
   "id": "mcde-c18",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "outcomes",
   "label": "Self-rated general health",
+  "definition": "The person's rating of their own general health, from excellent to poor.",
   "question": "Would you say that in general your health is:",
   "type": "single",
   "answers": [
@@ -77,10 +79,15 @@
     {
       "system": "LOINC",
       "code": "61577-3",
-      "display": "In general, would you say your health is",
+      "display": "In general, would you say your health is [PROMIS]",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
-        "source": "UMLS 2026AA",
-        "date": "2026-11-30"
+        "source": "tx.fhir.org",
+        "date": "2026-12-01"
       }
     },
     {
@@ -112,5 +119,21 @@
     "data-tiering",
     "standards"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "m1mftkd2kQg",
+      "name": "In general, would you say your health is:",
+      "steward": "PROMIS / Neuro-QOL",
+      "match": "same",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "3Uu0O02eiJe",
+      "name": "Self-Reported Health",
+      "steward": "NIMHD",
+      "match": "same",
+      "checked": "2026-12-01"
+    }
+  ]
 }

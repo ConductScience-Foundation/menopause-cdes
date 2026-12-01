@@ -1,9 +1,11 @@
 {
   "id": "mcde-c17",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "symptoms",
   "label": "Bother from urinary urgency",
+  "definition": "How much urinary urgency, a sudden strong need to urinate, bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
   "question": "In the past 2 weeks, how much has a sudden, strong need to urinate bothered you?",
   "type": "single",
   "answers": [

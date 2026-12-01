@@ -1,9 +1,11 @@
 {
   "id": "mcde-s18",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "menstrual-detail",
   "domain": "menstrual-history",
   "label": "Number of periods in past 12 months",
+  "definition": "The number of menstrual periods the person had in the past 12 months.",
   "question": "How many periods have you had in the past 12 months?",
   "type": "integer",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "92656-8",
       "display": "Number of menstrual periods per year",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -45,5 +52,14 @@
     "priority-domains",
     "data-tiering"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "8xjX_tZFP",
+      "name": "Number of menstrual periods per year",
+      "steward": "LOINC",
+      "match": "close",
+      "checked": "2026-12-01"
+    }
+  ]
 }

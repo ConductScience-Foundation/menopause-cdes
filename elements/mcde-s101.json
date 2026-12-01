@@ -1,9 +1,11 @@
 {
   "id": "mcde-s101",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "lifestyle",
   "domain": "contextual-factors",
   "label": "Usual hours of sleep",
+  "definition": "The number of hours of sleep the person usually gets at night.",
   "question": "On a usual night, how many hours of sleep do you get?",
   "type": "decimal",
   "unit": {
@@ -18,6 +20,11 @@
       "system": "LOINC",
       "code": "93832-4",
       "display": "Sleep duration",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -45,5 +52,14 @@
     "priority-domains",
     "data-tiering"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "myznPZiaaI",
+      "name": "Typical sleep hour number",
+      "steward": "NINDS",
+      "match": "close",
+      "checked": "2026-12-01"
+    }
+  ]
 }

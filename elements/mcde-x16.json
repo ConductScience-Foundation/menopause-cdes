@@ -1,9 +1,11 @@
 {
   "id": "mcde-x16",
+  "version": "1.0.0",
   "tier": "exploratory",
   "module": "cognition",
   "domain": "outcomes",
   "label": "Attention and inhibition: Stroop interference",
+  "definition": "Stroop interference: the median reaction time on incongruent trials minus the median on congruent trials, in milliseconds.",
   "question": "Stroop interference: median reaction time on incongruent minus congruent trials",
   "type": "decimal",
   "unit": {

@@ -1,9 +1,11 @@
 {
   "id": "mcde-c08a",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "reproductive-history",
   "label": "Age when last ovary removed",
+  "definition": "The person's age, in whole years, when the ovaries were removed, or when the last remaining ovary was removed if they were removed at different times.",
   "question": "How old were you when your ovaries were removed? If at different times, give your age when the last one was removed.",
   "type": "integer",
   "unit": {
@@ -40,5 +42,14 @@
     "standards",
     "populations"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "AxG3THRRwKZ",
+      "name": "Post-menopausal surgery date",
+      "steward": "NINDS",
+      "match": "related",
+      "checked": "2026-12-01"
+    }
+  ]
 }

@@ -1,9 +1,11 @@
 {
   "id": "mcde-s28",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "symptom-detail",
   "domain": "symptoms",
   "label": "Bother from pain or burning when urinating",
+  "definition": "How much pain or burning when urinating bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
   "question": "In the past 2 weeks, how much has pain or burning when you urinate bothered you?",
   "type": "single",
   "answers": [

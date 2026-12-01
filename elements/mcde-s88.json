@@ -1,9 +1,11 @@
 {
   "id": "mcde-s88",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "breast-cancer-risk",
   "domain": "breast-cancer-risk",
   "label": "Genetic testing for inherited cancer risk",
+  "definition": "Whether the person has ever had genetic testing for inherited cancer risk, such as for BRCA1 or BRCA2.",
   "question": "Have you ever had genetic testing for inherited cancer risk, such as BRCA1 or BRCA2?",
   "type": "single",
   "answers": [

@@ -1,9 +1,11 @@
 {
   "id": "mcde-s67",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "body-heart-bone",
   "domain": "outcomes",
   "label": "10-year cardiovascular disease risk (PREVENT)",
+  "definition": "The person's predicted 10-year risk of total cardiovascular disease from the American Heart Association PREVENT equations, in percent, when calculated.",
   "question": "10-year risk of total cardiovascular disease from the PREVENT equations",
   "type": "decimal",
   "unit": {

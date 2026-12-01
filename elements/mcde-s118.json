@@ -1,9 +1,11 @@
 {
   "id": "mcde-s118",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "background",
   "domain": "contextual-factors",
   "label": "Blind or serious difficulty seeing",
+  "definition": "Whether the person is blind or has serious difficulty seeing, even when wearing glasses.",
   "question": "Are you blind or do you have serious difficulty seeing, even when wearing glasses?",
   "type": "single",
   "answers": [
@@ -26,6 +28,11 @@
       "system": "LOINC",
       "code": "69857-1",
       "display": "Are you blind, or do you have serious difficulty seeing, even when wearing glasses",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -60,5 +67,14 @@
     "standards",
     "populations"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "AJTS9KhIu",
+      "name": "Are you blind, or do you have serious difficulty seeing, even when wearing glasses?",
+      "steward": "RADx-UP",
+      "match": "same",
+      "checked": "2026-12-01"
+    }
+  ]
 }

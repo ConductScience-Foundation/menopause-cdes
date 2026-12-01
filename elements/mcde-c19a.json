@@ -1,9 +1,11 @@
 {
   "id": "mcde-c19a",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "outcomes",
   "label": "PHQ-2 item 1: little interest or pleasure",
+  "definition": "PHQ-2 item 1: how often in the past 2 weeks the person was bothered by little interest or pleasure in doing things, scored 0 to 3.",
   "question": "Little interest or pleasure in doing things",
   "group": {
     "id": "phq2",
@@ -78,6 +80,11 @@
       "system": "LOINC",
       "code": "44250-9",
       "display": "Little interest or pleasure in doing things in last 2 weeks",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -118,5 +125,14 @@
       "cite": "Kroenke K, Med Care, 2003"
     }
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "QkWPURx5Fz",
+      "name": "Little interest or pleasure in doing things in last 2 weeks [Reported.PHQ]",
+      "steward": "NLM",
+      "match": "same",
+      "checked": "2026-12-01"
+    }
+  ]
 }
