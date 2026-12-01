@@ -81,7 +81,7 @@ function render(d, e) {
     ${e.unit ? `<dt>Unit</dt><dd>${esc(e.unit.label)} <span class="muted">(UCUM ${esc(e.unit.ucum)})</span></dd>` : ""}
     ${"min" in e || "max" in e ? `<dt>Allowed range</dt><dd>${esc(e.min ?? "")} to ${esc(e.max ?? "")}</dd>` : ""}
     <dt>How often</dt><dd>${esc(d.collect[e.collect])}</dd>
-    ${e.reading_grade != null ? `<dt>Reading level</dt><dd>Grade ${esc(e.reading_grade.toFixed(1))} <span class="muted">(Flesch-Kincaid, on the question as asked; a guide only)</span></dd>` : ""}
+    ${e.reading_grade != null ? `<dt>Reading level</dt><dd>Grade ${esc(e.reading_grade.toFixed(1))} <span class="muted">(Flesch-Kincaid, the harder of the question and its answer list; a guide only)</span></dd>` : ""}
     ${e.survey_module ? `<dt>Survey module</dt><dd>In the short module for national surveys (<a href="downloads.html">downloads</a>)</dd>` : ""}
     ${e.type === "reference" ? "" : `<dt>Ask</dt><dd>${showIf(e.show_if, byId)}</dd>`}
     ${e.computed ? `<dt>Computed from</dt><dd>${e.computed.from.map((x) => link(x, byId)).join(", ")}</dd><dt>Method</dt><dd>${esc(e.computed.method)}${e.computed.redcap_calc ? ` <code>${esc(e.computed.redcap_calc)}</code>` : ""}</dd>` : ""}
