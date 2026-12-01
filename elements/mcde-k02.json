@@ -1,11 +1,11 @@
 {
   "id": "mcde-k02",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "tier": "core",
   "module": "core",
   "domain": "menopausal-status",
   "label": "Menopause type",
-  "definition": "Whether the person's menopause was natural or surgical (both ovaries removed), whether periods stopped after chemotherapy or radiation (which may be temporary), or whether the type cannot be determined or menopause has not yet happened. Worked out from the answers.",
+  "definition": "Whether the person's menopause was natural or surgical (both ovaries removed), whether periods stopped after chemotherapy or radiation (counted as menopause by convention after 24 months), or whether the type cannot be determined or menopause has not yet happened. Worked out from the answers.",
   "question": "Menopause type",
   "type": "computed",
   "result": "single",
@@ -13,7 +13,7 @@
     {
       "value": 1,
       "label": "Natural",
-      "definition": "Twelve months without a period, with no surgical or medical cause."
+      "definition": "Twelve months without a period, with natural menopause given as the cause and no surgical or medical cause. Before age 40 this is kept, with no STRAW+10 stage."
     },
     {
       "value": 2,
@@ -42,17 +42,22 @@
     {
       "value": 3,
       "label": "Periods stopped after chemotherapy or radiation; may be temporary",
-      "definition": "Periods stopped after chemotherapy or radiation. They can come back, even after 12 months, so no age at menopause is given."
+      "definition": "Periods stopped after chemotherapy or radiation less than 24 months ago. They can come back, even after 12 months, so no age at menopause is given yet."
     },
     {
       "value": 4,
       "label": "Undetermined",
-      "definition": "The type cannot be worked out, for example after a hysterectomy with the ovaries kept, while using hormones, or when periods stopped with medicines."
+      "definition": "The type cannot be worked out: for example after a hysterectomy with the ovaries kept, while using hormones, when periods stopped with medicines, when no cause was named for the end of periods (before age 40, such periods may stop for other reasons), or when both ovaries were removed after periods had ended and at or past the age convention's age."
     },
     {
       "value": 5,
       "label": "Not yet reached",
       "definition": "The person has not reached menopause."
+    },
+    {
+      "value": 6,
+      "label": "After chemotherapy or radiation, by convention",
+      "definition": "No period for 24 months or more after chemotherapy or radiation: counted as menopause, at the age of the last period, by a labeled convention."
     }
   ],
   "computed": {
@@ -68,10 +73,14 @@
       "mcde-c08",
       "mcde-c08a",
       "mcde-c09",
+      "mcde-c10",
       "mcde-c20",
-      "mcde-c21"
+      "mcde-c21",
+      "mcde-c22",
+      "mcde-s65",
+      "mcde-s66"
     ],
-    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period."
+    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period (its month, or the age at it), with a floor at age 40 and labeled conventions for status by age and for menopause after chemotherapy or radiation."
   },
   "collect": "each-visit",
   "codes": [
@@ -106,7 +115,7 @@
       "status": "cc-by-4.0",
       "terms_url": "https://creativecommons.org/licenses/by/4.0/"
     },
-    "note": "Treatment-related loss of periods gets no age at menopause: STRAW+10 notes that after cancer treatment periods can return even after 12 months without one, and medicines that stop periods (answer 5 of mcde-k01a) suppress them only while taken."
+    "note": "Treatment-related loss of periods gets no age at menopause at first: STRAW+10 notes that after cancer treatment periods can return even after 12 months without one, and medicines that stop periods (answer 5 of mcde-k01a) suppress them only while taken. Convention for answer 6: after chemotherapy or radiation alone, 24 months without a period count as menopause at the age of the last period. The Childhood Cancer Survivor Study records age at the last menstrual period and considered participants 'menopausal if they had not experienced normal menses for at least 6 months and other causes such as pregnancy or hormonal contraceptives could be excluded' (Moskowitz 2017). 24 months is this project's choice, not a published cut point: after an initial 2 years without a period, '10% resumed bleeding within the ensuing 3 years ... but none had regular menses' (Sukumvanich 2010), and 13 of 120 (10.8%) resumed within 5 years of diagnosis (Poorvu 2021). Both ovaries removed after periods had ended, at or past the age of the mcde-k07 convention (56, or 54 if smoking now), is not counted as surgical: by that age 90% of the Nurses' Health Study cohort had a natural menopause (Cho 2010)."
   },
   "rfi_topics": [
     "priority-domains",
@@ -136,6 +145,22 @@
     {
       "pmid": "22343510",
       "cite": "Harlow SD, Menopause, 2012"
+    },
+    {
+      "pmid": "28632729",
+      "cite": "Moskowitz CS, Br J Cancer, 2017"
+    },
+    {
+      "pmid": "20564648",
+      "cite": "Sukumvanich P, Cancer, 2010"
+    },
+    {
+      "pmid": "34315890",
+      "cite": "Poorvu PD, NPJ Breast Cancer, 2021"
+    },
+    {
+      "pmid": "20051955",
+      "cite": "Cho E, Br J Cancer, 2010"
     }
   ],
   "cde_repository": [

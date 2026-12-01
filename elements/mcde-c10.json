@@ -1,6 +1,6 @@
 {
   "id": "mcde-c10",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "tier": "core",
   "module": "core",
   "domain": "treatments",
@@ -121,7 +121,8 @@
     "license": {
       "status": "cc-by-4.0",
       "terms_url": "https://creativecommons.org/licenses/by/4.0/"
-    }
+    },
+    "note": "The stage calculator reads answer 4 alone (in the vagina only) as low-dose local therapy that does not hide bleeding: low-dose vaginal estrogen keeps plasma estradiol within the normal postmenopausal range (Santen 2015) and needs no progestogen (NAMS 2020). Dose is not asked, and higher vaginal doses reach premenopausal levels (Santen 2015)."
   },
   "rfi_topics": [
     "priority-domains",
@@ -155,6 +156,16 @@
       "steward": "LOINC",
       "match": "related",
       "checked": "2026-12-01"
+    }
+  ],
+  "references": [
+    {
+      "pmid": "25327484",
+      "cite": "Santen RJ, Climacteric, 2015"
+    },
+    {
+      "pmid": "32852449",
+      "cite": "The NAMS 2020 GSM Position Statement Editorial Panel, Menopause, 2020"
     }
   ]
 }
