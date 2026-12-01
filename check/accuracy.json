@@ -8,21 +8,21 @@
  "params": {
   "nameBonus": 0.3,
   "unknown": 0.5,
-  "boost": 3,
+  "boost": 4,
   "offTopic": 0.5,
-  "threshold": 0.44,
+  "threshold": 0.48,
   "margin": -0.1,
   "weakFloor": 0.25
  },
  "tuning": {
   "known_matches": 419,
   "non_matches": 2291,
-  "found": 404,
-  "suggestions": 409,
+  "found": 400,
+  "suggestions": 405,
   "wrong": 5,
-  "recall": 0.9642,
-  "precision": 0.9878,
-  "f1": 0.9759,
+  "recall": 0.9547,
+  "precision": 0.9877,
+  "f1": 0.9709,
   "by_source": {
    "NHANES": {
     "known_matches": 245,
@@ -36,11 +36,11 @@
    "dbGaP": {
     "known_matches": 174,
     "non_matches": 1745,
-    "found": 159,
-    "suggestions": 164,
+    "found": 155,
+    "suggestions": 160,
     "wrong": 5,
-    "recall": 0.9138,
-    "precision": 0.9695
+    "recall": 0.8908,
+    "precision": 0.9688
    }
   }
  },
@@ -57,10 +57,10 @@
    "known_matches": 4,
    "non_matches": 383,
    "found": 4,
-   "suggestions": 5,
-   "wrong": 1,
+   "suggestions": 4,
+   "wrong": 0,
    "recall": 1,
-   "precision": 0.8
+   "precision": 1
   }
  },
  "fresh_set": {
