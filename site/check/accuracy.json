@@ -122,7 +122,40 @@
    "precision": 1,
    "known_matches": 4,
    "suggestions": 4,
-   "note": "Tuned on the whole key of runs 1 and 2. Counts only matches shown by default; weak matches are in heldout.with_weak_matches. Last run: no further tuning."
+   "note": "Tuned on the whole key of runs 1 and 2. Counts only matches shown by default; weak matches are in heldout.with_weak_matches. Rescored with each later matcher."
+  },
+  {
+   "run": 4,
+   "date": "2026-12-01",
+   "heldout": "whole data dictionaries of 4 fresh cohorts (CHS phs000287, GENOA phs001238, HCHS/SOL phs000810, CFS phs000284): 61 files, 10147 variables",
+   "cohorts": 4,
+   "variables": 10147,
+   "recall": 0.4348,
+   "precision": 0.726,
+   "known_matches": 46,
+   "suggestions": 73,
+   "counted": "Every match shown by default. A suggestion is right, related (on the topic, but no recode makes it the element) or wrong by a hand key fixed before any matcher ran on these files; precision counts only right ones. known_matches and recall count, per cohort, the core elements the key has a right variable for.",
+   "before": {
+    "matcher": "0.2.0",
+    "found": 19,
+    "in_key": 46,
+    "suggestions": 121,
+    "right": 54,
+    "related": 48,
+    "wrong": 19,
+    "precision": 0.4463
+   },
+   "after": {
+    "matcher": "0.3.0",
+    "found": 20,
+    "in_key": 46,
+    "suggestions": 73,
+    "right": 53,
+    "related": 13,
+    "wrong": 7,
+    "precision": 0.726
+   },
+   "note": "The 0.2.0 baseline was scored first. Matcher 0.3.0 was then tuned on the WHI, MESA, CARDIA and SWAN dictionaries and the key of runs 1 to 3 only, and scored once on these files. Run 2's held-out half, scored leaving each study out, went from 186 to 188 of 205 known matches found, with 3 wrong both times."
   }
  ],
  "split": "Tuning: all of the key used by runs 1 and 2 (12 NHANES reproductive health cycles, NHANES medical conditions 2017-2018, the crosswalk's dbGaP studies, ARIC, Jackson Heart Study and MESA Exam 1), each cycle or study scored against the others. Held out: the fresh set, never used for tuning.",

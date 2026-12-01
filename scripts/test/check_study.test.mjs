@@ -36,7 +36,9 @@ test("accuracy.json holds the numbers the page states", () => {
   for (const k of ["known_matches", "suggestions", "wrong", "recall", "precision"]) assert.equal(typeof a.heldout[k], "number");
   assert.deepEqual(a.fresh_set.studies, [...new Set(FRESH.map((f) => f.study))]);
   assert.equal(a.heldout.known_matches, FRESH.reduce((n, f) => n + Object.keys(f.key).length, 0));
-  assert.deepEqual(a.history.map((r) => r.run), [1, 2, 3]);
+  assert.deepEqual(a.history.map((r) => r.run), [1, 2, 3, 4]);
+  const r4 = a.history[3];
+  assert.equal(r4.after.right + r4.after.related + r4.after.wrong, r4.after.suggestions);
   assert.equal(a.history[2].recall, a.heldout.recall);
   assert.equal(a.met, a.heldout.recall >= 0.9 && a.heldout.precision >= 0.9);
   assert.equal(a.heldout.wrong, a.heldout.suggestions - Math.round(a.heldout.precision * a.heldout.suggestions));
