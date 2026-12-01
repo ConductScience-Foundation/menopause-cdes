@@ -39,7 +39,32 @@
               "display": "Menopausal flushing"
             }
           ],
-          "text": "In the past 24 hours, how many hot flashes or night sweats did you have?",
+          "text": "Hot flashes or night sweats in the past 24 hours, all levels",
+          "type": "integer",
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
+              "valueCoding": {
+                "system": "http://unitsofmeasure.org",
+                "code": "{#}",
+                "display": "hot flashes"
+              }
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/minValue",
+              "valueInteger": 0
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
+              "valueInteger": 150
+            }
+          ],
+          "readOnly": true
+        },
+        {
+          "linkId": "mcde_x01a",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x01a",
+          "text": "In the past 24 hours, how many mild hot flashes or night sweats did you have?",
           "type": "integer",
           "extension": [
             {
@@ -61,11 +86,115 @@
           ],
           "item": [
             {
-              "linkId": "mcde_x01_help",
-              "text": "Enter 0 if none.",
+              "linkId": "mcde_x01a_help",
+              "text": "Mild: sensation of heat without sweating. Enter 0 if none.",
               "type": "display"
             }
           ]
+        },
+        {
+          "linkId": "mcde_x01b",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x01b",
+          "text": "In the past 24 hours, how many moderate hot flashes or night sweats did you have?",
+          "type": "integer",
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
+              "valueCoding": {
+                "system": "http://unitsofmeasure.org",
+                "code": "{#}",
+                "display": "hot flashes"
+              }
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/minValue",
+              "valueInteger": 0
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
+              "valueInteger": 50
+            }
+          ],
+          "item": [
+            {
+              "linkId": "mcde_x01b_help",
+              "text": "Moderate: sensation of heat with sweating, able to continue activity. Enter 0 if none.",
+              "type": "display"
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_x01c",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x01c",
+          "text": "In the past 24 hours, how many severe hot flashes or night sweats did you have?",
+          "type": "integer",
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
+              "valueCoding": {
+                "system": "http://unitsofmeasure.org",
+                "code": "{#}",
+                "display": "hot flashes"
+              }
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/minValue",
+              "valueInteger": 0
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
+              "valueInteger": 50
+            }
+          ],
+          "item": [
+            {
+              "linkId": "mcde_x01c_help",
+              "text": "Severe: sensation of heat with sweating, causing cessation of activity. Enter 0 if none.",
+              "type": "display"
+            }
+          ]
+        },
+        {
+          "linkId": "mcde_x01d",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x01d",
+          "text": "Moderate and severe hot flashes or night sweats in the past 24 hours",
+          "type": "integer",
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
+              "valueCoding": {
+                "system": "http://unitsofmeasure.org",
+                "code": "{#}",
+                "display": "hot flashes"
+              }
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/minValue",
+              "valueInteger": 0
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
+              "valueInteger": 100
+            }
+          ],
+          "readOnly": true
+        },
+        {
+          "linkId": "mcde_x01e",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x01e",
+          "text": "Mean severity of hot flashes or night sweats in the past 24 hours (1 mild to 3 severe)",
+          "type": "decimal",
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/minValue",
+              "valueDecimal": 1
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
+              "valueDecimal": 3
+            }
+          ],
+          "readOnly": true
         },
         {
           "linkId": "mcde_x02",
@@ -82,35 +211,36 @@
               "display": "Menopausal flushing"
             }
           ],
-          "text": "In the past 24 hours, how strong was your worst hot flash or night sweat?",
+          "text": "Most severe hot flash or night sweat in the past 24 hours",
           "type": "choice",
+          "readOnly": true,
           "answerOption": [
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x02",
                 "code": "0",
-                "display": "I had none"
+                "display": "None"
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x02",
                 "code": "1",
-                "display": "Mild: warmth without sweating"
+                "display": "Mild"
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x02",
                 "code": "2",
-                "display": "Moderate: warmth with sweating, I kept doing what I was doing"
+                "display": "Moderate"
               }
             },
             {
               "valueCoding": {
                 "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x02",
                 "code": "3",
-                "display": "Severe: warmth with sweating that made me stop what I was doing"
+                "display": "Severe"
               }
             }
           ]

@@ -94,10 +94,16 @@
    "elements": 18
   },
   {
+   "id": "nhis-menopause",
+   "title": "NHIS menopause items",
+   "tier": "supplemental",
+   "elements": 3
+  },
+  {
    "id": "daily-check-in",
    "title": "Daily check-in",
    "tier": "exploratory",
-   "elements": 6
+   "elements": 11
   },
   {
    "id": "devices",
@@ -256,7 +262,7 @@
      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
      "read_on": "2026-11-30"
     },
-    "note": "Respondent fill {you/SP} resolved to the self-report form."
+    "note": "Respondent fill {you/SP} resolved to the self-report form. The same words are NHIS 2025 item MNPPD12M_A, also public domain."
    },
    "survey_module": true,
    "rfi_topics": [
@@ -287,6 +293,23 @@
     }
    ],
    "crosswalk": [
+    {
+     "source": "NHIS",
+     "variables": [
+      "MNPPD12M_A"
+     ],
+     "note": "NHIS 2025 asks its menopause items of women 40 to 70 who have not had a hysterectomy or ovaries removed, are not pregnant and have not given birth in the past 12 months.",
+     "cycles": [
+      {
+       "cycle": "2025",
+       "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2025/Adult-codebook.pdf",
+       "variables": [
+        "MNPPD12M_A"
+       ],
+       "note": "Same wording. Codebook page 392."
+      }
+     ]
+    },
     {
      "source": "NHANES",
      "variables": [
@@ -490,6 +513,7 @@
     },
     "note": "Asks for month and year where NHANES RHQ060 asks age at last period, so time since menopause can be worked out."
    },
+   "survey_module": true,
    "rfi_topics": [
     "priority-domains",
     "data-tiering",
@@ -843,7 +867,6 @@
     },
     "note": "Categories of PhenX 70501 (natural; chemotherapy, medication induced; surgery on reproductive organs; other) and NHANES RHQ_L RHD043 (pregnancy; breast feeding; hysterectomy; menopause/change of life; other), split so each cause that changes bleeding can be told apart."
    },
-   "survey_module": true,
    "rfi_topics": [
     "priority-domains",
     "data-tiering",
@@ -857,6 +880,23 @@
     }
    ],
    "crosswalk": [
+    {
+     "source": "NHIS",
+     "variables": [
+      "MNPSTPMED_A"
+     ],
+     "note": "NHIS asks yes or no whether treatment for irregular bleeding stopped periods; answers 4, 6 and 7 here overlap it. See mcde-s141.",
+     "cycles": [
+      {
+       "cycle": "2025",
+       "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2025/Adult-codebook.pdf",
+       "variables": [
+        "MNPSTPMED_A"
+       ],
+       "note": "Codebook page 393."
+      }
+     ]
+    },
     {
      "source": "NHANES",
      "variables": [
@@ -1088,6 +1128,7 @@
     },
     "note": "Comma added after hysterectomy; {you/SP} resolved."
    },
+   "survey_module": true,
    "rfi_topics": [
     "priority-domains",
     "data-tiering",
@@ -1095,6 +1136,49 @@
     "populations"
    ],
    "crosswalk": [
+    {
+     "source": "NHIS",
+     "variables": [
+      "HYSTEV_A",
+      "HYSTEV1_A",
+      "HYSTEV2_A"
+     ],
+     "note": "Same meaning; asked in odd years.",
+     "cycles": [
+      {
+       "cycle": "2019",
+       "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2019/adult-codebook.pdf",
+       "variables": [
+        "HYSTEV_A"
+       ],
+       "note": "'Have you had a hysterectomy?'"
+      },
+      {
+       "cycle": "2021",
+       "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2021/adult-codebook.pdf",
+       "variables": [
+        "HYSTEV1_A"
+       ],
+       "note": "Wording from 2021: 'A hysterectomy is when the uterus or womb is removed, this is different from having your tubes tied. Have you had a hysterectomy?'"
+      },
+      {
+       "cycle": "2023",
+       "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2023/adult-codebook.pdf",
+       "variables": [
+        "HYSTEV2_A"
+       ],
+       "note": "Same wording as 2021, now asked of all women."
+      },
+      {
+       "cycle": "2025",
+       "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2025/Adult-codebook.pdf",
+       "variables": [
+        "HYSTEV1_A"
+       ],
+       "note": "Same wording as 2021. Codebook page 381."
+      }
+     ]
+    },
     {
      "source": "NHANES",
      "variables": [
@@ -1367,12 +1451,6 @@
     },
     "note": "Our wording and answers. Since 2007-2008, NHANES asks only whether both ovaries were removed (RHQ305, https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm); answer 2 matches that question."
    },
-   "rfi_topics": [
-    "priority-domains",
-    "data-tiering",
-    "standards",
-    "populations"
-   ],
    "rodent": [
     {
      "measure": "Removal of both ovaries (ovariectomy, OVX)",
@@ -1392,7 +1470,31 @@
      ]
     }
    ],
+   "survey_module": true,
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations"
+   ],
    "crosswalk": [
+    {
+     "source": "NHIS",
+     "variables": [
+      "OVREMEV_A"
+     ],
+     "note": "A yes or no on both ovaries: answer 2 (Yes, both ovaries) is a yes, answers 0 and 1 are a no.",
+     "cycles": [
+      {
+       "cycle": "2025",
+       "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2025/Adult-codebook.pdf",
+       "variables": [
+        "OVREMEV_A"
+       ],
+       "note": "'Have you had BOTH ovaries removed, either as a part of a hysterectomy or as one or more separate surgeries?' Codebook page 382."
+      }
+     ]
+    },
     {
      "source": "NHANES",
      "variables": [
@@ -1705,6 +1807,23 @@
     }
    ],
    "crosswalk": [
+    {
+     "source": "NHIS",
+     "variables": [
+      "MNPRXMED_A"
+     ],
+     "note": "NHIS asks about any prescription medicine for menopause symptoms, birth control included, so it is broader than this question. See mcde-s140.",
+     "cycles": [
+      {
+       "cycle": "2025",
+       "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2025/Adult-codebook.pdf",
+       "variables": [
+        "MNPRXMED_A"
+       ],
+       "note": "Codebook page 391."
+      }
+     ]
+    },
     {
      "source": "NHANES",
      "variables": [
@@ -2322,7 +2441,6 @@
      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
     }
    },
-   "survey_module": true,
    "rfi_topics": [
     "priority-domains",
     "data-tiering",
@@ -12136,20 +12254,231 @@
    "reading_grade": 5.9
   },
   {
+   "id": "mcde-s139",
+   "tier": "supplemental",
+   "module": "nhis-menopause",
+   "domain": "symptoms",
+   "label": "Any menopause symptoms in the past 12 months",
+   "question": "The next questions are about menopause. Symptoms commonly associated with menopause include hot flashes, night sweats, insomnia or sleep disturbances, irregular vaginal bleeding or menstrual cycles, and vaginal dryness. In the past 12 months, have you experienced any of these symptoms associated with menopause?",
+   "type": "single",
+   "answers": [
+    {
+     "value": 1,
+     "label": "Yes"
+    },
+    {
+     "value": 0,
+     "label": "No"
+    },
+    {
+     "value": 99,
+     "label": "Don't know"
+    }
+   ],
+   "collect": "yearly",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "verbatim",
+    "name": "NHIS 2025 Adult Questionnaire, CDC (content sponsored by NIH, Office of Research on Women's Health)",
+    "item": "MNPSYMP_A (MNP.0010.00.3)",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Survey_Questionnaires/NHIS/2025/NHIS-English-Questionnaire.pdf",
+    "read_on": "2026-11-30",
+    "note": "NHIS 2025 asks its menopause items of women 40 to 70 who have not had a hysterectomy or ovaries removed, are not pregnant and have not given birth in the past 12 months. Codebook page 390; NHIS codes No as 2.",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-11-30"
+    }
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+   ],
+   "crosswalk": [
+    {
+     "source": "NHIS",
+     "variables": [
+      "MNPSYMP_A"
+     ],
+     "note": "",
+     "cycles": [
+      {
+       "cycle": "2025",
+       "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2025/Adult-codebook.pdf",
+       "variables": [
+        "MNPSYMP_A"
+       ],
+       "note": "Same wording."
+      }
+     ]
+    }
+   ],
+   "reading_grade": 12.4
+  },
+  {
+   "id": "mcde-s140",
+   "tier": "supplemental",
+   "module": "nhis-menopause",
+   "domain": "treatments",
+   "label": "Prescription medicine for menopause symptoms",
+   "question": "Are you currently taking any prescription medication to treat symptoms associated with menopause?",
+   "help": "Examples of medication to treat symptoms associated with menopause may include Veozah and paroxetine, also known as Brisdelle, estrogen hormone therapy such as Premarin as tablets or cream, or birth control.",
+   "type": "single",
+   "answers": [
+    {
+     "value": 1,
+     "label": "Yes"
+    },
+    {
+     "value": 0,
+     "label": "No"
+    },
+    {
+     "value": 99,
+     "label": "Don't know"
+    }
+   ],
+   "show_if": {
+    "q": "mcde-s139",
+    "op": "=",
+    "value": 1
+   },
+   "collect": "yearly",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "adapted",
+    "name": "NHIS 2025 Adult Questionnaire, CDC (content sponsored by NIH, Office of Research on Women's Health)",
+    "item": "MNPRXMED_A (MNP.0020.00.3)",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Survey_Questionnaires/NHIS/2025/NHIS-English-Questionnaire.pdf",
+    "read_on": "2026-11-30",
+    "note": "Capitals for emphasis on 'prescription' dropped; help is the read-if-necessary text without the pronunciation guides. Broader than mcde-c09 and mcde-c11: it counts birth control and any prescription medicine. Codebook page 391; NHIS codes No as 2.",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-11-30"
+    }
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+   ],
+   "crosswalk": [
+    {
+     "source": "NHIS",
+     "variables": [
+      "MNPRXMED_A"
+     ],
+     "note": "",
+     "cycles": [
+      {
+       "cycle": "2025",
+       "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2025/Adult-codebook.pdf",
+       "variables": [
+        "MNPRXMED_A"
+       ],
+       "note": "Same item; asked only after a yes to MNPSYMP_A."
+      }
+     ]
+    }
+   ],
+   "reading_grade": 14.9
+  },
+  {
+   "id": "mcde-s141",
+   "tier": "supplemental",
+   "module": "nhis-menopause",
+   "domain": "menstrual-history",
+   "label": "Periods stopped by treatment for irregular bleeding",
+   "question": "Has your menstrual period stopped because you received medical treatment for irregular vaginal bleeding, such as an IUD, uterine ablation, birth control pills, or other hormone treatment?",
+   "help": "NHIS asks this only when the answer to mcde-c02 (any period in the past 12 months) is No.",
+   "type": "single",
+   "answers": [
+    {
+     "value": 1,
+     "label": "Yes"
+    },
+    {
+     "value": 0,
+     "label": "No"
+    },
+    {
+     "value": 99,
+     "label": "Don't know"
+    }
+   ],
+   "collect": "yearly",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "adapted",
+    "name": "NHIS 2025 Adult Questionnaire, CDC (content sponsored by NIH, Office of Research on Women's Health)",
+    "item": "MNPSTPMED_A (MNP.0040.00.3)",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Survey_Questionnaires/NHIS/2025/NHIS-English-Questionnaire.pdf",
+    "read_on": "2026-11-30",
+    "note": "Pronunciation guide after 'ablation' dropped. Codebook page 393; NHIS codes No as 2.",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-11-30"
+    }
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+   ],
+   "crosswalk": [
+    {
+     "source": "NHIS",
+     "variables": [
+      "MNPSTPMED_A"
+     ],
+     "note": "",
+     "cycles": [
+      {
+       "cycle": "2025",
+       "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2025/Adult-codebook.pdf",
+       "variables": [
+        "MNPSTPMED_A"
+       ],
+       "note": "Same item; asked only after a no to MNPPD12M_A."
+      }
+     ]
+    }
+   ],
+   "reading_grade": 15.9
+  },
+  {
    "id": "mcde-x01",
    "tier": "exploratory",
    "module": "daily-check-in",
    "domain": "symptoms",
    "label": "Hot flashes or night sweats, past 24 hours",
-   "question": "In the past 24 hours, how many hot flashes or night sweats did you have?",
-   "help": "Enter 0 if none.",
-   "type": "integer",
+   "question": "Hot flashes or night sweats in the past 24 hours, all levels",
+   "type": "computed",
+   "result": "integer",
    "unit": {
     "ucum": "{#}",
     "label": "hot flashes"
    },
    "min": 0,
-   "max": 50,
+   "max": 150,
+   "computed": {
+    "from": [
+     "mcde-x01a",
+     "mcde-x01b",
+     "mcde-x01c"
+    ],
+    "method": "Sum of the mild, moderate and severe counts.",
+    "redcap_calc": "[mcde_x01a] + [mcde_x01b] + [mcde_x01c]"
+   },
    "collect": "daily",
    "codes": [
     {
@@ -12181,11 +12510,17 @@
     }
    ],
    "source": {
-    "wording": "ours",
-    "name": "Written for this project",
+    "wording": "none",
+    "name": "FDA draft guidance, January 2003: Estrogen and Estrogen/Progestin Drug Products to Treat Vasomotor Symptoms and Vulvar and Vaginal Atrophy Symptoms, Recommendations for Clinical Evaluation",
+    "item": "Severity definitions, lines 61 to 66",
+    "url": "https://www.fda.gov/media/71359/download",
+    "read_on": "2026-11-30",
+    "note": "Until 0.2.0 this element was a single count; it is now the sum of the three counts by level. A draft guidance marked 'Not for implementation. Contains non-binding recommendations.' FDA's 2023 review of fezolinetant (NDA 216578) still applied it.",
     "license": {
-     "status": "cc-by-4.0",
-     "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-11-30"
     }
    },
    "rfi_topics": [
@@ -12204,26 +12539,253 @@
      "cite": "Lensen S, Menopause, 2024"
     }
    ],
-   "rodent": [
-    {
-     "measure": "Tail skin temperature rise, an analog of hot flashes",
-     "model": "OVX rats",
-     "how": "Tail skin temperature by thermistor or telemetry, often with estradiol replacement as a contrast",
-     "status": "future",
-     "references": [
-      {
-       "pmid": "10749773",
-       "cite": "Kobayashi T, Am J Physiol Regul Integr Comp Physiol, 2000"
-      },
-      {
-       "pmid": "20861232",
-       "cite": "Williams H, Endocrinology, 2010"
-      }
-     ]
+   "crosswalk": null
+  },
+  {
+   "id": "mcde-x01a",
+   "tier": "exploratory",
+   "module": "daily-check-in",
+   "domain": "symptoms",
+   "label": "Mild hot flashes, past 24 hours",
+   "question": "In the past 24 hours, how many mild hot flashes or night sweats did you have?",
+   "help": "Mild: sensation of heat without sweating. Enter 0 if none.",
+   "type": "integer",
+   "unit": {
+    "ucum": "{#}",
+    "label": "hot flashes"
+   },
+   "min": 0,
+   "max": 50,
+   "collect": "daily",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "adapted",
+    "name": "FDA draft guidance, January 2003: Estrogen and Estrogen/Progestin Drug Products to Treat Vasomotor Symptoms and Vulvar and Vaginal Atrophy Symptoms, Recommendations for Clinical Evaluation",
+    "item": "Severity definitions, lines 61 to 66",
+    "url": "https://www.fda.gov/media/71359/download",
+    "read_on": "2026-11-30",
+    "note": "Question written for this project; the help text is FDA's definition of this level word for word. A draft guidance marked 'Not for implementation. Contains non-binding recommendations.' FDA's 2023 review of fezolinetant (NDA 216578) still applied it.",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-11-30"
     }
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "implementation",
+    "standards"
    ],
    "crosswalk": null,
-   "reading_grade": 4.4
+   "references": [
+    {
+     "pmid": "33906204",
+     "cite": "Lensen S, Menopause, 2021"
+    },
+    {
+     "pmid": "38688464",
+     "cite": "Lensen S, Menopause, 2024"
+    }
+   ],
+   "reading_grade": 4.7
+  },
+  {
+   "id": "mcde-x01b",
+   "tier": "exploratory",
+   "module": "daily-check-in",
+   "domain": "symptoms",
+   "label": "Moderate hot flashes, past 24 hours",
+   "question": "In the past 24 hours, how many moderate hot flashes or night sweats did you have?",
+   "help": "Moderate: sensation of heat with sweating, able to continue activity. Enter 0 if none.",
+   "type": "integer",
+   "unit": {
+    "ucum": "{#}",
+    "label": "hot flashes"
+   },
+   "min": 0,
+   "max": 50,
+   "collect": "daily",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "adapted",
+    "name": "FDA draft guidance, January 2003: Estrogen and Estrogen/Progestin Drug Products to Treat Vasomotor Symptoms and Vulvar and Vaginal Atrophy Symptoms, Recommendations for Clinical Evaluation",
+    "item": "Severity definitions, lines 61 to 66",
+    "url": "https://www.fda.gov/media/71359/download",
+    "read_on": "2026-11-30",
+    "note": "Question written for this project; the help text is FDA's definition of this level word for word. A draft guidance marked 'Not for implementation. Contains non-binding recommendations.' FDA's 2023 review of fezolinetant (NDA 216578) still applied it.",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-11-30"
+    }
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "implementation",
+    "standards"
+   ],
+   "crosswalk": null,
+   "references": [
+    {
+     "pmid": "33906204",
+     "cite": "Lensen S, Menopause, 2021"
+    },
+    {
+     "pmid": "38688464",
+     "cite": "Lensen S, Menopause, 2024"
+    }
+   ],
+   "reading_grade": 6.1
+  },
+  {
+   "id": "mcde-x01c",
+   "tier": "exploratory",
+   "module": "daily-check-in",
+   "domain": "symptoms",
+   "label": "Severe hot flashes, past 24 hours",
+   "question": "In the past 24 hours, how many severe hot flashes or night sweats did you have?",
+   "help": "Severe: sensation of heat with sweating, causing cessation of activity. Enter 0 if none.",
+   "type": "integer",
+   "unit": {
+    "ucum": "{#}",
+    "label": "hot flashes"
+   },
+   "min": 0,
+   "max": 50,
+   "collect": "daily",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "adapted",
+    "name": "FDA draft guidance, January 2003: Estrogen and Estrogen/Progestin Drug Products to Treat Vasomotor Symptoms and Vulvar and Vaginal Atrophy Symptoms, Recommendations for Clinical Evaluation",
+    "item": "Severity definitions, lines 61 to 66",
+    "url": "https://www.fda.gov/media/71359/download",
+    "read_on": "2026-11-30",
+    "note": "Question written for this project; the help text is FDA's definition of this level word for word. A draft guidance marked 'Not for implementation. Contains non-binding recommendations.' FDA's 2023 review of fezolinetant (NDA 216578) still applied it.",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-11-30"
+    }
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "implementation",
+    "standards"
+   ],
+   "crosswalk": null,
+   "references": [
+    {
+     "pmid": "33906204",
+     "cite": "Lensen S, Menopause, 2021"
+    },
+    {
+     "pmid": "38688464",
+     "cite": "Lensen S, Menopause, 2024"
+    }
+   ],
+   "reading_grade": 5.4
+  },
+  {
+   "id": "mcde-x01d",
+   "tier": "exploratory",
+   "module": "daily-check-in",
+   "domain": "symptoms",
+   "label": "Moderate to severe hot flashes, past 24 hours",
+   "question": "Moderate and severe hot flashes or night sweats in the past 24 hours",
+   "type": "computed",
+   "result": "integer",
+   "unit": {
+    "ucum": "{#}",
+    "label": "hot flashes"
+   },
+   "min": 0,
+   "max": 100,
+   "computed": {
+    "from": [
+     "mcde-x01b",
+     "mcde-x01c"
+    ],
+    "method": "Sum of the moderate and severe counts: the daily frequency FDA's main endpoints use.",
+    "redcap_calc": "[mcde_x01b] + [mcde_x01c]"
+   },
+   "collect": "daily",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "none",
+    "name": "FDA draft guidance, January 2003: Estrogen and Estrogen/Progestin Drug Products to Treat Vasomotor Symptoms and Vulvar and Vaginal Atrophy Symptoms, Recommendations for Clinical Evaluation",
+    "item": "Co-primary endpoints, lines 144 to 154",
+    "url": "https://www.fda.gov/media/71359/download",
+    "read_on": "2026-11-30",
+    "note": "The guidance recommends change in the frequency and severity of moderate to severe hot flashes from baseline to weeks 4 and 12. A draft guidance marked 'Not for implementation. Contains non-binding recommendations.' FDA's 2023 review of fezolinetant (NDA 216578) still applied it.",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-11-30"
+    }
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "implementation",
+    "standards"
+   ],
+   "crosswalk": null
+  },
+  {
+   "id": "mcde-x01e",
+   "tier": "exploratory",
+   "module": "daily-check-in",
+   "domain": "symptoms",
+   "label": "Hot flash severity score, past 24 hours",
+   "question": "Mean severity of hot flashes or night sweats in the past 24 hours (1 mild to 3 severe)",
+   "type": "computed",
+   "result": "decimal",
+   "min": 1,
+   "max": 3,
+   "computed": {
+    "from": [
+     "mcde-x01a",
+     "mcde-x01b",
+     "mcde-x01c"
+    ],
+    "method": "(mild x 1 + moderate x 2 + severe x 3) / (mild + moderate + severe). Blank on a day with none.",
+    "redcap_calc": "if(([mcde_x01a] + [mcde_x01b] + [mcde_x01c]) > 0, ([mcde_x01a] * 1 + [mcde_x01b] * 2 + [mcde_x01c] * 3) / ([mcde_x01a] + [mcde_x01b] + [mcde_x01c]), '')"
+   },
+   "collect": "daily",
+   "codes": [],
+   "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+   "source": {
+    "wording": "none",
+    "name": "FDA clinical review of fezolinetant, NDA 216578, 2023",
+    "item": "Severity score formula, PDF page 32",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2023/216578Orig1s000MedR.pdf",
+    "read_on": "2026-11-30",
+    "note": "FDA's formula as quoted in the review: [(number of mild hot flashes/day x 1) + (number of moderate hot flashes/day x 2) + (number of severe hot flashes/day x 3)]/total number of daily (or weekly) mild/moderate/severe hot flashes.",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-11-30"
+    }
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "implementation",
+    "standards"
+   ],
+   "crosswalk": null
   },
   {
    "id": "mcde-x02",
@@ -12231,26 +12793,35 @@
    "module": "daily-check-in",
    "domain": "symptoms",
    "label": "Worst hot flash, past 24 hours",
-   "question": "In the past 24 hours, how strong was your worst hot flash or night sweat?",
-   "type": "single",
+   "question": "Most severe hot flash or night sweat in the past 24 hours",
+   "type": "computed",
+   "result": "single",
    "answers": [
     {
      "value": 0,
-     "label": "I had none"
+     "label": "None"
     },
     {
      "value": 1,
-     "label": "Mild: warmth without sweating"
+     "label": "Mild"
     },
     {
      "value": 2,
-     "label": "Moderate: warmth with sweating, I kept doing what I was doing"
+     "label": "Moderate"
     },
     {
      "value": 3,
-     "label": "Severe: warmth with sweating that made me stop what I was doing"
+     "label": "Severe"
     }
    ],
+   "computed": {
+    "from": [
+     "mcde-x01a",
+     "mcde-x01b",
+     "mcde-x01c"
+    ],
+    "method": "The most severe level with a count above 0; None when all three counts are 0."
+   },
    "collect": "daily",
    "codes": [
     {
@@ -12273,11 +12844,17 @@
     }
    ],
    "source": {
-    "wording": "ours",
-    "name": "Written for this project",
+    "wording": "none",
+    "name": "FDA draft guidance, January 2003: Estrogen and Estrogen/Progestin Drug Products to Treat Vasomotor Symptoms and Vulvar and Vaginal Atrophy Symptoms, Recommendations for Clinical Evaluation",
+    "item": "Severity definitions, lines 61 to 66",
+    "url": "https://www.fda.gov/media/71359/download",
+    "read_on": "2026-11-30",
+    "note": "Until 0.2.0 this was asked as a question; it is now worked out from the counts by level, with the same values.",
     "license": {
-     "status": "cc-by-4.0",
-     "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-11-30"
     }
    },
    "rfi_topics": [
@@ -12296,8 +12873,7 @@
      "cite": "Lensen S, Menopause, 2024"
     }
    ],
-   "crosswalk": null,
-   "reading_grade": 2.8
+   "crosswalk": null
   },
   {
    "id": "mcde-x03",
