@@ -2,7 +2,7 @@
   "resourceType": "Questionnaire",
   "id": "menopause-cdes-supplemental",
   "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/Questionnaire/menopause-cdes-supplemental",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "name": "MenopauseCdesSupplemental",
   "title": "Open menopause data elements: supplemental",
   "status": "draft",
