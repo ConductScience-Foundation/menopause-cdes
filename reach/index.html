@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menopause research reach map | Open Menopause Data Elements</title>
+<meta name="description" content="Women aged 45 to 64 in every US county, the HRSA health center sites that serve them, and the NIH-funded projects that mention menopause, fiscal years 2022 to 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="reach.css">
+</head>
+<body class="reach">
+<header class="r-top">
+  <a class="r-home" href="../index.html">Open Menopause Data Elements</a>
+</header>
+<main class="r-main">
+  <section class="r-intro">
+    <p class="r-label">Reach map</p>
+    <h1>Where midlife women live, and where menopause research is</h1>
+    <p class="r-lede">Women aged 45 to 64 in every US county, the HRSA health center sites that serve them, and the
+      NIH-funded projects that mention menopause, fiscal years 2022 to 2026.</p>
+    <noscript><p class="r-note">The map and figures need JavaScript. The full county table is in the repository:
+      <a href="https://github.com/ConductScience-Foundation/menopause-cdes/blob/main/evidence/reach/county_table.csv">county_table.csv</a>.</p></noscript>
+  </section>
+
+  <section class="r-findings" aria-labelledby="findings-h">
+    <h2 id="findings-h">What the county table shows</h2>
+    <div class="r-stats">
+      <div class="r-stat"><p class="r-num" id="f1-num">&nbsp;</p><p id="f1-text"></p></div>
+      <div class="r-stat"><p class="r-num" id="f2-num">&nbsp;</p><p id="f2-text"></p></div>
+      <div class="r-stat"><p class="r-num" id="f3-num">&nbsp;</p><p id="f3-text"></p></div>
+    </div>
+    <h3>Counties with the most women aged 45 to 64 and no NIH menopause project</h3>
+    <div class="r-tablewrap">
+      <table class="r-table" id="top-table">
+        <thead><tr><th scope="col">County</th><th scope="col" class="r-n">Women 45 to 64</th>
+          <th scope="col" class="r-n">Health center sites</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="r-mapsec" aria-labelledby="map-h" id="map">
+    <h2 id="map-h">County map</h2>
+    <div class="r-controls">
+      <label>State<select id="state-sel"><option value="">All states</option></select></label>
+      <label>Color by<select id="color-sel"></select></label>
+      <label>County<select id="county-sel"><option value="">Choose a county</option></select></label>
+      <label class="r-check"><input type="checkbox" id="dots-chk" checked> Mark counties with a project</label>
+    </div>
+    <div class="r-layout">
+      <figure class="r-figure">
+        <svg id="map-svg" role="img" aria-labelledby="map-cap"></svg>
+        <div class="r-tip" id="tip" hidden></div>
+        <figcaption id="map-cap" class="r-legend"></figcaption>
+      </figure>
+      <aside class="r-card" id="card" aria-live="polite">
+        <p class="r-muted">Choose a county on the map or in the list to see its figures, its health center sites
+          and its NIH menopause projects.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="r-about" aria-labelledby="about-h">
+    <h2 id="about-h">Sources and definitions</h2>
+    <dl class="r-defs">
+      <dt>Women aged 45 to 64</dt>
+      <dd>US Census Bureau, American Community Survey 2020-2024 5-year estimates, table B01001 (Sex by Age), women
+        45 to 49 through 62 to 64. The ± figure is the 90% margin of error, combined as the square root of the sum of
+        squares. <a href="https://www.census.gov/programs-surveys/acs/data/summary-file.html">ACS summary files</a></dd>
+      <dt>Below poverty</dt>
+      <dd>ACS 2020-2024 table B17001 (Poverty Status by Sex by Age): women 45 to 64 with income below the poverty
+        level, and all people.</dd>
+      <dt>Health center sites</dt>
+      <dd>HRSA Health Center Service Delivery and Look-Alike Sites, file of 22 Nov 2026, counted by the county HRSA
+        gives each site. <span id="d-sites"></span>
+        <a href="https://data.hrsa.gov/data/download">HRSA data downloads</a></dd>
+      <dt>Metro and nonmetro</dt>
+      <dd>USDA Economic Research Service 2023 Rural-Urban Continuum Codes. Codes 1 to 3 are metro counties and 4 to 9
+        nonmetro. <a href="https://www.ers.usda.gov/data-products/rural-urban-continuum-codes">ERS codes</a></dd>
+      <dt>Health measures</dt>
+      <dd>CDC PLACES 2025 release, county age-adjusted prevalence among all adults, not only midlife women:
+        BRFSS 2023 model-based estimates, and 2022 for short sleep.
+        <a href="https://data.cdc.gov/500-Cities-Places/PLACES-County-Data-GIS-Friendly-Format-2025-release/i46a-9kgh">PLACES county data</a></dd>
+      <dt>NIH projects that mention menopause</dt>
+      <dd>NIH RePORTER API, retrieved 1 Dec 2026 (UTC): projects of fiscal years 2022 to 2026 whose title or abstract
+        contains menopause, menopausal, perimenopause, perimenopausal, postmenopause, postmenopausal, hot flash,
+        hot flashes or vasomotor symptoms. Each core project counts once, in the county of its organization's ZIP
+        code area (Census 2020 ZIP code area to county file, the county with most of its land). In Connecticut, and
+        where a ZIP code has no ZIP code area, RePORTER's map point for the organization is used.
+        <span id="d-proj"></span> <a href="https://reporter.nih.gov/">NIH RePORTER</a></dd>
+      <dt>Counties</dt>
+      <dd>3,222 counties and county equivalents of the 50 states, the District of Columbia and Puerto Rico, with
+        Connecticut as its nine planning regions, as every source here gives it. Outlines: US Census Bureau 2024
+        cartographic boundary files, 1:20,000,000.</dd>
+    </dl>
+    <p class="r-downloads">Data:
+      <a href="https://github.com/ConductScience-Foundation/menopause-cdes/blob/main/evidence/reach/county_table.csv">county table (CSV)</a>,
+      <a href="https://github.com/ConductScience-Foundation/menopause-cdes/blob/main/evidence/reach/nih_projects.csv">NIH projects (CSV)</a>,
+      <a href="https://github.com/ConductScience-Foundation/menopause-cdes/blob/main/evidence/reach/README.md">methods and sources</a>.
+    </p>
+  </section>
+</main>
+<footer class="r-foot"><p>Reach data version <span id="r-version"></span>. Public data, CC BY 4.0.</p></footer>
+<script src="reach.js"></script>
+</body>
+</html>
