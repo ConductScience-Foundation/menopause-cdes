@@ -34,7 +34,7 @@
   ],
   "collect": "yearly",
   "codes": [],
-  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "codes_note": "No LOINC or SNOMED CT code for a rating of overall diet was found in UMLS 2026AA.",
   "source": {
     "wording": "adapted",
     "name": "NHANES 2017-March 2020 Diet Behavior and Nutrition questionnaire, CDC",

@@ -15,7 +15,7 @@
   "max": 50,
   "collect": "yearly",
   "codes": [],
-  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "codes_note": "No LOINC or SNOMED CT code for weekly muscle-strengthening exercise was found in UMLS 2026AA.",
   "source": {
     "wording": "adapted",
     "name": "BRFSS 2023 Questionnaire, CDC",

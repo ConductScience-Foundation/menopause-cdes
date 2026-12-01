@@ -33,8 +33,17 @@
     }
   ],
   "collect": "each-visit",
-  "codes": [],
-  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "codes": [
+    {
+      "system": "UMLS",
+      "code": "C0037438",
+      "display": "Social support",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
   "source": {
     "wording": "adapted",
     "name": "BRFSS 2024 Questionnaire, CDC",

@@ -23,7 +23,7 @@
   },
   "collect": "daily",
   "codes": [],
-  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "codes_note": "UMLS 2026AA has codes for menopausal hot flashes (on mcde-x01) but none for a count by severity.",
   "source": {
     "wording": "none",
     "name": "FDA draft guidance, January 2003: Estrogen and Estrogen/Progestin Drug Products to Treat Vasomotor Symptoms and Vulvar and Vaginal Atrophy Symptoms, Recommendations for Clinical Evaluation",

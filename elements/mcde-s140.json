@@ -28,7 +28,7 @@
   },
   "collect": "yearly",
   "codes": [],
-  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "codes_note": "No LOINC or SNOMED CT code for prescription medicine for menopause symptoms was found in UMLS 2026AA.",
   "source": {
     "wording": "adapted",
     "name": "NHIS 2025 Adult Questionnaire, CDC (content sponsored by NIH, Office of Research on Women's Health)",

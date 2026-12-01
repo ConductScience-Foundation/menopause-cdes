@@ -28,7 +28,7 @@
   },
   "collect": "once",
   "codes": [],
-  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "codes_note": "No LOINC or SNOMED CT code for this military sexual trauma question was found in UMLS 2026AA.",
   "source": {
     "wording": "verbatim",
     "name": "VA universal military sexual trauma screening questions, National Center for PTSD",

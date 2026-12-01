@@ -31,7 +31,7 @@
   },
   "collect": "once",
   "codes": [],
-  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "codes_note": "No LOINC or SNOMED CT code for a self-reported inherited cancer gene result was found in UMLS 2026AA.",
   "source": {
     "wording": "ours",
     "name": "Written for this project",

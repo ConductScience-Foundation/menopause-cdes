@@ -14,7 +14,7 @@
     "holder": "US Department of Veterans Affairs, Office of Patient Centered Care and Cultural Transformation"
   },
   "codes": [],
-  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "codes_note": "No LOINC or SNOMED CT code for the VA Personal Health Inventory was found in UMLS 2026AA.",
   "source": {
     "wording": "none",
     "name": "Named and cited only; items not reproduced",

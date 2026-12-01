@@ -9,19 +9,63 @@
   "answers": [
     {
       "value": 1,
-      "label": "American Indian or Alaska Native"
+      "label": "American Indian or Alaska Native",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA6155-1",
+          "display": "American Indian or Alaska Native",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 2,
-      "label": "Asian"
+      "label": "Asian",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA6156-9",
+          "display": "Asian",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 3,
-      "label": "Black or African American"
+      "label": "Black or African American",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA10610-6",
+          "display": "Black or African American",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 4,
-      "label": "Hispanic or Latino"
+      "label": "Hispanic or Latino",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA6214-6",
+          "display": "Hispanic or Latino",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 5,
@@ -29,16 +73,38 @@
     },
     {
       "value": 6,
-      "label": "Native Hawaiian or Pacific Islander"
+      "label": "Native Hawaiian or Pacific Islander",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA6266-6",
+          "display": "Native Hawaiian or Pacific Islander",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 7,
-      "label": "White"
+      "label": "White",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA4457-3",
+          "display": "White",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     }
   ],
   "collect": "once",
   "codes": [],
-  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "codes_note": "No code for this combined race and ethnicity question was found in UMLS 2026AA; answers carry LOINC answer codes. Middle Eastern or North African has none.",
   "source": {
     "wording": "verbatim",
     "name": "OMB Statistical Policy Directive No. 15 (2024), 89 FR 22182",

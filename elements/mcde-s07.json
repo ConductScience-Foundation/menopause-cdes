@@ -14,7 +14,18 @@
     },
     {
       "value": 1,
-      "label": "Diabetes during pregnancy (gestational diabetes)"
+      "label": "Diabetes during pregnancy (gestational diabetes)",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "11687002",
+          "display": "Gestational diabetes mellitus",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 2,
@@ -44,8 +55,17 @@
     "value": 1
   },
   "collect": "once",
-  "codes": [],
-  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "65869-0",
+      "display": "Pregnancy complication",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
   "source": {
     "wording": "ours",
     "name": "Written for this project",
