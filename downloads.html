@@ -50,6 +50,18 @@
       <td class="n" data-size="downloads/menopause-cdes-catalog.csv"></td></tr>
     <tr><td><a href="downloads/menopause-cdes.json">menopause-cdes.json</a></td>
       <td>Every element with all its fields in one JSON file.</td><td class="n" data-size="downloads/menopause-cdes.json"></td></tr>
+    <tr><td><a href="downloads/valuesets/menopause-cdes-valuesets.json">menopause-cdes-valuesets.json</a></td>
+      <td>Every answer list as a FHIR R4 ValueSet, in one Bundle: stored values and labels, plus LOINC or SNOMED CT codes
+        where an answer has one.</td><td class="n" data-size="downloads/valuesets/menopause-cdes-valuesets.json"></td></tr>
+    <tr><td><a href="downloads/valuesets/menopause-cdes-valuesets.csv">menopause-cdes-valuesets.csv</a></td>
+      <td>The same answer lists, one row per answer and code: code system, code and name.</td>
+      <td class="n" data-size="downloads/valuesets/menopause-cdes-valuesets.csv"></td></tr>
+    <tr><td><a href="downloads/survey-module/menopause-cdes-survey-module.csv">menopause-cdes-survey-module.csv</a></td>
+      <td>Survey module: a few core questions for national surveys, one row per question.</td>
+      <td class="n" data-size="downloads/survey-module/menopause-cdes-survey-module.csv"></td></tr>
+    <tr><td><a href="downloads/survey-module/menopause-cdes-survey-module-redcap.csv">menopause-cdes-survey-module-redcap.csv</a></td>
+      <td>The survey module as a REDCap data dictionary.</td>
+      <td class="n" data-size="downloads/survey-module/menopause-cdes-survey-module-redcap.csv"></td></tr>
   </tbody>
 </table>
 </div>
@@ -57,7 +69,7 @@
 <h2>REDCap</h2>
 <ul>
   <li>Upload it in Project Setup, Data Dictionary. The first field, <code>record_id</code>, is the record ID.</li>
-  <li>REDCap has no month and year field, so month and year questions are date fields: enter the 1st as the day.</li>
+  <li>REDCap has no month and year field, so each month and year question is two fields, a month list and a year.</li>
   <li>Stage, reasons, type, age at menopause and years since menopause (mcde-k01 to mcde-k04) are read-only fields
     hidden on surveys. Fill them from the <a href="calculator.html">stage calculator</a> code. The PHQ-2, GAD-2 and BMI
     scores are REDCap calculated fields.</li>
@@ -69,6 +81,24 @@
   <li>Each item carries its LOINC, SNOMED CT and UMLS codes, answer options as codings and enableWhen conditions.</li>
   <li>The files pass a structural check of the R4 Questionnaire rules (<code>scripts/check_fhir.py</code>). They have not
     been run through the HL7 FHIR validator.</li>
+</ul>
+
+<h2>Value sets</h2>
+<ul>
+  <li>One ValueSet per element with an answer list. The stored values sit in a code system named after the element;
+    answers with a LOINC or SNOMED CT code also list that code.</li>
+  <li>The files are for loading into terminology tools such as NLM's Value Set Authority Center. They have not been
+    submitted to any of them.</li>
+</ul>
+
+<h2>Survey module</h2>
+<ul>
+  <li>The core questions a national survey could add first: periods in the past 12 months, month and year of the
+    last period, hysterectomy, ovaries removed, current hormone therapy, and bother from hot flashes. Each element
+    page says if it is in the module.</li>
+  <li>The first question uses the same words as the menopause items in the 2025 National Health Interview Survey,
+    and the hysterectomy and ovary questions map to its items.</li>
+  <li>Branching keeps only the conditions on questions inside the module, so hot flash bother is asked of everyone.</li>
 </ul>
 
 <h2>Codes and notices</h2>

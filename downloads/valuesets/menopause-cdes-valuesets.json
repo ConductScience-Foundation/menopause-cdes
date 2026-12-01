@@ -1,0 +1,5126 @@
+{
+ "resourceType": "Bundle",
+ "id": "menopause-cdes-valuesets",
+ "type": "collection",
+ "entry": [
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c02",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-c02",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c02",
+    "version": "0.3.0",
+    "name": "McdeC02",
+    "title": "Any period in the past 12 months: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-c02: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c02",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c04",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-c04",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c04",
+    "version": "0.3.0",
+    "name": "McdeC04",
+    "title": "Cycle length changed by 7 days or more: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-c04: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c04",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c05",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-c05",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c05",
+    "version": "0.3.0",
+    "name": "McdeC05",
+    "title": "60 days or more without a period: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-c05: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c05",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c06",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-c06",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c06",
+    "version": "0.3.0",
+    "name": "McdeC06",
+    "title": "Why periods stopped or changed: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-c06: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c06",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Natural: menopause or the change of life"
+        },
+        {
+         "code": "2",
+         "display": "Uterus removed (hysterectomy)"
+        },
+        {
+         "code": "3",
+         "display": "Both ovaries removed"
+        },
+        {
+         "code": "4",
+         "display": "Procedure to remove the lining of the uterus (endometrial ablation)"
+        },
+        {
+         "code": "5",
+         "display": "Chemotherapy or radiation"
+        },
+        {
+         "code": "6",
+         "display": "Medicines that stop periods, for example for endometriosis, fibroids or breast cancer"
+        },
+        {
+         "code": "7",
+         "display": "Hormonal birth control or a hormonal IUD"
+        },
+        {
+         "code": "8",
+         "display": "Menopausal hormone therapy"
+        },
+        {
+         "code": "9",
+         "display": "Pregnancy or breastfeeding"
+        },
+        {
+         "code": "10",
+         "display": "Other"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c07",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-c07",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c07",
+    "version": "0.3.0",
+    "name": "McdeC07",
+    "title": "Uterus removed (hysterectomy): answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-c07: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c07",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c08",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-c08",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c08",
+    "version": "0.3.0",
+    "name": "McdeC08",
+    "title": "Ovaries removed (none, one, both): answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-c08: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c08",
+       "concept": [
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "1",
+         "display": "Yes, one ovary"
+        },
+        {
+         "code": "2",
+         "display": "Yes, both ovaries"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      },
+      {
+       "system": "http://snomed.info/sct",
+       "concept": [
+        {
+         "code": "391083006",
+         "display": "History of bilateral oophorectomy"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c09",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-c09",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c09",
+    "version": "0.3.0",
+    "name": "McdeC09",
+    "title": "Current menopausal hormone therapy: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-c09: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c09",
+       "concept": [
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "1",
+         "display": "Yes, estrogen alone"
+        },
+        {
+         "code": "2",
+         "display": "Yes, estrogen with a progestogen (progesterone or a progestin)"
+        },
+        {
+         "code": "3",
+         "display": "Yes, another hormone, for example testosterone, tibolone or DHEA"
+        },
+        {
+         "code": "4",
+         "display": "Yes, but not sure which"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c10",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-c10",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c10",
+    "version": "0.3.0",
+    "name": "McdeC10",
+    "title": "Route of hormone therapy: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-c10: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c10",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Pill by mouth"
+        },
+        {
+         "code": "2",
+         "display": "Skin patch"
+        },
+        {
+         "code": "3",
+         "display": "Gel, cream or spray on the skin"
+        },
+        {
+         "code": "4",
+         "display": "In the vagina: cream, tablet, ring or insert"
+        },
+        {
+         "code": "5",
+         "display": "Injection"
+        },
+        {
+         "code": "6",
+         "display": "Implant or pellet under the skin"
+        },
+        {
+         "code": "7",
+         "display": "Other"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      },
+      {
+       "system": "http://snomed.info/sct",
+       "concept": [
+        {
+         "code": "26643006",
+         "display": "Oral route"
+        },
+        {
+         "code": "45890007",
+         "display": "Transdermal route"
+        },
+        {
+         "code": "45890007",
+         "display": "Transdermal route"
+        },
+        {
+         "code": "16857009",
+         "display": "Vaginal route"
+        },
+        {
+         "code": "34206005",
+         "display": "Subcutaneous route"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c11",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-c11",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c11",
+    "version": "0.3.0",
+    "name": "McdeC11",
+    "title": "Current non-hormonal treatment for menopause symptoms: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-c11: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c11",
+       "concept": [
+        {
+         "code": "0",
+         "display": "None of these"
+        },
+        {
+         "code": "1",
+         "display": "An antidepressant (SSRI or SNRI), for example paroxetine or venlafaxine"
+        },
+        {
+         "code": "2",
+         "display": "Gabapentin"
+        },
+        {
+         "code": "3",
+         "display": "A neurokinin receptor medicine, for example fezolinetant or elinzanetant"
+        },
+        {
+         "code": "4",
+         "display": "Clonidine"
+        },
+        {
+         "code": "5",
+         "display": "Oxybutynin"
+        },
+        {
+         "code": "6",
+         "display": "Vaginal moisturizer or lubricant"
+        },
+        {
+         "code": "7",
+         "display": "A supplement or herbal product, for example black cohosh or soy"
+        },
+        {
+         "code": "8",
+         "display": "Other"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      },
+      {
+       "system": "http://snomed.info/sct",
+       "concept": [
+        {
+         "code": "386845007",
+         "display": "Gabapentin"
+        },
+        {
+         "code": "372805007",
+         "display": "Clonidine"
+        },
+        {
+         "code": "372717000",
+         "display": "Oxybutynin"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c13",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-c13",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c13",
+    "version": "0.3.0",
+    "name": "McdeC13",
+    "title": "Bother from hot flashes or night sweats: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-c13: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c13",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c14",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-c14",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c14",
+    "version": "0.3.0",
+    "name": "McdeC14",
+    "title": "Sleep disturbed by menopause symptoms: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-c14: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c14",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c15",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-c15",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c15",
+    "version": "0.3.0",
+    "name": "McdeC15",
+    "title": "Bother from vaginal dryness: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-c15: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c15",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c16",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-c16",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c16",
+    "version": "0.3.0",
+    "name": "McdeC16",
+    "title": "Bother from pain with sexual activity: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-c16: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c16",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        },
+        {
+         "code": "98",
+         "display": "I have not been sexually active in the past 2 weeks"
+        },
+        {
+         "code": "97",
+         "display": "Prefer not to answer"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c17",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-c17",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c17",
+    "version": "0.3.0",
+    "name": "McdeC17",
+    "title": "Bother from urinary urgency: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-c17: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c17",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c18",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-c18",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c18",
+    "version": "0.3.0",
+    "name": "McdeC18",
+    "title": "Self-rated general health: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-c18: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c18",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Excellent"
+        },
+        {
+         "code": "2",
+         "display": "Very good"
+        },
+        {
+         "code": "3",
+         "display": "Good"
+        },
+        {
+         "code": "4",
+         "display": "Fair"
+        },
+        {
+         "code": "5",
+         "display": "Poor"
+        }
+       ]
+      },
+      {
+       "system": "http://snomed.info/sct",
+       "concept": [
+        {
+         "code": "135816001",
+         "display": "General health excellent"
+        },
+        {
+         "code": "135815002",
+         "display": "General health good"
+        },
+        {
+         "code": "135817005",
+         "display": "General health fair"
+        },
+        {
+         "code": "135818000",
+         "display": "General health poor"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c19a",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-c19a",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c19a",
+    "version": "0.3.0",
+    "name": "McdeC19a",
+    "title": "PHQ-2 item 1: little interest or pleasure: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-c19a: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19a",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "Several days"
+        },
+        {
+         "code": "2",
+         "display": "More than half the days"
+        },
+        {
+         "code": "3",
+         "display": "Nearly every day"
+        }
+       ]
+      },
+      {
+       "system": "http://loinc.org",
+       "concept": [
+        {
+         "code": "LA6568-5",
+         "display": "Not at all"
+        },
+        {
+         "code": "LA6569-3",
+         "display": "Several days"
+        },
+        {
+         "code": "LA6570-1",
+         "display": "More than half the days"
+        },
+        {
+         "code": "LA6571-9",
+         "display": "Nearly every day"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c19b",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-c19b",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c19b",
+    "version": "0.3.0",
+    "name": "McdeC19b",
+    "title": "PHQ-2 item 2: feeling down: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-c19b: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19b",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "Several days"
+        },
+        {
+         "code": "2",
+         "display": "More than half the days"
+        },
+        {
+         "code": "3",
+         "display": "Nearly every day"
+        }
+       ]
+      },
+      {
+       "system": "http://loinc.org",
+       "concept": [
+        {
+         "code": "LA6568-5",
+         "display": "Not at all"
+        },
+        {
+         "code": "LA6569-3",
+         "display": "Several days"
+        },
+        {
+         "code": "LA6570-1",
+         "display": "More than half the days"
+        },
+        {
+         "code": "LA6571-9",
+         "display": "Nearly every day"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c19c",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-c19c",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c19c",
+    "version": "0.3.0",
+    "name": "McdeC19c",
+    "title": "GAD-2 item 1: nervous, anxious or on edge: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-c19c: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19c",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "Several days"
+        },
+        {
+         "code": "2",
+         "display": "More than half the days"
+        },
+        {
+         "code": "3",
+         "display": "Nearly every day"
+        }
+       ]
+      },
+      {
+       "system": "http://loinc.org",
+       "concept": [
+        {
+         "code": "LA6568-5",
+         "display": "Not at all"
+        },
+        {
+         "code": "LA6569-3",
+         "display": "Several days"
+        },
+        {
+         "code": "LA6570-1",
+         "display": "More than half the days"
+        },
+        {
+         "code": "LA6571-9",
+         "display": "Nearly every day"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c19d",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-c19d",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c19d",
+    "version": "0.3.0",
+    "name": "McdeC19d",
+    "title": "GAD-2 item 2: cannot stop worrying: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-c19d: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c19d",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "Several days"
+        },
+        {
+         "code": "2",
+         "display": "More than half the days"
+        },
+        {
+         "code": "3",
+         "display": "Nearly every day"
+        }
+       ]
+      },
+      {
+       "system": "http://loinc.org",
+       "concept": [
+        {
+         "code": "LA6568-5",
+         "display": "Not at all"
+        },
+        {
+         "code": "LA6569-3",
+         "display": "Several days"
+        },
+        {
+         "code": "LA6570-1",
+         "display": "More than half the days"
+        },
+        {
+         "code": "LA6571-9",
+         "display": "Nearly every day"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k01",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-k01",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k01",
+    "version": "0.3.0",
+    "name": "McdeK01",
+    "title": "Menopause stage (STRAW+10): answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-k01: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Reproductive (STRAW+10 -5 to -3a)"
+        },
+        {
+         "code": "2",
+         "display": "Early menopausal transition (-2)"
+        },
+        {
+         "code": "3",
+         "display": "Late menopausal transition (-1)"
+        },
+        {
+         "code": "4",
+         "display": "Early postmenopause (+1b), 1 to 2 years after the final period"
+        },
+        {
+         "code": "5",
+         "display": "Early postmenopause (+1c), 2 to 5 years after the final period"
+        },
+        {
+         "code": "6",
+         "display": "Early or late postmenopause (+1c or +2), 5 to 8 years after the final period"
+        },
+        {
+         "code": "7",
+         "display": "Late postmenopause (+2), 8 or more years after the final period"
+        },
+        {
+         "code": "8",
+         "display": "Postmenopause, time since final period not known"
+        },
+        {
+         "code": "9",
+         "display": "Postmenopause after removal of both ovaries"
+        },
+        {
+         "code": "10",
+         "display": "Cannot be determined from bleeding"
+        },
+        {
+         "code": "11",
+         "display": "Not enough answers"
+        }
+       ]
+      },
+      {
+       "system": "http://snomed.info/sct",
+       "concept": [
+        {
+         "code": "22636003",
+         "display": "Premenopausal state"
+        },
+        {
+         "code": "161541000119104",
+         "display": "Perimenopausal state"
+        },
+        {
+         "code": "161541000119104",
+         "display": "Perimenopausal state"
+        },
+        {
+         "code": "76498008",
+         "display": "Postmenopausal state"
+        },
+        {
+         "code": "76498008",
+         "display": "Postmenopausal state"
+        },
+        {
+         "code": "76498008",
+         "display": "Postmenopausal state"
+        },
+        {
+         "code": "76498008",
+         "display": "Postmenopausal state"
+        },
+        {
+         "code": "76498008",
+         "display": "Postmenopausal state"
+        },
+        {
+         "code": "371036001",
+         "display": "Postsurgical menopause"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k01a",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-k01a",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k01a",
+    "version": "0.3.0",
+    "name": "McdeK01a",
+    "title": "Why stage cannot be determined from bleeding: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-k01a: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k01a",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Uterus removed, ovaries kept"
+        },
+        {
+         "code": "2",
+         "display": "Endometrial ablation"
+        },
+        {
+         "code": "3",
+         "display": "Hormonal birth control or hormonal IUD"
+        },
+        {
+         "code": "4",
+         "display": "Menopausal hormone therapy"
+        },
+        {
+         "code": "5",
+         "display": "Medicines that stop periods"
+        },
+        {
+         "code": "6",
+         "display": "Chemotherapy or radiation"
+        },
+        {
+         "code": "7",
+         "display": "Pregnancy or breastfeeding"
+        },
+        {
+         "code": "8",
+         "display": "Answers disagree about the last period"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k02",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-k02",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k02",
+    "version": "0.3.0",
+    "name": "McdeK02",
+    "title": "Menopause type: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-k02: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k02",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Natural"
+        },
+        {
+         "code": "2",
+         "display": "Surgical: both ovaries removed"
+        },
+        {
+         "code": "3",
+         "display": "Medical: periods stopped after chemotherapy, radiation or medicines"
+        },
+        {
+         "code": "4",
+         "display": "Undetermined"
+        },
+        {
+         "code": "5",
+         "display": "Not yet reached"
+        }
+       ]
+      },
+      {
+       "system": "http://snomed.info/sct",
+       "concept": [
+        {
+         "code": "371036001",
+         "display": "Postsurgical menopause"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s02",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s02",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s02",
+    "version": "0.3.0",
+    "name": "McdeS02",
+    "title": "Ever pregnant: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s02: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s02",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s07",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s07",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s07",
+    "version": "0.3.0",
+    "name": "McdeS07",
+    "title": "Pregnancy complications: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s07: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s07",
+       "concept": [
+        {
+         "code": "0",
+         "display": "None of these"
+        },
+        {
+         "code": "1",
+         "display": "Diabetes during pregnancy (gestational diabetes)"
+        },
+        {
+         "code": "2",
+         "display": "High blood pressure during pregnancy"
+        },
+        {
+         "code": "3",
+         "display": "Preeclampsia or eclampsia"
+        },
+        {
+         "code": "4",
+         "display": "A baby born more than 3 weeks early (preterm birth)"
+        },
+        {
+         "code": "5",
+         "display": "Other"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      },
+      {
+       "system": "http://snomed.info/sct",
+       "concept": [
+        {
+         "code": "11687002",
+         "display": "Gestational diabetes mellitus"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s08",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s08",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s08",
+    "version": "0.3.0",
+    "name": "McdeS08",
+    "title": "Fertility treatment: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s08: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s08",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s09",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s09",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s09",
+    "version": "0.3.0",
+    "name": "McdeS09",
+    "title": "Told had endometriosis: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s09: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s09",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s10",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s10",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s10",
+    "version": "0.3.0",
+    "name": "McdeS10",
+    "title": "Told had uterine fibroids: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s10: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s10",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s11",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s11",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s11",
+    "version": "0.3.0",
+    "name": "McdeS11",
+    "title": "Told had polyendocrine metabolic ovarian syndrome (formerly polycystic ovary syndrome): answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s11: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s11",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s12",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s12",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s12",
+    "version": "0.3.0",
+    "name": "McdeS12",
+    "title": "Told had adenomyosis: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s12: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s12",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s14",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s14",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s14",
+    "version": "0.3.0",
+    "name": "McdeS14",
+    "title": "Ever used hormonal birth control: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s14: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s14",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s16",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s16",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s16",
+    "version": "0.3.0",
+    "name": "McdeS16",
+    "title": "Days of bleeding in a typical period: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s16: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s16",
+       "concept": [
+        {
+         "code": "1",
+         "display": "1 to 3 days"
+        },
+        {
+         "code": "2",
+         "display": "4 to 5 days"
+        },
+        {
+         "code": "3",
+         "display": "6 to 7 days"
+        },
+        {
+         "code": "4",
+         "display": "8 days or more"
+        },
+        {
+         "code": "0",
+         "display": "No periods in the past 12 months"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s17",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s17",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s17",
+    "version": "0.3.0",
+    "name": "McdeS17",
+    "title": "Usual menstrual flow: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s17: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s17",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Light"
+        },
+        {
+         "code": "2",
+         "display": "Moderate"
+        },
+        {
+         "code": "3",
+         "display": "Heavy"
+        },
+        {
+         "code": "4",
+         "display": "Very heavy, for example soaking a pad or tampon every hour or passing large clots"
+        },
+        {
+         "code": "0",
+         "display": "No periods in the past 12 months"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s19",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s19",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s19",
+    "version": "0.3.0",
+    "name": "McdeS19",
+    "title": "Hormones used to control or stop periods: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s19: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s19",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s20",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s20",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s20",
+    "version": "0.3.0",
+    "name": "McdeS20",
+    "title": "Bother from trouble sleeping: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s20: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s20",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s21",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s21",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s21",
+    "version": "0.3.0",
+    "name": "McdeS21",
+    "title": "Bother from joint or muscle pain: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s21: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s21",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s22",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s22",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s22",
+    "version": "0.3.0",
+    "name": "McdeS22",
+    "title": "Bother from tiredness or low energy: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s22: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s22",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s23",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s23",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s23",
+    "version": "0.3.0",
+    "name": "McdeS23",
+    "title": "Bother from trouble concentrating or remembering: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s23: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s23",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s24",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s24",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s24",
+    "version": "0.3.0",
+    "name": "McdeS24",
+    "title": "Bother from irritability: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s24: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s24",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s25",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s25",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s25",
+    "version": "0.3.0",
+    "name": "McdeS25",
+    "title": "Bother from mood changes: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s25: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s25",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s26",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s26",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s26",
+    "version": "0.3.0",
+    "name": "McdeS26",
+    "title": "Bother from low interest in sex: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s26: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s26",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s27",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s27",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s27",
+    "version": "0.3.0",
+    "name": "McdeS27",
+    "title": "Bother from vaginal or vulvar discomfort: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s27: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s27",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s28",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s28",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s28",
+    "version": "0.3.0",
+    "name": "McdeS28",
+    "title": "Bother from pain or burning when urinating: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s28: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s28",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s29",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s29",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s29",
+    "version": "0.3.0",
+    "name": "McdeS29",
+    "title": "Bother from leaking urine: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s29: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s29",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s32",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s32",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s32",
+    "version": "0.3.0",
+    "name": "McdeS32",
+    "title": "Bother from heavy or irregular bleeding: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s32: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s32",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s33",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s33",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s33",
+    "version": "0.3.0",
+    "name": "McdeS33",
+    "title": "Bother from weight gain: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s33: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s33",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s34",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s34",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s34",
+    "version": "0.3.0",
+    "name": "McdeS34",
+    "title": "Not feeling like yourself: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s34: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s34",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s35",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s35",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s35",
+    "version": "0.3.0",
+    "name": "McdeS35",
+    "title": "Interference with work, home life or relationships: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s35: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s35",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s36",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s36",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s36",
+    "version": "0.3.0",
+    "name": "McdeS36",
+    "title": "Most bothersome symptom: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s36: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s36",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Hot flashes or night sweats"
+        },
+        {
+         "code": "2",
+         "display": "Trouble sleeping"
+        },
+        {
+         "code": "3",
+         "display": "Vaginal dryness or discomfort"
+        },
+        {
+         "code": "4",
+         "display": "Pain with sex"
+        },
+        {
+         "code": "5",
+         "display": "Urinary symptoms"
+        },
+        {
+         "code": "6",
+         "display": "Mood, anxiety or irritability"
+        },
+        {
+         "code": "7",
+         "display": "Trouble concentrating or remembering"
+        },
+        {
+         "code": "8",
+         "display": "Joint or muscle pain"
+        },
+        {
+         "code": "9",
+         "display": "Tiredness"
+        },
+        {
+         "code": "10",
+         "display": "Something else"
+        },
+        {
+         "code": "0",
+         "display": "No symptoms bother me"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s54",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s54",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s54",
+    "version": "0.3.0",
+    "name": "McdeS54",
+    "title": "Ever told high blood pressure: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s54: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s54",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s55",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s55",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s55",
+    "version": "0.3.0",
+    "name": "McdeS55",
+    "title": "Taking blood pressure medicine: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s55: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s55",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s60",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s60",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s60",
+    "version": "0.3.0",
+    "name": "McdeS60",
+    "title": "Taking cholesterol medicine: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s60: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s60",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s62",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s62",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s62",
+    "version": "0.3.0",
+    "name": "McdeS62",
+    "title": "Ever told diabetes: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s62: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s62",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s65",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s65",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s65",
+    "version": "0.3.0",
+    "name": "McdeS65",
+    "title": "Smoked 100 cigarettes: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s65: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s65",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s66",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s66",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s66",
+    "version": "0.3.0",
+    "name": "McdeS66",
+    "title": "Smoke cigarettes now: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s66: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s66",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Every day"
+        },
+        {
+         "code": "2",
+         "display": "Some days"
+        },
+        {
+         "code": "3",
+         "display": "Not at all"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s69",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s69",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s69",
+    "version": "0.3.0",
+    "name": "McdeS69",
+    "title": "Told had sleep apnea: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s69: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s69",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s81",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s81",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s81",
+    "version": "0.3.0",
+    "name": "McdeS81",
+    "title": "Personal history of breast cancer: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s81: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s81",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s82",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s82",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s82",
+    "version": "0.3.0",
+    "name": "McdeS82",
+    "title": "Ever had a breast biopsy: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s82: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s82",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s84",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s84",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s84",
+    "version": "0.3.0",
+    "name": "McdeS84",
+    "title": "Biopsy showed atypical hyperplasia: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s84: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s84",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s85",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s85",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s85",
+    "version": "0.3.0",
+    "name": "McdeS85",
+    "title": "Breast density on most recent mammogram: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s85: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s85",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Almost entirely fatty"
+        },
+        {
+         "code": "2",
+         "display": "Scattered areas of fibroglandular density"
+        },
+        {
+         "code": "3",
+         "display": "Heterogeneously dense"
+        },
+        {
+         "code": "4",
+         "display": "Extremely dense"
+        },
+        {
+         "code": "0",
+         "display": "I have never had a mammogram"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      },
+      {
+       "system": "http://snomed.info/sct",
+       "concept": [
+        {
+         "code": "129716005",
+         "display": "Almost entirely fat breast composition"
+        },
+        {
+         "code": "129717001",
+         "display": "Scattered fibroglandular densities"
+        },
+        {
+         "code": "129718006",
+         "display": "Heterogeneously dense breast composition"
+        },
+        {
+         "code": "129719003",
+         "display": "Extremely dense breast composition"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s87",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s87",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s87",
+    "version": "0.3.0",
+    "name": "McdeS87",
+    "title": "Family history of ovarian cancer: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s87: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s87",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s88",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s88",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s88",
+    "version": "0.3.0",
+    "name": "McdeS88",
+    "title": "Genetic testing for inherited cancer risk: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s88: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s88",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s89",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s89",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s89",
+    "version": "0.3.0",
+    "name": "McdeS89",
+    "title": "Genetic test result: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s89: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s89",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "2",
+         "display": "A change of uncertain meaning"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s91",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s91",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s91",
+    "version": "0.3.0",
+    "name": "McdeS91",
+    "title": "Tool used for breast cancer risk: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s91: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s91",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Gail model (Breast Cancer Risk Assessment Tool)"
+        },
+        {
+         "code": "2",
+         "display": "Tyrer-Cuzick (IBIS)"
+        },
+        {
+         "code": "3",
+         "display": "Other"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s92",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s92",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s92",
+    "version": "0.3.0",
+    "name": "McdeS92",
+    "title": "Compounded hormone therapy: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s92: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s92",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "98",
+         "display": "I do not use hormone therapy"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s94",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s94",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s94",
+    "version": "0.3.0",
+    "name": "McdeS94",
+    "title": "Non-drug approaches for menopause symptoms: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s94: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s94",
+       "concept": [
+        {
+         "code": "0",
+         "display": "None of these"
+        },
+        {
+         "code": "1",
+         "display": "Cognitive behavioral therapy"
+        },
+        {
+         "code": "2",
+         "display": "Clinical hypnosis"
+        },
+        {
+         "code": "3",
+         "display": "An exercise program"
+        },
+        {
+         "code": "4",
+         "display": "A change in diet"
+        },
+        {
+         "code": "5",
+         "display": "A weight loss program"
+        },
+        {
+         "code": "6",
+         "display": "Yoga"
+        },
+        {
+         "code": "7",
+         "display": "Tai chi or qigong"
+        },
+        {
+         "code": "8",
+         "display": "Acupuncture"
+        },
+        {
+         "code": "9",
+         "display": "Meditation or mindfulness"
+        },
+        {
+         "code": "10",
+         "display": "Other"
+        }
+       ]
+      },
+      {
+       "system": "http://snomed.info/sct",
+       "concept": [
+        {
+         "code": "19997007",
+         "display": "Hypnotherapy"
+        },
+        {
+         "code": "44868003",
+         "display": "Acupuncture"
+        }
+       ]
+      },
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/umls",
+       "concept": [
+        {
+         "code": "C1883583",
+         "display": "Yoga"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s95",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s95",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s95",
+    "version": "0.3.0",
+    "name": "McdeS95",
+    "title": "Weight loss medicine: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s95: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s95",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s96",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s96",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s96",
+    "version": "0.3.0",
+    "name": "McdeS96",
+    "title": "Treatment for heavy or irregular periods: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s96: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s96",
+       "concept": [
+        {
+         "code": "0",
+         "display": "None of these"
+        },
+        {
+         "code": "1",
+         "display": "Tranexamic acid"
+        },
+        {
+         "code": "2",
+         "display": "A hormonal IUD"
+        },
+        {
+         "code": "3",
+         "display": "Birth control pills or other hormones"
+        },
+        {
+         "code": "4",
+         "display": "Endometrial ablation"
+        },
+        {
+         "code": "5",
+         "display": "Surgery or a procedure for fibroids"
+        },
+        {
+         "code": "6",
+         "display": "Hysterectomy"
+        },
+        {
+         "code": "7",
+         "display": "Other"
+        }
+       ]
+      },
+      {
+       "system": "http://snomed.info/sct",
+       "concept": [
+        {
+         "code": "386960009",
+         "display": "Tranexamic acid"
+        },
+        {
+         "code": "265060005",
+         "display": "Endometrial ablation"
+        },
+        {
+         "code": "236886002",
+         "display": "Hysterectomy"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s97",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s97",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s97",
+    "version": "0.3.0",
+    "name": "McdeS97",
+    "title": "Satisfaction with menopause treatment: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s97: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s97",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Very satisfied"
+        },
+        {
+         "code": "2",
+         "display": "Satisfied"
+        },
+        {
+         "code": "3",
+         "display": "Neither satisfied nor dissatisfied"
+        },
+        {
+         "code": "4",
+         "display": "Dissatisfied"
+        },
+        {
+         "code": "5",
+         "display": "Very dissatisfied"
+        },
+        {
+         "code": "98",
+         "display": "I am not using any treatment"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s98",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s98",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s98",
+    "version": "0.3.0",
+    "name": "McdeS98",
+    "title": "Side effects from menopause treatment: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s98: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s98",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "98",
+         "display": "I am not using any treatment"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s99",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s99",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s99",
+    "version": "0.3.0",
+    "name": "McdeS99",
+    "title": "Any exercise in past month: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s99: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s99",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s104",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s104",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s104",
+    "version": "0.3.0",
+    "name": "McdeS104",
+    "title": "Social and emotional support: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s104: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s104",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Always"
+        },
+        {
+         "code": "2",
+         "display": "Usually"
+        },
+        {
+         "code": "3",
+         "display": "Sometimes"
+        },
+        {
+         "code": "4",
+         "display": "Rarely"
+        },
+        {
+         "code": "5",
+         "display": "Never"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s105",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s105",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s105",
+    "version": "0.3.0",
+    "name": "McdeS105",
+    "title": "Loneliness: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s105: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s105",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Always"
+        },
+        {
+         "code": "2",
+         "display": "Usually"
+        },
+        {
+         "code": "3",
+         "display": "Sometimes"
+        },
+        {
+         "code": "4",
+         "display": "Rarely"
+        },
+        {
+         "code": "5",
+         "display": "Never"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s106",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s106",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s106",
+    "version": "0.3.0",
+    "name": "McdeS106",
+    "title": "Has a personal health care provider: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s106: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s106",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes, only one"
+        },
+        {
+         "code": "2",
+         "display": "More than one"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s107",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s107",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s107",
+    "version": "0.3.0",
+    "name": "McdeS107",
+    "title": "Could not afford to see a doctor: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s107: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s107",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s108",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s108",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s108",
+    "version": "0.3.0",
+    "name": "McdeS108",
+    "title": "Talked with a provider about menopause: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s108: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s108",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s109",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s109",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s109",
+    "version": "0.3.0",
+    "name": "McdeS109",
+    "title": "Wanted menopause care but did not get it: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s109: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s109",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s110",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s110",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s110",
+    "version": "0.3.0",
+    "name": "McdeS110",
+    "title": "Barriers to menopause care: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s110: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s110",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Cost"
+        },
+        {
+         "code": "2",
+         "display": "No provider nearby"
+        },
+        {
+         "code": "3",
+         "display": "Could not get an appointment"
+        },
+        {
+         "code": "4",
+         "display": "Provider did not take my symptoms seriously"
+        },
+        {
+         "code": "5",
+         "display": "Transportation"
+        },
+        {
+         "code": "6",
+         "display": "Time off work or caregiving"
+        },
+        {
+         "code": "7",
+         "display": "Did not know where to go"
+        },
+        {
+         "code": "8",
+         "display": "Other"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s111",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s111",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s111",
+    "version": "0.3.0",
+    "name": "McdeS111",
+    "title": "Race and ethnicity: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s111: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s111",
+       "concept": [
+        {
+         "code": "1",
+         "display": "American Indian or Alaska Native"
+        },
+        {
+         "code": "2",
+         "display": "Asian"
+        },
+        {
+         "code": "3",
+         "display": "Black or African American"
+        },
+        {
+         "code": "4",
+         "display": "Hispanic or Latino"
+        },
+        {
+         "code": "5",
+         "display": "Middle Eastern or North African"
+        },
+        {
+         "code": "6",
+         "display": "Native Hawaiian or Pacific Islander"
+        },
+        {
+         "code": "7",
+         "display": "White"
+        }
+       ]
+      },
+      {
+       "system": "http://loinc.org",
+       "concept": [
+        {
+         "code": "LA6155-1",
+         "display": "American Indian or Alaska Native"
+        },
+        {
+         "code": "LA6156-9",
+         "display": "Asian"
+        },
+        {
+         "code": "LA10610-6",
+         "display": "Black or African American"
+        },
+        {
+         "code": "LA6214-6",
+         "display": "Hispanic or Latino"
+        },
+        {
+         "code": "LA6266-6",
+         "display": "Native Hawaiian or Pacific Islander"
+        },
+        {
+         "code": "LA4457-3",
+         "display": "White"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s112",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s112",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s112",
+    "version": "0.3.0",
+    "name": "McdeS112",
+    "title": "Highest grade or year of school: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s112: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s112",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Never attended school or only attended kindergarten"
+        },
+        {
+         "code": "2",
+         "display": "Grades 1 through 8 (Elementary)"
+        },
+        {
+         "code": "3",
+         "display": "Grades 9 through 11 (Some high school)"
+        },
+        {
+         "code": "4",
+         "display": "Grade 12 or GED (High school graduate)"
+        },
+        {
+         "code": "5",
+         "display": "College 1 year to 3 years (Some college or technical school)"
+        },
+        {
+         "code": "6",
+         "display": "College 4 years or more (College graduate)"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s113",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s113",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s113",
+    "version": "0.3.0",
+    "name": "McdeS113",
+    "title": "Employment status: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s113: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s113",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Employed for wages"
+        },
+        {
+         "code": "2",
+         "display": "Self-employed"
+        },
+        {
+         "code": "3",
+         "display": "Out of work for 1 year or more"
+        },
+        {
+         "code": "4",
+         "display": "Out of work for less than 1 year"
+        },
+        {
+         "code": "5",
+         "display": "Homemaker"
+        },
+        {
+         "code": "6",
+         "display": "Student"
+        },
+        {
+         "code": "7",
+         "display": "Retired"
+        },
+        {
+         "code": "8",
+         "display": "Unable to work"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s114",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s114",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s114",
+    "version": "0.3.0",
+    "name": "McdeS114",
+    "title": "Ever served on active duty: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s114: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s114",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s115",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s115",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s115",
+    "version": "0.3.0",
+    "name": "McdeS115",
+    "title": "Now on active duty: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s115: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s115",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s116",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s116",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s116",
+    "version": "0.3.0",
+    "name": "McdeS116",
+    "title": "Health care from the VA: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s116: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s116",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s117",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s117",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s117",
+    "version": "0.3.0",
+    "name": "McdeS117",
+    "title": "Deaf or serious difficulty hearing: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s117: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s117",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s118",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s118",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s118",
+    "version": "0.3.0",
+    "name": "McdeS118",
+    "title": "Blind or serious difficulty seeing: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s118: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s118",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s119",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s119",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s119",
+    "version": "0.3.0",
+    "name": "McdeS119",
+    "title": "Serious difficulty concentrating, remembering or deciding: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s119: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s119",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s120",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s120",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s120",
+    "version": "0.3.0",
+    "name": "McdeS120",
+    "title": "Serious difficulty walking or climbing stairs: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s120: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s120",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s121",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s121",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s121",
+    "version": "0.3.0",
+    "name": "McdeS121",
+    "title": "Difficulty dressing or bathing: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s121: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s121",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s122",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s122",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s122",
+    "version": "0.3.0",
+    "name": "McdeS122",
+    "title": "Difficulty doing errands alone: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s122: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s122",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s124",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s124",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s124",
+    "version": "0.3.0",
+    "name": "McdeS124",
+    "title": "Exposures at work or where you live: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s124: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s124",
+       "concept": [
+        {
+         "code": "0",
+         "display": "None of these"
+        },
+        {
+         "code": "1",
+         "display": "Night or rotating shift work"
+        },
+        {
+         "code": "2",
+         "display": "Heavy lifting or hard physical work"
+        },
+        {
+         "code": "3",
+         "display": "Chemicals, solvents or pesticides"
+        },
+        {
+         "code": "4",
+         "display": "Dust, smoke or fumes"
+        },
+        {
+         "code": "5",
+         "display": "Extreme heat"
+        },
+        {
+         "code": "6",
+         "display": "Loud noise"
+        },
+        {
+         "code": "7",
+         "display": "Burn pits or other airborne hazards during military service"
+        },
+        {
+         "code": "8",
+         "display": "Other"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s125",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s125",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s125",
+    "version": "0.3.0",
+    "name": "McdeS125",
+    "title": "Annual household income: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s125: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s125",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Less than $10,000"
+        },
+        {
+         "code": "2",
+         "display": "$10,000 to less than $15,000"
+        },
+        {
+         "code": "3",
+         "display": "$15,000 to less than $20,000"
+        },
+        {
+         "code": "4",
+         "display": "$20,000 to less than $25,000"
+        },
+        {
+         "code": "5",
+         "display": "$25,000 to less than $35,000"
+        },
+        {
+         "code": "6",
+         "display": "$35,000 to less than $50,000"
+        },
+        {
+         "code": "7",
+         "display": "$50,000 to less than $75,000"
+        },
+        {
+         "code": "8",
+         "display": "$75,000 to less than $100,000"
+        },
+        {
+         "code": "9",
+         "display": "$100,000 to less than $150,000"
+        },
+        {
+         "code": "10",
+         "display": "$150,000 to less than $200,000"
+        },
+        {
+         "code": "11",
+         "display": "$200,000 or more"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s127",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s127",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s127",
+    "version": "0.3.0",
+    "name": "McdeS127",
+    "title": "Military sexual trauma: unwanted sexual attention: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s127: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s127",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "97",
+         "display": "Prefer not to answer"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s128",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s128",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s128",
+    "version": "0.3.0",
+    "name": "McdeS128",
+    "title": "Military sexual trauma: sexual contact against your will: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s128: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s128",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "97",
+         "display": "Prefer not to answer"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s129",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s129",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s129",
+    "version": "0.3.0",
+    "name": "McdeS129",
+    "title": "Ever told had a depressive disorder: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s129: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s129",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s130",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s130",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s130",
+    "version": "0.3.0",
+    "name": "McdeS130",
+    "title": "Stress in the past 30 days: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s130: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s130",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Always"
+        },
+        {
+         "code": "2",
+         "display": "Usually"
+        },
+        {
+         "code": "3",
+         "display": "Sometimes"
+        },
+        {
+         "code": "4",
+         "display": "Rarely"
+        },
+        {
+         "code": "5",
+         "display": "Never"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s132",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s132",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s132",
+    "version": "0.3.0",
+    "name": "McdeS132",
+    "title": "Bother from feelings about how your body looks: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s132: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s132",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s133",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s133",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s133",
+    "version": "0.3.0",
+    "name": "McdeS133",
+    "title": "Overall diet: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s133: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s133",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Excellent"
+        },
+        {
+         "code": "2",
+         "display": "Very good"
+        },
+        {
+         "code": "3",
+         "display": "Good"
+        },
+        {
+         "code": "4",
+         "display": "Fair"
+        },
+        {
+         "code": "5",
+         "display": "Poor"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s137",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s137",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s137",
+    "version": "0.3.0",
+    "name": "McdeS137",
+    "title": "Told periods stopped from low energy: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s137: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s137",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s138",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s138",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s138",
+    "version": "0.3.0",
+    "name": "McdeS138",
+    "title": "Relative with breast cancer before age 50: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s138: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s138",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s139",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s139",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s139",
+    "version": "0.3.0",
+    "name": "McdeS139",
+    "title": "Any menopause symptoms in the past 12 months: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s139: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s139",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s140",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s140",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s140",
+    "version": "0.3.0",
+    "name": "McdeS140",
+    "title": "Prescription medicine for menopause symptoms: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s140: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s140",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s141",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-s141",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s141",
+    "version": "0.3.0",
+    "name": "McdeS141",
+    "title": "Periods stopped by treatment for irregular bleeding: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-s141: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-s141",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-x02",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-x02",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-x02",
+    "version": "0.3.0",
+    "name": "McdeX02",
+    "title": "Worst hot flash, past 24 hours: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-x02: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x02",
+       "concept": [
+        {
+         "code": "0",
+         "display": "None"
+        },
+        {
+         "code": "1",
+         "display": "Mild"
+        },
+        {
+         "code": "2",
+         "display": "Moderate"
+        },
+        {
+         "code": "3",
+         "display": "Severe"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-x03",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-x03",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-x03",
+    "version": "0.3.0",
+    "name": "McdeX03",
+    "title": "Bother from hot flashes today: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-x03: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x03",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-x04",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-x04",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-x04",
+    "version": "0.3.0",
+    "name": "McdeX04",
+    "title": "Sleep disturbed last night: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-x04: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x04",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-x05",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-x05",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-x05",
+    "version": "0.3.0",
+    "name": "McdeX05",
+    "title": "Trouble concentrating today: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-x05: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x05",
+       "concept": [
+        {
+         "code": "0",
+         "display": "Not at all"
+        },
+        {
+         "code": "1",
+         "display": "A little bit"
+        },
+        {
+         "code": "2",
+         "display": "Somewhat"
+        },
+        {
+         "code": "3",
+         "display": "Quite a bit"
+        },
+        {
+         "code": "4",
+         "display": "Very much"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-x06",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-x06",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-x06",
+    "version": "0.3.0",
+    "name": "McdeX06",
+    "title": "Bleeding today: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-x06: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x06",
+       "concept": [
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "1",
+         "display": "Spotting"
+        },
+        {
+         "code": "2",
+         "display": "Bleeding"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-x11",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-x11",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-x11",
+    "version": "0.3.0",
+    "name": "McdeX11",
+    "title": "Tracks periods or symptoms in an app: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-x11: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x11",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-x12",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-x12",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-x12",
+    "version": "0.3.0",
+    "name": "McdeX12",
+    "title": "Light therapy device: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-x12: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x12",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-x21",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-x21",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-x21",
+    "version": "0.3.0",
+    "name": "McdeX21",
+    "title": "Microbiome samples collected: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-x21: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x21",
+       "concept": [
+        {
+         "code": "0",
+         "display": "None"
+        },
+        {
+         "code": "1",
+         "display": "Stool"
+        },
+        {
+         "code": "2",
+         "display": "Vaginal swab"
+        },
+        {
+         "code": "3",
+         "display": "Oral swab or saliva"
+        },
+        {
+         "code": "4",
+         "display": "Other"
+        }
+       ]
+      },
+      {
+       "system": "http://loinc.org",
+       "concept": [
+        {
+         "code": "LA30063-4",
+         "display": "Stool"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
