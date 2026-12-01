@@ -388,13 +388,13 @@
     "resourceType": "CodeSystem",
     "id": "mcde-c10",
     "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c10",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "name": "McdeC10Answers",
     "title": "Route of hormone therapy: stored answer values",
     "status": "draft",
     "experimental": true,
     "publisher": "ConductScience",
-    "description": "Stored answer values for draft element mcde-c10 (Route of hormone therapy), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+    "description": "Stored answer values for draft element mcde-c10 (Route of hormone therapy), version 1.0.1. Local to this draft: not registered with HL7 and given no OID.",
     "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
     "caseSensitive": true,
     "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c10",
@@ -1316,13 +1316,13 @@
     "resourceType": "CodeSystem",
     "id": "mcde-k01",
     "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "name": "McdeK01Answers",
     "title": "Menopause stage (STRAW+10): stored answer values",
     "status": "draft",
     "experimental": true,
     "publisher": "ConductScience",
-    "description": "Stored answer values for draft element mcde-k01 (Menopause stage (STRAW+10)), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+    "description": "Stored answer values for draft element mcde-k01 (Menopause stage (STRAW+10)), version 2.0.0. Local to this draft: not registered with HL7 and given no OID.",
     "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
     "caseSensitive": true,
     "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k01",
@@ -1437,7 +1437,7 @@
      {
       "code": "8",
       "display": "Postmenopause, time since final period not known",
-      "definition": "No period in the past 12 months, but the month of the last period was not given.",
+      "definition": "No period in the past 12 months, but neither the month nor the age of the last period was given.",
       "property": [
        {
         "code": "standard-code",
@@ -1475,7 +1475,7 @@
      {
       "code": "10",
       "display": "Cannot be determined from bleeding",
-      "definition": "Bleeding cannot be used for staging because of surgery, ablation, hormones, other treatment or pregnancy; mcde-k01a records why."
+      "definition": "Bleeding cannot be used for staging because of surgery, ablation, hormones, other treatment, pregnancy, a cause not asked about, or periods that changed or stopped before age 40; mcde-k01a records why."
      },
      {
       "code": "11",
@@ -1491,18 +1491,18 @@
     "resourceType": "CodeSystem",
     "id": "mcde-k01a",
     "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01a",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "name": "McdeK01aAnswers",
     "title": "Why stage cannot be determined from bleeding: stored answer values",
     "status": "draft",
     "experimental": true,
     "publisher": "ConductScience",
-    "description": "Stored answer values for draft element mcde-k01a (Why stage cannot be determined from bleeding), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+    "description": "Stored answer values for draft element mcde-k01a (Why stage cannot be determined from bleeding), version 2.0.0. Local to this draft: not registered with HL7 and given no OID.",
     "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
     "caseSensitive": true,
     "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k01a",
     "content": "complete",
-    "count": 9,
+    "count": 10,
     "concept": [
      {
       "code": "1",
@@ -1539,7 +1539,13 @@
      },
      {
       "code": "9",
-      "display": "Periods stopped for another or unknown reason"
+      "display": "Periods stopped for another or unknown reason",
+      "definition": "No period in 12 months, the reason given was Other or Don't know, and a question on hysterectomy, ovaries or hormone therapy was not answered, so something that hides bleeding may be missed."
+     },
+     {
+      "code": "10",
+      "display": "Periods changed or stopped before age 40",
+      "definition": "Before age 40, a change in cycle length, a gap of 60 days or 12 months without a period may come from primary ovarian insufficiency, polycystic ovary syndrome or hypothalamic amenorrhea, which STRAW+10 does not stage."
      }
     ]
    }
@@ -1550,18 +1556,18 @@
     "resourceType": "CodeSystem",
     "id": "mcde-k02",
     "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k02",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "name": "McdeK02Answers",
     "title": "Menopause type: stored answer values",
     "status": "draft",
     "experimental": true,
     "publisher": "ConductScience",
-    "description": "Stored answer values for draft element mcde-k02 (Menopause type), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+    "description": "Stored answer values for draft element mcde-k02 (Menopause type), version 2.0.0. Local to this draft: not registered with HL7 and given no OID.",
     "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
     "caseSensitive": true,
     "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k02",
     "content": "complete",
-    "count": 5,
+    "count": 6,
     "property": [
      {
       "code": "standard-code",
@@ -1573,7 +1579,7 @@
      {
       "code": "1",
       "display": "Natural",
-      "definition": "Twelve months without a period, with no surgical or medical cause."
+      "definition": "Twelve months without a period, with natural menopause given as the cause and no surgical or medical cause. Before age 40 this is kept, with no STRAW+10 stage."
      },
      {
       "code": "2",
@@ -1600,17 +1606,22 @@
      {
       "code": "3",
       "display": "Periods stopped after chemotherapy or radiation; may be temporary",
-      "definition": "Periods stopped after chemotherapy or radiation. They can come back, even after 12 months, so no age at menopause is given."
+      "definition": "Periods stopped after chemotherapy or radiation less than 24 months ago. They can come back, even after 12 months, so no age at menopause is given yet."
      },
      {
       "code": "4",
       "display": "Undetermined",
-      "definition": "The type cannot be worked out, for example after a hysterectomy with the ovaries kept, while using hormones, or when periods stopped with medicines."
+      "definition": "The type cannot be worked out: for example after a hysterectomy with the ovaries kept, while using hormones, when periods stopped with medicines, when no cause was named for the end of periods (before age 40, such periods may stop for other reasons), or when both ovaries were removed after periods had ended and at or past the age convention's age."
      },
      {
       "code": "5",
       "display": "Not yet reached",
       "definition": "The person has not reached menopause."
+     },
+     {
+      "code": "6",
+      "display": "After chemotherapy or radiation, by convention",
+      "definition": "No period for 24 months or more after chemotherapy or radiation: counted as menopause, at the age of the last period, by a labeled convention."
      }
     ]
    }
@@ -1621,13 +1632,13 @@
     "resourceType": "CodeSystem",
     "id": "mcde-k07",
     "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k07",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "name": "McdeK07Answers",
     "title": "Postmenopausal by age convention: stored answer values",
     "status": "draft",
     "experimental": true,
     "publisher": "ConductScience",
-    "description": "Stored answer values for draft element mcde-k07 (Postmenopausal by age convention), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+    "description": "Stored answer values for draft element mcde-k07 (Postmenopausal by age convention), version 2.0.0. Local to this draft: not registered with HL7 and given no OID.",
     "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
     "caseSensitive": true,
     "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k07",

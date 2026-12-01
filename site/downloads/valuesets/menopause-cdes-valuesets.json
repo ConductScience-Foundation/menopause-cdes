@@ -327,19 +327,19 @@
     "resourceType": "ValueSet",
     "id": "mcde-c10",
     "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c10",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "name": "McdeC10",
     "title": "Route of hormone therapy: answers",
     "status": "draft",
     "experimental": true,
     "publisher": "ConductScience",
-    "description": "Allowed answers for draft element mcde-c10, version 1.0.0: every value in its local code system. The code system lists a standard code for an answer where one exists.",
+    "description": "Allowed answers for draft element mcde-c10, version 1.0.1: every value in its local code system. The code system lists a standard code for an answer where one exists.",
     "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
     "compose": {
      "include": [
       {
        "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c10",
-       "version": "1.0.0",
+       "version": "1.0.1",
        "concept": [
         {
          "code": "1",
@@ -941,19 +941,19 @@
     "resourceType": "ValueSet",
     "id": "mcde-k01",
     "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k01",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "name": "McdeK01",
     "title": "Menopause stage (STRAW+10): answers",
     "status": "draft",
     "experimental": true,
     "publisher": "ConductScience",
-    "description": "Allowed answers for draft element mcde-k01, version 1.0.0: every value in its local code system. The code system lists a standard code for an answer where one exists.",
+    "description": "Allowed answers for draft element mcde-k01, version 2.0.0: every value in its local code system. The code system lists a standard code for an answer where one exists.",
     "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
     "compose": {
      "include": [
       {
        "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01",
-       "version": "1.0.0",
+       "version": "2.0.0",
        "concept": [
         {
          "code": "1",
@@ -1011,19 +1011,19 @@
     "resourceType": "ValueSet",
     "id": "mcde-k01a",
     "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k01a",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "name": "McdeK01a",
     "title": "Why stage cannot be determined from bleeding: answers",
     "status": "draft",
     "experimental": true,
     "publisher": "ConductScience",
-    "description": "Allowed answers for draft element mcde-k01a, version 1.0.0: every value in its local code system. The code system lists a standard code for an answer where one exists.",
+    "description": "Allowed answers for draft element mcde-k01a, version 2.0.0: every value in its local code system. The code system lists a standard code for an answer where one exists.",
     "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
     "compose": {
      "include": [
       {
        "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01a",
-       "version": "1.0.0",
+       "version": "2.0.0",
        "concept": [
         {
          "code": "1",
@@ -1060,6 +1060,10 @@
         {
          "code": "9",
          "display": "Periods stopped for another or unknown reason"
+        },
+        {
+         "code": "10",
+         "display": "Periods changed or stopped before age 40"
         }
        ]
       }
@@ -1073,19 +1077,19 @@
     "resourceType": "ValueSet",
     "id": "mcde-k02",
     "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k02",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "name": "McdeK02",
     "title": "Menopause type: answers",
     "status": "draft",
     "experimental": true,
     "publisher": "ConductScience",
-    "description": "Allowed answers for draft element mcde-k02, version 1.0.0: every value in its local code system. The code system lists a standard code for an answer where one exists.",
+    "description": "Allowed answers for draft element mcde-k02, version 2.0.0: every value in its local code system. The code system lists a standard code for an answer where one exists.",
     "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
     "compose": {
      "include": [
       {
        "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k02",
-       "version": "1.0.0",
+       "version": "2.0.0",
        "concept": [
         {
          "code": "1",
@@ -1106,6 +1110,10 @@
         {
          "code": "5",
          "display": "Not yet reached"
+        },
+        {
+         "code": "6",
+         "display": "After chemotherapy or radiation, by convention"
         }
        ]
       }
@@ -1119,19 +1127,19 @@
     "resourceType": "ValueSet",
     "id": "mcde-k07",
     "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k07",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "name": "McdeK07",
     "title": "Postmenopausal by age convention: answers",
     "status": "draft",
     "experimental": true,
     "publisher": "ConductScience",
-    "description": "Allowed answers for draft element mcde-k07, version 1.0.0: every value in its local code system. The code system lists a standard code for an answer where one exists.",
+    "description": "Allowed answers for draft element mcde-k07, version 2.0.0: every value in its local code system. The code system lists a standard code for an answer where one exists.",
     "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
     "compose": {
      "include": [
       {
        "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k07",
-       "version": "1.0.0",
+       "version": "2.0.0",
        "concept": [
         {
          "code": "1",

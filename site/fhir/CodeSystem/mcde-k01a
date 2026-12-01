@@ -2,18 +2,18 @@
  "resourceType": "CodeSystem",
  "id": "mcde-k01a",
  "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01a",
- "version": "1.0.0",
+ "version": "2.0.0",
  "name": "McdeK01aAnswers",
  "title": "Why stage cannot be determined from bleeding: stored answer values",
  "status": "draft",
  "experimental": true,
  "publisher": "ConductScience",
- "description": "Stored answer values for draft element mcde-k01a (Why stage cannot be determined from bleeding), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+ "description": "Stored answer values for draft element mcde-k01a (Why stage cannot be determined from bleeding), version 2.0.0. Local to this draft: not registered with HL7 and given no OID.",
  "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
  "caseSensitive": true,
  "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k01a",
  "content": "complete",
- "count": 9,
+ "count": 10,
  "concept": [
   {
    "code": "1",
@@ -50,7 +50,13 @@
   },
   {
    "code": "9",
-   "display": "Periods stopped for another or unknown reason"
+   "display": "Periods stopped for another or unknown reason",
+   "definition": "No period in 12 months, the reason given was Other or Don't know, and a question on hysterectomy, ovaries or hormone therapy was not answered, so something that hides bleeding may be missed."
+  },
+  {
+   "code": "10",
+   "display": "Periods changed or stopped before age 40",
+   "definition": "Before age 40, a change in cycle length, a gap of 60 days or 12 months without a period may come from primary ovarian insufficiency, polycystic ovary syndrome or hypothalamic amenorrhea, which STRAW+10 does not stage."
   }
  ]
 }

@@ -2,13 +2,13 @@
  "resourceType": "CodeSystem",
  "id": "mcde-k01",
  "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01",
- "version": "1.0.0",
+ "version": "2.0.0",
  "name": "McdeK01Answers",
  "title": "Menopause stage (STRAW+10): stored answer values",
  "status": "draft",
  "experimental": true,
  "publisher": "ConductScience",
- "description": "Stored answer values for draft element mcde-k01 (Menopause stage (STRAW+10)), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+ "description": "Stored answer values for draft element mcde-k01 (Menopause stage (STRAW+10)), version 2.0.0. Local to this draft: not registered with HL7 and given no OID.",
  "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
  "caseSensitive": true,
  "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k01",
@@ -123,7 +123,7 @@
   {
    "code": "8",
    "display": "Postmenopause, time since final period not known",
-   "definition": "No period in the past 12 months, but the month of the last period was not given.",
+   "definition": "No period in the past 12 months, but neither the month nor the age of the last period was given.",
    "property": [
     {
      "code": "standard-code",
@@ -161,7 +161,7 @@
   {
    "code": "10",
    "display": "Cannot be determined from bleeding",
-   "definition": "Bleeding cannot be used for staging because of surgery, ablation, hormones, other treatment or pregnancy; mcde-k01a records why."
+   "definition": "Bleeding cannot be used for staging because of surgery, ablation, hormones, other treatment, pregnancy, a cause not asked about, or periods that changed or stopped before age 40; mcde-k01a records why."
   },
   {
    "code": "11",

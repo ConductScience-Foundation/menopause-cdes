@@ -14,7 +14,7 @@
    "id": "core",
    "title": "Core",
    "tier": "core",
-   "elements": 40
+   "elements": 41
   },
   {
    "id": "reproductive-history",
@@ -521,7 +521,7 @@
   },
   {
    "id": "mcde-c03",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "tier": "core",
    "module": "core",
    "domain": "menstrual-history",
@@ -563,7 +563,7 @@
      "status": "cc-by-4.0",
      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
     },
-    "note": "Asks for month and year where NHANES RHQ060 asks age at last period, so time since menopause can be worked out."
+    "note": "Asks for month and year where NHANES RHQ060 asks age at last period, so time since menopause can be worked out. When the month and year are not known, mcde-c22 asks the age instead."
    },
    "survey_module": true,
    "rfi_topics": [
@@ -2319,7 +2319,7 @@
   },
   {
    "id": "mcde-c10",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "tier": "core",
    "module": "core",
    "domain": "treatments",
@@ -2440,7 +2440,8 @@
     "license": {
      "status": "cc-by-4.0",
      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
-    }
+    },
+    "note": "The stage calculator reads answer 4 alone (in the vagina only) as low-dose local therapy that does not hide bleeding: low-dose vaginal estrogen keeps plasma estradiol within the normal postmenopausal range (Santen 2015) and needs no progestogen (NAMS 2020). Dose is not asked, and higher vaginal doses reach premenopausal levels (Santen 2015)."
    },
    "rfi_topics": [
     "priority-domains",
@@ -2634,6 +2635,16 @@
      "steward": "LOINC",
      "match": "related",
      "checked": "2026-12-01"
+    }
+   ],
+   "references": [
+    {
+     "pmid": "25327484",
+     "cite": "Santen RJ, Climacteric, 2015"
+    },
+    {
+     "pmid": "32852449",
+     "cite": "The NAMS 2020 GSM Position Statement Editorial Panel, Menopause, 2020"
     }
    ],
    "reading_grade": 2.6
@@ -4009,7 +4020,7 @@
   },
   {
    "id": "mcde-c20",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "tier": "core",
    "module": "core",
    "domain": "treatments",
@@ -4068,7 +4079,7 @@
      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
      "read_on": "2026-12-01"
     },
-    "note": "NHANES asks 'How old {were you/was SP} when {you/she} first started taking pills containing estrogen only?' (RHQ556) and the same for each kind of pill and patch; one question here covers every kind. With the month of the last period, it tells the stage calculator whether therapy began 12 months or more after the final period."
+    "note": "NHANES asks 'How old {were you/was SP} when {you/she} first started taking pills containing estrogen only?' (RHQ556) and the same for each kind of pill and patch; one question here covers every kind. With the last period (its month, or the age at it in mcde-c22), it tells the stage calculator whether therapy began 12 months or more after the final period. No stop age is asked: this age plus total years of use (mcde-s93) gives only the earliest the therapy could have stopped, because use may have paused, so it cannot show that therapy ended before the last period."
    },
    "rfi_topics": [
     "priority-domains",
@@ -4170,8 +4181,93 @@
    "reading_grade": 4.4
   },
   {
-   "id": "mcde-k01",
+   "id": "mcde-c22",
    "version": "1.0.0",
+   "tier": "core",
+   "module": "core",
+   "domain": "menstrual-history",
+   "label": "Age at last menstrual period",
+   "definition": "The person's age, in whole years, at their most recent menstrual period, asked when they have had no period in the past 12 months and do not know its month and year.",
+   "question": "About how old were you when you had your last menstrual period?",
+   "help": "Answer only if you do not know the month and year.",
+   "type": "integer",
+   "unit": {
+    "ucum": "a",
+    "label": "years"
+   },
+   "min": 10,
+   "max": 90,
+   "show_if": {
+    "all": [
+     {
+      "q": "mcde-c02",
+      "op": "=",
+      "value": 0
+     },
+     {
+      "q": "mcde-c03",
+      "op": "unanswered"
+     }
+    ]
+   },
+   "collect": "each-visit",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "63890-8",
+     "display": "Age at last menstrual period",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-12-01"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3173160",
+     "display": "Age at last menstrual period",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-12-01"
+     }
+    }
+   ],
+   "source": {
+    "wording": "verbatim",
+    "name": "NHANES August 2021-August 2023, Reproductive Health (RHQ_L)",
+    "item": "RHQ060",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm",
+    "read_on": "2026-12-01",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-12-01"
+    },
+    "note": "NHANES reads 'About how old {were you/was SP} when {you/SP} had {your/her} last menstrual period?'; the respondent fill is resolved to the self-report form and the help line is ours. A fallback for mcde-c03: with whole-year ages, the stage calculator counts a surgery or the start of hormone therapy as after the final period only when it came 2 or more years of age later."
+   },
+   "survey_module": true,
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+   ],
+   "references": [
+    {
+     "pmid": "22343510",
+     "cite": "Harlow SD, Menopause, 2012"
+    }
+   ],
+   "crosswalk": null,
+   "reading_grade": 3.3
+  },
+  {
+   "id": "mcde-k01",
+   "version": "2.0.0",
    "tier": "core",
    "module": "core",
    "domain": "menopausal-status",
@@ -4290,7 +4386,7 @@
     {
      "value": 8,
      "label": "Postmenopause, time since final period not known",
-     "definition": "No period in the past 12 months, but the month of the last period was not given.",
+     "definition": "No period in the past 12 months, but neither the month nor the age of the last period was given.",
      "codes": [
       {
        "system": "SNOMED CT",
@@ -4331,7 +4427,7 @@
     {
      "value": 10,
      "label": "Cannot be determined from bleeding",
-     "definition": "Bleeding cannot be used for staging because of surgery, ablation, hormones, other treatment or pregnancy; mcde-k01a records why."
+     "definition": "Bleeding cannot be used for staging because of surgery, ablation, hormones, other treatment, pregnancy, a cause not asked about, or periods that changed or stopped before age 40; mcde-k01a records why."
     },
     {
      "value": 11,
@@ -4352,10 +4448,14 @@
      "mcde-c08",
      "mcde-c08a",
      "mcde-c09",
+     "mcde-c10",
      "mcde-c20",
-     "mcde-c21"
+     "mcde-c21",
+     "mcde-c22",
+     "mcde-s65",
+     "mcde-s66"
     ],
-    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period."
+    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period (its month, or the age at it), with a floor at age 40 and labeled conventions for status by age and for menopause after chemotherapy or radiation."
    },
    "collect": "each-visit",
    "codes": [],
@@ -4367,7 +4467,7 @@
      "status": "cc-by-4.0",
      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
     },
-    "note": "Stage names and boundaries from STRAW+10. Reproductive stages -5 to -3a cannot be told apart from bleeding answers alone."
+    "note": "Stage names and boundaries from STRAW+10. Reproductive stages -5 to -3a cannot be told apart from bleeding answers alone. STRAW+10 'does not use age as a criterion', but says women meeting the criteria for primary ovarian insufficiency (under 40 with 4 months without a period and two menopausal FSH levels) 'do not easily fit into this model' and that its menstrual criteria 'are not applicable' to polycystic ovary syndrome or hypothalamic amenorrhea; so a cycle change, a 60-day gap or 12 months without a period before age 40 is not staged. Estrogen used only in the vagina is read as low-dose local therapy that does not hide bleeding: low-dose vaginal estrogen keeps plasma estradiol within the normal postmenopausal range (Santen 2015) and needs no progestogen (NAMS 2020); mcde-c10 does not record dose, and higher vaginal doses reach premenopausal levels (Santen 2015). The FSH value (mcde-s71) is not used: STRAW+10 gives an FSH cut point only for the late transition (above 25 IU/L), and after a hysterectomy says 'a single sample for measurement of FSH and estradiol may be ambiguous or misleading, and at least one repeated measurement is often required', which one undated value cannot meet."
    },
    "rfi_topics": [
     "priority-domains",
@@ -4380,6 +4480,14 @@
     {
      "pmid": "22343510",
      "cite": "Harlow SD, Menopause, 2012"
+    },
+    {
+     "pmid": "25327484",
+     "cite": "Santen RJ, Climacteric, 2015"
+    },
+    {
+     "pmid": "32852449",
+     "cite": "The NAMS 2020 GSM Position Statement Editorial Panel, Menopause, 2020"
     }
    ],
    "rodent": [
@@ -4526,7 +4634,7 @@
   },
   {
    "id": "mcde-k01a",
-   "version": "1.0.0",
+   "version": "2.0.0",
    "tier": "core",
    "module": "core",
    "domain": "menopausal-status",
@@ -4571,7 +4679,13 @@
     },
     {
      "value": 9,
-     "label": "Periods stopped for another or unknown reason"
+     "label": "Periods stopped for another or unknown reason",
+     "definition": "No period in 12 months, the reason given was Other or Don't know, and a question on hysterectomy, ovaries or hormone therapy was not answered, so something that hides bleeding may be missed."
+    },
+    {
+     "value": 10,
+     "label": "Periods changed or stopped before age 40",
+     "definition": "Before age 40, a change in cycle length, a gap of 60 days or 12 months without a period may come from primary ovarian insufficiency, polycystic ovary syndrome or hypothalamic amenorrhea, which STRAW+10 does not stage."
     }
    ],
    "computed": {
@@ -4587,10 +4701,14 @@
      "mcde-c08",
      "mcde-c08a",
      "mcde-c09",
+     "mcde-c10",
      "mcde-c20",
-     "mcde-c21"
+     "mcde-c21",
+     "mcde-c22",
+     "mcde-s65",
+     "mcde-s66"
     ],
-    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period."
+    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period (its month, or the age at it), with a floor at age 40 and labeled conventions for status by age and for menopause after chemotherapy or radiation."
    },
    "collect": "each-visit",
    "codes": [],
@@ -4619,12 +4737,12 @@
   },
   {
    "id": "mcde-k02",
-   "version": "1.0.0",
+   "version": "2.0.0",
    "tier": "core",
    "module": "core",
    "domain": "menopausal-status",
    "label": "Menopause type",
-   "definition": "Whether the person's menopause was natural or surgical (both ovaries removed), whether periods stopped after chemotherapy or radiation (which may be temporary), or whether the type cannot be determined or menopause has not yet happened. Worked out from the answers.",
+   "definition": "Whether the person's menopause was natural or surgical (both ovaries removed), whether periods stopped after chemotherapy or radiation (counted as menopause by convention after 24 months), or whether the type cannot be determined or menopause has not yet happened. Worked out from the answers.",
    "question": "Menopause type",
    "type": "computed",
    "result": "single",
@@ -4632,7 +4750,7 @@
     {
      "value": 1,
      "label": "Natural",
-     "definition": "Twelve months without a period, with no surgical or medical cause."
+     "definition": "Twelve months without a period, with natural menopause given as the cause and no surgical or medical cause. Before age 40 this is kept, with no STRAW+10 stage."
     },
     {
      "value": 2,
@@ -4661,17 +4779,22 @@
     {
      "value": 3,
      "label": "Periods stopped after chemotherapy or radiation; may be temporary",
-     "definition": "Periods stopped after chemotherapy or radiation. They can come back, even after 12 months, so no age at menopause is given."
+     "definition": "Periods stopped after chemotherapy or radiation less than 24 months ago. They can come back, even after 12 months, so no age at menopause is given yet."
     },
     {
      "value": 4,
      "label": "Undetermined",
-     "definition": "The type cannot be worked out, for example after a hysterectomy with the ovaries kept, while using hormones, or when periods stopped with medicines."
+     "definition": "The type cannot be worked out: for example after a hysterectomy with the ovaries kept, while using hormones, when periods stopped with medicines, when no cause was named for the end of periods (before age 40, such periods may stop for other reasons), or when both ovaries were removed after periods had ended and at or past the age convention's age."
     },
     {
      "value": 5,
      "label": "Not yet reached",
      "definition": "The person has not reached menopause."
+    },
+    {
+     "value": 6,
+     "label": "After chemotherapy or radiation, by convention",
+     "definition": "No period for 24 months or more after chemotherapy or radiation: counted as menopause, at the age of the last period, by a labeled convention."
     }
    ],
    "computed": {
@@ -4687,10 +4810,14 @@
      "mcde-c08",
      "mcde-c08a",
      "mcde-c09",
+     "mcde-c10",
      "mcde-c20",
-     "mcde-c21"
+     "mcde-c21",
+     "mcde-c22",
+     "mcde-s65",
+     "mcde-s66"
     ],
-    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period."
+    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period (its month, or the age at it), with a floor at age 40 and labeled conventions for status by age and for menopause after chemotherapy or radiation."
    },
    "collect": "each-visit",
    "codes": [
@@ -4725,7 +4852,7 @@
      "status": "cc-by-4.0",
      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
     },
-    "note": "Treatment-related loss of periods gets no age at menopause: STRAW+10 notes that after cancer treatment periods can return even after 12 months without one, and medicines that stop periods (answer 5 of mcde-k01a) suppress them only while taken."
+    "note": "Treatment-related loss of periods gets no age at menopause at first: STRAW+10 notes that after cancer treatment periods can return even after 12 months without one, and medicines that stop periods (answer 5 of mcde-k01a) suppress them only while taken. Convention for answer 6: after chemotherapy or radiation alone, 24 months without a period count as menopause at the age of the last period. The Childhood Cancer Survivor Study records age at the last menstrual period and considered participants 'menopausal if they had not experienced normal menses for at least 6 months and other causes such as pregnancy or hormonal contraceptives could be excluded' (Moskowitz 2017). 24 months is this project's choice, not a published cut point: after an initial 2 years without a period, '10% resumed bleeding within the ensuing 3 years ... but none had regular menses' (Sukumvanich 2010), and 13 of 120 (10.8%) resumed within 5 years of diagnosis (Poorvu 2021). Both ovaries removed after periods had ended, at or past the age of the mcde-k07 convention (56, or 54 if smoking now), is not counted as surgical: by that age 90% of the Nurses' Health Study cohort had a natural menopause (Cho 2010)."
    },
    "rfi_topics": [
     "priority-domains",
@@ -4755,6 +4882,22 @@
     {
      "pmid": "22343510",
      "cite": "Harlow SD, Menopause, 2012"
+    },
+    {
+     "pmid": "28632729",
+     "cite": "Moskowitz CS, Br J Cancer, 2017"
+    },
+    {
+     "pmid": "20564648",
+     "cite": "Sukumvanich P, Cancer, 2010"
+    },
+    {
+     "pmid": "34315890",
+     "cite": "Poorvu PD, NPJ Breast Cancer, 2021"
+    },
+    {
+     "pmid": "20051955",
+     "cite": "Cho E, Br J Cancer, 2010"
     }
    ],
    "cde_repository": [
@@ -4776,12 +4919,12 @@
   },
   {
    "id": "mcde-k03",
-   "version": "1.0.0",
+   "version": "2.0.0",
    "tier": "core",
    "module": "core",
    "domain": "menopausal-status",
    "label": "Age at menopause",
-   "definition": "The person's age at menopause in whole years: age at the final menstrual period for natural menopause, or age when both ovaries were removed for surgical menopause. Empty for other types. Worked out from the answers.",
+   "definition": "The person's age at menopause in whole years: age at the final menstrual period for natural menopause (before age 40 too) or, from age 40, when no cause was named; age at the last period after chemotherapy or radiation once the 24-month convention is met; or age when both ovaries were removed for surgical menopause. Empty otherwise. Worked out from the answers.",
    "question": "Age at menopause: age at the final period, or age when both ovaries were removed if no final period came 12 months or more before",
    "type": "computed",
    "result": "integer",
@@ -4802,11 +4945,15 @@
      "mcde-c08",
      "mcde-c08a",
      "mcde-c09",
+     "mcde-c10",
      "mcde-c20",
-     "mcde-c21"
+     "mcde-c21",
+     "mcde-c22",
+     "mcde-s65",
+     "mcde-s66"
     ],
-    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period.",
-    "fhirpath": "iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '2', %resource.repeat(item).where(linkId='mcde_c08a').answer.value, iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '1', ((%resource.repeat(item).where(linkId='mcde_c03_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c03_month').answer.value) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12, {}))"
+    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period (its month, or the age at it), with a floor at age 40 and labeled conventions for status by age and for menopause after chemotherapy or radiation.",
+    "fhirpath": "iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '2', %resource.repeat(item).where(linkId='mcde_c08a').answer.value, iif((%resource.repeat(item).where(linkId='mcde_k02').answer.value.code in ('1' | '6') or (%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '4' and %resource.repeat(item).where(linkId='mcde_k01').answer.value.code in ('4' | '5' | '6' | '7' | '8'))), iif(%resource.repeat(item).where(linkId='mcde_c03_year').answer.value.exists(), ((%resource.repeat(item).where(linkId='mcde_c03_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c03_month').answer.value) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12, %resource.repeat(item).where(linkId='mcde_c22').answer.value), {}))"
    },
    "collect": "each-visit",
    "codes": [
@@ -5181,12 +5328,12 @@
   },
   {
    "id": "mcde-k04",
-   "version": "1.0.0",
+   "version": "2.0.0",
    "tier": "core",
    "module": "core",
    "domain": "menopausal-status",
    "label": "Years since menopause",
-   "definition": "Whole years from menopause (the final menstrual period for natural menopause, or removal of both ovaries for surgical menopause) to the visit. Worked out from the answers.",
+   "definition": "Whole years from menopause (the final menstrual period, or the last period after chemotherapy or radiation once the 24-month convention is met, or removal of both ovaries for surgical menopause) to the visit. With no period in 12 months, a last period 11 calendar months back counts as 1 year. Worked out from the answers.",
    "question": "Whole years since the final period, or since both ovaries were removed if no final period came 12 months or more before",
    "type": "computed",
    "result": "integer",
@@ -5207,11 +5354,15 @@
      "mcde-c08",
      "mcde-c08a",
      "mcde-c09",
+     "mcde-c10",
      "mcde-c20",
-     "mcde-c21"
+     "mcde-c21",
+     "mcde-c22",
+     "mcde-s65",
+     "mcde-s66"
     ],
-    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period.",
-    "fhirpath": "iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '2', iif((((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12) - %resource.repeat(item).where(linkId='mcde_c08a').answer.value < 0, 0, (((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12) - %resource.repeat(item).where(linkId='mcde_c08a').answer.value), iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '1', ((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c03_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c03_month').answer.value)) div 12, {}))"
+    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period (its month, or the age at it), with a floor at age 40 and labeled conventions for status by age and for menopause after chemotherapy or radiation.",
+    "fhirpath": "iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '2', iif((((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12) - %resource.repeat(item).where(linkId='mcde_c08a').answer.value < 0, 0, (((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12) - %resource.repeat(item).where(linkId='mcde_c08a').answer.value), iif((%resource.repeat(item).where(linkId='mcde_k02').answer.value.code in ('1' | '6') or (%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '4' and %resource.repeat(item).where(linkId='mcde_k01').answer.value.code in ('4' | '5' | '6' | '7' | '8'))), iif(iif(%resource.repeat(item).where(linkId='mcde_c03_year').answer.value.exists(), (today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c03_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c03_month').answer.value), ((((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12) - %resource.repeat(item).where(linkId='mcde_c22').answer.value) * 12) < 12, 1, iif(%resource.repeat(item).where(linkId='mcde_c03_year').answer.value.exists(), (today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c03_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c03_month').answer.value), ((((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12) - %resource.repeat(item).where(linkId='mcde_c22').answer.value) * 12) div 12), {}))"
    },
    "collect": "each-visit",
    "codes": [],
@@ -5415,13 +5566,13 @@
   },
   {
    "id": "mcde-k07",
-   "version": "1.0.0",
+   "version": "2.0.0",
    "tier": "core",
    "module": "core",
    "domain": "menopausal-status",
    "label": "Postmenopausal by age convention",
-   "definition": "Whether the person counts as postmenopausal by the Nurses' Health Study age convention (age 56 or older, or 54 or older if smoking now), given only when bleeding cannot show menopause: after a hysterectomy with the ovaries kept, or when periods stopped for another or unknown reason.",
-   "question": "Postmenopausal by the Nurses' Health Study age convention, when bleeding cannot show it after a hysterectomy with ovaries kept, or when no reason is given for the end of periods",
+   "definition": "Whether the person counts as postmenopausal by an age convention (age 56 or older, or 54 or older if smoking now), given whenever menopausal status is not known from bleeding: when the stage cannot be determined from bleeding, or periods stopped and no reason was given.",
+   "question": "Postmenopausal by the Nurses' Health Study age convention, given when bleeding cannot show menopausal status",
    "type": "computed",
    "result": "single",
    "answers": [
@@ -5439,17 +5590,22 @@
      "mcde-c01",
      "mcde-c02",
      "mcde-c03",
+     "mcde-c04",
+     "mcde-c05",
      "mcde-c06",
      "mcde-c07",
      "mcde-c07a",
      "mcde-c08",
      "mcde-c08a",
      "mcde-c09",
+     "mcde-c10",
      "mcde-c20",
      "mcde-c21",
+     "mcde-c22",
+     "mcde-s65",
      "mcde-s66"
     ],
-    "method": "Stage calculator (site/js/stage.js). Given only when the stage cannot be determined from bleeding because the uterus was removed with ovaries kept (with or without hormone therapy), or because periods stopped for another or unknown reason; empty otherwise. Smoking now is read from mcde-s66 when collected, otherwise 56 is used."
+    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period (its month, or the age at it), with a floor at age 40 and labeled conventions for status by age and for menopause after chemotherapy or radiation. Given when the stage is 'Cannot be determined from bleeding', or 'Not enough answers' with no period in 12 months; empty otherwise. Smoking now is read from mcde-s66 (or mcde-s65 = No); when neither was answered, 56 is used and the result says smoking was not recorded."
    },
    "collect": "each-visit",
    "codes": [],
@@ -5461,7 +5617,7 @@
      "status": "cc-by-4.0",
      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
     },
-    "note": "A labeled convention, kept apart from the STRAW+10 stage (mcde-k01). The Nurses' Health Study counts women whose periods ended with a simple hysterectomy, or who did not report why their periods ended, as postmenopausal from the age by which 90% of the cohort had a natural menopause: 56, or 54 for current smokers (Cho 2010)."
+    "note": "A labeled convention, kept apart from the STRAW+10 stage (mcde-k01). The Nurses' Health Study: 'Women who reported menstrual cessation after undergoing a simple hysterectomy or removal of only one ovary or those who did not report the reason for cessation were considered post-menopausal when they reached the age at which natural menopause had occurred in 90% of the cohort (54 years for a current smoker and 56 years for a non-smoker)' (Cho 2010). The Swedish Women's Lifestyle and Health cohort applied the same rule beyond hysterectomy: participants 'who reported not menstruating but did not give the reason, who had had a hysterectomy, or had bleeding due to use of hormone therapy or intra-uterine device' had unknown status, and 'we considered any participants with unknown menopausal status as postmenopausal when they reached the age when natural menopause occurred in 90% of the cohort' (Couto 2013, whose cohort ages were 54 and 55). This element uses the Nurses' Health Study ages and, like Couto 2013, gives the convention for any status not known from bleeding."
    },
    "rfi_topics": [
     "priority-domains",
@@ -5473,6 +5629,10 @@
     {
      "pmid": "20051955",
      "cite": "Cho E, Br J Cancer, 2010"
+    },
+    {
+     "pmid": "23390532",
+     "cite": "Couto E, PLoS One, 2013"
     },
     {
      "pmid": "22343510",
