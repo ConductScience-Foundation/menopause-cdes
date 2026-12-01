@@ -16,7 +16,7 @@ const MATCH = { same: "Same question and answers", close: "Close: same concept, 
 
 function condition(c, byId) {
   const t = byId[c.q];
-  if (c.op === "answered") return `${link(c.q, byId)} is answered`;
+  if (c.op === "answered" || c.op === "unanswered") return `${link(c.q, byId)} is ${c.op === "answered" ? "" : "not "}answered`;
   const a = t?.answers?.find((x) => x.value === c.value);
   return `${link(c.q, byId)} ${esc(c.op)} ${a ? "“" + esc(a.label) + "”" : esc(c.value)}`;
 }

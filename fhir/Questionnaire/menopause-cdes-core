@@ -178,7 +178,7 @@
      "extension": [
       {
        "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
-       "valueString": "1.0.0"
+       "valueString": "1.0.1"
       },
       {
        "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
@@ -700,7 +700,7 @@
      "extension": [
       {
        "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
-       "valueString": "1.0.0"
+       "valueString": "1.0.1"
       },
       {
        "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
@@ -1546,7 +1546,7 @@
      "extension": [
       {
        "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
-       "valueString": "1.0.0"
+       "valueString": "1.0.1"
       },
       {
        "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
@@ -1670,13 +1670,74 @@
      ]
     },
     {
+     "linkId": "mcde_c22",
+     "code": [
+      {
+       "system": "http://loinc.org",
+       "code": "63890-8",
+       "display": "Age at last menstrual period"
+      }
+     ],
+     "text": "About how old were you when you had your last menstrual period?",
+     "type": "integer",
+     "extension": [
+      {
+       "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+       "valueString": "1.0.0"
+      },
+      {
+       "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+       "valueMarkdown": "The person's age, in whole years, at their most recent menstrual period, asked when they have had no period in the past 12 months and do not know its month and year."
+      },
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
+       "valueCoding": {
+        "system": "http://unitsofmeasure.org",
+        "code": "a"
+       }
+      },
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/minValue",
+       "valueInteger": 10
+      },
+      {
+       "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
+       "valueInteger": 90
+      }
+     ],
+     "enableWhen": [
+      {
+       "question": "mcde_c02",
+       "operator": "=",
+       "answerCoding": {
+        "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c02",
+        "code": "0",
+        "display": "No"
+       }
+      },
+      {
+       "question": "mcde_c03_year",
+       "operator": "exists",
+       "answerBoolean": false
+      }
+     ],
+     "enableBehavior": "all",
+     "item": [
+      {
+       "linkId": "mcde_c22_help",
+       "text": "Answer only if you do not know the month and year.",
+       "type": "display"
+      }
+     ]
+    },
+    {
      "linkId": "mcde_k01",
      "text": "Menopause stage by STRAW+10 bleeding criteria",
      "type": "choice",
      "extension": [
       {
        "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
-       "valueString": "1.0.0"
+       "valueString": "2.0.0"
       },
       {
        "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
@@ -1778,7 +1839,7 @@
      "extension": [
       {
        "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
-       "valueString": "1.0.0"
+       "valueString": "2.0.0"
       },
       {
        "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
@@ -1850,6 +1911,13 @@
         "code": "9",
         "display": "Periods stopped for another or unknown reason"
        }
+      },
+      {
+       "valueCoding": {
+        "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k01a",
+        "code": "10",
+        "display": "Periods changed or stopped before age 40"
+       }
       }
      ]
     },
@@ -1867,11 +1935,11 @@
      "extension": [
       {
        "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
-       "valueString": "1.0.0"
+       "valueString": "2.0.0"
       },
       {
        "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
-       "valueMarkdown": "Whether the person's menopause was natural or surgical (both ovaries removed), whether periods stopped after chemotherapy or radiation (which may be temporary), or whether the type cannot be determined or menopause has not yet happened. Worked out from the answers."
+       "valueMarkdown": "Whether the person's menopause was natural or surgical (both ovaries removed), whether periods stopped after chemotherapy or radiation (counted as menopause by convention after 24 months), or whether the type cannot be determined or menopause has not yet happened. Worked out from the answers."
       }
      ],
      "readOnly": true,
@@ -1910,6 +1978,13 @@
         "code": "5",
         "display": "Not yet reached"
        }
+      },
+      {
+       "valueCoding": {
+        "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-k02",
+        "code": "6",
+        "display": "After chemotherapy or radiation, by convention"
+       }
       }
      ]
     },
@@ -1932,11 +2007,11 @@
      "extension": [
       {
        "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
-       "valueString": "1.0.0"
+       "valueString": "2.0.0"
       },
       {
        "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
-       "valueMarkdown": "The person's age at menopause in whole years: age at the final menstrual period for natural menopause, or age when both ovaries were removed for surgical menopause. Empty for other types. Worked out from the answers."
+       "valueMarkdown": "The person's age at menopause in whole years: age at the final menstrual period for natural menopause (before age 40 too) or, from age 40, when no cause was named; age at the last period after chemotherapy or radiation once the 24-month convention is met; or age when both ovaries were removed for surgical menopause. Empty otherwise. Worked out from the answers."
       },
       {
        "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
@@ -1949,7 +2024,7 @@
        "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-calculatedExpression",
        "valueExpression": {
         "language": "text/fhirpath",
-        "expression": "iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '2', %resource.repeat(item).where(linkId='mcde_c08a').answer.value, iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '1', ((%resource.repeat(item).where(linkId='mcde_c03_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c03_month').answer.value) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12, {}))"
+        "expression": "iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '2', %resource.repeat(item).where(linkId='mcde_c08a').answer.value, iif((%resource.repeat(item).where(linkId='mcde_k02').answer.value.code in ('1' | '6') or (%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '4' and %resource.repeat(item).where(linkId='mcde_k01').answer.value.code in ('4' | '5' | '6' | '7' | '8'))), iif(%resource.repeat(item).where(linkId='mcde_c03_year').answer.value.exists(), ((%resource.repeat(item).where(linkId='mcde_c03_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c03_month').answer.value) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12, %resource.repeat(item).where(linkId='mcde_c22').answer.value), {}))"
        }
       }
      ],
@@ -1962,11 +2037,11 @@
      "extension": [
       {
        "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
-       "valueString": "1.0.0"
+       "valueString": "2.0.0"
       },
       {
        "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
-       "valueMarkdown": "Whole years from menopause (the final menstrual period for natural menopause, or removal of both ovaries for surgical menopause) to the visit. Worked out from the answers."
+       "valueMarkdown": "Whole years from menopause (the final menstrual period, or the last period after chemotherapy or radiation once the 24-month convention is met, or removal of both ovaries for surgical menopause) to the visit. With no period in 12 months, a last period 11 calendar months back counts as 1 year. Worked out from the answers."
       },
       {
        "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
@@ -1979,7 +2054,7 @@
        "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-calculatedExpression",
        "valueExpression": {
         "language": "text/fhirpath",
-        "expression": "iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '2', iif((((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12) - %resource.repeat(item).where(linkId='mcde_c08a').answer.value < 0, 0, (((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12) - %resource.repeat(item).where(linkId='mcde_c08a').answer.value), iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '1', ((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c03_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c03_month').answer.value)) div 12, {}))"
+        "expression": "iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '2', iif((((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12) - %resource.repeat(item).where(linkId='mcde_c08a').answer.value < 0, 0, (((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12) - %resource.repeat(item).where(linkId='mcde_c08a').answer.value), iif((%resource.repeat(item).where(linkId='mcde_k02').answer.value.code in ('1' | '6') or (%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '4' and %resource.repeat(item).where(linkId='mcde_k01').answer.value.code in ('4' | '5' | '6' | '7' | '8'))), iif(iif(%resource.repeat(item).where(linkId='mcde_c03_year').answer.value.exists(), (today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c03_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c03_month').answer.value), ((((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12) - %resource.repeat(item).where(linkId='mcde_c22').answer.value) * 12) < 12, 1, iif(%resource.repeat(item).where(linkId='mcde_c03_year').answer.value.exists(), (today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c03_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c03_month').answer.value), ((((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12) - %resource.repeat(item).where(linkId='mcde_c22').answer.value) * 12) div 12), {}))"
        }
       }
      ],
@@ -2063,16 +2138,16 @@
     },
     {
      "linkId": "mcde_k07",
-     "text": "Postmenopausal by the Nurses' Health Study age convention, when bleeding cannot show it after a hysterectomy with ovaries kept, or when no reason is given for the end of periods",
+     "text": "Postmenopausal by the Nurses' Health Study age convention, given when bleeding cannot show menopausal status",
      "type": "choice",
      "extension": [
       {
        "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
-       "valueString": "1.0.0"
+       "valueString": "2.0.0"
       },
       {
        "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
-       "valueMarkdown": "Whether the person counts as postmenopausal by the Nurses' Health Study age convention (age 56 or older, or 54 or older if smoking now), given only when bleeding cannot show menopause: after a hysterectomy with the ovaries kept, or when periods stopped for another or unknown reason."
+       "valueMarkdown": "Whether the person counts as postmenopausal by an age convention (age 56 or older, or 54 or older if smoking now), given whenever menopausal status is not known from bleeding: when the stage cannot be determined from bleeding, or periods stopped and no reason was given."
       }
      ],
      "readOnly": true,
