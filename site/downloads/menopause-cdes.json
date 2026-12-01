@@ -1,6 +1,6 @@
 {
  "name": "Open menopause data elements",
- "version": "0.6.0",
+ "version": "0.6.1",
  "license": "Data and text CC BY 4.0; code Apache-2.0; LOINC, SNOMED CT and UMLS under their own terms (LICENSES/THIRD-PARTY.md)",
  "rfi": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-111.html",
  "element_version_rule": "Each element has its own MAJOR.MINOR.PATCH version. MAJOR: what is recorded changes (question meaning, time frame, answer values or their meaning, unit, type or computing method), so data under two versions need a rule to pool. MINOR: earlier data stay valid (an answer added without changing others, a code added, removed or corrected, a branching change). PATCH: wording, help, definitions or links that do not change meaning. Any element change also changes the set's version.",

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.6.1, 2026-12-01
+
+- Check a study says "same answer codes" and "different answer codes", which is what it compares: a variable with the
+  same question but other codes (1 = Yes, 2 = No) gets a proposed recode. The pooled NHANES page, which compares
+  meaning, is unchanged.
+- The cohort table gives the hand check as matched variables found to ask the same question, of those checked (WHI 12
+  of 14, MESA 11 of 12, CARDIA 8 of 9, SWAN 2 of 4), and notes that the matcher was tuned partly on a few variables
+  from each cohort.
+
 ## 0.6.0, 2026-12-01
 
 - New core `mcde-c22`, age at the last period (NHANES RHQ060, public domain), asked only when there was no period in

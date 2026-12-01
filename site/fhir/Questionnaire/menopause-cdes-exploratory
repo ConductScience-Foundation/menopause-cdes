@@ -2,7 +2,7 @@
  "resourceType": "Questionnaire",
  "id": "menopause-cdes-exploratory",
  "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/Questionnaire/menopause-cdes-exploratory",
- "version": "0.6.0",
+ "version": "0.6.1",
  "name": "MenopauseCdesExploratory",
  "title": "Open menopause data elements: exploratory",
  "status": "draft",
