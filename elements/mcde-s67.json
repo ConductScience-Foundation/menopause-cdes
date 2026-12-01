@@ -1,0 +1,39 @@
+{
+  "id": "mcde-s67",
+  "tier": "supplemental",
+  "module": "body-heart-bone",
+  "domain": "outcomes",
+  "label": "10-year cardiovascular disease risk (PREVENT)",
+  "question": "10-year risk of total cardiovascular disease from the PREVENT equations",
+  "type": "decimal",
+  "unit": {
+    "ucum": "%",
+    "label": "%"
+  },
+  "min": 0,
+  "max": 100,
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "note": "Risk from the American Heart Association PREVENT equations, when calculated. Inputs include age, cholesterol, blood pressure, treatment, diabetes, smoking and eGFR."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "37947085",
+      "cite": "Khan SS, Circulation, 2024"
+    }
+  ],
+  "crosswalk": null
+}

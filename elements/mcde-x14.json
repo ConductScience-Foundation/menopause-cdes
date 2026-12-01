@@ -1,0 +1,56 @@
+{
+  "id": "mcde-x14",
+  "tier": "exploratory",
+  "module": "cognition",
+  "domain": "outcomes",
+  "label": "Working memory: n-back accuracy",
+  "question": "Percent correct on a 2-back working memory task",
+  "type": "decimal",
+  "unit": {
+    "ucum": "%",
+    "label": "%"
+  },
+  "min": 0,
+  "max": 100,
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "note": "Task run in ConductCognition (https://conductcognition.com) or another n-back task; record which."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "implementation"
+  ],
+  "rodent": [
+    {
+      "measure": "Spatial and recognition memory",
+      "model": "OVX or VCD females with intact controls",
+      "how": "Water maze, Y maze and novel object recognition",
+      "tool": "Maze Engineers apparatus for each test",
+      "status": "live",
+      "references": [
+        {
+          "pmid": "17406317",
+          "cite": "Vorhees CV, Nat Protoc, 2006"
+        },
+        {
+          "pmid": "30535688",
+          "cite": "Kraeuter AK, Methods Mol Biol, 2019"
+        },
+        {
+          "pmid": "24263092",
+          "cite": "Leger M, Nat Protoc, 2013"
+        }
+      ]
+    }
+  ],
+  "crosswalk": null
+}

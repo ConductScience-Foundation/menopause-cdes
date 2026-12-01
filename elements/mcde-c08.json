@@ -1,0 +1,94 @@
+{
+  "id": "mcde-c08",
+  "tier": "core",
+  "module": "core",
+  "domain": "reproductive-history",
+  "label": "Ovaries removed (none, one, both)",
+  "question": "Have you had one or both of your ovaries removed (either when you had your uterus removed or at another time)?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 0,
+      "label": "No"
+    },
+    {
+      "value": 1,
+      "label": "Yes, one ovary"
+    },
+    {
+      "value": 2,
+      "label": "Yes, both ovaries",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "391083006",
+          "display": "History of bilateral oophorectomy",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    }
+  ],
+  "collect": "each-visit",
+  "codes": [
+    {
+      "system": "SNOMED CT",
+      "code": "83152002",
+      "display": "Oophorectomy",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C0029936",
+      "display": "Oophorectomy",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "note": "Our wording and answers. Since 2007-2008, NHANES asks only whether both ovaries were removed (RHQ305, https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm); answer 2 matches that question."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations"
+  ],
+  "rodent": [
+    {
+      "measure": "Removal of both ovaries (ovariectomy, OVX)",
+      "model": "Surgical ovariectomy in rats or mice",
+      "how": "Surgery date, method and animal recorded as a procedure",
+      "tool": "ConductColony records procedures",
+      "status": "live",
+      "references": [
+        {
+          "pmid": "1773131",
+          "cite": "Kalu DN, Bone Miner, 1991"
+        },
+        {
+          "pmid": "22710371",
+          "cite": "Ström JO, J Vis Exp, 2012"
+        }
+      ]
+    }
+  ],
+  "crosswalk": null
+}

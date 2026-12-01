@@ -1,0 +1,76 @@
+{
+  "id": "mcde-s112",
+  "tier": "supplemental",
+  "module": "background",
+  "domain": "contextual-factors",
+  "label": "Highest grade or year of school",
+  "question": "What is the highest grade or year of school you completed?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Never attended school or only attended kindergarten"
+    },
+    {
+      "value": 2,
+      "label": "Grades 1 through 8 (Elementary)"
+    },
+    {
+      "value": 3,
+      "label": "Grades 9 through 11 (Some high school)"
+    },
+    {
+      "value": 4,
+      "label": "Grade 12 or GED (High school graduate)"
+    },
+    {
+      "value": 5,
+      "label": "College 1 year to 3 years (Some college or technical school)"
+    },
+    {
+      "value": 6,
+      "label": "College 4 years or more (College graduate)"
+    }
+  ],
+  "collect": "once",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "82589-3",
+      "display": "Highest level of education",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C4298598",
+      "display": "Highest level of education",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "verbatim",
+    "name": "BRFSS 2024 Questionnaire, CDC",
+    "item": "CDEM (EDUCA)",
+    "url": "https://www.cdc.gov/brfss/questionnaires/pdf-ques/2024-BRFSS-Questionnaire-508.pdf",
+    "read_on": "2026-11-30",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-11-30"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations"
+  ],
+  "crosswalk": null
+}

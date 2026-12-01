@@ -1,0 +1,65 @@
+{
+  "id": "mcde-s117",
+  "tier": "supplemental",
+  "module": "background",
+  "domain": "contextual-factors",
+  "label": "Deaf or serious difficulty hearing",
+  "question": "Are you deaf or do you have serious difficulty hearing?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Yes"
+    },
+    {
+      "value": 0,
+      "label": "No"
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    }
+  ],
+  "collect": "yearly",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "69856-3",
+      "display": "Are you deaf, or do you have serious difficulty hearing",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C3481911",
+      "display": "Are you deaf, or do you have serious difficulty hearing",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "adapted",
+    "name": "BRFSS 2024 Questionnaire, CDC",
+    "item": "CDIS.01",
+    "url": "https://www.cdc.gov/brfss/questionnaires/pdf-ques/2024-BRFSS-Questionnaire-508.pdf",
+    "read_on": "2026-11-30",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-11-30"
+    },
+    "note": "Phone lead-in sentence dropped. These six BRFSS items are used for disability because the Washington Group site terms ask for prior written consent to reproduce its material."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations"
+  ],
+  "crosswalk": null
+}

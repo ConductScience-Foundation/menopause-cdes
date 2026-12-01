@@ -1,0 +1,41 @@
+{
+  "id": "mcde-s38",
+  "tier": "supplemental",
+  "module": "symptom-instruments",
+  "domain": "symptoms",
+  "label": "MRS",
+  "type": "reference",
+  "collect": "each-visit",
+  "instrument": {
+    "name": "MRS",
+    "full_name": "Menopause Rating Scale",
+    "purpose": "Severity of menopause symptoms in somatic, psychological and urogenital domains",
+    "holder": "ZEG Berlin"
+  },
+  "codes": [],
+  "codes_note": "No LOINC or SNOMED CT code for this instrument was found in UMLS 2026AA.",
+  "source": {
+    "wording": "none",
+    "name": "Named and cited only; items not reproduced",
+    "license": {
+      "status": "free-non-commercial",
+      "terms_url": "https://zeg-berlin.com/solutions/",
+      "quote": "We support academic and research use without licensing. As soon as you plan to commercialize our products or are interested in implementing them in clinical trials, a licensing fee has to be paid to the copyright holder.",
+      "read_on": "2026-11-30"
+    },
+    "url": "https://zeg-berlin.com/solutions/",
+    "note": "Clinical trial use is licensed use under these terms."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "15345062",
+      "cite": "Heinemann K, Health Qual Life Outcomes, 2004"
+    }
+  ],
+  "crosswalk": null
+}

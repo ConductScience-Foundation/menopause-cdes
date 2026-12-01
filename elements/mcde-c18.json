@@ -1,0 +1,116 @@
+{
+  "id": "mcde-c18",
+  "tier": "core",
+  "module": "core",
+  "domain": "outcomes",
+  "label": "Self-rated general health",
+  "question": "Would you say that in general your health is:",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Excellent",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "135816001",
+          "display": "General health excellent",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    },
+    {
+      "value": 2,
+      "label": "Very good"
+    },
+    {
+      "value": 3,
+      "label": "Good",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "135815002",
+          "display": "General health good",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    },
+    {
+      "value": 4,
+      "label": "Fair",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "135817005",
+          "display": "General health fair",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    },
+    {
+      "value": 5,
+      "label": "Poor",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "135818000",
+          "display": "General health poor",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    }
+  ],
+  "collect": "each-visit",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "61577-3",
+      "display": "In general, would you say your health is",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C3698686",
+      "display": "In general, would you say your health is",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "adapted",
+    "name": "BRFSS 2024 Questionnaire, CDC",
+    "item": "CHS.01 (GENHLTH)",
+    "url": "https://www.cdc.gov/brfss/questionnaires/pdf-ques/2024-BRFSS-Questionnaire-508.pdf",
+    "read_on": "2026-11-30",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-11-30"
+    },
+    "note": "Ending dash changed to a colon for self-completion."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "crosswalk": null
+}

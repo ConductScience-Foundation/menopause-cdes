@@ -1,0 +1,59 @@
+{
+  "id": "mcde-s58",
+  "tier": "supplemental",
+  "module": "body-heart-bone",
+  "domain": "outcomes",
+  "label": "LDL cholesterol",
+  "question": "LDL cholesterol in serum or plasma",
+  "type": "decimal",
+  "unit": {
+    "ucum": "mg/dL",
+    "label": "mg/dL"
+  },
+  "min": 0,
+  "max": 2000,
+  "collect": "each-visit",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "13457-7",
+      "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "LOINC",
+      "code": "18262-6",
+      "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C0550264",
+      "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "crosswalk": null
+}

@@ -1,0 +1,145 @@
+{
+  "id": "mcde-c19d",
+  "tier": "core",
+  "module": "core",
+  "domain": "outcomes",
+  "label": "GAD-2 item 2: cannot stop worrying",
+  "question": "Not being able to stop or control worrying",
+  "group": {
+    "id": "gad2",
+    "stem": "Over the last 2 weeks, how often have you been bothered by the following problems?"
+  },
+  "type": "single",
+  "answers": [
+    {
+      "value": 0,
+      "label": "Not at all",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA6568-5",
+          "display": "Not at all",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    },
+    {
+      "value": 1,
+      "label": "Several days",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA6569-3",
+          "display": "Several days",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    },
+    {
+      "value": 2,
+      "label": "More than half the days",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA6570-1",
+          "display": "More than half the days",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    },
+    {
+      "value": 3,
+      "label": "Nearly every day",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA6571-9",
+          "display": "Nearly every day",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    }
+  ],
+  "collect": "each-visit",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "68509-9",
+      "display": "Not able to stop or control worrying in the last 2 weeks",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C3262398",
+      "display": "Not able to stop or control worrying in the last 2 weeks",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "verbatim",
+    "name": "Pfizer PHQ and GAD-7 screeners",
+    "item": "GAD-7 item 2 (GAD-2 item 2)",
+    "url": "https://www.phqscreeners.com/images/sites/g/files/g10060481/f/201412/GAD-7_English.pdf",
+    "read_on": "2026-11-30",
+    "note": "Item text and answers as in the Pfizer form; the same words ConductExperience's scale library holds.",
+    "license": {
+      "status": "free-use-stated",
+      "terms_url": "https://www.phqscreeners.com/select-screener",
+      "quote": "All PHQ, GAD-7 screeners and translations are downloadable from this website and no permission is required to reproduce, translate, display or distribute them.",
+      "read_on": "2026-11-30"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "17339617",
+      "cite": "Kroenke K, Ann Intern Med, 2007"
+    }
+  ],
+  "rodent": [
+    {
+      "measure": "Anxiety-like behavior",
+      "model": "OVX or VCD females with intact controls",
+      "how": "Elevated plus maze, light/dark box and open field, video tracked",
+      "tool": "ConductVision tracks the elevated plus maze, light/dark box and open field",
+      "status": "live",
+      "references": [
+        {
+          "pmid": "17406592",
+          "cite": "Walf AA, Nat Protoc, 2007"
+        },
+        {
+          "pmid": "12600702",
+          "cite": "Bourin M, Eur J Pharmacol, 2003"
+        },
+        {
+          "pmid": "25742564",
+          "cite": "Seibenhener ML, J Vis Exp, 2015"
+        }
+      ]
+    }
+  ],
+  "crosswalk": null
+}

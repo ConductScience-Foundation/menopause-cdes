@@ -1,0 +1,62 @@
+{
+  "id": "mcde-s111",
+  "tier": "supplemental",
+  "module": "background",
+  "domain": "contextual-factors",
+  "label": "Race and ethnicity",
+  "question": "What is your race and/or ethnicity? Select all that apply.",
+  "type": "multiple",
+  "answers": [
+    {
+      "value": 1,
+      "label": "American Indian or Alaska Native"
+    },
+    {
+      "value": 2,
+      "label": "Asian"
+    },
+    {
+      "value": 3,
+      "label": "Black or African American"
+    },
+    {
+      "value": 4,
+      "label": "Hispanic or Latino"
+    },
+    {
+      "value": 5,
+      "label": "Middle Eastern or North African"
+    },
+    {
+      "value": 6,
+      "label": "Native Hawaiian or Pacific Islander"
+    },
+    {
+      "value": 7,
+      "label": "White"
+    }
+  ],
+  "collect": "once",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "verbatim",
+    "name": "OMB Statistical Policy Directive No. 15 (2024), 89 FR 22182",
+    "item": "Minimum categories question",
+    "url": "https://www.federalregister.gov/documents/2024/03/29/2024-06469/revisions-to-ombs-statistical-policy-directive-no-15-standards-for-maintaining-collecting-and",
+    "read_on": "2026-11-30",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-11-30"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations"
+  ],
+  "crosswalk": null
+}

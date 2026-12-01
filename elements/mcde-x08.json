@@ -1,0 +1,50 @@
+{
+  "id": "mcde-x08",
+  "tier": "exploratory",
+  "module": "devices",
+  "domain": "physiological-changes",
+  "label": "Sleep duration (wearable)",
+  "question": "Total sleep time last night, from a wearable",
+  "type": "integer",
+  "unit": {
+    "ucum": "min",
+    "label": "minutes"
+  },
+  "min": 0,
+  "max": 1440,
+  "collect": "daily",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "93832-4",
+      "display": "Sleep duration",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C5203606",
+      "display": "Sleep duration",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "implementation"
+  ],
+  "crosswalk": null
+}

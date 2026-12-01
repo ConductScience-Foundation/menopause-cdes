@@ -1,0 +1,27 @@
+{
+  "id": "mcde-x13",
+  "tier": "exploratory",
+  "module": "devices",
+  "domain": "physiological-changes",
+  "label": "Voice sample",
+  "question": "Recording of you reading a short passage aloud for about 30 seconds",
+  "type": "file",
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "note": "Study chooses the passage and records the device used."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "implementation"
+  ],
+  "crosswalk": null
+}

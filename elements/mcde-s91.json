@@ -1,0 +1,58 @@
+{
+  "id": "mcde-s91",
+  "tier": "supplemental",
+  "module": "breast-cancer-risk",
+  "domain": "breast-cancer-risk",
+  "label": "Tool used for breast cancer risk",
+  "question": "Which tool calculated the risk?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Gail model (Breast Cancer Risk Assessment Tool)"
+    },
+    {
+      "value": 2,
+      "label": "Tyrer-Cuzick (IBIS)"
+    },
+    {
+      "value": 3,
+      "label": "Other"
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    }
+  ],
+  "show_if": {
+    "q": "mcde-s90",
+    "op": "answered"
+  },
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "2593165",
+      "cite": "Gail MH, J Natl Cancer Inst, 1989"
+    },
+    {
+      "pmid": "15057881",
+      "cite": "Tyrer J, Stat Med, 2004"
+    }
+  ],
+  "crosswalk": null
+}

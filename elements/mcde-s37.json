@@ -1,0 +1,46 @@
+{
+  "id": "mcde-s37",
+  "tier": "supplemental",
+  "module": "symptom-instruments",
+  "domain": "patient-reported-outcomes",
+  "label": "MENQOL",
+  "type": "reference",
+  "collect": "each-visit",
+  "instrument": {
+    "name": "MENQOL",
+    "full_name": "Menopause-Specific Quality of Life Questionnaire",
+    "purpose": "Menopause-specific quality of life in vasomotor, psychosocial, physical and sexual domains",
+    "items": "29 items in 4 domains; MENQOL-Intervention adds 3",
+    "holder": "Sunnybrook Health Sciences Centre; distributed by Mapi Research Trust"
+  },
+  "codes": [],
+  "codes_note": "No LOINC or SNOMED CT code for this instrument was found in UMLS 2026AA.",
+  "source": {
+    "wording": "none",
+    "name": "Named and cited only; items not reproduced",
+    "license": {
+      "status": "free-non-commercial",
+      "terms_url": "https://www.mapi-trust.org/news-events/news/menqol-the-menopause-spec",
+      "quote": "for academic researchers with no commercial funding, there is no license fees; 2) for academic researchers with commercial funding, a nominal license fee is requested; and 3) for CROs or pharmaceutical sponsors, a substantial fee is requested.",
+      "read_on": "2026-11-30"
+    },
+    "url": "https://www.mapi-trust.org/news-events/news/menqol-the-menopause-spec",
+    "note": "The same terms cover MENQOL-Intervention."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "8844630",
+      "cite": "Hilditch JR, Maturitas, 1996"
+    },
+    {
+      "pmid": "15734602",
+      "cite": "Lewis JE, Maturitas, 2005"
+    }
+  ],
+  "crosswalk": null
+}

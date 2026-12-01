@@ -1,0 +1,31 @@
+{
+  "id": "mcde-s103",
+  "tier": "supplemental",
+  "module": "lifestyle",
+  "domain": "contextual-factors",
+  "label": "Days with cannabis, past 30 days",
+  "question": "In the past 30 days, on how many days did you use cannabis (marijuana)?",
+  "type": "integer",
+  "unit": {
+    "ucum": "d",
+    "label": "days"
+  },
+  "min": 0,
+  "max": 30,
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "crosswalk": null
+}

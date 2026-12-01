@@ -1,0 +1,47 @@
+{
+  "id": "mcde-s93",
+  "tier": "supplemental",
+  "module": "treatment-detail",
+  "domain": "treatments",
+  "label": "Years of menopausal hormone therapy",
+  "question": "In total, for how many years have you used menopausal hormone therapy?",
+  "help": "Enter 0 if never or less than a year.",
+  "type": "integer",
+  "unit": {
+    "ucum": "a",
+    "label": "years"
+  },
+  "min": 0,
+  "max": 60,
+  "collect": "yearly",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "rodent": [
+    {
+      "measure": "Estradiol replacement dose, route and schedule",
+      "model": "OVX rats or mice given 17-beta-estradiol",
+      "how": "Dose, route (pellet, capsule, injection, drinking water) and dates recorded per animal",
+      "tool": "ConductColony records dosing as procedures",
+      "status": "live",
+      "references": [
+        {
+          "pmid": "22710371",
+          "cite": "Ström JO, J Vis Exp, 2012"
+        }
+      ]
+    }
+  ],
+  "crosswalk": null
+}

@@ -1,0 +1,50 @@
+{
+  "id": "mcde-s77",
+  "tier": "supplemental",
+  "module": "hormone-tests",
+  "domain": "biomarkers",
+  "label": "Sex hormone-binding globulin (SHBG)",
+  "question": "Sex hormone-binding globulin (SHBG) in serum or plasma",
+  "type": "decimal",
+  "unit": {
+    "ucum": "nmol/L",
+    "label": "nmol/L"
+  },
+  "min": 0,
+  "max": 500,
+  "collect": "each-visit",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "13967-5",
+      "display": "Sex hormone binding globulin [Moles/volume] in Serum or Plasma",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C0797155",
+      "display": "Sex hormone binding globulin [Moles/volume] in Serum or Plasma",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "crosswalk": null
+}

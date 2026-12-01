@@ -1,0 +1,57 @@
+{
+  "id": "mcde-s09",
+  "tier": "supplemental",
+  "module": "reproductive-history",
+  "domain": "reproductive-history",
+  "label": "Told had endometriosis",
+  "question": "Has a doctor or other health professional ever told you that you had endometriosis?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Yes"
+    },
+    {
+      "value": 0,
+      "label": "No"
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    }
+  ],
+  "collect": "once",
+  "codes": [
+    {
+      "system": "SNOMED CT",
+      "code": "129103003",
+      "display": "Endometriosis (clinical)",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C0014175",
+      "display": "Endometriosis (clinical)",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "crosswalk": null
+}

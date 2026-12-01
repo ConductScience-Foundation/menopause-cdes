@@ -1,0 +1,68 @@
+{
+  "id": "mcde-s84",
+  "tier": "supplemental",
+  "module": "breast-cancer-risk",
+  "domain": "breast-cancer-risk",
+  "label": "Biopsy showed atypical hyperplasia",
+  "question": "Did any breast biopsy show atypical hyperplasia?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Yes"
+    },
+    {
+      "value": 0,
+      "label": "No"
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    }
+  ],
+  "show_if": {
+    "q": "mcde-s82",
+    "op": "=",
+    "value": 1
+  },
+  "collect": "once",
+  "codes": [
+    {
+      "system": "SNOMED CT",
+      "code": "369462000",
+      "display": "Atypical hyperplasia of breast",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C1297929",
+      "display": "Atypical hyperplasia of breast",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "references": [
+    {
+      "pmid": "2593165",
+      "cite": "Gail MH, J Natl Cancer Inst, 1989"
+    }
+  ],
+  "crosswalk": null
+}

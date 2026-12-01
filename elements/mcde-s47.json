@@ -1,0 +1,55 @@
+{
+  "id": "mcde-s47",
+  "tier": "supplemental",
+  "module": "mental-health",
+  "domain": "outcomes",
+  "label": "Days of poor mental health, past 30 days",
+  "question": "Now thinking about your mental health, which includes stress, depression, and problems with emotions, for how many days during the past 30 days was your mental health not good?",
+  "type": "integer",
+  "unit": {
+    "ucum": "d",
+    "label": "days"
+  },
+  "min": 0,
+  "max": 30,
+  "collect": "each-visit",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "66578-6",
+      "display": "Now thinking about your mental health, which includes stress, depression, and problems with emotions, for how many days during the past 30 days was your mental health not good [HRQOL]",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C3259498",
+      "display": "Now thinking about your mental health, which includes stress, depression, and problems with emotions, for how many days during the past 30 days was your mental health not good [HRQOL]",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "verbatim",
+    "name": "BRFSS 2024 Questionnaire, CDC",
+    "item": "CHD.02 (MENTHLTH)",
+    "url": "https://www.cdc.gov/brfss/questionnaires/pdf-ques/2024-BRFSS-Questionnaire-508.pdf",
+    "read_on": "2026-11-30",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-11-30"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "crosswalk": null
+}

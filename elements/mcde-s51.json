@@ -1,0 +1,50 @@
+{
+  "id": "mcde-s51",
+  "tier": "supplemental",
+  "module": "body-heart-bone",
+  "domain": "physiological-changes",
+  "label": "Waist circumference",
+  "question": "Waist circumference",
+  "type": "decimal",
+  "unit": {
+    "ucum": "cm",
+    "label": "cm"
+  },
+  "min": 40,
+  "max": 250,
+  "collect": "each-visit",
+  "codes": [
+    {
+      "system": "SNOMED CT",
+      "code": "276361009",
+      "display": "Waist circumference",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C0455829",
+      "display": "Waist circumference",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "crosswalk": null
+}

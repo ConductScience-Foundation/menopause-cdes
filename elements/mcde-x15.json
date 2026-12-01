@@ -1,0 +1,33 @@
+{
+  "id": "mcde-x15",
+  "tier": "exploratory",
+  "module": "cognition",
+  "domain": "outcomes",
+  "label": "Processing speed: simple reaction time",
+  "question": "Median simple reaction time",
+  "type": "decimal",
+  "unit": {
+    "ucum": "ms",
+    "label": "ms"
+  },
+  "min": 100,
+  "max": 2000,
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "note": "Task run in ConductCognition or another simple reaction time task; record which."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "implementation"
+  ],
+  "crosswalk": null
+}

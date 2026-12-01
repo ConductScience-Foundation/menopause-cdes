@@ -1,0 +1,49 @@
+{
+  "id": "mcde-s102",
+  "tier": "supplemental",
+  "module": "lifestyle",
+  "domain": "contextual-factors",
+  "label": "Days with alcohol, past 30 days",
+  "question": "In the past 30 days, on how many days did you have at least one drink of alcohol?",
+  "type": "integer",
+  "unit": {
+    "ucum": "d",
+    "label": "days"
+  },
+  "min": 0,
+  "max": 30,
+  "collect": "each-visit",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "63597-9",
+      "display": "During the past 30 days, on how many days did you drink one or more drinks of an alcoholic beverage [PhenX]",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C3171819",
+      "display": "During the past 30 days, on how many days did you drink one or more drinks of an alcoholic beverage [PhenX]",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "crosswalk": null
+}

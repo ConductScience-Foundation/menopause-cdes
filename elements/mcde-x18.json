@@ -1,0 +1,51 @@
+{
+  "id": "mcde-x18",
+  "tier": "exploratory",
+  "module": "emerging-biomarkers",
+  "domain": "biomarkers",
+  "label": "Time in range 70 to 180 mg/dL (continuous glucose monitor)",
+  "question": "Percent of time with glucose from 70 to 180 mg/dL",
+  "type": "decimal",
+  "unit": {
+    "ucum": "%",
+    "label": "%"
+  },
+  "min": 0,
+  "max": 100,
+  "collect": "each-visit",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "97510-2",
+      "display": "Glucose measurements in range out of Total glucose measurements during reporting period",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C5452326",
+      "display": "Glucose measurements in range out of Total glucose measurements during reporting period",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "implementation"
+  ],
+  "crosswalk": null
+}

@@ -1,0 +1,84 @@
+{
+  "id": "mcde-c16",
+  "tier": "core",
+  "module": "core",
+  "domain": "symptoms",
+  "label": "Bother from pain with sexual activity",
+  "question": "In the past 2 weeks, how much has pain during sexual activity bothered you?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 0,
+      "label": "Not at all"
+    },
+    {
+      "value": 1,
+      "label": "A little bit"
+    },
+    {
+      "value": 2,
+      "label": "Somewhat"
+    },
+    {
+      "value": 3,
+      "label": "Quite a bit"
+    },
+    {
+      "value": 4,
+      "label": "Very much"
+    },
+    {
+      "value": 98,
+      "label": "I have not been sexually active in the past 2 weeks"
+    },
+    {
+      "value": 97,
+      "label": "Prefer not to answer"
+    }
+  ],
+  "collect": "each-visit",
+  "codes": [
+    {
+      "system": "SNOMED CT",
+      "code": "71315007",
+      "display": "Dyspareunia",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C1384606",
+      "display": "Dyspareunia",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "25160739",
+      "cite": "Portman DJ, Menopause, 2014"
+    },
+    {
+      "pmid": "38743907",
+      "cite": "Paramanandam VS, Menopause, 2024"
+    }
+  ],
+  "crosswalk": null
+}

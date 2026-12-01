@@ -1,0 +1,11 @@
+{
+  "name": "menopause-cdes",
+  "private": true,
+  "type": "module",
+  "description": "Open menopause common data elements: tests and page checks. No dependencies.",
+  "license": "Apache-2.0",
+  "scripts": {
+    "test": "node --test scripts/test/",
+    "check:pages": "node scripts/check_pages.mjs"
+  }
+}

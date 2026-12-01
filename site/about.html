@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | Open Menopause Data Elements</title>
+<meta name="description" content="What the open menopause data elements are, how they are licensed, how to contribute, and their limits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-brand" href="index.html">Open Menopause Data Elements</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="browse.html">Browse</a>
+      <a href="calculator.html">Calculator</a>
+      <a href="evidence/">Evidence</a>
+      <a href="reach/">Reach</a>
+      <a href="downloads.html">Downloads</a>
+      <a href="about.html" aria-current="page">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page">
+<h1>About</h1>
+<p class="lede">An open first draft of menopause common data elements, made by ConductScience in response to NIH
+  Request for Information <a href="https://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-111.html">NOT-OD-26-111</a>.</p>
+
+<div class="note"><p>This is a draft for review. It is not medical advice and not for clinical use. The new questions
+  written here have not been tested with participants.</p></div>
+
+<h2>How the elements are made</h2>
+<ul>
+  <li>Wording comes from US government surveys (NHANES, NHIS, BRFSS), which are in the public domain, from sources that
+    state free use (PhenX, PHQ-2 and GAD-2), or is written for this project. Each element says which, and links to
+    the terms it relied on.</li>
+  <li>Licensed questionnaires, such as MENQOL, the Menopause Rating Scale and the FSFI, are named and cited with their
+    license status. Their items are not reproduced.</li>
+  <li>Every LOINC, SNOMED CT and UMLS code was looked up in UMLS 2026AA before it was added, and the date is recorded.
+    Elements with no fitting code say so.</li>
+  <li>Every paper is cited by a PubMed ID that was checked against PubMed.</li>
+</ul>
+
+<h2>License</h2>
+<p>Data and text: Creative Commons Attribution 4.0. Code: Apache License 2.0. LOINC, SNOMED CT and UMLS content
+  remains under its own terms; see
+  <a href="https://github.com/ConductScience-Foundation/menopause-cdes/blob/main/LICENSES/THIRD-PARTY.md">LICENSES/THIRD-PARTY.md</a>. The site uses the Inter font
+  under the SIL Open Font License.</p>
+
+<h2>Contribute</h2>
+<p>Suggest an element, a change to wording or answers, a code, or a public study to add to the evidence by
+  <a href="https://github.com/ConductScience-Foundation/menopause-cdes/issues">opening an issue</a>. Changes to an element are made in its file in
+  <code>elements/</code>; <code>scripts/check.py</code> runs every check.</p>
+
+<h2>Version</h2>
+<p>This is version <span data-version>0.0.0</span>. Each release is listed in the
+  <a href="https://github.com/ConductScience-Foundation/menopause-cdes/blob/main/CHANGELOG.md">changelog</a>.</p>
+</main>
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p>Version <span data-version>0.0.0</span>. Draft for review, not for clinical use.</p>
+    <p>Data and text CC BY 4.0, code Apache 2.0. LOINC, SNOMED CT and UMLS content stays under its own terms.</p>
+    <p><a href="about.html">About and license</a> &middot; <a href="https://github.com/ConductScience-Foundation/menopause-cdes">Source on GitHub</a></p>
+  </div>
+</footer>
+<script type="module" src="js/site.js"></script>
+</body>
+</html>

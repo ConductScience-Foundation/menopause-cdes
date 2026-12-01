@@ -1,0 +1,37 @@
+{
+  "id": "mcde-c07a",
+  "tier": "core",
+  "module": "core",
+  "domain": "reproductive-history",
+  "label": "Age when uterus removed",
+  "question": "How old were you when your uterus was removed?",
+  "type": "integer",
+  "unit": {
+    "ucum": "a",
+    "label": "years"
+  },
+  "min": 10,
+  "max": 90,
+  "show_if": {
+    "q": "mcde-c07",
+    "op": "=",
+    "value": 1
+  },
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "UMLS 2026AA has LOINC codes for the date of a hysterectomy but none for age at hysterectomy.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "populations"
+  ],
+  "crosswalk": null
+}

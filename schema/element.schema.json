@@ -1,0 +1,261 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://conductscience-foundation.github.io/menopause-cdes/schema/element.schema.json",
+  "title": "Menopause common data element",
+  "description": "One data element: a question with its allowed answers, codes, tier, how often to collect it, where its wording comes from and which parts of NIH RFI NOT-OD-26-111 it answers. Schema version 0.1.0.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "tier", "module", "domain", "label", "type", "collect", "source", "rfi_topics", "codes"],
+  "properties": {
+    "id": {
+      "description": "mcde- plus a letter and a number, never reused. c = core question, k = core computed, s = supplemental, x = exploratory. A trailing letter marks a follow-up that belongs with the element before it.",
+      "type": "string",
+      "pattern": "^mcde-[cksx][0-9]{2,3}[a-z]?$"
+    },
+    "tier": { "enum": ["core", "supplemental", "exploratory"] },
+    "module": {
+      "description": "The group the element is collected with. Each module is one REDCap instrument and one FHIR Questionnaire group.",
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$"
+    },
+    "domain": {
+      "description": "One of the RFI's priority domains.",
+      "enum": [
+        "menstrual-history",
+        "menopausal-status",
+        "symptoms",
+        "biomarkers",
+        "outcomes",
+        "physiological-changes",
+        "patient-reported-outcomes",
+        "treatments",
+        "reproductive-history",
+        "breast-cancer-risk",
+        "contextual-factors"
+      ]
+    },
+    "label": { "type": "string", "minLength": 3, "maxLength": 90 },
+    "question": { "type": "string", "minLength": 3 },
+    "help": { "type": "string" },
+    "group": {
+      "description": "Items asked under one shared instruction, such as the two PHQ-2 items.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "stem"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+        "stem": { "type": "string" }
+      }
+    },
+    "type": {
+      "enum": ["single", "multiple", "integer", "decimal", "date-month", "text", "file", "computed", "reference"],
+      "description": "reference: a licensed or separately documented instrument, named and cited, with no question or answers here."
+    },
+    "result": {
+      "description": "For computed elements: the kind of value the calculation gives.",
+      "enum": ["single", "multiple", "integer", "decimal"]
+    },
+    "unit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ucum", "label"],
+      "properties": {
+        "ucum": { "type": "string" },
+        "label": { "type": "string" }
+      }
+    },
+    "min": { "type": "number" },
+    "max": { "type": "number" },
+    "answers": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["value", "label"],
+        "properties": {
+          "value": { "type": "integer", "minimum": 0, "maximum": 999 },
+          "label": { "type": "string", "minLength": 1 },
+          "exclusive": { "type": "boolean", "description": "For multiple choice: this answer cannot be combined with others." },
+          "codes": { "type": "array", "items": { "$ref": "#/$defs/code" } }
+        }
+      }
+    },
+    "codes": {
+      "description": "Element-level codes. Empty only when codes_note says why.",
+      "type": "array",
+      "items": { "$ref": "#/$defs/code" }
+    },
+    "codes_note": { "type": "string" },
+    "show_if": { "$ref": "#/$defs/show_if" },
+    "computed": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["from", "method"],
+      "properties": {
+        "from": { "type": "array", "items": { "type": "string", "pattern": "^mcde-[cksx][0-9]{2,3}[a-z]?$" }, "minItems": 1 },
+        "method": { "type": "string" },
+        "redcap_calc": { "type": "string", "description": "A REDCap calculation, when the method is a plain sum." }
+      }
+    },
+    "collect": { "enum": ["once", "each-visit", "yearly", "daily"] },
+    "instrument": {
+      "description": "For reference elements.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "full_name", "purpose"],
+      "properties": {
+        "name": { "type": "string" },
+        "full_name": { "type": "string" },
+        "purpose": { "type": "string" },
+        "items": { "type": "string" },
+        "recall": { "type": "string" },
+        "holder": { "type": "string" }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["wording", "name", "license"],
+      "properties": {
+        "wording": {
+          "enum": ["verbatim", "adapted", "ours", "none"],
+          "description": "verbatim: words as published; adapted: published wording with small changes listed in note; ours: written for this project; none: a reference or measured value with no question wording."
+        },
+        "name": { "type": "string" },
+        "item": { "type": "string" },
+        "url": { "type": "string", "pattern": "^https?://" },
+        "note": { "type": "string" },
+        "read_on": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "license": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status"],
+          "properties": {
+            "status": {
+              "enum": [
+                "public-domain",
+                "free-use-stated",
+                "cc-by-4.0",
+                "free-non-commercial",
+                "license-required",
+                "terms-not-found"
+              ]
+            },
+            "terms_url": { "type": "string", "pattern": "^https?://" },
+            "quote": { "type": "string" },
+            "read_on": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
+          }
+        }
+      }
+    },
+    "rfi_topics": {
+      "description": "Which of the RFI's six topics the element answers: 1 priority domains, 2 data tiering, 3 alignment with standards, 4 population considerations, 5 implementation and burden, 6 engagement.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "enum": ["priority-domains", "data-tiering", "standards", "populations", "implementation", "engagement"] }
+    },
+    "references": { "type": "array", "items": { "$ref": "#/$defs/reference" } },
+    "rodent": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["measure", "model", "how", "status", "references"],
+        "properties": {
+          "measure": { "type": "string" },
+          "model": { "type": "string" },
+          "how": { "type": "string" },
+          "tool": { "type": "string" },
+          "status": { "enum": ["live", "future"], "description": "live: a ConductScience tool records or tracks this now; future: none yet." },
+          "references": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/reference" } }
+        }
+      }
+    },
+    "crosswalk": {
+      "description": "Filled by the evidence workstream: how public studies record the same fact.",
+      "type": ["array", "null"]
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "type": { "const": "reference" } } },
+      "then": { "required": ["instrument"], "not": { "anyOf": [{ "required": ["question"] }, { "required": ["answers"] }] } },
+      "else": { "required": ["question"] }
+    },
+    {
+      "if": { "properties": { "type": { "enum": ["single", "multiple"] } } },
+      "then": { "required": ["answers"] }
+    },
+    {
+      "if": { "properties": { "type": { "const": "computed" } } },
+      "then": { "required": ["computed", "result"] }
+    },
+    {
+      "if": { "properties": { "codes": { "maxItems": 0 } } },
+      "then": { "required": ["codes_note"] }
+    }
+  ],
+  "$defs": {
+    "code": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["system", "code", "display", "verified_in"],
+      "properties": {
+        "system": { "enum": ["LOINC", "SNOMED CT", "UMLS"] },
+        "code": { "type": "string", "pattern": "^[A-Za-z0-9-]+$" },
+        "display": { "type": "string" },
+        "verified_in": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["source", "date"],
+          "properties": {
+            "source": { "enum": ["UMLS 2026AA", "loinc.org", "SNOMED CT browser"] },
+            "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
+          }
+        }
+      }
+    },
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["pmid", "cite"],
+      "properties": {
+        "pmid": { "type": "string", "pattern": "^[0-9]{1,9}$" },
+        "cite": { "type": "string", "description": "First author, journal and year as PubMed gives them, checked by scripts/check_pmids.py." }
+      }
+    },
+    "condition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["q", "op"],
+      "properties": {
+        "q": { "type": "string", "pattern": "^mcde-[cksx][0-9]{2,3}[a-z]?$" },
+        "op": { "enum": ["=", ">=", "<=", ">", "<", "answered"], "description": "On a multiple-choice question, = means the answer includes value." },
+        "value": { "type": "integer" }
+      },
+      "if": { "properties": { "op": { "const": "answered" } } },
+      "then": { "not": { "required": ["value"] } },
+      "else": { "required": ["value"] }
+    },
+    "show_if": {
+      "description": "One condition, or one level of any/all. Every export reads this same form.",
+      "oneOf": [
+        { "$ref": "#/$defs/condition" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["any"],
+          "properties": { "any": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/condition" } } }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["all"],
+          "properties": { "all": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/condition" } } }
+        }
+      ]
+    }
+  }
+}

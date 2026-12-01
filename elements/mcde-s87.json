@@ -1,0 +1,63 @@
+{
+  "id": "mcde-s87",
+  "tier": "supplemental",
+  "module": "breast-cancer-risk",
+  "domain": "breast-cancer-risk",
+  "label": "Family history of ovarian cancer",
+  "question": "Has your mother, a sister or a daughter had ovarian cancer?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Yes"
+    },
+    {
+      "value": 0,
+      "label": "No"
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    }
+  ],
+  "collect": "yearly",
+  "codes": [
+    {
+      "system": "SNOMED CT",
+      "code": "2301000119106",
+      "display": "Family history of malignant neoplasm of ovary in first degree relative",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C4509832",
+      "display": "Family history of malignant neoplasm of ovary in first degree relative",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "references": [
+    {
+      "pmid": "15057881",
+      "cite": "Tyrer J, Stat Med, 2004"
+    }
+  ],
+  "crosswalk": null
+}

@@ -1,0 +1,47 @@
+{
+  "id": "mcde-s35",
+  "tier": "supplemental",
+  "module": "symptom-detail",
+  "domain": "patient-reported-outcomes",
+  "label": "Interference with work, home life or relationships",
+  "question": "In the past 2 weeks, how much have menopause symptoms got in the way of your work, home life or relationships?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 0,
+      "label": "Not at all"
+    },
+    {
+      "value": 1,
+      "label": "A little bit"
+    },
+    {
+      "value": 2,
+      "label": "Somewhat"
+    },
+    {
+      "value": 3,
+      "label": "Quite a bit"
+    },
+    {
+      "value": 4,
+      "label": "Very much"
+    }
+  ],
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "crosswalk": null
+}

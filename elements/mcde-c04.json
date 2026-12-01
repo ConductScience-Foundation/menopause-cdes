@@ -1,0 +1,74 @@
+{
+  "id": "mcde-c04",
+  "tier": "core",
+  "module": "core",
+  "domain": "menstrual-history",
+  "label": "Cycle length changed by 7 days or more",
+  "question": "In the past 12 months, has the time from the start of one period to the start of the next changed by 7 days or more, more than once?",
+  "help": "For example, a 28-day cycle followed by a 36-day cycle, and then another change like it.",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Yes"
+    },
+    {
+      "value": 0,
+      "label": "No"
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    }
+  ],
+  "show_if": {
+    "q": "mcde-c02",
+    "op": "=",
+    "value": 1
+  },
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "No LOINC or SNOMED CT code for a change of 7 days or more in cycle length was found in UMLS 2026AA.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "22343510",
+      "cite": "Harlow SD, Menopause, 2012"
+    }
+  ],
+  "rodent": [
+    {
+      "measure": "Estrous cycle stage and regularity",
+      "model": "Intact females; VCD (4-vinylcyclohexene diepoxide) model for the transition to ovarian failure",
+      "how": "Daily vaginal cytology (lavage or smear, stained and staged)",
+      "status": "future",
+      "references": [
+        {
+          "pmid": "22514749",
+          "cite": "Byers SL, PLoS One, 2012"
+        },
+        {
+          "pmid": "25739587",
+          "cite": "Cora MC, Toxicol Pathol, 2015"
+        },
+        {
+          "pmid": "27252160",
+          "cite": "Brooks HL, Physiology (Bethesda), 2016"
+        }
+      ]
+    }
+  ],
+  "crosswalk": null
+}

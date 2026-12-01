@@ -1,0 +1,51 @@
+{
+  "id": "mcde-s17",
+  "tier": "supplemental",
+  "module": "menstrual-detail",
+  "domain": "menstrual-history",
+  "label": "Usual menstrual flow",
+  "question": "In the past 12 months, how would you describe your usual menstrual flow?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Light"
+    },
+    {
+      "value": 2,
+      "label": "Moderate"
+    },
+    {
+      "value": 3,
+      "label": "Heavy"
+    },
+    {
+      "value": 4,
+      "label": "Very heavy, for example soaking a pad or tampon every hour or passing large clots"
+    },
+    {
+      "value": 0,
+      "label": "No periods in the past 12 months"
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    }
+  ],
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "No LOINC or SNOMED CT code for usual menstrual flow amount was found in UMLS 2026AA.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "crosswalk": null
+}

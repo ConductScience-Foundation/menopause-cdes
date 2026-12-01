@@ -1,0 +1,50 @@
+{
+  "id": "mcde-s52",
+  "tier": "supplemental",
+  "module": "body-heart-bone",
+  "domain": "outcomes",
+  "label": "Systolic blood pressure",
+  "question": "Systolic blood pressure",
+  "type": "integer",
+  "unit": {
+    "ucum": "mm[Hg]",
+    "label": "mmHg"
+  },
+  "min": 60,
+  "max": 260,
+  "collect": "each-visit",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "8480-6",
+      "display": "Systolic blood pressure",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C0488055",
+      "display": "Systolic blood pressure",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "crosswalk": null
+}

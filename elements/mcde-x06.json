@@ -1,0 +1,40 @@
+{
+  "id": "mcde-x06",
+  "tier": "exploratory",
+  "module": "daily-check-in",
+  "domain": "menstrual-history",
+  "label": "Bleeding today",
+  "question": "Did you have any vaginal bleeding or spotting today?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 0,
+      "label": "No"
+    },
+    {
+      "value": 1,
+      "label": "Spotting"
+    },
+    {
+      "value": 2,
+      "label": "Bleeding"
+    }
+  ],
+  "collect": "daily",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "implementation"
+  ],
+  "crosswalk": null
+}

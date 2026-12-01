@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stage calculator | Open Menopause Data Elements</title>
+<meta name="description" content="Work out a STRAW+10 menopause stage from the core bleeding and surgery questions, or see why bleeding cannot be used.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-brand" href="index.html">Open Menopause Data Elements</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="browse.html">Browse</a>
+      <a href="calculator.html" aria-current="page">Calculator</a>
+      <a href="evidence/">Evidence</a>
+      <a href="reach/">Reach</a>
+      <a href="downloads.html">Downloads</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page">
+<h1>Menopause stage calculator</h1>
+<p class="lede">Answer the core questions to see the STRAW+10 stage they give, or why bleeding cannot be used for
+  staging. It uses the same code that computes elements mcde-k01 to mcde-k04.</p>
+<div class="note"><p>For research and teaching. This is not medical advice and not for clinical use. Nothing you enter
+  leaves this page.</p></div>
+<div class="calc">
+  <form id="calc" novalidate onsubmit="return false"><p class="muted">Loading the questions.</p></form>
+  <section class="card tinted result" aria-labelledby="result-h" aria-live="polite">
+    <h2 id="result-h">Result</h2>
+    <div id="result"><p class="muted">Answer the questions to see a stage.</p></div>
+  </section>
+</div>
+<h2>How the stage is worked out</h2>
+<ul>
+  <li>Bleeding criteria from STRAW+10 (Harlow SD and others, Menopause, 2012;
+    <a href="https://pubmed.ncbi.nlm.nih.gov/22343510/">PubMed 22343510</a>): a persistent change of 7 days or more
+    in cycle length is the early transition (-2); 60 days or more without a period is the late transition (-1).</li>
+  <li>The final period is the last one before 12 months with none. Time since it gives +1b (1 to 2 years), +1c (2 to
+    5 years), and +2 (later). From 5 to 8 years the result is "+1c or +2", because STRAW+10 lets +1c last 3 to 6 years.</li>
+  <li>Removal of both ovaries gives surgical menopause, with no STRAW+10 substage.</li>
+  <li>After a hysterectomy, endometrial ablation, hormonal birth control or IUD, hormone therapy, medicines that stop
+    periods, chemotherapy or radiation, or during pregnancy or breastfeeding, bleeding cannot be used, and the
+    result says which reason applies. STRAW+10 then relies on supportive criteria such as FSH, AMH and antral
+    follicle count, which this calculator does
+    not use.</li>
+</ul>
+<noscript><div class="note"><p>The calculator needs JavaScript.</p></div></noscript>
+</main>
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p>Version <span data-version>0.0.0</span>. Draft for review, not for clinical use.</p>
+    <p>Data and text CC BY 4.0, code Apache 2.0. LOINC, SNOMED CT and UMLS content stays under its own terms.</p>
+    <p><a href="about.html">About and license</a> &middot; <a href="https://github.com/ConductScience-Foundation/menopause-cdes">Source on GitHub</a></p>
+  </div>
+</footer>
+<script type="module" src="js/calculator.js"></script>
+</body>
+</html>

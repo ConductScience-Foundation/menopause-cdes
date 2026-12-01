@@ -1,0 +1,49 @@
+{
+  "id": "mcde-s31",
+  "tier": "supplemental",
+  "module": "symptom-detail",
+  "domain": "symptoms",
+  "label": "Urinary tract infections in past 12 months",
+  "question": "In the past 12 months, how many urinary tract infections (bladder infections) have you had?",
+  "type": "integer",
+  "unit": {
+    "ucum": "{#}",
+    "label": "infections"
+  },
+  "min": 0,
+  "max": 30,
+  "collect": "yearly",
+  "codes": [
+    {
+      "system": "SNOMED CT",
+      "code": "68566005",
+      "display": "Urinary tract infectious disease",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C0042029",
+      "display": "Urinary tract infectious disease",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "crosswalk": null
+}

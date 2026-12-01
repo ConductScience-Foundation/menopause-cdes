@@ -1,0 +1,122 @@
+{
+  "id": "mcde-c19b",
+  "tier": "core",
+  "module": "core",
+  "domain": "outcomes",
+  "label": "PHQ-2 item 2: feeling down",
+  "question": "Feeling down, depressed, or hopeless",
+  "group": {
+    "id": "phq2",
+    "stem": "Over the last 2 weeks, how often have you been bothered by any of the following problems?"
+  },
+  "type": "single",
+  "answers": [
+    {
+      "value": 0,
+      "label": "Not at all",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA6568-5",
+          "display": "Not at all",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    },
+    {
+      "value": 1,
+      "label": "Several days",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA6569-3",
+          "display": "Several days",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    },
+    {
+      "value": 2,
+      "label": "More than half the days",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA6570-1",
+          "display": "More than half the days",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    },
+    {
+      "value": 3,
+      "label": "Nearly every day",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA6571-9",
+          "display": "Nearly every day",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
+    }
+  ],
+  "collect": "each-visit",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "44255-8",
+      "display": "Feeling down, depressed, or hopeless in last 2 weeks",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C1715513",
+      "display": "Feeling down, depressed, or hopeless in last 2 weeks",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "verbatim",
+    "name": "Pfizer PHQ and GAD-7 screeners",
+    "item": "PHQ-9 item 2 (PHQ-2 item 2)",
+    "url": "https://www.phqscreeners.com/images/sites/g/files/g10060481/f/201412/PHQ-9_English.pdf",
+    "read_on": "2026-11-30",
+    "note": "Item text and answers as in the Pfizer form; the same words ConductExperience's scale library holds.",
+    "license": {
+      "status": "free-use-stated",
+      "terms_url": "https://www.phqscreeners.com/select-screener",
+      "quote": "All PHQ, GAD-7 screeners and translations are downloadable from this website and no permission is required to reproduce, translate, display or distribute them.",
+      "read_on": "2026-11-30"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "14583691",
+      "cite": "Kroenke K, Med Care, 2003"
+    }
+  ],
+  "crosswalk": null
+}

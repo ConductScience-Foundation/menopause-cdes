@@ -1,0 +1,72 @@
+{
+  "id": "mcde-s94",
+  "tier": "supplemental",
+  "module": "treatment-detail",
+  "domain": "treatments",
+  "label": "Non-drug approaches for menopause symptoms",
+  "question": "In the past 12 months, have you used any of these to manage menopause symptoms? Choose all that apply.",
+  "type": "multiple",
+  "answers": [
+    {
+      "value": 0,
+      "label": "None of these",
+      "exclusive": true
+    },
+    {
+      "value": 1,
+      "label": "Cognitive behavioral therapy"
+    },
+    {
+      "value": 2,
+      "label": "Clinical hypnosis"
+    },
+    {
+      "value": 3,
+      "label": "An exercise program"
+    },
+    {
+      "value": 4,
+      "label": "A change in diet"
+    },
+    {
+      "value": 5,
+      "label": "A weight loss program"
+    },
+    {
+      "value": 6,
+      "label": "Yoga"
+    },
+    {
+      "value": 7,
+      "label": "Tai chi or qigong"
+    },
+    {
+      "value": 8,
+      "label": "Acupuncture"
+    },
+    {
+      "value": 9,
+      "label": "Meditation or mindfulness"
+    },
+    {
+      "value": 10,
+      "label": "Other"
+    }
+  ],
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "crosswalk": null
+}

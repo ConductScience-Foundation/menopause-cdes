@@ -1,0 +1,42 @@
+{
+  "id": "mcde-s90",
+  "tier": "supplemental",
+  "module": "breast-cancer-risk",
+  "domain": "breast-cancer-risk",
+  "label": "Calculated lifetime breast cancer risk",
+  "question": "Lifetime breast cancer risk, if calculated",
+  "type": "decimal",
+  "unit": {
+    "ucum": "%",
+    "label": "%"
+  },
+  "min": 0,
+  "max": 100,
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "2593165",
+      "cite": "Gail MH, J Natl Cancer Inst, 1989"
+    },
+    {
+      "pmid": "15057881",
+      "cite": "Tyrer J, Stat Med, 2004"
+    }
+  ],
+  "crosswalk": null
+}

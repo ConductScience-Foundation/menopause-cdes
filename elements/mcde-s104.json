@@ -1,0 +1,58 @@
+{
+  "id": "mcde-s104",
+  "tier": "supplemental",
+  "module": "lifestyle",
+  "domain": "contextual-factors",
+  "label": "Social and emotional support",
+  "question": "How often do you get the social and emotional support that you need?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Always"
+    },
+    {
+      "value": 2,
+      "label": "Usually"
+    },
+    {
+      "value": 3,
+      "label": "Sometimes"
+    },
+    {
+      "value": 4,
+      "label": "Rarely"
+    },
+    {
+      "value": 5,
+      "label": "Never"
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    }
+  ],
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "adapted",
+    "name": "BRFSS 2024 Questionnaire, CDC",
+    "item": "Social Determinants and Health Equity module, MSDHE.02",
+    "url": "https://www.cdc.gov/brfss/questionnaires/pdf-ques/2024-BRFSS-Questionnaire-508.pdf",
+    "read_on": "2026-11-30",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-11-30"
+    },
+    "note": "Interviewer tail 'Is that...' dropped."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "crosswalk": null
+}

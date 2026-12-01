@@ -1,0 +1,49 @@
+{
+  "id": "mcde-x21",
+  "tier": "exploratory",
+  "module": "emerging-biomarkers",
+  "domain": "biomarkers",
+  "label": "Microbiome samples collected",
+  "question": "Which microbiome samples were collected at this visit? Choose all that apply.",
+  "type": "multiple",
+  "answers": [
+    {
+      "value": 0,
+      "label": "None",
+      "exclusive": true
+    },
+    {
+      "value": 1,
+      "label": "Stool"
+    },
+    {
+      "value": 2,
+      "label": "Vaginal swab"
+    },
+    {
+      "value": 3,
+      "label": "Oral swab or saliva"
+    },
+    {
+      "value": 4,
+      "label": "Other"
+    }
+  ],
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "implementation"
+  ],
+  "crosswalk": null
+}

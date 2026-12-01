@@ -1,0 +1,64 @@
+{
+  "id": "mcde-s70",
+  "tier": "supplemental",
+  "module": "body-heart-bone",
+  "domain": "physiological-changes",
+  "label": "Bone mineral density, femoral neck T-score",
+  "question": "Femoral neck bone mineral density T-score by DXA",
+  "type": "decimal",
+  "unit": {
+    "ucum": "{T-score}",
+    "label": "T-score"
+  },
+  "min": -6,
+  "max": 6,
+  "collect": "yearly",
+  "codes": [
+    {
+      "system": "SNOMED CT",
+      "code": "440050006",
+      "display": "Femoral neck dual energy X-ray photon absorptiometry scan T score",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C2584873",
+      "display": "Femoral neck dual energy X-ray photon absorptiometry scan T score",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "rodent": [
+    {
+      "measure": "Bone loss after loss of ovarian hormones",
+      "model": "OVX rat",
+      "how": "Bone mineral density by DXA or micro-CT",
+      "status": "future",
+      "references": [
+        {
+          "pmid": "1773131",
+          "cite": "Kalu DN, Bone Miner, 1991"
+        }
+      ]
+    }
+  ],
+  "crosswalk": null
+}

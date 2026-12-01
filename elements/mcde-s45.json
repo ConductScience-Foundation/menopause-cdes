@@ -1,0 +1,62 @@
+{
+  "id": "mcde-s45",
+  "tier": "supplemental",
+  "module": "mental-health",
+  "domain": "outcomes",
+  "label": "PC-PTSD-5",
+  "type": "reference",
+  "collect": "each-visit",
+  "instrument": {
+    "name": "PC-PTSD-5",
+    "full_name": "Primary Care PTSD Screen for DSM-5",
+    "purpose": "Screen for probable PTSD",
+    "items": "5 items after a trauma question",
+    "recall": "past month",
+    "holder": "US Department of Veterans Affairs, National Center for PTSD"
+  },
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "102010-6",
+      "display": "The Primary Care PTSD Screen for DSM-5 [PC-PTSD-5]",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C5832561",
+      "display": "The Primary Care PTSD Screen for DSM-5 [PC-PTSD-5]",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "none",
+    "name": "Named and cited only; items not reproduced",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.ptsd.va.gov/professional/assessment/screens/pc-ptsd.asp",
+      "quote": "This measure was developed by staff at VA's National Center for PTSD and is in the public domain and not copyrighted.",
+      "read_on": "2026-11-30"
+    },
+    "url": "https://www.ptsd.va.gov/professional/assessment/screens/pc-ptsd.asp",
+    "note": "The holder states the screen is intended for use by qualified health professionals and researchers. Items are not reproduced here in this release."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations"
+  ],
+  "references": [
+    {
+      "pmid": "27170304",
+      "cite": "Prins A, J Gen Intern Med, 2016"
+    }
+  ],
+  "crosswalk": null
+}

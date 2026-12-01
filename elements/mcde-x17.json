@@ -1,0 +1,51 @@
+{
+  "id": "mcde-x17",
+  "tier": "exploratory",
+  "module": "emerging-biomarkers",
+  "domain": "biomarkers",
+  "label": "Mean glucose (continuous glucose monitor)",
+  "question": "Mean glucose over the monitoring period, from a continuous glucose monitor",
+  "type": "decimal",
+  "unit": {
+    "ucum": "mg/dL",
+    "label": "mg/dL"
+  },
+  "min": 20,
+  "max": 600,
+  "collect": "each-visit",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "97507-8",
+      "display": "Average glucose [Mass/volume] in Interstitial fluid during Reporting Period",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C5452325",
+      "display": "Average glucose [Mass/volume] in Interstitial fluid during Reporting Period",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "implementation"
+  ],
+  "crosswalk": null
+}

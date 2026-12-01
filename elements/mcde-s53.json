@@ -1,0 +1,50 @@
+{
+  "id": "mcde-s53",
+  "tier": "supplemental",
+  "module": "body-heart-bone",
+  "domain": "outcomes",
+  "label": "Diastolic blood pressure",
+  "question": "Diastolic blood pressure",
+  "type": "integer",
+  "unit": {
+    "ucum": "mm[Hg]",
+    "label": "mmHg"
+  },
+  "min": 30,
+  "max": 160,
+  "collect": "each-visit",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "8462-4",
+      "display": "Diastolic blood pressure",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C0488052",
+      "display": "Diastolic blood pressure",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "crosswalk": null
+}

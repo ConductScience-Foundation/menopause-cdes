@@ -1,0 +1,49 @@
+{
+  "id": "mcde-s18",
+  "tier": "supplemental",
+  "module": "menstrual-detail",
+  "domain": "menstrual-history",
+  "label": "Number of periods in past 12 months",
+  "question": "How many periods have you had in the past 12 months?",
+  "type": "integer",
+  "unit": {
+    "ucum": "{#}",
+    "label": "periods"
+  },
+  "min": 0,
+  "max": 24,
+  "collect": "each-visit",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "92656-8",
+      "display": "Number of menstrual periods per year",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C5144556",
+      "display": "Number of menstrual periods per year",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "crosswalk": null
+}

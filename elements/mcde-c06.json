@@ -1,0 +1,105 @@
+{
+  "id": "mcde-c06",
+  "tier": "core",
+  "module": "core",
+  "domain": "menopausal-status",
+  "label": "Why periods stopped or changed",
+  "question": "What is the reason your periods stopped or changed? Choose all that apply.",
+  "type": "multiple",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Natural: menopause or the change of life"
+    },
+    {
+      "value": 2,
+      "label": "Uterus removed (hysterectomy)"
+    },
+    {
+      "value": 3,
+      "label": "Both ovaries removed"
+    },
+    {
+      "value": 4,
+      "label": "Procedure to remove the lining of the uterus (endometrial ablation)"
+    },
+    {
+      "value": 5,
+      "label": "Chemotherapy or radiation"
+    },
+    {
+      "value": 6,
+      "label": "Medicines that stop periods, for example for endometriosis, fibroids or breast cancer"
+    },
+    {
+      "value": 7,
+      "label": "Hormonal birth control or a hormonal IUD"
+    },
+    {
+      "value": 8,
+      "label": "Menopausal hormone therapy"
+    },
+    {
+      "value": 9,
+      "label": "Pregnancy or breastfeeding"
+    },
+    {
+      "value": 10,
+      "label": "Other"
+    },
+    {
+      "value": 99,
+      "label": "Don't know",
+      "exclusive": true
+    }
+  ],
+  "show_if": {
+    "any": [
+      {
+        "q": "mcde-c02",
+        "op": "=",
+        "value": 0
+      },
+      {
+        "q": "mcde-c04",
+        "op": "=",
+        "value": 1
+      },
+      {
+        "q": "mcde-c05",
+        "op": "=",
+        "value": 1
+      }
+    ]
+  },
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "No code for this list of reasons was found in UMLS 2026AA. LOINC 63891-6 (Cause of menopause) is on mcde-k02.",
+  "source": {
+    "wording": "adapted",
+    "name": "PhenX Toolkit protocol 70501, Ovulation History",
+    "item": "Cause of Menopause",
+    "url": "https://phenxtoolkit.org/protocols/view/70501",
+    "read_on": "2026-11-30",
+    "license": {
+      "status": "free-use-stated",
+      "terms_url": "https://phenxtoolkit.org/protocols/view/70501",
+      "quote": "This protocol is freely available; permission not required for use.",
+      "read_on": "2026-11-30"
+    },
+    "note": "Categories of PhenX 70501 (natural; chemotherapy, medication induced; surgery on reproductive organs; other) and NHANES RHQ_L RHD043 (pregnancy; breast feeding; hysterectomy; menopause/change of life; other), split so each cause that changes bleeding can be told apart."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "populations",
+    "implementation"
+  ],
+  "references": [
+    {
+      "pmid": "22343510",
+      "cite": "Harlow SD, Menopause, 2012"
+    }
+  ],
+  "crosswalk": null
+}

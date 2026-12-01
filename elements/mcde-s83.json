@@ -1,0 +1,42 @@
+{
+  "id": "mcde-s83",
+  "tier": "supplemental",
+  "module": "breast-cancer-risk",
+  "domain": "breast-cancer-risk",
+  "label": "Number of breast biopsies",
+  "question": "How many breast biopsies have you had?",
+  "type": "integer",
+  "unit": {
+    "ucum": "{#}",
+    "label": "biopsies"
+  },
+  "min": 1,
+  "max": 20,
+  "show_if": {
+    "q": "mcde-s82",
+    "op": "=",
+    "value": 1
+  },
+  "collect": "once",
+  "codes": [],
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "references": [
+    {
+      "pmid": "2593165",
+      "cite": "Gail MH, J Natl Cancer Inst, 1989"
+    }
+  ],
+  "crosswalk": null
+}

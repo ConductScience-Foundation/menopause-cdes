@@ -1,0 +1,39 @@
+{
+  "id": "mcde-s14",
+  "tier": "supplemental",
+  "module": "reproductive-history",
+  "domain": "reproductive-history",
+  "label": "Ever used hormonal birth control",
+  "question": "Have you ever used hormonal birth control, such as the pill, patch, ring, shot, implant or hormonal IUD?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Yes"
+    },
+    {
+      "value": 0,
+      "label": "No"
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    }
+  ],
+  "collect": "once",
+  "codes": [],
+  "codes_note": "UMLS 2026AA has LOINC codes for oral contraceptives only, not for all hormonal birth control.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering"
+  ],
+  "crosswalk": null
+}
