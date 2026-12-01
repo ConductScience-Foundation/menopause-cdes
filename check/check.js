@@ -24,12 +24,16 @@ let last = null;
 
 ready.then(([d, , acc]) => {
   document.querySelectorAll("[data-version]").forEach((el) => (el.textContent = d.version));
-  const h = acc.heldout, f = acc.fresh_set, r2 = acc.history.find((r) => r.run === 2);
-  // Run 2 is the large held-out test; run 3 (the current matcher) was scored on a small fresh set.
+  const h = acc.heldout, f = acc.fresh_set, r2 = acc.history.find((r) => r.run === 2), r4 = acc.history.find((r) => r.run === 4);
+  // Run 2 is the large held-out test; run 3 a small fresh set; run 4 whole dictionaries of fresh cohorts, every suggestion counted.
   $("accuracy").textContent = `Tested on data it was not tuned on: ${Math.round(r2.recall * r2.known_matches)} of ` +
-    `${r2.known_matches} known matches found (${pct(r2.recall)}), ${pct(1 - r2.precision)} of suggestions wrong. After a ` +
-    `last tuning round, on ${f.files} new dbGaP data dictionaries from ${new Set(f.studies).size} more studies, it found ` +
-    `${h.found} of ${h.known_matches} known matches with ${h.wrong} wrong, a small set. Details: accuracy.json.`;
+    `${r2.known_matches} known matches found (${pct(r2.recall)}), ${pct(1 - r2.precision)} of suggestions wrong. On ` +
+    `${f.files} new dbGaP data dictionaries from ${new Set(f.studies).size} more studies, it found ${h.found} of ` +
+    `${h.known_matches} known matches with ${h.wrong} wrong, a small set. On the whole data dictionaries of ` +
+    `${r4.cohorts} more cohorts (${r4.variables.toLocaleString("en-US")} variables), ${r4.after.right} of its ` +
+    `${r4.after.suggestions} suggestions were right, ${r4.after.related} on the topic but not the same question and ` +
+    `${r4.after.wrong} wrong, and it found ${r4.after.found} of the ${r4.after.in_key} core elements they record, counted cohort by ` +
+    `cohort. Details: accuracy.json.`;
 }).catch((err) => show(`<div class="note"><p>${esc(err.message)}. Reload the page to try again.</p></div>`));
 
 function show(html) { $("out").innerHTML = html; }
