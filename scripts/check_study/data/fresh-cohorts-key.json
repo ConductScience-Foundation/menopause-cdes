@@ -1,0 +1,2353 @@
+{
+ "about": "Answer key for run 4 of Check a study: whole public dbGaP data dictionaries of four cohorts no earlier tuning or test used as dictionaries. Fixed on 2026-12-01 from the variable descriptions and answer codes, before any version of the matcher was run on these files.",
+ "rule": "Each label says a variable records an element's fact (right: its values can fill the element, with a recode if needed) or is on the element's topic but no recode makes it the element (related). Every other suggestion is wrong. Labels cover every core element and computed core element, plus the six supplemental elements moving into the core (mcde-s16, s17, s48, s49, s50, s130). Variables were found by searching every name and description for each element's words, then read one by one. A variable whose description gives only a code (such as SF-36 items named mh1) is not labelled.",
+ "elements": "core, plus mcde-s16 mcde-s17 mcde-s48 mcde-s49 mcde-s50 mcde-s130",
+ "overlap": "Each cohort has a few variables in the crosswalk's hand-reviewed concepts (menopausal status, age at menopause), which the shipped knowledge learned from; they are taken out of the knowledge when that cohort is scored.",
+ "cohorts": [
+  {
+   "id": "chs",
+   "name": "Cardiovascular Health Study (CHS)",
+   "study": "phs000287.v7.p1",
+   "selection": "Its 5 dictionaries with reproductive history or women's health questions (BASE1, BASEBOTH, YR4, YR5NEW, ESP_HeartGO_CHS_Subject_Phenotypes) and a seeded random sample (mulberry32, seed 20261201) of its other 60: 2 of the 11 with 500 or more variables and 4 of the 49 smaller ones.",
+   "files": [
+    {
+     "file": "phs000287.v7.pht001450.v1.BASE1.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht001450.v1.BASE1.data_dict.xml",
+     "sha256": "3e03773afaa19b5fccbfc7098e080f30f1c1385db4bc54d20fb8cd7eca6aea4b",
+     "variables": 892
+    },
+    {
+     "file": "phs000287.v7.pht001452.v1.BASEBOTH.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht001452.v1.BASEBOTH.data_dict.xml",
+     "sha256": "1dce9cc07ca5efd29594ea7e94f54635a0138c7a18d039734e8bc32c4d4f364c",
+     "variables": 314
+    },
+    {
+     "file": "phs000287.v7.pht001455.v1.CARE_ADIPONECTIN.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht001455.v1.CARE_ADIPONECTIN.data_dict.xml",
+     "sha256": "fde7abbea410eb381f13786d9e4643ed8d345c9b72619cda264a3cdb84c503f7",
+     "variables": 5
+    },
+    {
+     "file": "phs000287.v7.pht001457.v1.CARE_DDDIMER_WEIGHTS_1_10.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht001457.v1.CARE_DDDIMER_WEIGHTS_1_10.data_dict.xml",
+     "sha256": "8e77667800fdec34a9e71198b1d17b6f7172615c70ded716d0c37ae8efdbc7d5",
+     "variables": 5
+    },
+    {
+     "file": "phs000287.v7.pht001475.v1.YR11.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht001475.v1.YR11.data_dict.xml",
+     "sha256": "f1b489d23feb22d046cc0d12cf31984ceee2beee63fda7570a1f097500ce66ba",
+     "variables": 981
+    },
+    {
+     "file": "phs000287.v7.pht001476.v1.YR12ANNUAL.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht001476.v1.YR12ANNUAL.data_dict.xml",
+     "sha256": "01b49195873ef2f267947f2f7cbc45e217275388e45da46f7e49434be024d2e2",
+     "variables": 52
+    },
+    {
+     "file": "phs000287.v7.pht001488.v1.YR3.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht001488.v1.YR3.data_dict.xml",
+     "sha256": "bcba9a490cd1595b6273d1ec00475680fd1b2fbc42f33b6888ba4b017f3b0c82",
+     "variables": 687
+    },
+    {
+     "file": "phs000287.v7.pht001489.v1.YR4.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht001489.v1.YR4.data_dict.xml",
+     "sha256": "b1585b3ae7fdc0b0762de1161667b96f58b059e25ac691ba769550f15e07b799",
+     "variables": 631
+    },
+    {
+     "file": "phs000287.v7.pht001490.v1.YR5NEW.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht001490.v1.YR5NEW.data_dict.xml",
+     "sha256": "c641156267d7ad403fb54ea623b3b2e5e445efdccb4f98b91db0342970dfcdbe",
+     "variables": 1421
+    },
+    {
+     "file": "phs000287.v7.pht002536.v2.ESP_HeartGO_CHS_Subject_Phenotypes.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht002536.v2.ESP_HeartGO_CHS_Subject_Phenotypes.data_dict.xml",
+     "sha256": "d68fe8063392d2d8b99812f9b658e8f96235f44b8b66cf2ef175a9459270b70d",
+     "variables": 113
+    },
+    {
+     "file": "phs000287.v7.pht003218.v2.STAMPEED_CHS_Sample_Attributes.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000287/phs000287.v7.p1/pheno_variable_summaries/phs000287.v7.pht003218.v2.STAMPEED_CHS_Sample_Attributes.data_dict.xml",
+     "sha256": "93b0fa8aeeee9967a7011b60abdfac5580e2f18b8f351e0ce2a756570ac0df40",
+     "variables": 2
+    }
+   ],
+   "labels": [
+    [
+     "*",
+     "MENOPS08",
+     "mcde-k03",
+     "right",
+     "age at menopause"
+    ],
+    [
+     "*",
+     "MENOPS58",
+     "mcde-k03",
+     "right",
+     "age at menopause"
+    ],
+    [
+     "*",
+     "HYSTR08",
+     "mcde-c07",
+     "right",
+     "hysterectomy ever"
+    ],
+    [
+     "*",
+     "HYSTR58",
+     "mcde-c07",
+     "right",
+     "hysterectomy ever"
+    ],
+    [
+     "*",
+     "OVARY08",
+     "mcde-c08",
+     "right",
+     "ovary removed ever"
+    ],
+    [
+     "*",
+     "OVARY58",
+     "mcde-c08",
+     "right",
+     "ovary removed ever"
+    ],
+    [
+     "*",
+     "NOVARY08",
+     "mcde-c08",
+     "right",
+     "number of ovaries removed"
+    ],
+    [
+     "*",
+     "NOVARY58",
+     "mcde-c08",
+     "right",
+     "number of ovaries removed"
+    ],
+    [
+     "*",
+     "PREMAR08",
+     "mcde-c09",
+     "related",
+     "ever taken Premarin or other estrogens, not current use"
+    ],
+    [
+     "*",
+     "ESTROG08",
+     "mcde-c09",
+     "related",
+     "ever taken Premarin or other estrogens, not current use"
+    ],
+    [
+     "*",
+     "ESTRGN06",
+     "mcde-c09",
+     "right",
+     "estrogen, progestin or Premarin on the current medication inventory"
+    ],
+    [
+     "*",
+     "PROGST06",
+     "mcde-c09",
+     "right",
+     "estrogen, progestin or Premarin on the current medication inventory"
+    ],
+    [
+     "*",
+     "PREMAR06",
+     "mcde-c09",
+     "right",
+     "estrogen, progestin or Premarin on the current medication inventory"
+    ],
+    [
+     "pht001452",
+     "MENOPS",
+     "mcde-k03",
+     "right",
+     "age at menopause"
+    ],
+    [
+     "pht001452",
+     "HYSTR",
+     "mcde-c07",
+     "right",
+     "hysterectomy"
+    ],
+    [
+     "pht001452",
+     "SURGER",
+     "mcde-c07a",
+     "right",
+     "age at hysterectomy"
+    ],
+    [
+     "pht001452",
+     "OVARY",
+     "mcde-c08",
+     "right",
+     "ovary removed; number removed"
+    ],
+    [
+     "pht001452",
+     "NOVARY",
+     "mcde-c08",
+     "right",
+     "ovary removed; number removed"
+    ],
+    [
+     "pht001452",
+     "AGEOVA",
+     "mcde-c08a",
+     "right",
+     "age ovary removed"
+    ],
+    [
+     "pht001452",
+     "ESTBL",
+     "mcde-c09",
+     "right",
+     "estrogen use at baseline: never, former, current"
+    ],
+    [
+     "pht001452",
+     "ESTBLNC",
+     "mcde-c09",
+     "right",
+     "estrogen use at baseline: never, former, current"
+    ],
+    [
+     "pht001488",
+     "PREMAR38",
+     "mcde-c09",
+     "right",
+     "takes Premarin for hot flashes; takes estrogens or other female hormones"
+    ],
+    [
+     "pht001488",
+     "ESTROG38",
+     "mcde-c09",
+     "right",
+     "takes Premarin for hot flashes; takes estrogens or other female hormones"
+    ],
+    [
+     "*",
+     "ESTROC39",
+     "mcde-c09",
+     "right",
+     "currently taking estrogen or progestin"
+    ],
+    [
+     "*",
+     "ESTROC58",
+     "mcde-c09",
+     "right",
+     "currently taking estrogen or progestin"
+    ],
+    [
+     "*",
+     "ESTROC59",
+     "mcde-c09",
+     "right",
+     "currently taking estrogen or progestin"
+    ],
+    [
+     "*",
+     "PROGC39",
+     "mcde-c09",
+     "right",
+     "currently taking estrogen or progestin"
+    ],
+    [
+     "*",
+     "PROGC58",
+     "mcde-c09",
+     "right",
+     "currently taking estrogen or progestin"
+    ],
+    [
+     "*",
+     "PROGC59",
+     "mcde-c09",
+     "right",
+     "currently taking estrogen or progestin"
+    ],
+    [
+     "*",
+     "ECDAY39",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECDAY58",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECDAY59",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECMO39",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECMO58",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECYR58",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECHOTF39",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECHOTF58",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECHOTF59",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECSX39",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECSX58",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECSX59",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECOSTE39",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECOSTE58",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECOSTE59",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECCHD39",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECCHD58",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECCHD59",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECOTH39",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECOTH58",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECOTH59",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECOSPC39",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECOSPC58",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ECOSPC59",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "PCDAY39",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "PCDAY58",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "PCDAY59",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "PCMO39",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "PCYR58",
+     "mcde-c09",
+     "related",
+     "days, months, years or reason of current estrogen or progestin use"
+    ],
+    [
+     "*",
+     "ESTROP39",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "ESTROP58",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EPDAY39",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EPDAY58",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EYR39",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EYR58",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EAGE39",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EAGE58",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EPYR58",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EPMO39",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EPMO58",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EPHOTF39",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EPHOTF58",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EPSX39",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EPSX58",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EPOSTE39",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EPOSTE58",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EPCHD39",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EPCHD58",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EPOTH39",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EPOTH58",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EPOSPC39",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EPOSPC58",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "EPOSPC59",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "PROGP39",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "PROGP58",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "PPDAY39",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "PPDAY58",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "PYR39",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "PYR58",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "PAGE39",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "PAGE58",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "PPYR58",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "PPMO39",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "*",
+     "PPMO58",
+     "mcde-c09",
+     "related",
+     "past estrogen or progestin use and its details"
+    ],
+    [
+     "pht002536",
+     "ESP_menopause_status_baseline",
+     "mcde-k01",
+     "right",
+     "menopause status"
+    ],
+    [
+     "pht002536",
+     "ESP_age_at_menopause",
+     "mcde-k03",
+     "right",
+     "age at menopause"
+    ],
+    [
+     "pht002536",
+     "ESP_surgical_menopause",
+     "mcde-k02",
+     "right",
+     "surgical menopause, yes or no"
+    ],
+    [
+     "pht002536",
+     "ESP_hormone_replacement_baseline",
+     "mcde-c09",
+     "right",
+     "current hormone therapy, yes or no"
+    ],
+    [
+     "pht002536",
+     "ESP_bmi_baseline",
+     "mcde-s50",
+     "right",
+     "BMI"
+    ],
+    [
+     "pht002536",
+     "ESP_weight_baseline",
+     "mcde-s49",
+     "right",
+     "weight, kg"
+    ],
+    [
+     "pht002536",
+     "ESP_height_baseline",
+     "mcde-s48",
+     "right",
+     "standing height, cm"
+    ],
+    [
+     "*",
+     "HEALT01",
+     "mcde-c18",
+     "right",
+     "general health, excellent to poor"
+    ],
+    [
+     "pht001475",
+     "HLTH159",
+     "mcde-c18",
+     "right",
+     "health in general, excellent to poor"
+    ],
+    [
+     "pht001476",
+     "GNHLTH32",
+     "mcde-c18",
+     "right",
+     "general health, excellent to poor"
+    ],
+    [
+     "pht001488",
+     "HLTH137",
+     "mcde-c18",
+     "right",
+     "health in general, excellent to poor"
+    ],
+    [
+     "*",
+     "RLHLTH01",
+     "mcde-c18",
+     "related",
+     "health compared with others"
+    ],
+    [
+     "pht001476",
+     "CMHLTH32",
+     "mcde-c18",
+     "related",
+     "health compared with others or with 6 months ago"
+    ],
+    [
+     "pht001476",
+     "CHHLTH32",
+     "mcde-c18",
+     "related",
+     "health compared with others or with 6 months ago"
+    ],
+    [
+     "pht001488",
+     "HLTH237",
+     "mcde-c18",
+     "related",
+     "health compared with others or with 6 months ago"
+    ],
+    [
+     "pht001488",
+     "HLTH337",
+     "mcde-c18",
+     "related",
+     "health compared with others or with 6 months ago"
+    ],
+    [
+     "*",
+     "DEPRES05",
+     "mcde-c19b",
+     "right",
+     "CES-D: felt depressed, past week"
+    ],
+    [
+     "*",
+     "DEPSCR05",
+     "mcde-k05",
+     "related",
+     "CES-D total, not PHQ-2"
+    ],
+    [
+     "*",
+     "DEPRE137",
+     "mcde-c19b",
+     "related",
+     "depression, yes or no"
+    ],
+    [
+     "*",
+     "DEPRE237",
+     "mcde-c19b",
+     "related",
+     "depression, yes or no"
+    ],
+    [
+     "*",
+     "DEPRES37",
+     "mcde-c19b",
+     "related",
+     "depression, yes or no"
+    ],
+    [
+     "*",
+     "DEPRE157",
+     "mcde-c19b",
+     "related",
+     "depression, yes or no"
+    ],
+    [
+     "*",
+     "DEPRE257",
+     "mcde-c19b",
+     "related",
+     "depression, yes or no"
+    ],
+    [
+     "*",
+     "DEPRES57",
+     "mcde-c19b",
+     "related",
+     "depression, yes or no"
+    ],
+    [
+     "*",
+     "ANX137",
+     "mcde-c19c",
+     "related",
+     "anxiety or nervous disorder, yes or no"
+    ],
+    [
+     "*",
+     "ANX237",
+     "mcde-c19c",
+     "related",
+     "anxiety or nervous disorder, yes or no"
+    ],
+    [
+     "*",
+     "ANX157",
+     "mcde-c19c",
+     "related",
+     "anxiety or nervous disorder, yes or no"
+    ],
+    [
+     "*",
+     "ANX257",
+     "mcde-c19c",
+     "related",
+     "anxiety or nervous disorder, yes or no"
+    ],
+    [
+     "*",
+     "NERV01",
+     "mcde-c19c",
+     "related",
+     "anxiety or nervous disorder, yes or no"
+    ],
+    [
+     "*",
+     "SEXUA137",
+     "mcde-c16",
+     "related",
+     "sexual disorder or ability, not pain"
+    ],
+    [
+     "*",
+     "SEXUA237",
+     "mcde-c16",
+     "related",
+     "sexual disorder or ability, not pain"
+    ],
+    [
+     "*",
+     "SEXUA157",
+     "mcde-c16",
+     "related",
+     "sexual disorder or ability, not pain"
+    ],
+    [
+     "*",
+     "SEXUA257",
+     "mcde-c16",
+     "related",
+     "sexual disorder or ability, not pain"
+    ],
+    [
+     "*",
+     "SEXREL59",
+     "mcde-c16",
+     "related",
+     "sexual disorder or ability, not pain"
+    ],
+    [
+     "pht001490",
+     "WKURIN58",
+     "mcde-c17",
+     "related",
+     "wakes at night to urinate, not urgency"
+    ],
+    [
+     "*",
+     "FEET01",
+     "mcde-s48",
+     "right",
+     "height (feet and inches, or standing cm)"
+    ],
+    [
+     "*",
+     "INCHES01",
+     "mcde-s48",
+     "right",
+     "height (feet and inches, or standing cm)"
+    ],
+    [
+     "*",
+     "STHT13",
+     "mcde-s48",
+     "right",
+     "height (feet and inches, or standing cm)"
+    ],
+    [
+     "*",
+     "SITHT13",
+     "mcde-s48",
+     "related",
+     "sitting height"
+    ],
+    [
+     "*",
+     "WEIGHT01",
+     "mcde-s49",
+     "right",
+     "weight"
+    ],
+    [
+     "*",
+     "WEIGHT13",
+     "mcde-s49",
+     "right",
+     "weight"
+    ],
+    [
+     "*",
+     "WEIGHT33",
+     "mcde-s49",
+     "right",
+     "weight"
+    ],
+    [
+     "*",
+     "WGT5008",
+     "mcde-s49",
+     "related",
+     "weight at age 50, as a teenager, or weight change"
+    ],
+    [
+     "*",
+     "WGT50",
+     "mcde-s49",
+     "related",
+     "weight at age 50, as a teenager, or weight change"
+    ],
+    [
+     "*",
+     "WGT5058",
+     "mcde-s49",
+     "related",
+     "weight at age 50, as a teenager, or weight change"
+    ],
+    [
+     "*",
+     "WEIGHT08",
+     "mcde-s49",
+     "related",
+     "weight at age 50, as a teenager, or weight change"
+    ],
+    [
+     "*",
+     "WGTCH",
+     "mcde-s49",
+     "related",
+     "weight at age 50, as a teenager, or weight change"
+    ],
+    [
+     "*",
+     "WEIGHT59",
+     "mcde-s49",
+     "related",
+     "weight at age 50, as a teenager, or weight change"
+    ],
+    [
+     "*",
+     "WEIGHT38",
+     "mcde-s49",
+     "related",
+     "weight at age 50, as a teenager, or weight change"
+    ],
+    [
+     "*",
+     "WEIGHT58",
+     "mcde-s49",
+     "related",
+     "weight at age 50, as a teenager, or weight change"
+    ],
+    [
+     "*",
+     "WGTEEN",
+     "mcde-s49",
+     "related",
+     "weight at age 50, as a teenager, or weight change"
+    ],
+    [
+     "*",
+     "BMI",
+     "mcde-s50",
+     "right",
+     "BMI"
+    ]
+   ]
+  },
+  {
+   "id": "genoa",
+   "name": "Genetic Epidemiology Network of Arteriopathy (GENOA)",
+   "study": "phs001238.v2.p1",
+   "selection": "Every dictionary.",
+   "files": [
+    {
+     "file": "phs001238.v2.pht006028.v2.GENOA_Subject.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006028.v2.GENOA_Subject.data_dict.xml",
+     "sha256": "732f7055a9942a8d357c077a9c482cd1606166bc0dc39c56a547c9aae4028c70",
+     "variables": 2
+    },
+    {
+     "file": "phs001238.v2.pht006029.v2.GENOA_Pedigree.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006029.v2.GENOA_Pedigree.data_dict.xml",
+     "sha256": "0beeceb9d67ec94a10f5fdc421738169f417084933860d3a5bd0784ea51a663b",
+     "variables": 6
+    },
+    {
+     "file": "phs001238.v2.pht006030.v1.GENOA_AfricanAmerican_CKD_Exam.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006030.v1.GENOA_AfricanAmerican_CKD_Exam.data_dict.xml",
+     "sha256": "7c5b6ad2bc10b6abd663ccdac9ec984106be8007310fc02fab8b64c49b03c829",
+     "variables": 25
+    },
+    {
+     "file": "phs001238.v2.pht006031.v1.GENOA_AfricanAmerican_CKD_Labs.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006031.v1.GENOA_AfricanAmerican_CKD_Labs.data_dict.xml",
+     "sha256": "7262226d76b6fc4faada238a6bd872b7cedd983863570162e9505338ed181a14",
+     "variables": 9
+    },
+    {
+     "file": "phs001238.v2.pht006032.v1.GENOA_AfricanAmerican_CKD_Medications.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006032.v1.GENOA_AfricanAmerican_CKD_Medications.data_dict.xml",
+     "sha256": "cd54fedea2fb0384967184c69382b7223fe9e9b125e0687b3b7811b724f768b1",
+     "variables": 5
+    },
+    {
+     "file": "phs001238.v2.pht006033.v1.GENOA_AfricanAmerican_CKD_SubjectHistory.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006033.v1.GENOA_AfricanAmerican_CKD_SubjectHistory.data_dict.xml",
+     "sha256": "f844bae0eb1040519a790b36171bb64c08353ecacd7930558f30119f495e99dc",
+     "variables": 8
+    },
+    {
+     "file": "phs001238.v2.pht006034.v1.GENOA_AfricanAmerican_JacksonCAC_Exam.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006034.v1.GENOA_AfricanAmerican_JacksonCAC_Exam.data_dict.xml",
+     "sha256": "e6c5742b8497f7ed0af6951268ee36634491044250385a126c4b3c9aefb3d13a",
+     "variables": 22
+    },
+    {
+     "file": "phs001238.v2.pht006035.v1.GENOA_AfricanAmerican_JacksonCAC_FamilyHistory.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006035.v1.GENOA_AfricanAmerican_JacksonCAC_FamilyHistory.data_dict.xml",
+     "sha256": "30cf57c1e6fa28e32e5a4e8bda5af5bf4038c77fa61e6da13270878b1b8c2999",
+     "variables": 47
+    },
+    {
+     "file": "phs001238.v2.pht006036.v1.GENOA_AfricanAmerican_JacksonCAC_LabData.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006036.v1.GENOA_AfricanAmerican_JacksonCAC_LabData.data_dict.xml",
+     "sha256": "ae69c3a13db4ca2032c527ddf2476aa276279cae3cded43e4a45f866a20e9bc6",
+     "variables": 13
+    },
+    {
+     "file": "phs001238.v2.pht006037.v1.GENOA_AfricanAmerican_JacksonCAC_Medications.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006037.v1.GENOA_AfricanAmerican_JacksonCAC_Medications.data_dict.xml",
+     "sha256": "b9a74e5f089f95c62cb28f7154f9a0fb6dff5b68698c85741807ab400cee514d",
+     "variables": 9
+    },
+    {
+     "file": "phs001238.v2.pht006038.v1.GENOA_AfricanAmerican_JacksonCAC_SubjectHistory.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006038.v1.GENOA_AfricanAmerican_JacksonCAC_SubjectHistory.data_dict.xml",
+     "sha256": "3bbc559cba4d4a7936390383d75671047abbd7d53a3bc7b2d76f3d7f22c3a039",
+     "variables": 88
+    },
+    {
+     "file": "phs001238.v2.pht006039.v1.GENOA_AfricanAmerican_Phase1_Exam.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006039.v1.GENOA_AfricanAmerican_Phase1_Exam.data_dict.xml",
+     "sha256": "b1e260c472f963d38493d608f9e52961bd53b8f152c9797e16a8cdf9afd2af5b",
+     "variables": 31
+    },
+    {
+     "file": "phs001238.v2.pht006040.v1.GENOA_AfricanAmerican_Phase1_FamilyHistory.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006040.v1.GENOA_AfricanAmerican_Phase1_FamilyHistory.data_dict.xml",
+     "sha256": "90f4d347b80a00da7f91276cc29fed2f1cf939878443691f81fa86788d45b999",
+     "variables": 35
+    },
+    {
+     "file": "phs001238.v2.pht006041.v1.GENOA_AfricanAmerican_Phase1_LabData.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006041.v1.GENOA_AfricanAmerican_Phase1_LabData.data_dict.xml",
+     "sha256": "297c1e557f46314e2c8912a4c8efd8eae7cc0574247eff5f1e5dd8f1de14928b",
+     "variables": 12
+    },
+    {
+     "file": "phs001238.v2.pht006042.v1.GENOA_AfricanAmerican_Phase1_Medications.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006042.v1.GENOA_AfricanAmerican_Phase1_Medications.data_dict.xml",
+     "sha256": "cad66d355b5f0154d80cc4e3896dfb661d4babf981e16ddfbe4da31728a0593d",
+     "variables": 8
+    },
+    {
+     "file": "phs001238.v2.pht006043.v1.GENOA_AfricanAmerican_Phase1_SubjectHistory.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006043.v1.GENOA_AfricanAmerican_Phase1_SubjectHistory.data_dict.xml",
+     "sha256": "b65f6eeedee811c0e786ef42128920c9723fd1ba44781f6129e792cda4ca408f",
+     "variables": 62
+    },
+    {
+     "file": "phs001238.v2.pht006044.v1.GENOA_AfricanAmerican_Phase2_Brain.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006044.v1.GENOA_AfricanAmerican_Phase2_Brain.data_dict.xml",
+     "sha256": "2a781b52c290b094bbf75f848249bb3683efd855ffd089bd3f035200bc8d70f8",
+     "variables": 10
+    },
+    {
+     "file": "phs001238.v2.pht006045.v1.GENOA_AfricanAmerican_Phase2_ECHO.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006045.v1.GENOA_AfricanAmerican_Phase2_ECHO.data_dict.xml",
+     "sha256": "227aa8e95c107b1fff02391cb20a4779d52d706217f863d5a0f88136d25b01b3",
+     "variables": 94
+    },
+    {
+     "file": "phs001238.v2.pht006046.v1.GENOA_AfricanAmerican_Phase2_Exam.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006046.v1.GENOA_AfricanAmerican_Phase2_Exam.data_dict.xml",
+     "sha256": "a15df9601c21d22d23110c4a5e4bceba3f3ca22cb46bed265b708146132a0442",
+     "variables": 35
+    },
+    {
+     "file": "phs001238.v2.pht006047.v1.GENOA_AfricanAmerican_Phase2_FamilyHistory.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006047.v1.GENOA_AfricanAmerican_Phase2_FamilyHistory.data_dict.xml",
+     "sha256": "f14cf0941b0838ec674005c42870b0ae1432be22f3fd6b44c52d547c6ae4aa62",
+     "variables": 47
+    },
+    {
+     "file": "phs001238.v2.pht006048.v1.GENOA_AfricanAmerican_Phase2_LabData.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006048.v1.GENOA_AfricanAmerican_Phase2_LabData.data_dict.xml",
+     "sha256": "b56a56dc62860384d53bbb5873c83433dc237cd4935ec785e143186ed21dde1b",
+     "variables": 18
+    },
+    {
+     "file": "phs001238.v2.pht006049.v1.GENOA_AfricanAmerican_Phase2_Medications.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006049.v1.GENOA_AfricanAmerican_Phase2_Medications.data_dict.xml",
+     "sha256": "c98c83600574844606ee082ace97323cc790f490c4707a2985ff6c5396adb707",
+     "variables": 9
+    },
+    {
+     "file": "phs001238.v2.pht006050.v1.GENOA_AfricanAmerican_Phase2_SubjectHistory.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006050.v1.GENOA_AfricanAmerican_Phase2_SubjectHistory.data_dict.xml",
+     "sha256": "fe60b5f3da103f751abaad03480fe30a3aca051d0b2af2ea2221f45a5715d989",
+     "variables": 100
+    },
+    {
+     "file": "phs001238.v2.pht006648.v2.GENOA_Sample.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006648.v2.GENOA_Sample.data_dict.xml",
+     "sha256": "2294ebc7eb265c221b56a2977594ed67033caacdaea946961a1717a7567eccad",
+     "variables": 3
+    },
+    {
+     "file": "phs001238.v2.pht006649.v1.GENOA_EuropeanAmerican_CKD_Exam.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006649.v1.GENOA_EuropeanAmerican_CKD_Exam.data_dict.xml",
+     "sha256": "d07344384fa1fdafad12bbf819d11ecf86b99bb768453f8f0f33ea78fa5028a9",
+     "variables": 25
+    },
+    {
+     "file": "phs001238.v2.pht006650.v1.GENOA_EuropeanAmerican_CKD_Labs.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006650.v1.GENOA_EuropeanAmerican_CKD_Labs.data_dict.xml",
+     "sha256": "bf0a560e4063cc2e820faf03f4cf4ee46def730007d9c63748573fb031695f32",
+     "variables": 9
+    },
+    {
+     "file": "phs001238.v2.pht006651.v1.GENOA_EuropeanAmerican_CKD_Medications.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006651.v1.GENOA_EuropeanAmerican_CKD_Medications.data_dict.xml",
+     "sha256": "693ff32d1ea82c0f189aba14796f1ebdf89575f23f43ce5e135b5a13e37eca4e",
+     "variables": 5
+    },
+    {
+     "file": "phs001238.v2.pht006652.v1.GENOA_EuropeanAmerican_CKD_SubjectHistory.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006652.v1.GENOA_EuropeanAmerican_CKD_SubjectHistory.data_dict.xml",
+     "sha256": "536de230ed62dafee97f47f09b7cf6a1b8d49cc67b2bc09874ed7a82a3bd9a23",
+     "variables": 8
+    },
+    {
+     "file": "phs001238.v2.pht006653.v1.GENOA_EuropeanAmerican_Phase1_Exam.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006653.v1.GENOA_EuropeanAmerican_Phase1_Exam.data_dict.xml",
+     "sha256": "b6cdfeb2be23f8dde28d745c63b444f46259ea12d0b1a0c6d851975b41c415bd",
+     "variables": 31
+    },
+    {
+     "file": "phs001238.v2.pht006654.v1.GENOA_EuropeanAmerican_Phase1_FamilyHistory.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006654.v1.GENOA_EuropeanAmerican_Phase1_FamilyHistory.data_dict.xml",
+     "sha256": "ed524350b5f18ae7c44a8947aa3c2243205596ce602870cc638ec43b946a61e6",
+     "variables": 35
+    },
+    {
+     "file": "phs001238.v2.pht006655.v1.GENOA_EuropeanAmerican_Phase1_LabData.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006655.v1.GENOA_EuropeanAmerican_Phase1_LabData.data_dict.xml",
+     "sha256": "c6186b9db7132f484b4f35e046e23ea6c3b94cce5dda330c7fd45476a8259b64",
+     "variables": 12
+    },
+    {
+     "file": "phs001238.v2.pht006656.v1.GENOA_EuropeanAmerican_Phase1_Medications.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006656.v1.GENOA_EuropeanAmerican_Phase1_Medications.data_dict.xml",
+     "sha256": "0f8642867f3398d82815951f7f1ac3261ce2b8317bdb3a9ed06549f44572bd66",
+     "variables": 8
+    },
+    {
+     "file": "phs001238.v2.pht006657.v1.GENOA_EuropeanAmerican_Phase1_SubjectHistory.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006657.v1.GENOA_EuropeanAmerican_Phase1_SubjectHistory.data_dict.xml",
+     "sha256": "8ef82d2b8a7ea9274196deed212bde85d8a5ab60c852e2f1be9f9198deb74f39",
+     "variables": 62
+    },
+    {
+     "file": "phs001238.v2.pht006658.v1.GENOA_EuropeanAmerican_Phase2_Brain.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006658.v1.GENOA_EuropeanAmerican_Phase2_Brain.data_dict.xml",
+     "sha256": "7b6860589b07e9c93ed948298d2aacd0510e3c32a3a69c235ed74e6a4fd005ad",
+     "variables": 14
+    },
+    {
+     "file": "phs001238.v2.pht006659.v1.GENOA_EuropeanAmerican_Phase2_Exam.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006659.v1.GENOA_EuropeanAmerican_Phase2_Exam.data_dict.xml",
+     "sha256": "e947247dbed381df5a89408464ed2549f9660fc342c9c447ad27762d14a65562",
+     "variables": 37
+    },
+    {
+     "file": "phs001238.v2.pht006660.v1.GENOA_EuropeanAmerican_Phase2_FamilyHistory.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006660.v1.GENOA_EuropeanAmerican_Phase2_FamilyHistory.data_dict.xml",
+     "sha256": "ef354150de09adbd59008f1eda3e943587a0fde896155eb5c606e60f38e4579d",
+     "variables": 47
+    },
+    {
+     "file": "phs001238.v2.pht006661.v1.GENOA_EuropeanAmerican_Phase2_LabData.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006661.v1.GENOA_EuropeanAmerican_Phase2_LabData.data_dict.xml",
+     "sha256": "fda3dd50327f69b0f58d6f9892639ce17ad2f312da4f3a5b491a2ac8437caad1",
+     "variables": 18
+    },
+    {
+     "file": "phs001238.v2.pht006662.v1.GENOA_EuropeanAmerican_Phase2_Medications.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006662.v1.GENOA_EuropeanAmerican_Phase2_Medications.data_dict.xml",
+     "sha256": "3bca9c7b835c0ff16240f2f52c6d8887fc3bc360c78cbf3378011d8fa04a3c1f",
+     "variables": 9
+    },
+    {
+     "file": "phs001238.v2.pht006663.v1.GENOA_EuropeanAmerican_Phase2_SubjectHistory.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006663.v1.GENOA_EuropeanAmerican_Phase2_SubjectHistory.data_dict.xml",
+     "sha256": "f5703ece5c271d89019e2711c41df50bee773293ec65a2beac1ed2d3d564b0fa",
+     "variables": 100
+    },
+    {
+     "file": "phs001238.v2.pht006664.v1.GENOA_GWAS_Sample_Attributes.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001238/phs001238.v2.p1/pheno_variable_summaries/phs001238.v2.pht006664.v1.GENOA_GWAS_Sample_Attributes.data_dict.xml",
+     "sha256": "bdbe6612ef31986062f6044f831201f8fed473d38c5d07ad4a6ffabe63a882aa",
+     "variables": 4
+    }
+   ],
+   "labels": [
+    [
+     "*",
+     "MENOP",
+     "mcde-k01",
+     "right",
+     "reached menopause, yes or no"
+    ],
+    [
+     "*",
+     "MENONAT",
+     "mcde-k02",
+     "right",
+     "menopause natural or from surgery, radiation or chemotherapy"
+    ],
+    [
+     "*",
+     "MENOSURG",
+     "mcde-k02",
+     "right",
+     "menopause natural or from surgery, radiation or chemotherapy"
+    ],
+    [
+     "*",
+     "MENORAD",
+     "mcde-k02",
+     "right",
+     "menopause natural or from surgery, radiation or chemotherapy"
+    ],
+    [
+     "*",
+     "MENOCHEMO",
+     "mcde-k02",
+     "right",
+     "menopause natural or from surgery, radiation or chemotherapy"
+    ],
+    [
+     "*",
+     "MENO_OTHER",
+     "mcde-k02",
+     "right",
+     "menopause natural or from surgery, radiation or chemotherapy"
+    ],
+    [
+     "*",
+     "NSR",
+     "mcde-k02",
+     "right",
+     "menopause natural or from surgery, radiation or chemotherapy"
+    ],
+    [
+     "*",
+     "MENONAT",
+     "mcde-c06",
+     "right",
+     "menopause natural or from surgery, radiation or chemotherapy"
+    ],
+    [
+     "*",
+     "MENOSURG",
+     "mcde-c06",
+     "right",
+     "menopause natural or from surgery, radiation or chemotherapy"
+    ],
+    [
+     "*",
+     "MENORAD",
+     "mcde-c06",
+     "right",
+     "menopause natural or from surgery, radiation or chemotherapy"
+    ],
+    [
+     "*",
+     "MENOCHEMO",
+     "mcde-c06",
+     "right",
+     "menopause natural or from surgery, radiation or chemotherapy"
+    ],
+    [
+     "*",
+     "MENO_OTHER",
+     "mcde-c06",
+     "right",
+     "menopause natural or from surgery, radiation or chemotherapy"
+    ],
+    [
+     "*",
+     "NSR",
+     "mcde-c06",
+     "right",
+     "menopause natural or from surgery, radiation or chemotherapy"
+    ],
+    [
+     "*",
+     "MENO_YR",
+     "mcde-c03",
+     "right",
+     "year reached menopause: the year of the last period, no month"
+    ],
+    [
+     "*",
+     "MENO_YR",
+     "mcde-k03",
+     "related",
+     "a year, not an age"
+    ],
+    [
+     "*",
+     "MENO_YR",
+     "mcde-k04",
+     "related",
+     "a year, not years since"
+    ],
+    [
+     "*",
+     "MENO_AGE",
+     "mcde-k03",
+     "right",
+     "age reached menopause"
+    ],
+    [
+     "*",
+     "HOR_EST",
+     "mcde-c09",
+     "right",
+     "hormone or estrogen therapy in the last month"
+    ],
+    [
+     "*",
+     "HEIGHT",
+     "mcde-s48",
+     "right",
+     "height"
+    ],
+    [
+     "*",
+     "ECHO_HT",
+     "mcde-s48",
+     "right",
+     "height"
+    ],
+    [
+     "*",
+     "WEIGHT",
+     "mcde-s49",
+     "right",
+     "weight"
+    ],
+    [
+     "*",
+     "ECHO_WT",
+     "mcde-s49",
+     "right",
+     "weight"
+    ]
+   ]
+  },
+  {
+   "id": "sol",
+   "name": "Hispanic Community Health Study / Study of Latinos (HCHS/SOL)",
+   "study": "phs000810.v2.p2",
+   "selection": "Every dictionary.",
+   "files": [
+    {
+     "file": "phs000810.v2.pht004713.v2.HCHS_SOL_Cohort_Subject.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000810/phs000810.v2.p2/pheno_variable_summaries/phs000810.v2.pht004713.v2.HCHS_SOL_Cohort_Subject.data_dict.xml",
+     "sha256": "712972ec03041ce9194343064de925403f8f1941352687e3f1670faf5ec2de1e",
+     "variables": 5
+    },
+    {
+     "file": "phs000810.v2.pht004714.v2.HCHS_SOL_Cohort_Sample.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000810/phs000810.v2.p2/pheno_variable_summaries/phs000810.v2.pht004714.v2.HCHS_SOL_Cohort_Sample.data_dict.xml",
+     "sha256": "75ed2bffce0cd7ece7c081a65052bd658ab951be1cac724f81ba8d16d8ee1fae",
+     "variables": 3
+    },
+    {
+     "file": "phs000810.v2.pht004715.v2.HCHS_SOL_Cohort_Subject_Phenotypes.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000810/phs000810.v2.p2/pheno_variable_summaries/phs000810.v2.pht004715.v2.HCHS_SOL_Cohort_Subject_Phenotypes.data_dict.xml",
+     "sha256": "3a3706a717297f32e143cad616bc74d09f193344eefcdacaa096f2cc5bd458fb",
+     "variables": 1563
+    },
+    {
+     "file": "phs000810.v2.pht004716.v2.PAGE_CALiCo_SOL_Sample_Attributes.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000810/phs000810.v2.p2/pheno_variable_summaries/phs000810.v2.pht004716.v2.PAGE_CALiCo_SOL_Sample_Attributes.data_dict.xml",
+     "sha256": "5fa089754ec0e11d0bcc85e2867bd6020e2aac6946bd623a4031e3d6401161c4",
+     "variables": 7
+    },
+    {
+     "file": "phs000810.v2.pht004717.v2.HCHS_SOL_Ola_Sample_Attributes.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000810/phs000810.v2.p2/pheno_variable_summaries/phs000810.v2.pht004717.v2.HCHS_SOL_Ola_Sample_Attributes.data_dict.xml",
+     "sha256": "ca38eac32cea10c3ff3acaa295153a3ee3a1d67764bc8f38dc3ad471c4ae2660",
+     "variables": 5
+    }
+   ],
+   "labels": [
+    [
+     "pht004715",
+     "MHEA28",
+     "mcde-c02",
+     "right",
+     "currently has menstrual periods"
+    ],
+    [
+     "pht004715",
+     "MHEA28",
+     "mcde-k01",
+     "related",
+     "periods now, not stated menopause"
+    ],
+    [
+     "pht004715",
+     "MHEA29",
+     "mcde-c07",
+     "right",
+     "hysterectomy ever, with or without both ovaries"
+    ],
+    [
+     "pht004715",
+     "MHEA29",
+     "mcde-c08",
+     "related",
+     "both ovaries removed with the hysterectomy only"
+    ],
+    [
+     "pht004715",
+     "MHEA30",
+     "mcde-c07a",
+     "right",
+     "age at hysterectomy"
+    ],
+    [
+     "pht004715",
+     "MHEA31",
+     "mcde-k01",
+     "right",
+     "menopause reached"
+    ],
+    [
+     "pht004715",
+     "MHEA32",
+     "mcde-k03",
+     "right",
+     "age menopause reached; age at natural menopause"
+    ],
+    [
+     "pht004715",
+     "MENO_C",
+     "mcde-k03",
+     "right",
+     "age menopause reached; age at natural menopause"
+    ],
+    [
+     "pht004715",
+     "MHEA38",
+     "mcde-c09",
+     "right",
+     "female hormones now (not birth control); hormone therapy, estrogen or progestin on the medication list"
+    ],
+    [
+     "pht004715",
+     "MHEA39",
+     "mcde-c09",
+     "right",
+     "female hormones now (not birth control); hormone therapy, estrogen or progestin on the medication list"
+    ],
+    [
+     "pht004715",
+     "MED_CURRENT_HRT",
+     "mcde-c09",
+     "right",
+     "female hormones now (not birth control); hormone therapy, estrogen or progestin on the medication list"
+    ],
+    [
+     "pht004715",
+     "MED_ESTROGENS",
+     "mcde-c09",
+     "right",
+     "female hormones now (not birth control); hormone therapy, estrogen or progestin on the medication list"
+    ],
+    [
+     "pht004715",
+     "MED_ESTROGEN_COMBO",
+     "mcde-c09",
+     "right",
+     "female hormones now (not birth control); hormone therapy, estrogen or progestin on the medication list"
+    ],
+    [
+     "pht004715",
+     "MED_PROGESTINS",
+     "mcde-c09",
+     "right",
+     "female hormones now (not birth control); hormone therapy, estrogen or progestin on the medication list"
+    ],
+    [
+     "pht004715",
+     "WBEA3",
+     "mcde-c19b",
+     "right",
+     "CES-D: felt depressed"
+    ],
+    [
+     "pht004715",
+     "CESD10",
+     "mcde-k05",
+     "related",
+     "CES-D 10 score, not PHQ-2"
+    ],
+    [
+     "pht004715",
+     "STAI10",
+     "mcde-k06",
+     "related",
+     "STAI 10 score, not GAD-2"
+    ],
+    [
+     "pht004715",
+     "HEIGHT",
+     "mcde-s48",
+     "right",
+     "height, cm"
+    ],
+    [
+     "pht004715",
+     "WHEA2A",
+     "mcde-s48",
+     "related",
+     "height at age 21"
+    ],
+    [
+     "pht004715",
+     "WHEA2B",
+     "mcde-s48",
+     "related",
+     "height at age 21"
+    ],
+    [
+     "pht004715",
+     "WHEA2C",
+     "mcde-s48",
+     "related",
+     "height at age 21"
+    ],
+    [
+     "pht004715",
+     "WHEA2A_CM",
+     "mcde-s48",
+     "related",
+     "height at age 21"
+    ],
+    [
+     "pht004715",
+     "ANTA4",
+     "mcde-s49",
+     "right",
+     "measured or self-reported weight"
+    ],
+    [
+     "pht004715",
+     "ANTA3A",
+     "mcde-s49",
+     "right",
+     "measured or self-reported weight"
+    ],
+    [
+     "pht004715",
+     "ANTA3A_KG",
+     "mcde-s49",
+     "right",
+     "measured or self-reported weight"
+    ],
+    [
+     "pht004715",
+     "WHEA3A",
+     "mcde-s49",
+     "related",
+     "weight at an earlier age, or weight change"
+    ],
+    [
+     "pht004715",
+     "WHEA4A",
+     "mcde-s49",
+     "related",
+     "weight at an earlier age, or weight change"
+    ],
+    [
+     "pht004715",
+     "WHEA5A",
+     "mcde-s49",
+     "related",
+     "weight at an earlier age, or weight change"
+    ],
+    [
+     "pht004715",
+     "WHEA3A_KG",
+     "mcde-s49",
+     "related",
+     "weight at an earlier age, or weight change"
+    ],
+    [
+     "pht004715",
+     "WHEA4A_KG",
+     "mcde-s49",
+     "related",
+     "weight at an earlier age, or weight change"
+    ],
+    [
+     "pht004715",
+     "WHEA5A_KG",
+     "mcde-s49",
+     "related",
+     "weight at an earlier age, or weight change"
+    ],
+    [
+     "pht004715",
+     "WHEA6A",
+     "mcde-s49",
+     "related",
+     "weight at an earlier age, or weight change"
+    ],
+    [
+     "pht004715",
+     "WHEA6A_KG",
+     "mcde-s49",
+     "related",
+     "weight at an earlier age, or weight change"
+    ],
+    [
+     "pht004715",
+     "WHEA7",
+     "mcde-s49",
+     "related",
+     "weight at an earlier age, or weight change"
+    ],
+    [
+     "pht004715",
+     "WHEA8",
+     "mcde-s49",
+     "related",
+     "weight at an earlier age, or weight change"
+    ],
+    [
+     "pht004715",
+     "BMI",
+     "mcde-s50",
+     "right",
+     "BMI"
+    ],
+    [
+     "pht004715",
+     "BMIGRP_C4",
+     "mcde-s50",
+     "related",
+     "BMI group"
+    ],
+    [
+     "pht004715",
+     "BMIGRP_C6",
+     "mcde-s50",
+     "related",
+     "BMI group"
+    ],
+    [
+     "pht004715",
+     "AGG_PHYS",
+     "mcde-c18",
+     "related",
+     "SF-12 summary score"
+    ],
+    [
+     "pht004715",
+     "AGG_MENT",
+     "mcde-c18",
+     "related",
+     "SF-12 summary score"
+    ],
+    [
+     "pht004715",
+     "SOL_WHI_STRESS_SUM",
+     "mcde-s130",
+     "related",
+     "stress score, 13 items"
+    ],
+    [
+     "pht004715",
+     "WHIIRS",
+     "mcde-c14",
+     "related",
+     "insomnia score, not menopause symptoms"
+    ]
+   ]
+  },
+  {
+   "id": "cfs",
+   "name": "Cleveland Family Study (CFS)",
+   "study": "phs000284.v2.p1",
+   "selection": "Every dictionary.",
+   "files": [
+    {
+     "file": "phs000284.v2.pht001899.v2.CFS_CARe_Subject.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000284/phs000284.v2.p1/pheno_variable_summaries/phs000284.v2.pht001899.v2.CFS_CARe_Subject.data_dict.xml",
+     "sha256": "a6a8fb08837d4548e26e51d744a433e458d93c7a76d2f0ca05560b5179673854",
+     "variables": 4
+    },
+    {
+     "file": "phs000284.v2.pht001900.v2.CFS_CARe_Pedigree.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000284/phs000284.v2.p1/pheno_variable_summaries/phs000284.v2.pht001900.v2.CFS_CARe_Pedigree.data_dict.xml",
+     "sha256": "88526dca623f1ea4eb0c5992f69b2dfdb1ed9cb9bdfedbaac7b363d0a7d545ec",
+     "variables": 6
+    },
+    {
+     "file": "phs000284.v2.pht001901.v1.CFS_CARe_Sample.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000284/phs000284.v2.p1/pheno_variable_summaries/phs000284.v2.pht001901.v1.CFS_CARe_Sample.data_dict.xml",
+     "sha256": "803777d4490fbf08cd08426f420003f2d6944826b03a623cad8a3a731b1883ef",
+     "variables": 5
+    },
+    {
+     "file": "phs000284.v2.pht001902.v1.CFS_CARe_Subject_Phenotypes.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000284/phs000284.v2.p1/pheno_variable_summaries/phs000284.v2.pht001902.v1.CFS_CARe_Subject_Phenotypes.data_dict.xml",
+     "sha256": "cc005b5401fdeccad0549acf606f553c4498917bc89f49a2fc46f7a28bbd4a1e",
+     "variables": 2318
+    },
+    {
+     "file": "phs000284.v2.pht001903.v1.CFS_CARe_ECG.data_dict.xml",
+     "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000284/phs000284.v2.p1/pheno_variable_summaries/phs000284.v2.pht001903.v1.CFS_CARe_ECG.data_dict.xml",
+     "sha256": "3cc70bb13d427d739fd24ad7d50350790bc380cbb3108ed39ac5f702146571bc",
+     "variables": 6
+    }
+   ],
+   "labels": [
+    [
+     "pht001902",
+     "MENOPAUS",
+     "mcde-k01",
+     "right",
+     "reached menopause; post-menopausal; periods stopped permanently"
+    ],
+    [
+     "pht001902",
+     "pmp",
+     "mcde-k01",
+     "right",
+     "reached menopause; post-menopausal; periods stopped permanently"
+    ],
+    [
+     "pht001902",
+     "PERSTOP",
+     "mcde-k01",
+     "right",
+     "reached menopause; post-menopausal; periods stopped permanently"
+    ],
+    [
+     "pht001902",
+     "AGEMENP",
+     "mcde-k03",
+     "right",
+     "age at menopause; age natural periods ceased"
+    ],
+    [
+     "pht001902",
+     "AGESTOP",
+     "mcde-k03",
+     "right",
+     "age at menopause; age natural periods ceased"
+    ],
+    [
+     "pht001902",
+     "SURGERY",
+     "mcde-c06",
+     "right",
+     "periods stopped from surgery, chemotherapy or naturally"
+    ],
+    [
+     "pht001902",
+     "RADCHEMO",
+     "mcde-c06",
+     "right",
+     "periods stopped from surgery, chemotherapy or naturally"
+    ],
+    [
+     "pht001902",
+     "NATURAL",
+     "mcde-c06",
+     "right",
+     "periods stopped from surgery, chemotherapy or naturally"
+    ],
+    [
+     "pht001902",
+     "SURGERY",
+     "mcde-k02",
+     "right",
+     "periods stopped from surgery, chemotherapy or naturally"
+    ],
+    [
+     "pht001902",
+     "RADCHEMO",
+     "mcde-k02",
+     "right",
+     "periods stopped from surgery, chemotherapy or naturally"
+    ],
+    [
+     "pht001902",
+     "NATURAL",
+     "mcde-k02",
+     "right",
+     "periods stopped from surgery, chemotherapy or naturally"
+    ],
+    [
+     "pht001902",
+     "OVARIES",
+     "mcde-c08",
+     "right",
+     "ovaries removed"
+    ],
+    [
+     "pht001902",
+     "N1OVREM",
+     "mcde-c08",
+     "right",
+     "ovaries removed"
+    ],
+    [
+     "pht001902",
+     "N2OVREM",
+     "mcde-c08",
+     "right",
+     "ovaries removed"
+    ],
+    [
+     "pht001902",
+     "UTERGONE",
+     "mcde-c07",
+     "right",
+     "uterus removed after natural menopause"
+    ],
+    [
+     "pht001902",
+     "NATSURNO",
+     "mcde-c07",
+     "related",
+     "no surgery after natural menopause"
+    ],
+    [
+     "pht001902",
+     "NATSURNO",
+     "mcde-c08",
+     "related",
+     "no surgery after natural menopause"
+    ],
+    [
+     "pht001902",
+     "PROGNOW",
+     "mcde-c09",
+     "right",
+     "still takes hormones; Premarin, Estrace, Estratest or hormone therapy on the medication list; progesterone in the last 3 days"
+    ],
+    [
+     "pht001902",
+     "PREMARIN",
+     "mcde-c09",
+     "right",
+     "still takes hormones; Premarin, Estrace, Estratest or hormone therapy on the medication list; progesterone in the last 3 days"
+    ],
+    [
+     "pht001902",
+     "ESTRACE",
+     "mcde-c09",
+     "right",
+     "still takes hormones; Premarin, Estrace, Estratest or hormone therapy on the medication list; progesterone in the last 3 days"
+    ],
+    [
+     "pht001902",
+     "ESTRATE",
+     "mcde-c09",
+     "right",
+     "still takes hormones; Premarin, Estrace, Estratest or hormone therapy on the medication list; progesterone in the last 3 days"
+    ],
+    [
+     "pht001902",
+     "hrtx",
+     "mcde-c09",
+     "right",
+     "still takes hormones; Premarin, Estrace, Estratest or hormone therapy on the medication list; progesterone in the last 3 days"
+    ],
+    [
+     "pht001902",
+     "PROG3DY",
+     "mcde-c09",
+     "right",
+     "still takes hormones; Premarin, Estrace, Estratest or hormone therapy on the medication list; progesterone in the last 3 days"
+    ],
+    [
+     "pht001902",
+     "PROG",
+     "mcde-c09",
+     "related",
+     "ever, past-year or unspecified hormone use"
+    ],
+    [
+     "pht001902",
+     "OTHHPILL",
+     "mcde-c09",
+     "related",
+     "ever, past-year or unspecified hormone use"
+    ],
+    [
+     "pht001902",
+     "PROGYR",
+     "mcde-c09",
+     "related",
+     "ever, past-year or unspecified hormone use"
+    ],
+    [
+     "pht001902",
+     "HORMONES",
+     "mcde-c09",
+     "related",
+     "ever, past-year or unspecified hormone use"
+    ],
+    [
+     "pht001902",
+     "YRSHORMO",
+     "mcde-c09",
+     "related",
+     "ever, past-year or unspecified hormone use"
+    ],
+    [
+     "pht001902",
+     "OTHESTRO",
+     "mcde-c09",
+     "related",
+     "ever, past-year or unspecified hormone use"
+    ],
+    [
+     "pht001902",
+     "OTHPROG",
+     "mcde-c09",
+     "related",
+     "ever, past-year or unspecified hormone use"
+    ],
+    [
+     "pht001902",
+     "PREMPROB",
+     "mcde-c09",
+     "related",
+     "ever, past-year or unspecified hormone use"
+    ],
+    [
+     "pht001902",
+     "SPECEST",
+     "mcde-c09",
+     "related",
+     "ever, past-year or unspecified hormone use"
+    ],
+    [
+     "pht001902",
+     "SPECPROG",
+     "mcde-c09",
+     "related",
+     "ever, past-year or unspecified hormone use"
+    ],
+    [
+     "pht001902",
+     "PATCHEST",
+     "mcde-c10",
+     "right",
+     "ever used patch or vaginal estrogen: a route"
+    ],
+    [
+     "pht001902",
+     "VAGESTRO",
+     "mcde-c10",
+     "right",
+     "ever used patch or vaginal estrogen: a route"
+    ],
+    [
+     "pht001902",
+     "VAGINAL",
+     "mcde-c10",
+     "right",
+     "ever used patch or vaginal estrogen: a route"
+    ],
+    [
+     "pht001902",
+     "LSTMENS",
+     "mcde-c03",
+     "related",
+     "time since last period in bands to 6 months, not a date"
+    ],
+    [
+     "pht001902",
+     "LASTMENS",
+     "mcde-c03",
+     "related",
+     "time since last period in bands to 6 months, not a date"
+    ],
+    [
+     "pht001902",
+     "LSTMENS",
+     "mcde-c02",
+     "related",
+     "bands stop at 6 months; menstruating at the visit"
+    ],
+    [
+     "pht001902",
+     "LASTMENS",
+     "mcde-c02",
+     "related",
+     "bands stop at 6 months; menstruating at the visit"
+    ],
+    [
+     "pht001902",
+     "MENSNOW",
+     "mcde-c02",
+     "related",
+     "bands stop at 6 months; menstruating at the visit"
+    ],
+    [
+     "pht001902",
+     "DAYCYCL",
+     "mcde-c04",
+     "related",
+     "days between periods, not a change"
+    ],
+    [
+     "pht001902",
+     "CDSWEATS",
+     "mcde-c12",
+     "related",
+     "cold sweats in bed, how often"
+    ],
+    [
+     "pht001902",
+     "DEPRSLP",
+     "mcde-c19b",
+     "related",
+     "lies awake depressed; depression, yes or no"
+    ],
+    [
+     "pht001902",
+     "DEPRESS",
+     "mcde-c19b",
+     "related",
+     "lies awake depressed; depression, yes or no"
+    ],
+    [
+     "pht001902",
+     "DEPDIAG",
+     "mcde-c19b",
+     "related",
+     "lies awake depressed; depression, yes or no"
+    ],
+    [
+     "pht001902",
+     "DEPPRES",
+     "mcde-c19b",
+     "related",
+     "lies awake depressed; depression, yes or no"
+    ],
+    [
+     "pht001902",
+     "ANXDIAG",
+     "mcde-c19c",
+     "related",
+     "anxiety diagnosed"
+    ],
+    [
+     "pht001902",
+     "MOSQ1",
+     "mcde-c18",
+     "right",
+     "SF-36 general health item, excellent to poor"
+    ],
+    [
+     "pht001902",
+     "PR",
+     "mcde-c18",
+     "related",
+     "general health scale score or health transition item"
+    ],
+    [
+     "pht001902",
+     "PP",
+     "mcde-c18",
+     "related",
+     "general health scale score or health transition item"
+    ],
+    [
+     "pht001902",
+     "sf36_rawgh",
+     "mcde-c18",
+     "related",
+     "general health scale score or health transition item"
+    ],
+    [
+     "pht001902",
+     "sf36_gh",
+     "mcde-c18",
+     "related",
+     "general health scale score or health transition item"
+    ],
+    [
+     "pht001902",
+     "GH",
+     "mcde-c18",
+     "related",
+     "general health scale score or health transition item"
+    ],
+    [
+     "pht001902",
+     "ghraw",
+     "mcde-c18",
+     "related",
+     "general health scale score or health transition item"
+    ],
+    [
+     "pht001902",
+     "MOSQ2",
+     "mcde-c18",
+     "related",
+     "general health scale score or health transition item"
+    ],
+    [
+     "pht001902",
+     "CHGR",
+     "mcde-c18",
+     "related",
+     "general health scale score or health transition item"
+    ],
+    [
+     "pht001902",
+     "wtkg",
+     "mcde-s49",
+     "right",
+     "weight, kg"
+    ],
+    [
+     "pht001902",
+     "WHTKG",
+     "mcde-s49",
+     "right",
+     "weight, kg"
+    ],
+    [
+     "pht001902",
+     "WEIGHT3",
+     "mcde-s49",
+     "related",
+     "weight 3 months ago, or weight change"
+    ],
+    [
+     "pht001902",
+     "DIFFWGT",
+     "mcde-s49",
+     "related",
+     "weight 3 months ago, or weight change"
+    ],
+    [
+     "pht001902",
+     "WGTGAIN",
+     "mcde-s49",
+     "related",
+     "weight 3 months ago, or weight change"
+    ],
+    [
+     "pht001902",
+     "WGTLOST",
+     "mcde-s49",
+     "related",
+     "weight 3 months ago, or weight change"
+    ],
+    [
+     "pht001902",
+     "htcm",
+     "mcde-s48",
+     "right",
+     "height, cm"
+    ],
+    [
+     "pht001902",
+     "bmi",
+     "mcde-s50",
+     "right",
+     "BMI"
+    ],
+    [
+     "pht001902",
+     "lnbmi",
+     "mcde-s50",
+     "related",
+     "log BMI; BMI 30 or more"
+    ],
+    [
+     "pht001902",
+     "bmige30",
+     "mcde-s50",
+     "related",
+     "log BMI; BMI 30 or more"
+    ],
+    [
+     "pht001902",
+     "birthyr_interval",
+     "mcde-c01",
+     "related",
+     "birth year in intervals"
+    ]
+   ]
+  }
+ ]
+}

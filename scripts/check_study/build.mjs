@@ -150,6 +150,13 @@ function phenxExemplars() {
   return out;
 }
 
+// Shipped knowledge, with each exemplar's groups: every tuning variable except the MESA demo file, which the page
+// should meet unseen.
+export function shippedExemplars(all = items()) {
+  const tune = all.filter((it) => !it.excluded && it.half === "tune" && it.dataset !== "pht001116");
+  return [...exemplarsOf(tune), ...phenxExemplars()];
+}
+
 const round = (x) => Math.round(x * 10000) / 10000;
 
 function score(results) {
@@ -229,8 +236,7 @@ export function build({ log = false } = {}) {
     return null;
   }
 
-  // Shipped knowledge: every tuning variable except the MESA demo file, which the page should meet unseen.
-  const shipped = [...exemplarsOf(tune.filter((it) => it.dataset !== "pht001116")), ...phenx];
+  const shipped = shippedExemplars(all);
   // Fresh held-out set, scored once with exactly what the page ships.
   const fresh = scored.filter((it) => it.half === "fresh");
   const { index, out } = run(fresh, { params: bestParams, exemplars: shipped }, false);
