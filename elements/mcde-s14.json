@@ -22,7 +22,7 @@
   ],
   "collect": "once",
   "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes_note": "UMLS 2026AA has LOINC codes for oral contraceptives only, not for all hormonal birth control.",
   "source": {
     "wording": "ours",
     "name": "Written for this project",

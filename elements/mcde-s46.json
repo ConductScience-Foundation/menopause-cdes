@@ -13,8 +13,26 @@
     "items": "10 or 4 items",
     "holder": "Sheldon Cohen, Carnegie Mellon University"
   },
-  "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "106875-8",
+      "display": "Perceived stress scale-10 [PSS-10]",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C5976141",
+      "display": "Perceived stress scale-10 [PSS-10]",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
   "source": {
     "wording": "none",
     "name": "Named and cited only; items not reproduced",

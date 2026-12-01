@@ -10,39 +10,138 @@
   "answers": [
     {
       "value": 1,
-      "label": "Reproductive (STRAW+10 -5 to -3a)"
+      "label": "Reproductive (STRAW+10 -5 to -3a)",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "22636003",
+          "display": "Premenopausal state",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 2,
-      "label": "Early menopausal transition (-2)"
+      "label": "Early menopausal transition (-2)",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "161541000119104",
+          "display": "Perimenopausal state",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 3,
-      "label": "Late menopausal transition (-1)"
+      "label": "Late menopausal transition (-1)",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "161541000119104",
+          "display": "Perimenopausal state",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 4,
-      "label": "Early postmenopause (+1b), 1 to 2 years after the final period"
+      "label": "Early postmenopause (+1b), 1 to 2 years after the final period",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "76498008",
+          "display": "Postmenopausal state",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 5,
-      "label": "Early postmenopause (+1c), 2 to 5 years after the final period"
+      "label": "Early postmenopause (+1c), 2 to 5 years after the final period",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "76498008",
+          "display": "Postmenopausal state",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 6,
-      "label": "Early or late postmenopause (+1c or +2), 5 to 8 years after the final period"
+      "label": "Early or late postmenopause (+1c or +2), 5 to 8 years after the final period",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "76498008",
+          "display": "Postmenopausal state",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 7,
-      "label": "Late postmenopause (+2), 8 or more years after the final period"
+      "label": "Late postmenopause (+2), 8 or more years after the final period",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "76498008",
+          "display": "Postmenopausal state",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 8,
-      "label": "Postmenopause, time since final period not known"
+      "label": "Postmenopause, time since final period not known",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "76498008",
+          "display": "Postmenopausal state",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 9,
-      "label": "Postmenopause after removal of both ovaries"
+      "label": "Postmenopause after removal of both ovaries",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "371036001",
+          "display": "Postsurgical menopause",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 10,
@@ -68,7 +167,7 @@
   },
   "collect": "each-visit",
   "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes_note": "No code for a STRAW+10 stage was found in UMLS 2026AA. The answers carry SNOMED CT menopausal state codes.",
   "source": {
     "wording": "ours",
     "name": "Written for this project",

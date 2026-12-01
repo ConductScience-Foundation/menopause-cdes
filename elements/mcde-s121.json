@@ -21,8 +21,26 @@
     }
   ],
   "collect": "yearly",
-  "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "69860-5",
+      "display": "Do you have difficulty dressing or bathing",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C3481919",
+      "display": "Do you have difficulty dressing or bathing",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
   "source": {
     "wording": "verbatim",
     "name": "BRFSS 2024 Questionnaire, CDC",

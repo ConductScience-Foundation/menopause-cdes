@@ -14,8 +14,26 @@
     "recall": "past month",
     "holder": "US Department of Veterans Affairs, National Center for PTSD"
   },
-  "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "102010-6",
+      "display": "The Primary Care PTSD Screen for DSM-5 [PC-PTSD-5]",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C5832561",
+      "display": "The Primary Care PTSD Screen for DSM-5 [PC-PTSD-5]",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
   "source": {
     "wording": "none",
     "name": "Named and cited only; items not reproduced",

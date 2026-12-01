@@ -22,6 +22,23 @@
         {
           "linkId": "mcde_s01",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s01",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "42798-9",
+              "display": "Age at menarche"
+            },
+            {
+              "system": "http://snomed.info/sct",
+              "code": "398700009",
+              "display": "Age at menarche"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C1626276",
+              "display": "Age at menarche"
+            }
+          ],
           "text": "How old were you when you had your first menstrual period?",
           "type": "integer",
           "extension": [
@@ -46,6 +63,18 @@
         {
           "linkId": "mcde_s02",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s02",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "63892-4",
+              "display": "Have you ever been pregnant [PhenX]"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C3172252",
+              "display": "Have you ever been pregnant [PhenX]"
+            }
+          ],
           "text": "Have you ever been pregnant? Please include current pregnancy, live births, miscarriages, stillbirths, tubal pregnancies and abortions.",
           "type": "choice",
           "answerOption": [
@@ -75,6 +104,18 @@
         {
           "linkId": "mcde_s03",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s03",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "11996-6",
+              "display": "[#] Pregnancies"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0552112",
+              "display": "[#] Pregnancies"
+            }
+          ],
           "text": "How many times have you been pregnant?",
           "type": "integer",
           "extension": [
@@ -110,6 +151,18 @@
         {
           "linkId": "mcde_s04",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s04",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "11636-8",
+              "display": "[#] Births.live"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0551755",
+              "display": "[#] Births.live"
+            }
+          ],
           "text": "How many of your pregnancies ended in a live birth?",
           "type": "integer",
           "extension": [
@@ -152,6 +205,18 @@
         {
           "linkId": "mcde_s05",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s05",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "11614-5",
+              "display": "[#] Abortions.spontaneous"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0551733",
+              "display": "[#] Abortions.spontaneous"
+            }
+          ],
           "text": "How many of your pregnancies ended in a miscarriage?",
           "type": "integer",
           "extension": [
@@ -335,6 +400,18 @@
         {
           "linkId": "mcde_s09",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s09",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "129103003",
+              "display": "Endometriosis (clinical)"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0014175",
+              "display": "Endometriosis (clinical)"
+            }
+          ],
           "text": "Has a doctor or other health professional ever told you that you had endometriosis?",
           "type": "choice",
           "answerOption": [
@@ -364,6 +441,18 @@
         {
           "linkId": "mcde_s10",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s10",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "95315005",
+              "display": "Uterine leiomyoma"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0042133",
+              "display": "Uterine leiomyoma"
+            }
+          ],
           "text": "Has a doctor or other health professional ever told you that you had uterine fibroids?",
           "type": "choice",
           "answerOption": [
@@ -393,6 +482,18 @@
         {
           "linkId": "mcde_s11",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s11",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "237055002",
+              "display": "Polycystic ovary syndrome"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0032460",
+              "display": "Polycystic ovary syndrome"
+            }
+          ],
           "text": "Has a doctor or other health professional ever told you that you had polycystic ovary syndrome (PCOS)?",
           "type": "choice",
           "answerOption": [
@@ -429,6 +530,18 @@
         {
           "linkId": "mcde_s12",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s12",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "784314006",
+              "display": "Uterine adenomyosis"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C5574708",
+              "display": "Uterine adenomyosis"
+            }
+          ],
           "text": "Has a doctor or other health professional ever told you that you had adenomyosis?",
           "type": "choice",
           "answerOption": [
@@ -567,6 +680,18 @@
         {
           "linkId": "mcde_s16",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s16",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "161715007",
+              "display": "Usual duration of menstrual flow"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0425944",
+              "display": "Usual duration of menstrual flow"
+            }
+          ],
           "text": "In the past 12 months, how many days did a typical period last?",
           "type": "choice",
           "answerOption": [
@@ -667,6 +792,18 @@
         {
           "linkId": "mcde_s18",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s18",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "92656-8",
+              "display": "Number of menstrual periods per year"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C5144556",
+              "display": "Number of menstrual periods per year"
+            }
+          ],
           "text": "How many periods have you had in the past 12 months?",
           "type": "integer",
           "extension": [
@@ -727,6 +864,18 @@
         {
           "linkId": "mcde_s20",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s20",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "301345002",
+              "display": "Difficulty sleeping"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0235162",
+              "display": "Difficulty sleeping"
+            }
+          ],
           "text": "In the past 2 weeks, how much has trouble falling asleep or staying asleep bothered you?",
           "type": "choice",
           "answerOption": [
@@ -770,6 +919,23 @@
         {
           "linkId": "mcde_s21",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s21",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "57676002",
+              "display": "Pain of joint"
+            },
+            {
+              "system": "http://snomed.info/sct",
+              "code": "68962001",
+              "display": "Muscle pain"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0003862",
+              "display": "Pain of joint"
+            }
+          ],
           "text": "In the past 2 weeks, how much has joint or muscle pain bothered you?",
           "type": "choice",
           "answerOption": [
@@ -813,6 +979,18 @@
         {
           "linkId": "mcde_s22",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s22",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "84229001",
+              "display": "Fatigue"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0015672",
+              "display": "Fatigue"
+            }
+          ],
           "text": "In the past 2 weeks, how much has tiredness or low energy bothered you?",
           "type": "choice",
           "answerOption": [
@@ -856,6 +1034,23 @@
         {
           "linkId": "mcde_s23",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s23",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "26329005",
+              "display": "Poor concentration"
+            },
+            {
+              "system": "http://snomed.info/sct",
+              "code": "386807006",
+              "display": "Memory impairment"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0233417",
+              "display": "Poor concentration"
+            }
+          ],
           "text": "In the past 2 weeks, how much has trouble concentrating or remembering things bothered you?",
           "type": "choice",
           "answerOption": [
@@ -899,6 +1094,18 @@
         {
           "linkId": "mcde_s24",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s24",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "55929007",
+              "display": "Feeling irritable"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0022107",
+              "display": "Feeling irritable"
+            }
+          ],
           "text": "In the past 2 weeks, how much has feeling irritable bothered you?",
           "type": "choice",
           "answerOption": [
@@ -942,6 +1149,18 @@
         {
           "linkId": "mcde_s25",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s25",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "18963009",
+              "display": "Mood swings"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0085633",
+              "display": "Mood swings"
+            }
+          ],
           "text": "In the past 2 weeks, how much has mood changes that come and go quickly bothered you?",
           "type": "choice",
           "answerOption": [
@@ -985,6 +1204,18 @@
         {
           "linkId": "mcde_s26",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s26",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "8357008",
+              "display": "Reduced libido"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0011124",
+              "display": "Reduced libido"
+            }
+          ],
           "text": "In the past 2 weeks, how much has low interest in sex bothered you?",
           "type": "choice",
           "answerOption": [
@@ -1028,6 +1259,18 @@
         {
           "linkId": "mcde_s27",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s27",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "70531008",
+              "display": "Vulvovaginal discomfort"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0520587",
+              "display": "Vulvovaginal discomfort"
+            }
+          ],
           "text": "In the past 2 weeks, how much has vaginal or vulvar discomfort or irritation bothered you?",
           "type": "choice",
           "answerOption": [
@@ -1071,6 +1314,18 @@
         {
           "linkId": "mcde_s28",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s28",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "49650001",
+              "display": "Dysuria"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0013428",
+              "display": "Dysuria"
+            }
+          ],
           "text": "In the past 2 weeks, how much has pain or burning when you urinate bothered you?",
           "type": "choice",
           "answerOption": [
@@ -1114,6 +1369,18 @@
         {
           "linkId": "mcde_s29",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s29",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "165232002",
+              "display": "Urinary incontinence"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0042024",
+              "display": "Urinary incontinence"
+            }
+          ],
           "text": "In the past 2 weeks, how much has leaking urine bothered you?",
           "type": "choice",
           "answerOption": [
@@ -1157,6 +1424,18 @@
         {
           "linkId": "mcde_s30",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s30",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "139394000",
+              "display": "Nocturia"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0028734",
+              "display": "Nocturia"
+            }
+          ],
           "text": "In the past 2 weeks, on a typical night, how many times did you get up to urinate?",
           "type": "integer",
           "extension": [
@@ -1181,6 +1460,18 @@
         {
           "linkId": "mcde_s31",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s31",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "68566005",
+              "display": "Urinary tract infectious disease"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0042029",
+              "display": "Urinary tract infectious disease"
+            }
+          ],
           "text": "In the past 12 months, how many urinary tract infections (bladder infections) have you had?",
           "type": "integer",
           "extension": [
@@ -1205,6 +1496,23 @@
         {
           "linkId": "mcde_s32",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s32",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "386692008",
+              "display": "Menorrhagia"
+            },
+            {
+              "system": "http://snomed.info/sct",
+              "code": "80182007",
+              "display": "Irregular periods"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0025323",
+              "display": "Menorrhagia"
+            }
+          ],
           "text": "In the past 2 weeks, how much has heavy or irregular vaginal bleeding bothered you?",
           "type": "choice",
           "answerOption": [
@@ -1248,6 +1556,18 @@
         {
           "linkId": "mcde_s33",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s33",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "262286000",
+              "display": "Weight increased"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0043094",
+              "display": "Weight increased"
+            }
+          ],
           "text": "In the past 2 weeks, how much has weight gain bothered you?",
           "type": "choice",
           "answerOption": [
@@ -1469,6 +1789,18 @@
         {
           "linkId": "mcde_s47",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s47",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "66578-6",
+              "display": "Now thinking about your mental health, which includes stress, depression, and problems with emotions, for how many days during the past 30 days was your mental health not good [HRQOL]"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C3259498",
+              "display": "Now thinking about your mental health, which includes stress, depression, and problems with emotions, for how many days during the past 30 days was your mental health not good [HRQOL]"
+            }
+          ],
           "text": "Now thinking about your mental health, which includes stress, depression, and problems with emotions, for how many days during the past 30 days was your mental health not good?",
           "type": "integer",
           "extension": [
@@ -1500,6 +1832,18 @@
         {
           "linkId": "mcde_s48",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s48",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "8302-2",
+              "display": "Body height"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0487985",
+              "display": "Body height"
+            }
+          ],
           "text": "Height",
           "type": "decimal",
           "extension": [
@@ -1524,6 +1868,18 @@
         {
           "linkId": "mcde_s49",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s49",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0944911",
+              "display": "Body weight"
+            }
+          ],
           "text": "Weight",
           "type": "decimal",
           "extension": [
@@ -1548,6 +1904,18 @@
         {
           "linkId": "mcde_s50",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s50",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "39156-5",
+              "display": "Body mass index (BMI) [Ratio]"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C1542867",
+              "display": "Body mass index (BMI) [Ratio]"
+            }
+          ],
           "text": "Body mass index: weight in kg divided by height in meters squared",
           "type": "decimal",
           "extension": [
@@ -1565,6 +1933,18 @@
         {
           "linkId": "mcde_s51",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s51",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "276361009",
+              "display": "Waist circumference"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0455829",
+              "display": "Waist circumference"
+            }
+          ],
           "text": "Waist circumference",
           "type": "decimal",
           "extension": [
@@ -1589,6 +1969,18 @@
         {
           "linkId": "mcde_s52",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s52",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "8480-6",
+              "display": "Systolic blood pressure"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0488055",
+              "display": "Systolic blood pressure"
+            }
+          ],
           "text": "Systolic blood pressure",
           "type": "integer",
           "extension": [
@@ -1613,6 +2005,18 @@
         {
           "linkId": "mcde_s53",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s53",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "8462-4",
+              "display": "Diastolic blood pressure"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0488052",
+              "display": "Diastolic blood pressure"
+            }
+          ],
           "text": "Diastolic blood pressure",
           "type": "integer",
           "extension": [
@@ -1637,6 +2041,18 @@
         {
           "linkId": "mcde_s54",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s54",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "38341003",
+              "display": "Hypertensive disorder"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0020538",
+              "display": "Hypertensive disorder"
+            }
+          ],
           "text": "Have you ever been told by a doctor or other health professional that you had hypertension, also called high blood pressure?",
           "type": "choice",
           "answerOption": [
@@ -1706,6 +2122,18 @@
         {
           "linkId": "mcde_s56",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s56",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "2093-3",
+              "display": "Cholesterol [Mass/volume] in Serum or Plasma"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0364708",
+              "display": "Cholesterol [Mass/volume] in Serum or Plasma"
+            }
+          ],
           "text": "Total cholesterol in serum or plasma",
           "type": "decimal",
           "extension": [
@@ -1730,6 +2158,18 @@
         {
           "linkId": "mcde_s57",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s57",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "2085-9",
+              "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0364221",
+              "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma"
+            }
+          ],
           "text": "HDL cholesterol in serum or plasma",
           "type": "decimal",
           "extension": [
@@ -1754,6 +2194,23 @@
         {
           "linkId": "mcde_s58",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s58",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "13457-7",
+              "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation"
+            },
+            {
+              "system": "http://loinc.org",
+              "code": "18262-6",
+              "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0550264",
+              "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation"
+            }
+          ],
           "text": "LDL cholesterol in serum or plasma",
           "type": "decimal",
           "extension": [
@@ -1778,6 +2235,18 @@
         {
           "linkId": "mcde_s59",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s59",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "2571-8",
+              "display": "Triglyceride [Mass/volume] in Serum or Plasma"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0364714",
+              "display": "Triglyceride [Mass/volume] in Serum or Plasma"
+            }
+          ],
           "text": "Triglycerides in serum or plasma",
           "type": "decimal",
           "extension": [
@@ -1831,6 +2300,18 @@
         {
           "linkId": "mcde_s61",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s61",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "4548-4",
+              "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0366781",
+              "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+            }
+          ],
           "text": "Hemoglobin A1c",
           "type": "decimal",
           "extension": [
@@ -1855,6 +2336,18 @@
         {
           "linkId": "mcde_s62",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s62",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "73211009",
+              "display": "Diabetes mellitus"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0011849",
+              "display": "Diabetes mellitus"
+            }
+          ],
           "text": "Other than during pregnancy, have you ever been told by a doctor or health professional that you have diabetes or sugar diabetes?",
           "type": "choice",
           "answerOption": [
@@ -1884,6 +2377,18 @@
         {
           "linkId": "mcde_s63",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s63",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "98979-8",
+              "display": "Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C5570062",
+              "display": "Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M"
+            }
+          ],
           "text": "Estimated glomerular filtration rate (eGFR), CKD-EPI 2021 creatinine equation",
           "type": "decimal",
           "extension": [
@@ -1908,6 +2413,18 @@
         {
           "linkId": "mcde_s64",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s64",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "718-7",
+              "display": "Hemoglobin [Mass/volume] in Blood"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0362923",
+              "display": "Hemoglobin [Mass/volume] in Blood"
+            }
+          ],
           "text": "Hemoglobin in blood",
           "type": "decimal",
           "extension": [
@@ -1932,6 +2449,18 @@
         {
           "linkId": "mcde_s65",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s65",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "63581-3",
+              "display": "Smoked at least 100 cigarettes in entire life"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C3172644",
+              "display": "Smoked at least 100 cigarettes in entire life"
+            }
+          ],
           "text": "Have you smoked at least 100 cigarettes in your entire life?",
           "type": "choice",
           "answerOption": [
@@ -1961,6 +2490,18 @@
         {
           "linkId": "mcde_s66",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s66",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "72166-2",
+              "display": "Tobacco smoking status"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C3496611",
+              "display": "Tobacco smoking status"
+            }
+          ],
           "text": "Do you now smoke cigarettes every day, some days, or not at all?",
           "type": "choice",
           "enableWhen": [
@@ -2032,6 +2573,18 @@
         {
           "linkId": "mcde_s68",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s68",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "450360000",
+              "display": "Coronary artery calcium score"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C2825178",
+              "display": "Coronary artery calcium score"
+            }
+          ],
           "text": "Coronary artery calcium (CAC) score, Agatston units, from CT",
           "type": "integer",
           "extension": [
@@ -2056,6 +2609,18 @@
         {
           "linkId": "mcde_s69",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s69",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "73430006",
+              "display": "Sleep apnea"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0037315",
+              "display": "Sleep apnea"
+            }
+          ],
           "text": "Has a doctor or other health professional ever told you that you have sleep apnea?",
           "type": "choice",
           "answerOption": [
@@ -2085,6 +2650,18 @@
         {
           "linkId": "mcde_s70",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s70",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "440050006",
+              "display": "Femoral neck dual energy X-ray photon absorptiometry scan T score"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C2584873",
+              "display": "Femoral neck dual energy X-ray photon absorptiometry scan T score"
+            }
+          ],
           "text": "Femoral neck bone mineral density T-score by DXA",
           "type": "decimal",
           "extension": [
@@ -2116,6 +2693,18 @@
         {
           "linkId": "mcde_s71",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s71",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "15067-2",
+              "display": "Follitropin [Units/volume] in Serum or Plasma"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0798239",
+              "display": "Follitropin [Units/volume] in Serum or Plasma"
+            }
+          ],
           "text": "Follicle-stimulating hormone (FSH) in serum or plasma",
           "type": "decimal",
           "extension": [
@@ -2140,6 +2729,18 @@
         {
           "linkId": "mcde_s72",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s72",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "10501-5",
+              "display": "Lutropin [Units/volume] in Serum or Plasma"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0484796",
+              "display": "Lutropin [Units/volume] in Serum or Plasma"
+            }
+          ],
           "text": "Luteinizing hormone (LH) in serum or plasma",
           "type": "decimal",
           "extension": [
@@ -2164,6 +2765,18 @@
         {
           "linkId": "mcde_s73",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s73",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "2243-4",
+              "display": "Estradiol (E2) [Mass/volume] in Serum or Plasma"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0364378",
+              "display": "Estradiol (E2) [Mass/volume] in Serum or Plasma"
+            }
+          ],
           "text": "Estradiol in serum or plasma",
           "type": "decimal",
           "extension": [
@@ -2188,6 +2801,18 @@
         {
           "linkId": "mcde_s74",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s74",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "2839-9",
+              "display": "Progesterone [Mass/volume] in Serum or Plasma"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0364982",
+              "display": "Progesterone [Mass/volume] in Serum or Plasma"
+            }
+          ],
           "text": "Progesterone in serum or plasma",
           "type": "decimal",
           "extension": [
@@ -2212,6 +2837,18 @@
         {
           "linkId": "mcde_s75",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s75",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "2986-8",
+              "display": "Testosterone [Mass/volume] in Serum or Plasma"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0365137",
+              "display": "Testosterone [Mass/volume] in Serum or Plasma"
+            }
+          ],
           "text": "Testosterone, total in serum or plasma",
           "type": "decimal",
           "extension": [
@@ -2236,6 +2873,18 @@
         {
           "linkId": "mcde_s76",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s76",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "2991-8",
+              "display": "Testosterone Free [Mass/volume] in Serum or Plasma"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0365135",
+              "display": "Testosterone Free [Mass/volume] in Serum or Plasma"
+            }
+          ],
           "text": "Testosterone, free in serum or plasma",
           "type": "decimal",
           "extension": [
@@ -2260,6 +2909,18 @@
         {
           "linkId": "mcde_s77",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s77",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "13967-5",
+              "display": "Sex hormone binding globulin [Moles/volume] in Serum or Plasma"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0797155",
+              "display": "Sex hormone binding globulin [Moles/volume] in Serum or Plasma"
+            }
+          ],
           "text": "Sex hormone-binding globulin (SHBG) in serum or plasma",
           "type": "decimal",
           "extension": [
@@ -2284,6 +2945,18 @@
         {
           "linkId": "mcde_s78",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s78",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "38476-8",
+              "display": "Mullerian inhibiting substance [Mass/volume] in Serum or Plasma"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C1526477",
+              "display": "Mullerian inhibiting substance [Mass/volume] in Serum or Plasma"
+            }
+          ],
           "text": "Anti-Müllerian hormone (AMH) in serum or plasma",
           "type": "decimal",
           "extension": [
@@ -2308,6 +2981,18 @@
         {
           "linkId": "mcde_s79",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s79",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "34319-4",
+              "display": "Inhibin B [Mass/volume] in Serum or Plasma"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C1316782",
+              "display": "Inhibin B [Mass/volume] in Serum or Plasma"
+            }
+          ],
           "text": "Inhibin B in serum or plasma",
           "type": "decimal",
           "extension": [
@@ -2363,6 +3048,18 @@
         {
           "linkId": "mcde_s81",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s81",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "429087003",
+              "display": "History of malignant neoplasm of breast"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C1997028",
+              "display": "History of malignant neoplasm of breast"
+            }
+          ],
           "text": "Has a doctor or other health professional ever told you that you had breast cancer?",
           "type": "choice",
           "answerOption": [
@@ -2392,6 +3089,18 @@
         {
           "linkId": "mcde_s82",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s82",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "122548005",
+              "display": "Biopsy of breast"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C0405352",
+              "display": "Biopsy of breast"
+            }
+          ],
           "text": "Have you ever had a breast biopsy?",
           "type": "choice",
           "answerOption": [
@@ -2456,6 +3165,18 @@
         {
           "linkId": "mcde_s84",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s84",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "369462000",
+              "display": "Atypical hyperplasia of breast"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C1297929",
+              "display": "Atypical hyperplasia of breast"
+            }
+          ],
           "text": "Did any breast biopsy show atypical hyperplasia?",
           "type": "choice",
           "enableWhen": [
@@ -2496,6 +3217,18 @@
         {
           "linkId": "mcde_s85",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s85",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "129793001",
+              "display": "Mammographic breast density"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C1268717",
+              "display": "Mammographic breast density"
+            }
+          ],
           "text": "What did your most recent mammogram report say about breast density?",
           "type": "choice",
           "answerOption": [
@@ -2546,6 +3279,18 @@
         {
           "linkId": "mcde_s86",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s86",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "430292006",
+              "display": "Family history of malignant neoplasm of breast in first degree relative"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C2317320",
+              "display": "Family history of malignant neoplasm of breast in first degree relative"
+            }
+          ],
           "text": "How many of your first-degree relatives (mother, sisters, daughters) have had breast cancer?",
           "type": "integer",
           "extension": [
@@ -2570,6 +3315,18 @@
         {
           "linkId": "mcde_s87",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s87",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "2301000119106",
+              "display": "Family history of malignant neoplasm of ovary in first degree relative"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C4509832",
+              "display": "Family history of malignant neoplasm of ovary in first degree relative"
+            }
+          ],
           "text": "Has your mother, a sister or a daughter had ovarian cancer?",
           "type": "choice",
           "answerOption": [
@@ -3130,6 +3887,18 @@
         {
           "linkId": "mcde_s101",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s101",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "93832-4",
+              "display": "Sleep duration"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C5203606",
+              "display": "Sleep duration"
+            }
+          ],
           "text": "On a usual night, how many hours of sleep do you get?",
           "type": "decimal",
           "extension": [
@@ -3154,6 +3923,18 @@
         {
           "linkId": "mcde_s102",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s102",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "63597-9",
+              "display": "During the past 30 days, on how many days did you drink one or more drinks of an alcoholic beverage [PhenX]"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C3171819",
+              "display": "During the past 30 days, on how many days did you drink one or more drinks of an alcoholic beverage [PhenX]"
+            }
+          ],
           "text": "In the past 30 days, on how many days did you have at least one drink of alcohol?",
           "type": "integer",
           "extension": [
@@ -3573,6 +4354,18 @@
         {
           "linkId": "mcde_s112",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s112",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "82589-3",
+              "display": "Highest level of education"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C4298598",
+              "display": "Highest level of education"
+            }
+          ],
           "text": "What is the highest grade or year of school you completed?",
           "type": "choice",
           "answerOption": [
@@ -3623,6 +4416,18 @@
         {
           "linkId": "mcde_s113",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s113",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "67875-5",
+              "display": "Employment status - current"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C3261397",
+              "display": "Employment status - current"
+            }
+          ],
           "text": "Are you currently...?",
           "type": "choice",
           "answerOption": [
@@ -3687,6 +4492,18 @@
         {
           "linkId": "mcde_s114",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s114",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "68507-3",
+              "display": "Did you ever serve on active duty in the armed forces of the U.S. [SAMHSA]"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C3262394",
+              "display": "Did you ever serve on active duty in the armed forces of the U.S. [SAMHSA]"
+            }
+          ],
           "text": "Have you ever served on active duty in the United States Armed Forces, either in the regular military or in a National Guard or military reserve unit?",
           "type": "choice",
           "answerOption": [
@@ -3723,6 +4540,18 @@
         {
           "linkId": "mcde_s115",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s115",
+          "code": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "702348006",
+              "display": "Active duty military"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C3831794",
+              "display": "Active duty military"
+            }
+          ],
           "text": "Are you now serving on active duty?",
           "type": "choice",
           "enableWhen": [
@@ -3803,6 +4632,18 @@
         {
           "linkId": "mcde_s117",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s117",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "69856-3",
+              "display": "Are you deaf, or do you have serious difficulty hearing"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C3481911",
+              "display": "Are you deaf, or do you have serious difficulty hearing"
+            }
+          ],
           "text": "Are you deaf or do you have serious difficulty hearing?",
           "type": "choice",
           "answerOption": [
@@ -3832,6 +4673,18 @@
         {
           "linkId": "mcde_s118",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s118",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "69857-1",
+              "display": "Are you blind, or do you have serious difficulty seeing, even when wearing glasses"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C3481913",
+              "display": "Are you blind, or do you have serious difficulty seeing, even when wearing glasses"
+            }
+          ],
           "text": "Are you blind or do you have serious difficulty seeing, even when wearing glasses?",
           "type": "choice",
           "answerOption": [
@@ -3861,6 +4714,18 @@
         {
           "linkId": "mcde_s119",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s119",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "69858-9",
+              "display": "Because of a physical, mental, or emotional condition, do you have serious difficulty concentrating, remembering, or making decisions"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C3481915",
+              "display": "Because of a physical, mental, or emotional condition, do you have serious difficulty concentrating, remembering, or making decisions"
+            }
+          ],
           "text": "Because of a physical, mental, or emotional condition, do you have serious difficulty concentrating, remembering, or making decisions?",
           "type": "choice",
           "answerOption": [
@@ -3890,6 +4755,18 @@
         {
           "linkId": "mcde_s120",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s120",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "69859-7",
+              "display": "Do you have serious difficulty walking or climbing stairs"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C3481917",
+              "display": "Do you have serious difficulty walking or climbing stairs"
+            }
+          ],
           "text": "Do you have serious difficulty walking or climbing stairs?",
           "type": "choice",
           "answerOption": [
@@ -3919,6 +4796,18 @@
         {
           "linkId": "mcde_s121",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s121",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "69860-5",
+              "display": "Do you have difficulty dressing or bathing"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C3481919",
+              "display": "Do you have difficulty dressing or bathing"
+            }
+          ],
           "text": "Do you have difficulty dressing or bathing?",
           "type": "choice",
           "answerOption": [
@@ -3948,6 +4837,18 @@
         {
           "linkId": "mcde_s122",
           "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-s122",
+          "code": [
+            {
+              "system": "http://loinc.org",
+              "code": "69861-3",
+              "display": "Because of a physical, mental, or emotional condition, do you have difficulty doing errands alone such as visiting a physician's office or shopping"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/umls",
+              "code": "C3481921",
+              "display": "Because of a physical, mental, or emotional condition, do you have difficulty doing errands alone such as visiting a physician's office or shopping"
+            }
+          ],
           "text": "Because of a physical, mental, or emotional condition, do you have difficulty doing errands alone such as visiting a doctor's office or shopping?",
           "type": "choice",
           "answerOption": [

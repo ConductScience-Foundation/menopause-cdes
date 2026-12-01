@@ -41,8 +41,26 @@
     }
   ],
   "collect": "each-visit",
-  "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "67875-5",
+      "display": "Employment status - current",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C3261397",
+      "display": "Employment status - current",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
   "source": {
     "wording": "adapted",
     "name": "BRFSS 2024 Questionnaire, CDC",

@@ -13,8 +13,35 @@
   "min": 0,
   "max": 2000,
   "collect": "each-visit",
-  "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "13457-7",
+      "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "LOINC",
+      "code": "18262-6",
+      "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C0550264",
+      "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
   "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",

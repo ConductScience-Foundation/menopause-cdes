@@ -29,8 +29,35 @@
     }
   ],
   "collect": "each-visit",
-  "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes": [
+    {
+      "system": "SNOMED CT",
+      "code": "386692008",
+      "display": "Menorrhagia",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "SNOMED CT",
+      "code": "80182007",
+      "display": "Irregular periods",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C0025323",
+      "display": "Menorrhagia",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
   "source": {
     "wording": "ours",
     "name": "Written for this project",

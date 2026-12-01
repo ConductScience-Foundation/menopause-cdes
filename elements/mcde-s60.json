@@ -22,7 +22,7 @@
   ],
   "collect": "each-visit",
   "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
   "source": {
     "wording": "adapted",
     "name": "NHANES August 2021-August 2023, Blood Pressure and Cholesterol (BPQ_L)",

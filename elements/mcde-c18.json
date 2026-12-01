@@ -9,7 +9,18 @@
   "answers": [
     {
       "value": 1,
-      "label": "Excellent"
+      "label": "Excellent",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "135816001",
+          "display": "General health excellent",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 2,
@@ -17,20 +28,71 @@
     },
     {
       "value": 3,
-      "label": "Good"
+      "label": "Good",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "135815002",
+          "display": "General health good",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 4,
-      "label": "Fair"
+      "label": "Fair",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "135817005",
+          "display": "General health fair",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 5,
-      "label": "Poor"
+      "label": "Poor",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "135818000",
+          "display": "General health poor",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     }
   ],
   "collect": "each-visit",
-  "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "61577-3",
+      "display": "In general, would you say your health is",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C3698686",
+      "display": "In general, would you say your health is",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
   "source": {
     "wording": "adapted",
     "name": "BRFSS 2024 Questionnaire, CDC",

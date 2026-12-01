@@ -21,8 +21,26 @@
     }
   ],
   "collect": "yearly",
-  "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "69856-3",
+      "display": "Are you deaf, or do you have serious difficulty hearing",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C3481911",
+      "display": "Are you deaf, or do you have serious difficulty hearing",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
   "source": {
     "wording": "adapted",
     "name": "BRFSS 2024 Questionnaire, CDC",

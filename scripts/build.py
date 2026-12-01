@@ -23,6 +23,7 @@ import mcde  # noqa: E402
 BASE = "https://conductscience-foundation.github.io/menopause-cdes/"
 LOCAL_CS = BASE + "codes/"
 SYSTEMS = {"LOINC": "http://loinc.org", "SNOMED CT": "http://snomed.info/sct", "UMLS": "http://terminology.hl7.org/CodeSystem/umls"}
+CROSSWALK = "evidence/crosswalk/crosswalk_by_element.json"
 REDCAP_HEADER = [
     "Variable / Field Name", "Form Name", "Section Header", "Field Type", "Field Label",
     "Choices, Calculations, OR Slider Labels", "Field Note", "Text Validation Type OR Show Slider Number",
@@ -239,7 +240,7 @@ def fhir_questionnaire(elements, tier, version):
 # ---------------- Catalog and bundle ----------------
 CATALOG_HEADER = ["id", "tier", "module", "domain", "label", "question", "type", "answers", "unit", "min", "max", "show_if",
                   "collect", "codes", "codes_note", "wording", "source", "source_item", "source_url", "license_status",
-                  "instrument", "rfi_topics", "pubmed_ids", "rodent_twins", "rodent_status"]
+                  "instrument", "rfi_topics", "pubmed_ids", "rodent_twins", "rodent_status", "crosswalk"]
 
 
 def catalog_rows(elements):
@@ -262,8 +263,55 @@ def catalog_rows(elements):
             "pubmed_ids": "; ".join(dict.fromkeys(r["pmid"] for r in e.get("references", []) + [r for t in twins for r in t["references"]])),
             "rodent_twins": "; ".join(t["measure"] for t in twins),
             "rodent_status": "; ".join(t["status"] for t in twins),
+            "crosswalk": "; ".join(crosswalk_text(x) for x in e.get("crosswalk") or []),
         })
     return rows
+
+
+def crosswalk_text(x):
+    if x["source"] == "NHANES":
+        return "NHANES " + " ".join(x["variables"])
+    if x["source"] == "PhenX":
+        return "PhenX %s item %s" % (x["protocol"], x["item"])
+    return "dbGaP %s: %s variables in %s studies" % (x["concept"], x["variables"], x["studies"])
+
+
+def _text(s):
+    """Repair UTF-8 text that was decoded as Windows-1252 once (for example 'Donâ€™t')."""
+    if isinstance(s, str) and "â" in s:
+        try:
+            return s.encode("cp1252").decode("utf-8")
+        except UnicodeError:
+            return s
+    if isinstance(s, list):
+        return [_text(v) for v in s]
+    return s
+
+
+def add_crosswalk(elements):
+    """Fill each element's crosswalk from the evidence workstream's file, when it is present."""
+    path = mcde.ROOT / CROSSWALK
+    if not path.exists():
+        return
+    found = json.loads(path.read_text(encoding="utf-8"))["elements"]
+    for e in elements:
+        c = found.get(e["id"])
+        if not c:
+            continue
+        rows = []
+        n = c.get("nhanes") or {}
+        if n.get("variables"):
+            rows.append({"source": "NHANES", "variables": n["variables"], "note": n.get("note", ""),
+                         "cycles": [{k: _text(v) for k, v in cy.items()} for cy in n.get("cycles", []) if cy.get("variables")]})
+        for ph in c.get("phenx", []):
+            row = {"source": "PhenX"}
+            row.update({k: _text(v) for k, v in ph.items()})
+            if c.get("phenx_note"):
+                row["note"] = c["phenx_note"]
+            rows.append(row)
+        if c.get("dbgap"):
+            rows.append(dict({"source": "dbGaP"}, **c["dbgap"]))
+        e["crosswalk"] = rows or None
 
 
 def bundle(elements, version):
@@ -286,6 +334,7 @@ def bundle(elements, version):
 
 def outputs():
     elements = mcde.load()
+    add_crosswalk(elements)
     version = mcde.version()
     files = {}
     files["exports/redcap/menopause-cdes-redcap.csv"] = write_csv(redcap_rows(elements), REDCAP_HEADER)

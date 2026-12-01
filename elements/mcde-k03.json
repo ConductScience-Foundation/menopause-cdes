@@ -27,8 +27,35 @@
     "method": "Stage calculator (site/js/stage.js), STRAW+10 bleeding criteria."
   },
   "collect": "each-visit",
-  "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "42802-9",
+      "display": "Age at menopause",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "SNOMED CT",
+      "code": "773251000",
+      "display": "Age at menopause",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C1625754",
+      "display": "Age at menopause",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
   "source": {
     "wording": "ours",
     "name": "Written for this project",

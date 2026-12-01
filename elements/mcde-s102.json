@@ -13,8 +13,26 @@
   "min": 0,
   "max": 30,
   "collect": "each-visit",
-  "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "63597-9",
+      "display": "During the past 30 days, on how many days did you drink one or more drinks of an alcoholic beverage [PhenX]",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C3171819",
+      "display": "During the past 30 days, on how many days did you drink one or more drinks of an alcoholic beverage [PhenX]",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
   "source": {
     "wording": "ours",
     "name": "Written for this project",

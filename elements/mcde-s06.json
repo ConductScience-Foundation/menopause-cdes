@@ -19,7 +19,7 @@
   },
   "collect": "once",
   "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes_note": "UMLS 2026AA has LOINC 42797-1 (Age at first pregnancy) but no code for age at first birth.",
   "source": {
     "wording": "adapted",
     "name": "PhenX Toolkit protocol 70501, Ovulation History",

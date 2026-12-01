@@ -19,7 +19,7 @@
   },
   "collect": "each-visit",
   "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes_note": "UMLS 2026AA has LOINC codes for the date of a hysterectomy but none for age at hysterectomy.",
   "source": {
     "wording": "ours",
     "name": "Written for this project",

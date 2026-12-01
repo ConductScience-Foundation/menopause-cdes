@@ -33,8 +33,26 @@
     }
   ],
   "collect": "once",
-  "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "82589-3",
+      "display": "Highest level of education",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C4298598",
+      "display": "Highest level of education",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
   "source": {
     "wording": "verbatim",
     "name": "BRFSS 2024 Questionnaire, CDC",

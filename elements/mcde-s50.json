@@ -20,8 +20,26 @@
     "redcap_calc": "round([mcde_s49] / (([mcde_s48] / 100) ^ 2), 1)"
   },
   "collect": "each-visit",
-  "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "39156-5",
+      "display": "Body mass index (BMI) [Ratio]",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C1542867",
+      "display": "Body mass index (BMI) [Ratio]",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
   "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",

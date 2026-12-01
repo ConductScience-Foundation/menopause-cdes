@@ -74,7 +74,7 @@
   },
   "collect": "each-visit",
   "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes_note": "No code for this list of reasons was found in UMLS 2026AA. LOINC 63891-6 (Cause of menopause) is on mcde-k02.",
   "source": {
     "wording": "adapted",
     "name": "PhenX Toolkit protocol 70501, Ovulation History",

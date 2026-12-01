@@ -30,8 +30,26 @@
     "value": 1
   },
   "collect": "each-visit",
-  "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "72166-2",
+      "display": "Tobacco smoking status",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C3496611",
+      "display": "Tobacco smoking status",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
   "source": {
     "wording": "verbatim",
     "name": "BRFSS 2024 Questionnaire, CDC",

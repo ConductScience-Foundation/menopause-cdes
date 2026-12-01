@@ -19,7 +19,7 @@
   },
   "collect": "each-visit",
   "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes_note": "No LOINC or SNOMED CT code for age at oophorectomy was found in UMLS 2026AA.",
   "source": {
     "wording": "verbatim",
     "name": "NHANES August 2021-August 2023, Reproductive Health (RHQ_L)",

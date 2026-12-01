@@ -22,7 +22,7 @@
   ],
   "collect": "each-visit",
   "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes_note": "No LOINC code for this BRFSS exercise question was found in UMLS 2026AA.",
   "source": {
     "wording": "verbatim",
     "name": "BRFSS 2024 Questionnaire, CDC",

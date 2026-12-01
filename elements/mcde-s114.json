@@ -22,8 +22,26 @@
     }
   ],
   "collect": "once",
-  "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "68507-3",
+      "display": "Did you ever serve on active duty in the armed forces of the U.S. [SAMHSA]",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C3262394",
+      "display": "Did you ever serve on active duty in the armed forces of the U.S. [SAMHSA]",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
   "source": {
     "wording": "verbatim",
     "name": "BRFSS 2024 Questionnaire, CDC",

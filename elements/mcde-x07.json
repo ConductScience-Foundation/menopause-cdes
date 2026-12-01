@@ -14,7 +14,7 @@
   "max": 5,
   "collect": "daily",
   "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes_note": "UMLS 2026AA has skin temperature codes but none for change from a personal baseline.",
   "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",

@@ -9,19 +9,63 @@
   "answers": [
     {
       "value": 1,
-      "label": "Almost entirely fatty"
+      "label": "Almost entirely fatty",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "129716005",
+          "display": "Almost entirely fat breast composition",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 2,
-      "label": "Scattered areas of fibroglandular density"
+      "label": "Scattered areas of fibroglandular density",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "129717001",
+          "display": "Scattered fibroglandular densities",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 3,
-      "label": "Heterogeneously dense"
+      "label": "Heterogeneously dense",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "129718006",
+          "display": "Heterogeneously dense breast composition",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 4,
-      "label": "Extremely dense"
+      "label": "Extremely dense",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "129719003",
+          "display": "Extremely dense breast composition",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 0,
@@ -33,8 +77,26 @@
     }
   ],
   "collect": "each-visit",
-  "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes": [
+    {
+      "system": "SNOMED CT",
+      "code": "129793001",
+      "display": "Mammographic breast density",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C1268717",
+      "display": "Mammographic breast density",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
   "source": {
     "wording": "ours",
     "name": "Written for this project",

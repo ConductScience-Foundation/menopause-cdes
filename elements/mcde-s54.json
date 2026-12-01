@@ -21,8 +21,26 @@
     }
   ],
   "collect": "once",
-  "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes": [
+    {
+      "system": "SNOMED CT",
+      "code": "38341003",
+      "display": "Hypertensive disorder",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C0020538",
+      "display": "Hypertensive disorder",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
   "source": {
     "wording": "verbatim",
     "name": "NHANES August 2021-August 2023, Blood Pressure and Cholesterol (BPQ_L)",

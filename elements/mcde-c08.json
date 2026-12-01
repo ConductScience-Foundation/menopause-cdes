@@ -17,7 +17,18 @@
     },
     {
       "value": 2,
-      "label": "Yes, both ovaries"
+      "label": "Yes, both ovaries",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "391083006",
+          "display": "History of bilateral oophorectomy",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 99,
@@ -25,21 +36,34 @@
     }
   ],
   "collect": "each-visit",
-  "codes": [],
-  "codes_note": "Codes not yet looked up.",
-  "source": {
-    "wording": "adapted",
-    "name": "NHANES August 2021-August 2023, Reproductive Health (RHQ_L)",
-    "item": "RHQ305",
-    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm",
-    "read_on": "2026-11-30",
-    "license": {
-      "status": "public-domain",
-      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
-      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
-      "read_on": "2026-11-30"
+  "codes": [
+    {
+      "system": "SNOMED CT",
+      "code": "83152002",
+      "display": "Oophorectomy",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
     },
-    "note": "NHANES asks about both ovaries (yes or no); this version also records one ovary."
+    {
+      "system": "UMLS",
+      "code": "C0029936",
+      "display": "Oophorectomy",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "note": "Our wording and answers. Since 2007-2008, NHANES asks only whether both ovaries were removed (RHQ305, https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm); answer 2 matches that question."
   },
   "rfi_topics": [
     "priority-domains",

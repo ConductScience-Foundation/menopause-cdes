@@ -28,7 +28,7 @@
   },
   "collect": "each-visit",
   "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes_note": "No LOINC or SNOMED CT code for a change of 7 days or more in cycle length was found in UMLS 2026AA.",
   "source": {
     "wording": "ours",
     "name": "Written for this project",

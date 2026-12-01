@@ -18,8 +18,26 @@
     "redcap_calc": "[mcde_c19c] + [mcde_c19d]"
   },
   "collect": "each-visit",
-  "codes": [],
-  "codes_note": "Codes not yet looked up.",
+  "codes": [
+    {
+      "system": "SNOMED CT",
+      "code": "1365837005",
+      "display": "Generalized Anxiety Disorder 2 item score",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C6009460",
+      "display": "Generalized Anxiety Disorder 2 item score",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
   "source": {
     "wording": "verbatim",
     "name": "Pfizer PHQ and GAD-7 screeners",
