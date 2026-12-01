@@ -1,0 +1,66 @@
+{
+  "id": "mcde-k07",
+  "tier": "core",
+  "module": "core",
+  "domain": "menopausal-status",
+  "label": "Postmenopausal by age convention",
+  "question": "Postmenopausal by the Nurses' Health Study age convention, when bleeding cannot show it after a hysterectomy with ovaries kept, or when no reason is given for the end of periods",
+  "type": "computed",
+  "result": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Yes: age 56 or older, or 54 or older if smoking now"
+    },
+    {
+      "value": 0,
+      "label": "No: younger than that, so status is not known"
+    }
+  ],
+  "computed": {
+    "from": [
+      "mcde-c01",
+      "mcde-c02",
+      "mcde-c03",
+      "mcde-c06",
+      "mcde-c07",
+      "mcde-c07a",
+      "mcde-c08",
+      "mcde-c08a",
+      "mcde-c09",
+      "mcde-c20",
+      "mcde-c21",
+      "mcde-s66"
+    ],
+    "method": "Stage calculator (site/js/stage.js). Given only when the stage cannot be determined from bleeding because the uterus was removed with ovaries kept (with or without hormone therapy), or because periods stopped for another or unknown reason; empty otherwise. Smoking now is read from mcde-s66 when collected, otherwise 56 is used."
+  },
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "No code added yet: not looked up in UMLS for this draft.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "note": "A labeled convention, kept apart from the STRAW+10 stage (mcde-k01). The Nurses' Health Study counts women whose periods ended with a simple hysterectomy, or who did not report why their periods ended, as postmenopausal from the age by which 90% of the cohort had a natural menopause: 56, or 54 for current smokers (Cho 2010)."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "implementation"
+  ],
+  "references": [
+    {
+      "pmid": "20051955",
+      "cite": "Cho E, Br J Cancer, 2010"
+    },
+    {
+      "pmid": "22343510",
+      "cite": "Harlow SD, Menopause, 2012"
+    }
+  ],
+  "crosswalk": null
+}

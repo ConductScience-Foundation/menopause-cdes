@@ -47,6 +47,24 @@ def test_1999_2000():
     assert o.loc[1, "weight_mec_4yr"] == 500.0 and o["mcde-c04_q"].eq("missing").all()
 
 
+def test_age_first_hormones_and_birth_control():
+    people = [(1, 2, 58), (2, 2, 45), (3, 2, 62), (4, 2, 50)]
+    hormones = {c: [N] * 4 for c in ["RHQ554", "RHQ558", "RHQ562", "RHQ566", "RHQ570", "RHQ574", "RHQ580", "RHQ584",
+                                     "RHQ596", "RHQ600"]}
+    hormones["RHQ558"] = [N, N, 2, N]
+    ages = {"RHQ556": [N, N, 51, N], "RHQ564": [N, N, N, N], "RHQ572": [N, N, 49, N], "RHQ582": [N, N, N, N],
+            "RHQ598": [N, N, N, N]}
+    demo, rhq = frames(
+        people, RHQ031=[2, 1, 2, 1], RHD042=[7, N, 7, N], RHQ060=[50, N, 48, N], RHD280=[2, 2, 2, 2],
+        RHQ291=[N] * 4, RHQ300=[2, 2, 2, 2], RHQ310=[N] * 4, RHQ320=[N] * 4, RHQ330=[N] * 4, RHQ340=[N] * 4,
+        RHQ540=[2, 2, 1, 2], RHQ420=[2, 1, 1, 1], RHD442=[N, 1, 2, 2], RHQ510=[2, 2, 1, 2], RHQ520=[N, N, 9, N],
+        **hormones, **ages)
+    o = by_seqn(harmonize("2003-2004", demo, rhq))
+    assert (o.loc[3, "mcde-c09"], o.loc[3, "mcde-c20"]) == (5, 49), "past use; youngest first-use age"
+    assert pd.isna(o.loc[1, "mcde-c20"]), "never used"
+    assert list(o["mcde-c21"]) == [0, 1, 99, 0], "never took pills; pills now; injectables unsure; pills not now"
+
+
 def test_2009_2010_and_2017_2018():
     demo, rhq = frames([(1, 2, 70), (2, 2, 52)], RHQ031=[2, 2], RHD042=[7, 7], RHQ060=[48, 49], RHD280=[1, 2],
                        RHQ291=[45, N], RHQ305=[2, 1], RHQ332=[N, 48])

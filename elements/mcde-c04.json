@@ -4,8 +4,8 @@
   "module": "core",
   "domain": "menstrual-history",
   "label": "Cycle length changed by 7 days or more",
-  "question": "In the past 12 months, has the time from the start of one period to the start of the next changed by 7 days or more, more than once?",
-  "help": "For example, a 28-day cycle followed by a 36-day cycle, and then another change like it.",
+  "question": "In the past 12 months, has the length of your cycle changed by 7 days or more, more than once?",
+  "help": "A cycle runs from the first day of one period to the first day of the next. For example: 28 days, then 36 days, then another change like that.",
   "type": "single",
   "answers": [
     {
@@ -31,11 +31,12 @@
   "codes_note": "No LOINC or SNOMED CT code for a change of 7 days or more in cycle length was found in UMLS 2026AA.",
   "source": {
     "wording": "ours",
-    "name": "Written for this project",
+    "name": "Written for this project; not yet tested with respondents",
     "license": {
       "status": "cc-by-4.0",
       "terms_url": "https://creativecommons.org/licenses/by/4.0/"
-    }
+    },
+    "note": "Asks the STRAW+10 early transition (-2): a persistent difference of 7 days or more in the length of consecutive cycles. No public domain question found for this: the NHANES reproductive health files (1999-2000 to August 2021-August 2023), the NHIS 2025 menopause items and PhenX protocols 70501 and 101101 ask about regular periods, the last period or typical cycle length, not a change of 7 days or a gap of 60 days."
   },
   "rfi_topics": [
     "priority-domains",

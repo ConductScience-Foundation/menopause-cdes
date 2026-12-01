@@ -30,8 +30,8 @@ TOPCODED = LABELS[8:]  # 2015-2016 on: ages 19 and 60 mean "19 or under" and "60
 # Elements in the file, in order. c01 and c03 are calendar months, which NHANES does not release: `age` and
 # `age_at_last_period` carry what it does release, and the calculator uses them.
 ELEMENTS = ["mcde-c02", "mcde-c04", "mcde-c05", "mcde-c06", "mcde-c07", "mcde-c07a", "mcde-c08", "mcde-c08a",
-            "mcde-c09", "mcde-c10", "mcde-c11"]
-COMPUTED = ["mcde-k01", "mcde-k01a", "mcde-k02", "mcde-k03", "mcde-k04"]
+            "mcde-c09", "mcde-c10", "mcde-c11", "mcde-c20", "mcde-c21"]
+COMPUTED = ["mcde-k01", "mcde-k01a", "mcde-k02", "mcde-k03", "mcde-k04", "mcde-k07"]
 
 
 def span(first, last):
@@ -78,7 +78,8 @@ def coverage():
     put("mcde-c08a", span("2007-2008", "2013-2014"), "same", "Age when both, or the last, were removed.", "RHQ332")
     put("mcde-c08a", TOPCODED, "recoded", "Top-coded: 19 or under, 60 or older.", "RHQ332")
     put("mcde-c09", span("1999-2000", "2011-2012"), "recoded", "Current use asked for estrogen, progestin and "
-        "combined pills and patches; not for creams, vaginal forms or injections.",
+        "combined pills and patches; not for creams, vaginal forms or injections. Ever use with no current pill or "
+        "patch is past use, which may hide a current cream or vaginal form.",
         "RHQ540, RHQ558, RHQ566, RHQ574, RHQ584, RHQ600")
     put("mcde-c09", span("2013-2014", "2017-March 2020 (pre-pandemic)"), "missing", "Only ever use is asked.",
         "RHQ540")
@@ -86,14 +87,25 @@ def coverage():
     put("mcde-c10", span("1999-2000", "2011-2012"), "recoded", "Pill or patch, from the current-use questions.",
         "RHQ558, RHQ566, RHQ574, RHQ584, RHQ600")
     put("mcde-c10", LABELS[7:], "missing", "Not asked about current use.")
+    put("mcde-c20", span("1999-2000", "2005-2006"), "recoded", "Youngest age at first use of estrogen, progestin "
+        "or combined pills or patches; first use of creams, vaginal forms or injections is not asked.",
+        "RHQ556, RHQ564, RHQ572, RHQ582, RHQ598")
+    put("mcde-c20", LABELS[4:], "missing", "Age at first use is not asked.")
+    put("mcde-c21", span("1999-2000", "2011-2012"), "recoded", "Birth control pills or injectables now; the patch, "
+        "ring, implant and hormonal IUD are not asked.", "RHQ420, RHD440 or RHD442, RHQ510, RHQ520")
+    put("mcde-c21", LABELS[7:], "missing", "Current birth control is not asked.")
     put("mcde-k01", span("1999-2000", "2011-2012"), "recoded", "Postmenopause stages from whole years since the "
         "last period. Women still having periods cannot be split into reproductive, early or late transition: "
-        "c04 and c05 are never asked.")
-    put("mcde-k01", LABELS[7:], "recoded", "As before, and current hormone therapy is not asked, so women using it "
-        "are staged as if their bleeding were natural.")
-    put("mcde-k02", LABELS, "recoded", "From the reason periods stopped, hysterectomy and ovary questions.")
+        "c04 and c05 are never asked. From 2007-2008, age at first hormone therapy (c20) is not asked, so the final "
+        "period of a woman who ever used it cannot be confirmed.")
+    put("mcde-k01", LABELS[7:], "recoded", "As before, and current hormone therapy and birth control are not asked, "
+        "so women using them are staged as if their bleeding were natural.")
+    put("mcde-k02", LABELS, "recoded", "From the reason periods stopped, hysterectomy and ovary questions and their "
+        "ages.")
     put("mcde-k03", LABELS, "recoded", "Age at the last period, or at removal of both ovaries, in whole years.")
     put("mcde-k04", LABELS, "recoded", "Age now minus age at menopause, in whole years.")
+    put("mcde-k07", LABELS, "recoded", "Age 56 or older; smoking is not read here, so the Nurses' Health Study's "
+        "54 for current smokers is not used.")
     return c
 
 
@@ -151,7 +163,7 @@ def harmonize(label, demo, rhq):
         pill, patch = now("RHQ558", "RHQ566", "RHQ574"), now("RHQ584", "RHQ600")
         asked = ["RHQ554", "RHQ558", "RHQ562", "RHQ566", "RHQ570", "RHQ574", "RHQ580", "RHQ584", "RHQ596", "RHQ600"]
         unsure = pd.concat([d[c] == 9 for c in asked], axis=1).any(axis=1)
-        c09 = d.RHQ540.map({1: 0, 2: 0, 9: 99})
+        c09 = d.RHQ540.map({1: 5, 2: 0, 9: 99})  # ever used, none now: past use
         c09[(d.RHQ540 == 1) & unsure] = 99
         c09[p] = 3
         c09[e] = 1
@@ -159,6 +171,16 @@ def harmonize(label, demo, rhq):
         v["mcde-c09"] = c09
         v["mcde-c10"] = (pill.map({True: "1", False: ""}) + ";" + patch.map({True: "2", False: ""})).str.strip(";")
         v["mcde-c10"] = v["mcde-c10"].where(v["mcde-c10"] != "")
+    if "RHQ556" in d:  # youngest age at first use of any pill or patch
+        v["mcde-c20"] = pd.concat([age(d[c]) for c in ("RHQ556", "RHQ564", "RHQ572", "RHQ582", "RHQ598")],
+                                  axis=1).min(axis=1).where(v["mcde-c09"].isin([1, 2, 3, 4, 5]))
+    pill = g("RHD440").fillna(g("RHD442"))
+    if pill.notna().any():  # pills now (asked if ever taken) or injectables now (asked if ever used)
+        p = pill.map({1: 1, 2: 0, 9: 99}).fillna(d.RHQ420.map({2: 0}))
+        j = d.RHQ520.map({1: 1, 2: 0, 9: 99}).fillna(d.RHQ510.map({2: 0}))
+        v["mcde-c21"] = ((p == 1) | (j == 1)).map({True: 1, False: float("nan")}).fillna(
+            ((p == 0) & (j == 0)).map({True: 0, False: float("nan")})).fillna(
+            ((p == 99) | (j == 99)).map({True: 99, False: float("nan")}))
 
     for el in ELEMENTS:
         if el not in v:
@@ -233,7 +255,7 @@ def main():
     (OUT / "coverage.json").write_text(json.dumps({
         "cycles": LABELS,
         "elements": ["mcde-c01", "mcde-c02", "mcde-c03"] + ELEMENTS[1:] + ["mcde-k01", "mcde-k02", "mcde-k03",
-                                                                          "mcde-k04"],
+                                                                          "mcde-k04", "mcde-k07"],
         "coverage": COVERAGE,
     }, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(rows.groupby("cycle", sort=False).size().to_string())

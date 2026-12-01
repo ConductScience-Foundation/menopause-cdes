@@ -4,7 +4,7 @@
   "module": "core",
   "domain": "menopausal-status",
   "label": "Years since menopause",
-  "question": "Whole years since the final period, or since both ovaries were removed",
+  "question": "Whole years since the final period, or since both ovaries were removed if no final period came 12 months or more before",
   "type": "computed",
   "result": "integer",
   "unit": {
@@ -14,17 +14,20 @@
   "computed": {
     "from": [
       "mcde-c01",
-      "mcde-c03",
-      "mcde-c08a",
       "mcde-c02",
+      "mcde-c03",
       "mcde-c04",
       "mcde-c05",
       "mcde-c06",
       "mcde-c07",
+      "mcde-c07a",
       "mcde-c08",
-      "mcde-c09"
+      "mcde-c08a",
+      "mcde-c09",
+      "mcde-c20",
+      "mcde-c21"
     ],
-    "method": "Stage calculator (site/js/stage.js), STRAW+10 bleeding criteria."
+    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period."
   },
   "collect": "each-visit",
   "codes": [],

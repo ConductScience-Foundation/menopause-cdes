@@ -4,7 +4,7 @@
   "module": "core",
   "domain": "reproductive-history",
   "label": "Age when last ovary removed",
-  "question": "How old were you when you had your ovaries removed or last ovary removed if removed at different times?",
+  "question": "How old were you when your ovaries were removed? If at different times, give your age when the last one was removed.",
   "type": "integer",
   "unit": {
     "ucum": "a",
@@ -21,7 +21,7 @@
   "codes": [],
   "codes_note": "No LOINC or SNOMED CT code for age at oophorectomy was found in UMLS 2026AA.",
   "source": {
-    "wording": "verbatim",
+    "wording": "adapted",
     "name": "NHANES August 2021-August 2023, Reproductive Health (RHQ_L)",
     "item": "RHQ332",
     "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm",
@@ -32,7 +32,7 @@
       "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
       "read_on": "2026-11-30"
     },
-    "note": "{you/SP} resolved."
+    "note": "Split into two sentences. NHANES reads 'How old {were you/was SP} when {you/she} had {your/her} ovaries removed or last ovary removed if removed at different times?'"
   },
   "rfi_topics": [
     "priority-domains",

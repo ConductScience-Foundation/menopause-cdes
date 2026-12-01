@@ -1,7 +1,7 @@
 {
   "id": "mcde-s16",
-  "tier": "supplemental",
-  "module": "menstrual-detail",
+  "tier": "core",
+  "module": "core",
   "domain": "menstrual-history",
   "label": "Days of bleeding in a typical period",
   "question": "In the past 12 months, how many days did a typical period last?",
@@ -24,14 +24,15 @@
       "label": "8 days or more"
     },
     {
-      "value": 0,
-      "label": "No periods in the past 12 months"
-    },
-    {
       "value": 99,
       "label": "Don't know"
     }
   ],
+  "show_if": {
+    "q": "mcde-c02",
+    "op": "=",
+    "value": 1
+  },
   "collect": "each-visit",
   "codes": [
     {

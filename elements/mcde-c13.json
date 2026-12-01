@@ -4,7 +4,7 @@
   "module": "core",
   "domain": "symptoms",
   "label": "Bother from hot flashes or night sweats",
-  "question": "In the past 2 weeks, how much did hot flashes or night sweats bother you?",
+  "question": "In the past 7 days, how much did hot flashes or night sweats bother you?",
   "type": "single",
   "answers": [
     {
@@ -60,7 +60,8 @@
     "license": {
       "status": "cc-by-4.0",
       "terms_url": "https://creativecommons.org/licenses/by/4.0/"
-    }
+    },
+    "note": "A single bother question, not HFRDIS, which COMMA (Lensen 2024) recommends for bother and sleep and which is named in mcde-s40. Same 7 days as mcde-c12, which decides whether it is asked."
   },
   "survey_module": true,
   "rfi_topics": [

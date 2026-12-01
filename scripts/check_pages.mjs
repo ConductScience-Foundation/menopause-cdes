@@ -201,7 +201,7 @@ const setAnswers = (pairs) => evaluate(`(() => {
   return document.querySelector("#result .stage")?.textContent || "";
 })()`);
 const cases = [
-  [[["mcde-c01", "1972-03"], ["mcde-c02", "0"], ["mcde-c03", "2020-05"], ["mcde-c07", "0"], ["mcde-c08", "0"], ["mcde-c09", "0"]], "+1c or +2"],
+  [[["mcde-c01", "1972-03"], ["mcde-c02", "0"], ["mcde-c03", "2020-05"], ["mcde-c06", "1"], ["mcde-c07", "0"], ["mcde-c08", "0"], ["mcde-c09", "0"]], "+1c or +2"],
   [[["mcde-c07", "1"]], "Cannot be determined from bleeding"],
   [[["mcde-c07", "0"], ["mcde-c02", "1"], ["mcde-c03", "2026-10"], ["mcde-c04", "1"], ["mcde-c05", "0"]], "Early menopausal transition"],
 ];

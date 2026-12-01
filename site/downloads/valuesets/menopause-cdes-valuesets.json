@@ -135,7 +135,7 @@
        "concept": [
         {
          "code": "1",
-         "display": "Natural: menopause or the change of life"
+         "display": "Natural menopause (change of life)"
         },
         {
          "code": "2",
@@ -147,7 +147,7 @@
         },
         {
          "code": "4",
-         "display": "Procedure to remove the lining of the uterus (endometrial ablation)"
+         "display": "Lining of the uterus removed (ablation)"
         },
         {
          "code": "5",
@@ -155,7 +155,7 @@
         },
         {
          "code": "6",
-         "display": "Medicines that stop periods, for example for endometriosis, fibroids or breast cancer"
+         "display": "Medicine that stops periods, such as for endometriosis, fibroids or breast cancer"
         },
         {
          "code": "7",
@@ -163,7 +163,7 @@
         },
         {
          "code": "8",
-         "display": "Menopausal hormone therapy"
+         "display": "Hormone therapy for menopause"
         },
         {
          "code": "9",
@@ -291,7 +291,7 @@
        "concept": [
         {
          "code": "0",
-         "display": "No"
+         "display": "No, never"
         },
         {
          "code": "1",
@@ -308,6 +308,10 @@
         {
          "code": "4",
          "display": "Yes, but not sure which"
+        },
+        {
+         "code": "5",
+         "display": "No, but I used it in the past"
         },
         {
          "code": "99",
@@ -426,7 +430,7 @@
         },
         {
          "code": "1",
-         "display": "An antidepressant (SSRI or SNRI), for example paroxetine or venlafaxine"
+         "display": "An antidepressant, such as paroxetine or venlafaxine"
         },
         {
          "code": "2",
@@ -434,7 +438,7 @@
         },
         {
          "code": "3",
-         "display": "A neurokinin receptor medicine, for example fezolinetant or elinzanetant"
+         "display": "Fezolinetant or elinzanetant (newer pills for hot flashes)"
         },
         {
          "code": "4",
@@ -446,11 +450,11 @@
         },
         {
          "code": "6",
-         "display": "Vaginal moisturizer or lubricant"
+         "display": "Vaginal moisturizer or lube"
         },
         {
          "code": "7",
-         "display": "A supplement or herbal product, for example black cohosh or soy"
+         "display": "A supplement or herb, such as black cohosh or soy"
         },
         {
          "code": "8",
@@ -1031,6 +1035,43 @@
    }
   },
   {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c21",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-c21",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c21",
+    "version": "0.4.1",
+    "name": "McdeC21",
+    "title": "Hormonal birth control now: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-c21: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-c21",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes"
+        },
+        {
+         "code": "0",
+         "display": "No"
+        },
+        {
+         "code": "99",
+         "display": "Don't know"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
    "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k01",
    "resource": {
     "resourceType": "ValueSet",
@@ -1190,6 +1231,10 @@
         {
          "code": "8",
          "display": "Answers disagree about the last period"
+        },
+        {
+         "code": "9",
+         "display": "Periods stopped for another or unknown reason"
         }
        ]
       }
@@ -1226,7 +1271,7 @@
         },
         {
          "code": "3",
-         "display": "Medical: periods stopped after chemotherapy, radiation or medicines"
+         "display": "Periods stopped after chemotherapy or radiation; may be temporary"
         },
         {
          "code": "4",
@@ -1244,6 +1289,39 @@
         {
          "code": "371036001",
          "display": "Postsurgical menopause"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fullUrl": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k07",
+   "resource": {
+    "resourceType": "ValueSet",
+    "id": "mcde-k07",
+    "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-k07",
+    "version": "0.4.1",
+    "name": "McdeK07",
+    "title": "Postmenopausal by age convention: answers",
+    "status": "draft",
+    "experimental": true,
+    "publisher": "ConductScience",
+    "description": "Allowed answers for element mcde-k07: its stored values and, where they exist, the LOINC or SNOMED CT codes for the same answers. A record may use either.",
+    "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+    "compose": {
+     "include": [
+      {
+       "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-k07",
+       "concept": [
+        {
+         "code": "1",
+         "display": "Yes: age 56 or older, or 54 or older if smoking now"
+        },
+        {
+         "code": "0",
+         "display": "No: younger than that, so status is not known"
         }
        ]
       }
@@ -1608,10 +1686,6 @@
          "display": "8 days or more"
         },
         {
-         "code": "0",
-         "display": "No periods in the past 12 months"
-        },
-        {
          "code": "99",
          "display": "Don't know"
         }
@@ -1655,10 +1729,6 @@
         {
          "code": "4",
          "display": "Very heavy, for example soaking a pad or tampon every hour or passing large clots"
-        },
-        {
-         "code": "0",
-         "display": "No periods in the past 12 months"
         },
         {
          "code": "99",

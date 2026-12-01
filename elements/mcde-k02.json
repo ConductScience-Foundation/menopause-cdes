@@ -29,7 +29,7 @@
     },
     {
       "value": 3,
-      "label": "Medical: periods stopped after chemotherapy, radiation or medicines"
+      "label": "Periods stopped after chemotherapy or radiation; may be temporary"
     },
     {
       "value": 4,
@@ -42,16 +42,21 @@
   ],
   "computed": {
     "from": [
+      "mcde-c01",
       "mcde-c02",
       "mcde-c03",
       "mcde-c04",
       "mcde-c05",
       "mcde-c06",
       "mcde-c07",
+      "mcde-c07a",
       "mcde-c08",
-      "mcde-c09"
+      "mcde-c08a",
+      "mcde-c09",
+      "mcde-c20",
+      "mcde-c21"
     ],
-    "method": "Stage calculator (site/js/stage.js), STRAW+10 bleeding criteria."
+    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period."
   },
   "collect": "each-visit",
   "codes": [
@@ -80,7 +85,8 @@
     "license": {
       "status": "cc-by-4.0",
       "terms_url": "https://creativecommons.org/licenses/by/4.0/"
-    }
+    },
+    "note": "Treatment-related loss of periods gets no age at menopause: STRAW+10 notes that after cancer treatment periods can return even after 12 months without one, and medicines that stop periods (answer 5 of mcde-k01a) suppress them only while taken."
   },
   "rfi_topics": [
     "priority-domains",
@@ -107,5 +113,11 @@
       ]
     }
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "references": [
+    {
+      "pmid": "22343510",
+      "cite": "Harlow SD, Menopause, 2012"
+    }
+  ]
 }

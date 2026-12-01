@@ -1,0 +1,53 @@
+{
+  "id": "mcde-c21",
+  "tier": "core",
+  "module": "core",
+  "domain": "menstrual-history",
+  "label": "Hormonal birth control now",
+  "question": "Are you now using hormonal birth control, such as the pill, patch, ring, shot, implant or a hormonal IUD?",
+  "help": "Include pills taken without a break. Do not count a copper IUD.",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Yes"
+    },
+    {
+      "value": 0,
+      "label": "No"
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    }
+  ],
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "No code added yet: not looked up in UMLS for this draft.",
+  "source": {
+    "wording": "adapted",
+    "name": "NHANES 2011-2012, Reproductive Health (RHQ_G)",
+    "item": "RHD442, RHQ520",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/RHQ_G.htm",
+    "read_on": "2026-12-01",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-12-01"
+    },
+    "note": "NHANES asks '{Are you/Is SP} taking birth control pills now?' (RHD442) and '{Are you/Is SP} now using Depo-Provera or injectables to prevent pregnancy?' (RHQ520). One question here covers every hormonal method, including the continuous pills and hormonal IUDs NIH's notice names under menstrual history. Asked whatever the bleeding pattern, because bleeding on these methods is a withdrawal bleed, not a period."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "22343510",
+      "cite": "Harlow SD, Menopause, 2012"
+    }
+  ],
+  "crosswalk": null
+}

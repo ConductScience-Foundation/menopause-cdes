@@ -1,10 +1,11 @@
 {
   "id": "mcde-s49",
-  "tier": "supplemental",
-  "module": "body-heart-bone",
+  "tier": "core",
+  "module": "core",
   "domain": "physiological-changes",
   "label": "Weight",
-  "question": "Weight",
+  "question": "About how much do you weigh without shoes?",
+  "help": "In kilograms. To change pounds to kilograms, divide by 2.2. A measured weight can be used instead.",
   "type": "decimal",
   "unit": {
     "ucum": "kg",
@@ -34,12 +35,18 @@
     }
   ],
   "source": {
-    "wording": "none",
-    "name": "Measured value; element defined for this project",
+    "wording": "adapted",
+    "name": "BRFSS 2023 Questionnaire, CDC",
+    "item": "Core Section 8, Demographics, CDEM.17",
+    "url": "https://www.cdc.gov/brfss/questionnaires/pdf-ques/2023-BRFSS-Questionnaire-508.pdf",
+    "read_on": "2026-12-01",
     "license": {
-      "status": "cc-by-4.0",
-      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
-    }
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-12-01"
+    },
+    "note": "Question word for word. BRFSS records either unit (pounds or kilograms); here the answer is stored in kilograms and the help is ours. A measured value can be entered in the same field."
   },
   "rfi_topics": [
     "priority-domains",

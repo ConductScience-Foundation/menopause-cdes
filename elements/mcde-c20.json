@@ -1,0 +1,74 @@
+{
+  "id": "mcde-c20",
+  "tier": "core",
+  "module": "core",
+  "domain": "treatments",
+  "label": "Age when hormone therapy was first used",
+  "question": "How old were you when you first used hormone therapy for menopause?",
+  "help": "Count any kind: pills, patches, gels, sprays, vaginal products, shots or implants. Do not count birth control.",
+  "type": "integer",
+  "unit": {
+    "ucum": "a",
+    "label": "years"
+  },
+  "min": 10,
+  "max": 90,
+  "show_if": {
+    "any": [
+      {
+        "q": "mcde-c09",
+        "op": "=",
+        "value": 1
+      },
+      {
+        "q": "mcde-c09",
+        "op": "=",
+        "value": 2
+      },
+      {
+        "q": "mcde-c09",
+        "op": "=",
+        "value": 3
+      },
+      {
+        "q": "mcde-c09",
+        "op": "=",
+        "value": 4
+      },
+      {
+        "q": "mcde-c09",
+        "op": "=",
+        "value": 5
+      }
+    ]
+  },
+  "collect": "each-visit",
+  "codes": [],
+  "codes_note": "No code added yet: not looked up in UMLS for this draft.",
+  "source": {
+    "wording": "adapted",
+    "name": "NHANES 2005-2006, Reproductive Health (RHQ_D)",
+    "item": "RHQ556, RHQ564, RHQ572, RHQ582, RHQ598",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/RHQ_D.htm",
+    "read_on": "2026-12-01",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-12-01"
+    },
+    "note": "NHANES asks 'How old {were you/was SP} when {you/she} first started taking pills containing estrogen only?' (RHQ556) and the same for each kind of pill and patch; one question here covers every kind. With the month of the last period, it tells the stage calculator whether therapy began 12 months or more after the final period."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "references": [
+    {
+      "pmid": "22343510",
+      "cite": "Harlow SD, Menopause, 2012"
+    }
+  ],
+  "crosswalk": null
+}
