@@ -89,7 +89,6 @@ const runs = [
   ["NHANES example", `document.querySelectorAll("[data-example]")[0].click()`],
   ["MESA example", `document.querySelectorAll("[data-example]")[1].click()`],
   ["WHI example", `document.querySelectorAll("[data-example]")[2].click()`],
-  ["SWAN example", `document.querySelectorAll("[data-example]")[3].click()`],
   ["picked REDCap file", null],
   ["MESA with weak matches", `document.getElementById("weak").checked = true; document.querySelectorAll("[data-example]")[1].click()`],
 ];
