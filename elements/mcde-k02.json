@@ -119,8 +119,6 @@
       "measure": "Removal of both ovaries (ovariectomy, OVX)",
       "model": "Surgical ovariectomy in rats or mice",
       "how": "Surgery date, method and animal recorded as a procedure",
-      "tool": "ConductColony records procedures",
-      "status": "live",
       "references": [
         {
           "pmid": "1773131",

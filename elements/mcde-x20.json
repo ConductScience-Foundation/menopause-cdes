@@ -58,7 +58,6 @@
       "measure": "Bone loss after loss of ovarian hormones",
       "model": "OVX rat",
       "how": "Bone mineral density by DXA or micro-CT",
-      "status": "future",
       "references": [
         {
           "pmid": "1773131",

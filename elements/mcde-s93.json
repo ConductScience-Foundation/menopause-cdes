@@ -44,8 +44,6 @@
       "measure": "Estradiol replacement dose, route and schedule",
       "model": "OVX rats or mice given 17-beta-estradiol",
       "how": "Dose, route (pellet, capsule, injection, drinking water) and dates recorded per animal",
-      "tool": "ConductColony records dosing as procedures",
-      "status": "live",
       "references": [
         {
           "pmid": "22710371",

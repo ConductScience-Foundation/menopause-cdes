@@ -216,7 +216,6 @@
       "measure": "Ovarian status: cycling, transition (irregular cycles) or acyclic",
       "model": "VCD model (gradual follicle loss with ovaries kept) and OVX (abrupt loss)",
       "how": "Estrous cycle cytology over time, with follicle counts at the end of study",
-      "status": "future",
       "references": [
         {
           "pmid": "27252160",

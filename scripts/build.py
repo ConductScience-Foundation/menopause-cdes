@@ -361,7 +361,7 @@ def fhir_questionnaire(elements, tier, version):
 # ---------------- Catalog and bundle ----------------
 CATALOG_HEADER = ["id", "version", "tier", "module", "domain", "label", "definition", "question", "type", "answers", "unit",
                   "min", "max", "show_if", "collect", "codes", "codes_note", "cde_repository", "wording", "source", "source_item", "source_url", "license_status",
-                  "instrument", "rfi_topics", "pubmed_ids", "rodent_twins", "rodent_status", "crosswalk", "reading_grade",
+                  "instrument", "rfi_topics", "pubmed_ids", "rodent_twins", "crosswalk", "reading_grade",
                   "survey_module"]
 
 
@@ -389,7 +389,6 @@ def catalog_rows(elements):
             "rfi_topics": "; ".join(e["rfi_topics"]),
             "pubmed_ids": "; ".join(dict.fromkeys(r["pmid"] for r in e.get("references", []) + [r for t in twins for r in t["references"]])),
             "rodent_twins": "; ".join(t["measure"] for t in twins),
-            "rodent_status": "; ".join(t["status"] for t in twins),
             "crosswalk": "; ".join(crosswalk_text(x) for x in e.get("crosswalk") or []),
             "reading_grade": "" if e.get("reading_grade") is None else str(e["reading_grade"]),
             "survey_module": "yes" if e.get("survey_module") else "",

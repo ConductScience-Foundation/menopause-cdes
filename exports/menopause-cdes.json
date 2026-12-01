@@ -312,7 +312,6 @@
      "measure": "Estrous cycle stage and regularity",
      "model": "Intact females; VCD (4-vinylcyclohexene diepoxide) model for the transition to ovarian failure",
      "how": "Daily vaginal cytology (lavage or smear, stained and staged)",
-     "status": "future",
      "references": [
       {
        "pmid": "22514749",
@@ -723,7 +722,6 @@
      "measure": "Estrous cycle stage and regularity",
      "model": "Intact females; VCD (4-vinylcyclohexene diepoxide) model for the transition to ovarian failure",
      "how": "Daily vaginal cytology (lavage or smear, stained and staged)",
-     "status": "future",
      "references": [
       {
        "pmid": "22514749",
@@ -837,7 +835,6 @@
      "measure": "Estrous cycle stage and regularity",
      "model": "Intact females; VCD (4-vinylcyclohexene diepoxide) model for the transition to ovarian failure",
      "how": "Daily vaginal cytology (lavage or smear, stained and staged)",
-     "status": "future",
      "references": [
       {
        "pmid": "22514749",
@@ -1666,8 +1663,6 @@
      "measure": "Removal of both ovaries (ovariectomy, OVX)",
      "model": "Surgical ovariectomy in rats or mice",
      "how": "Surgery date, method and animal recorded as a procedure",
-     "tool": "ConductColony records procedures",
-     "status": "live",
      "references": [
       {
        "pmid": "1773131",
@@ -2039,8 +2034,6 @@
      "measure": "Estradiol replacement dose, route and schedule",
      "model": "OVX rats or mice given 17-beta-estradiol",
      "how": "Dose, route (pellet, capsule, injection, drinking water) and dates recorded per animal",
-     "tool": "ConductColony records dosing as procedures",
-     "status": "live",
      "references": [
       {
        "pmid": "22710371",
@@ -2458,8 +2451,6 @@
      "measure": "Estradiol replacement dose, route and schedule",
      "model": "OVX rats or mice given 17-beta-estradiol",
      "how": "Dose, route (pellet, capsule, injection, drinking water) and dates recorded per animal",
-     "tool": "ConductColony records dosing as procedures",
-     "status": "live",
      "references": [
       {
        "pmid": "22710371",
@@ -2830,7 +2821,6 @@
      "measure": "Tail skin temperature rise, an analog of hot flashes",
      "model": "OVX rats",
      "how": "Tail skin temperature by thermistor or telemetry, often with estradiol replacement as a contrast",
-     "status": "future",
      "references": [
       {
        "pmid": "10749773",
@@ -3520,7 +3510,7 @@
     "item": "PHQ-9 item 1 (PHQ-2 item 1)",
     "url": "https://www.phqscreeners.com/images/sites/g/files/g10060481/f/201412/PHQ-9_English.pdf",
     "read_on": "2026-11-30",
-    "note": "Item text and answers as in the Pfizer form; the same words ConductExperience's scale library holds.",
+    "note": "Item text and answers as in the Pfizer form.",
     "license": {
      "status": "free-use-stated",
      "terms_url": "https://www.phqscreeners.com/select-screener",
@@ -3659,7 +3649,7 @@
     "item": "PHQ-9 item 2 (PHQ-2 item 2)",
     "url": "https://www.phqscreeners.com/images/sites/g/files/g10060481/f/201412/PHQ-9_English.pdf",
     "read_on": "2026-11-30",
-    "note": "Item text and answers as in the Pfizer form; the same words ConductExperience's scale library holds.",
+    "note": "Item text and answers as in the Pfizer form.",
     "license": {
      "status": "free-use-stated",
      "terms_url": "https://www.phqscreeners.com/select-screener",
@@ -3798,7 +3788,7 @@
     "item": "GAD-7 item 1 (GAD-2 item 1)",
     "url": "https://www.phqscreeners.com/images/sites/g/files/g10060481/f/201412/GAD-7_English.pdf",
     "read_on": "2026-11-30",
-    "note": "Item text and answers as in the Pfizer form; the same words ConductExperience's scale library holds.",
+    "note": "Item text and answers as in the Pfizer form.",
     "license": {
      "status": "free-use-stated",
      "terms_url": "https://www.phqscreeners.com/select-screener",
@@ -3822,8 +3812,6 @@
      "measure": "Anxiety-like behavior",
      "model": "OVX or VCD females with intact controls",
      "how": "Elevated plus maze, light/dark box and open field, video tracked",
-     "tool": "ConductVision tracks the elevated plus maze, light/dark box and open field",
-     "status": "live",
      "references": [
       {
        "pmid": "17406592",
@@ -3967,7 +3955,7 @@
     "item": "GAD-7 item 2 (GAD-2 item 2)",
     "url": "https://www.phqscreeners.com/images/sites/g/files/g10060481/f/201412/GAD-7_English.pdf",
     "read_on": "2026-11-30",
-    "note": "Item text and answers as in the Pfizer form; the same words ConductExperience's scale library holds.",
+    "note": "Item text and answers as in the Pfizer form.",
     "license": {
      "status": "free-use-stated",
      "terms_url": "https://www.phqscreeners.com/select-screener",
@@ -3991,8 +3979,6 @@
      "measure": "Anxiety-like behavior",
      "model": "OVX or VCD females with intact controls",
      "how": "Elevated plus maze, light/dark box and open field, video tracked",
-     "tool": "ConductVision tracks the elevated plus maze, light/dark box and open field",
-     "status": "live",
      "references": [
       {
        "pmid": "17406592",
@@ -4401,7 +4387,6 @@
      "measure": "Ovarian status: cycling, transition (irregular cycles) or acyclic",
      "model": "VCD model (gradual follicle loss with ovaries kept) and OVX (abrupt loss)",
      "how": "Estrous cycle cytology over time, with follicle counts at the end of study",
-     "status": "future",
      "references": [
       {
        "pmid": "27252160",
@@ -4753,8 +4738,6 @@
      "measure": "Removal of both ovaries (ovariectomy, OVX)",
      "model": "Surgical ovariectomy in rats or mice",
      "how": "Surgery date, method and animal recorded as a procedure",
-     "tool": "ConductColony records procedures",
-     "status": "live",
      "references": [
       {
        "pmid": "1773131",
@@ -5302,7 +5285,7 @@
     "item": "PHQ-2 score: sum of items 1 and 2, 0 to 6",
     "url": "https://www.phqscreeners.com/images/sites/g/files/g10060481/f/201412/PHQ-9_English.pdf",
     "read_on": "2026-11-30",
-    "note": "Item text and answers as in the Pfizer form; the same words ConductExperience's scale library holds.",
+    "note": "Item text and answers as in the Pfizer form.",
     "license": {
      "status": "free-use-stated",
      "terms_url": "https://www.phqscreeners.com/select-screener",
@@ -5388,7 +5371,7 @@
     "item": "GAD-2 score: sum of items 1 and 2, 0 to 6",
     "url": "https://www.phqscreeners.com/images/sites/g/files/g10060481/f/201412/GAD-7_English.pdf",
     "read_on": "2026-11-30",
-    "note": "Item text and answers as in the Pfizer form; the same words ConductExperience's scale library holds.",
+    "note": "Item text and answers as in the Pfizer form.",
     "license": {
      "status": "free-use-stated",
      "terms_url": "https://www.phqscreeners.com/select-screener",
@@ -5412,8 +5395,6 @@
      "measure": "Anxiety-like behavior",
      "model": "OVX or VCD females with intact controls",
      "how": "Elevated plus maze, light/dark box and open field, video tracked",
-     "tool": "ConductVision tracks the elevated plus maze, light/dark box and open field",
-     "status": "live",
      "references": [
       {
        "pmid": "17406592",
@@ -7067,8 +7048,6 @@
      "measure": "Spatial and recognition memory",
      "model": "OVX or VCD females with intact controls",
      "how": "Water maze, Y maze and novel object recognition",
-     "tool": "Maze Engineers apparatus for each test",
-     "status": "live",
      "references": [
       {
        "pmid": "17406317",
@@ -8646,7 +8625,6 @@
      "measure": "Body weight and fat gain after loss of ovarian hormones",
      "model": "OVX rats and mice",
      "how": "Weekly body weight; body composition at end of study",
-     "status": "future",
      "references": [
       {
        "pmid": "20067798",
@@ -8735,7 +8713,6 @@
      "measure": "Body weight and fat gain after loss of ovarian hormones",
      "model": "OVX rats and mice",
      "how": "Weekly body weight; body composition at end of study",
-     "status": "future",
      "references": [
       {
        "pmid": "20067798",
@@ -10052,7 +10029,6 @@
      "measure": "Bone loss after loss of ovarian hormones",
      "model": "OVX rat",
      "how": "Bone mineral density by DXA or micro-CT",
-     "status": "future",
      "references": [
       {
        "pmid": "1773131",
@@ -11455,8 +11431,6 @@
      "measure": "Estradiol replacement dose, route and schedule",
      "model": "OVX rats or mice given 17-beta-estradiol",
      "how": "Dose, route (pellet, capsule, injection, drinking water) and dates recorded per animal",
-     "tool": "ConductColony records dosing as procedures",
-     "status": "live",
      "references": [
       {
        "pmid": "22710371",
@@ -16313,8 +16287,6 @@
      "measure": "Spatial and recognition memory",
      "model": "OVX or VCD females with intact controls",
      "how": "Water maze, Y maze and novel object recognition",
-     "tool": "Maze Engineers apparatus for each test",
-     "status": "live",
      "references": [
       {
        "pmid": "17406317",
@@ -16426,7 +16398,6 @@
      "measure": "Tail skin temperature rise, an analog of hot flashes",
      "model": "OVX rats",
      "how": "Tail skin temperature by thermistor or telemetry, often with estradiol replacement as a contrast",
-     "status": "future",
      "references": [
       {
        "pmid": "10749773",
@@ -16587,7 +16558,6 @@
      "measure": "Body weight and fat gain after loss of ovarian hormones",
      "model": "OVX rats and mice",
      "how": "Weekly body weight; body composition at end of study",
-     "status": "future",
      "references": [
       {
        "pmid": "20067798",
@@ -16761,8 +16731,6 @@
      "measure": "Spatial and recognition memory",
      "model": "OVX or VCD females with intact controls",
      "how": "Water maze, Y maze and novel object recognition",
-     "tool": "Maze Engineers apparatus for each test",
-     "status": "live",
      "references": [
       {
        "pmid": "17406317",
@@ -17045,7 +17013,6 @@
      "measure": "Bone loss after loss of ovarian hormones",
      "model": "OVX rat",
      "how": "Bone mineral density by DXA or micro-CT",
-     "status": "future",
      "references": [
       {
        "pmid": "1773131",
@@ -17116,7 +17083,6 @@
      "measure": "Bone loss after loss of ovarian hormones",
      "model": "OVX rat",
      "how": "Bone mineral density by DXA or micro-CT",
-     "status": "future",
      "references": [
       {
        "pmid": "1773131",

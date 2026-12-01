@@ -46,7 +46,6 @@
       "measure": "Tail skin temperature rise, an analog of hot flashes",
       "model": "OVX rats",
       "how": "Tail skin temperature by thermistor or telemetry, often with estradiol replacement as a contrast",
-      "status": "future",
       "references": [
         {
           "pmid": "10749773",
