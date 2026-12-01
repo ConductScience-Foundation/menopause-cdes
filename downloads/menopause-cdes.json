@@ -100,6 +100,12 @@
    "elements": 3
   },
   {
+   "id": "health-center",
+   "title": "Health center (UDS)",
+   "tier": "supplemental",
+   "elements": 8
+  },
+  {
    "id": "daily-check-in",
    "title": "Daily check-in",
    "tier": "exploratory",
@@ -12910,6 +12916,744 @@
     }
    ],
    "reading_grade": 15.9
+  },
+  {
+   "id": "mcde-s170",
+   "tier": "supplemental",
+   "module": "health-center",
+   "domain": "contextual-factors",
+   "label": "Language used with health care providers",
+   "question": "When you see a doctor or other health care professional, which language do you use most often?",
+   "help": "Sign language counts as a language.",
+   "type": "single",
+   "answers": [
+    {
+     "value": 1,
+     "label": "English",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA43-5",
+       "display": "English",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      },
+      {
+       "system": "SNOMED CT",
+       "code": "297487008",
+       "display": "English language",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    },
+    {
+     "value": 2,
+     "label": "Spanish",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA44-3",
+       "display": "Spanish",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      },
+      {
+       "system": "SNOMED CT",
+       "code": "297510001",
+       "display": "Spanish language",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    },
+    {
+     "value": 3,
+     "label": "Sign language",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "442389001",
+       "display": "Sign language",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    },
+    {
+     "value": 4,
+     "label": "Another language"
+    }
+   ],
+   "collect": "yearly",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "54899-0",
+     "display": "Preferred language",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-12-01"
+     }
+    },
+    {
+     "system": "SNOMED CT",
+     "code": "428996008",
+     "display": "Language preference",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-12-01"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C1997593",
+     "display": "Language preference",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-12-01"
+     }
+    }
+   ],
+   "source": {
+    "wording": "adapted",
+    "name": "NHIS 2026 Adult Questionnaire, CDC",
+    "item": "LNG.0060.00.4 (LANGDOC_A)",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Survey_Questionnaires/NHIS/2026/englishquest.pdf",
+    "read_on": "2026-12-01",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-12-01"
+    },
+    "note": "Question word for word; NHIS answers English or Other language, split here into Spanish, sign language and another language, and NHIS asks it only of adults who speak a language other than English at home. It fills the USCDI v7 data element Preferred Language (coded with IETF BCP 47 tags) and UDS Table 3B line 12 (2026 UDS Manual): an answer other than English, or needing an interpreter (mcde-s171), counts as limited English proficiency, including those best served in sign language. UDS and USCDI give no question wording."
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "standards",
+    "populations",
+    "implementation"
+   ],
+   "crosswalk": null,
+   "reading_grade": 7.7
+  },
+  {
+   "id": "mcde-s170a",
+   "tier": "supplemental",
+   "module": "health-center",
+   "domain": "contextual-factors",
+   "label": "Which other language",
+   "question": "Which language?",
+   "help": "Record it as a language tag (IETF BCP 47, RFC 5646), the standard USCDI names, for example vi for Vietnamese.",
+   "type": "text",
+   "show_if": {
+    "q": "mcde-s170",
+    "op": "=",
+    "value": 4
+   },
+   "collect": "yearly",
+   "codes": [],
+   "codes_note": "The answer is coded with an IETF BCP 47 language tag, the USCDI standard for Preferred Language; the question's codes are on mcde-s170.",
+   "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+     "status": "cc-by-4.0",
+     "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   },
+   "rfi_topics": [
+    "standards",
+    "populations"
+   ],
+   "crosswalk": null,
+   "reading_grade": 2.9
+  },
+  {
+   "id": "mcde-s171",
+   "tier": "supplemental",
+   "module": "health-center",
+   "domain": "contextual-factors",
+   "label": "Needs an interpreter",
+   "question": "Do you need an interpreter to talk with your doctor, nurse or other health care staff?",
+   "type": "single",
+   "answers": [
+    {
+     "value": 1,
+     "label": "Yes",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "315594003",
+       "display": "Interpreter needed",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    },
+    {
+     "value": 0,
+     "label": "No"
+    },
+    {
+     "value": 99,
+     "label": "Don't know"
+    }
+   ],
+   "collect": "yearly",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "54588-9",
+     "display": "Interpreter needed",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-12-01"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C2707341",
+     "display": "Interpreter needed",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-12-01"
+     }
+    }
+   ],
+   "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+     "status": "cc-by-4.0",
+     "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "note": "Written for this project to fill the USCDI v7 data element Interpreter Needed, defined there as 'Indication of whether a person needs language interpretation services.' UDS Table 3B line 12 counts patients served through an interpreter."
+   },
+   "rfi_topics": [
+    "standards",
+    "populations",
+    "implementation"
+   ],
+   "crosswalk": null,
+   "reading_grade": 6.1
+  },
+  {
+   "id": "mcde-s172",
+   "tier": "supplemental",
+   "module": "health-center",
+   "domain": "contextual-factors",
+   "label": "Primary medical insurance",
+   "question": "What was the patient's primary medical insurance at the time of the last visit?",
+   "help": "Take it from registration or ask the patient. Medicare Advantage counts as Medicare; Medicaid managed care counts as Medicaid; a plan bought on an exchange counts as private unless Medicaid pays for it.",
+   "type": "single",
+   "answers": [
+    {
+     "value": 1,
+     "label": "None/Uninsured"
+    },
+    {
+     "value": 2,
+     "label": "Medicaid (Title XIX)"
+    },
+    {
+     "value": 3,
+     "label": "CHIP Medicaid"
+    },
+    {
+     "value": 4,
+     "label": "Medicare"
+    },
+    {
+     "value": 5,
+     "label": "Dually Eligible (Medicare and Medicaid)"
+    },
+    {
+     "value": 6,
+     "label": "Other Public Insurance (Non-CHIP)"
+    },
+    {
+     "value": 7,
+     "label": "Other Public Insurance CHIP"
+    },
+    {
+     "value": 8,
+     "label": "Private Insurance"
+    }
+   ],
+   "collect": "yearly",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "76437-3",
+     "display": "Primary insurance",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-12-01"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C4019133",
+     "display": "Primary insurance",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-12-01"
+     }
+    }
+   ],
+   "source": {
+    "name": "HRSA Uniform Data System, 2026 UDS Manual",
+    "url": "https://bphc.hrsa.gov/sites/default/files/bphc/compliance/2026-uds-manual.pdf",
+    "wording": "adapted",
+    "item": "Table 4, lines 7 to 11, Primary Third-Party Medical Insurance",
+    "read_on": "2026-12-01",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-12-01"
+    },
+    "note": "Answers are the Table 4 line names, one per line; Medicare means Medicare without Medicaid, so UDS line 9 (all Medicare) is answers 4 and 5 together. UDS has no Unknown insurance line. The question restates the manual's instruction to report the primary medical insurance patients had at the time of their last visit."
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "standards",
+    "populations",
+    "implementation"
+   ],
+   "crosswalk": null,
+   "reading_grade": 8.4
+  },
+  {
+   "id": "mcde-s173",
+   "tier": "supplemental",
+   "module": "health-center",
+   "domain": "contextual-factors",
+   "label": "Income as a percentage of the federal poverty guidelines",
+   "question": "Household income as a percentage of the federal poverty guidelines",
+   "help": "From the most recent household income and household size on file, collected at or within 12 months of the last visit, compared with the HHS poverty guidelines for that year. Unknown if not collected in that time.",
+   "type": "single",
+   "answers": [
+    {
+     "value": 1,
+     "label": "100% and below"
+    },
+    {
+     "value": 2,
+     "label": "101-150%"
+    },
+    {
+     "value": 3,
+     "label": "151-200%"
+    },
+    {
+     "value": 4,
+     "label": "Over 200%"
+    },
+    {
+     "value": 99,
+     "label": "Unknown"
+    }
+   ],
+   "collect": "yearly",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "74185-0",
+     "display": "Percent of U.S. Federal Poverty Level",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-12-01"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C3669015",
+     "display": "Percent of U.S. Federal Poverty Level",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-12-01"
+     }
+    }
+   ],
+   "source": {
+    "name": "HRSA Uniform Data System, 2026 UDS Manual",
+    "url": "https://bphc.hrsa.gov/sites/default/files/bphc/compliance/2026-uds-manual.pdf",
+    "wording": "adapted",
+    "item": "Table 4, lines 1 to 5, Income as Percentage of Poverty Guideline",
+    "read_on": "2026-12-01",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-12-01"
+    },
+    "note": "Answers are the Table 4 line names word for word; the help restates the manual's instructions. Studies without a health center record can derive it from household income (mcde-s125) and household size (mcde-s174), though income ranges blur the 150% and 200% cut points."
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations",
+    "implementation"
+   ],
+   "crosswalk": null,
+   "reading_grade": 13.1
+  },
+  {
+   "id": "mcde-s174",
+   "tier": "supplemental",
+   "module": "health-center",
+   "domain": "contextual-factors",
+   "label": "Household size",
+   "question": "Including yourself, how many people live in your household and share its income?",
+   "type": "integer",
+   "min": 1,
+   "max": 30,
+   "collect": "yearly",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "86639-2",
+     "display": "Household size",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-12-01"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0682277",
+     "display": "Household size",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-12-01"
+     }
+    }
+   ],
+   "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+     "status": "cc-by-4.0",
+     "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "populations",
+    "implementation"
+   ],
+   "crosswalk": null,
+   "reading_grade": 8.5
+  },
+  {
+   "id": "mcde-s175",
+   "tier": "supplemental",
+   "module": "health-center",
+   "domain": "contextual-factors",
+   "label": "Sexual orientation",
+   "question": "Do you think of yourself as lesbian or gay; straight, that is, not lesbian or gay; bisexual; something else; or you don't know the answer?",
+   "type": "single",
+   "answers": [
+    {
+     "value": 1,
+     "label": "Lesbian or gay",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA22875-1",
+       "display": "Homosexual",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      },
+      {
+       "system": "SNOMED CT",
+       "code": "38628009",
+       "display": "Gay",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    },
+    {
+     "value": 2,
+     "label": "Straight, that is, not lesbian or gay",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA22876-9",
+       "display": "Heterosexual",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      },
+      {
+       "system": "SNOMED CT",
+       "code": "20430005",
+       "display": "Heterosexual",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    },
+    {
+     "value": 3,
+     "label": "Bisexual",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA22877-7",
+       "display": "Bisexual",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      },
+      {
+       "system": "SNOMED CT",
+       "code": "42035005",
+       "display": "Bisexual",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    },
+    {
+     "value": 4,
+     "label": "Something else",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA16253-9",
+       "display": "Something else",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    },
+    {
+     "value": 5,
+     "label": "I don't know the answer"
+    },
+    {
+     "value": 97,
+     "label": "Prefer not to answer"
+    }
+   ],
+   "collect": "once",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "76690-7",
+     "display": "Sexual orientation",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-12-01"
+     }
+    },
+    {
+     "system": "SNOMED CT",
+     "code": "66621004",
+     "display": "Sexual orientation",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-12-01"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C4019054",
+     "display": "Sexual orientation",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-12-01"
+     }
+    }
+   ],
+   "source": {
+    "name": "NHIS 2025 Adult Questionnaire, CDC",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Survey_Questionnaires/NHIS/2025/NHIS-English-Questionnaire.pdf",
+    "wording": "adapted",
+    "item": "ORN.0020.00.1 (ORIENT_A)",
+    "read_on": "2026-12-01",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-12-01"
+    },
+    "note": "The source's fill for women ('Lesbian or gay') is written in; Refused shown as Prefer not to answer. HRSA removed sexual orientation from UDS reporting from calendar year 2025 (Program Assistance Letter 2025-03) and USCDI removed it in the v5 errata of March 2025, so CDC's NHIS wording is used. Health centers that still collect it can map their answers here."
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "standards",
+    "populations"
+   ],
+   "crosswalk": null,
+   "reading_grade": 9.7
+  },
+  {
+   "id": "mcde-s176",
+   "tier": "supplemental",
+   "module": "health-center",
+   "domain": "contextual-factors",
+   "label": "Transgender",
+   "question": "Do you consider yourself to be transgender?",
+   "type": "single",
+   "answers": [
+    {
+     "value": 1,
+     "label": "Yes, Transgender, male-to-female",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA22881-9",
+       "display": "Male-to-female transsexual",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      },
+      {
+       "system": "SNOMED CT",
+       "code": "407376001",
+       "display": "Male-to-female transsexual",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    },
+    {
+     "value": 2,
+     "label": "Yes, Transgender, female to male",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA22880-1",
+       "display": "Female-to-male transsexual",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      },
+      {
+       "system": "SNOMED CT",
+       "code": "407377005",
+       "display": "Female-to-male transsexual",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    },
+    {
+     "value": 3,
+     "label": "Yes, Transgender, gender nonconforming",
+     "codes": [
+      {
+       "system": "LOINC",
+       "code": "LA22882-7",
+       "display": "Identifies as non-conforming",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
+    },
+    {
+     "value": 4,
+     "label": "No"
+    },
+    {
+     "value": 99,
+     "label": "Don't know"
+    },
+    {
+     "value": 97,
+     "label": "Prefer not to answer"
+    }
+   ],
+   "collect": "once",
+   "codes": [
+    {
+     "system": "LOINC",
+     "code": "76691-5",
+     "display": "Gender identity",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-12-01"
+     }
+    },
+    {
+     "system": "SNOMED CT",
+     "code": "33821000087103",
+     "display": "Gender identity",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-12-01"
+     }
+    },
+    {
+     "system": "UMLS",
+     "code": "C0017249",
+     "display": "Gender identity",
+     "verified_in": {
+      "source": "UMLS 2026AA",
+      "date": "2026-12-01"
+     }
+    }
+   ],
+   "source": {
+    "wording": "adapted",
+    "name": "BRFSS 2023 Questionnaire, CDC",
+    "item": "Module 22, Sexual Orientation and Gender Identity, MSOGI.03 (TRNSGNDR)",
+    "url": "https://www.cdc.gov/brfss/questionnaires/pdf-ques/2023-BRFSS-Questionnaire-508.pdf",
+    "read_on": "2026-12-01",
+    "license": {
+     "status": "public-domain",
+     "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+     "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+     "read_on": "2026-12-01"
+    },
+    "note": "'Don't know/not sure' shown as Don't know and Refused as Prefer not to answer. HRSA removed gender identity from UDS reporting from calendar year 2025 (Program Assistance Letter 2025-03), USCDI removed it in the v5 errata of March 2025, and BRFSS dropped this question after 2023, so this is the most recent federal survey wording."
+   },
+   "rfi_topics": [
+    "priority-domains",
+    "standards",
+    "populations"
+   ],
+   "crosswalk": null,
+   "reading_grade": 7.4
   },
   {
    "id": "mcde-x01",
