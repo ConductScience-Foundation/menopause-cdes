@@ -1,0 +1,2 @@
+# LF everywhere, so the SHA-256 values in manifest.json match a checkout on any system
+* text=auto eol=lf

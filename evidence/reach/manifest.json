@@ -77,23 +77,23 @@
  "extracts": {
   "acs-county.csv": "22001a85051b4750ac617a92c4706f9573fcc75eb48f5dadddf2ffe8875772f5",
   "hrsa-sites.csv": "63f8ffadde04ca4c5c1bd429271884a67f3f066c874483acba48d13b1511d3f4",
-  "nih-reporter-menopause.json": "16f6d0b077850f458a8b49ddb7b0142f6d560caeb6deae6adca4b7d804a4fa17",
+  "nih-reporter-menopause.json": "dbb1a1c95f906896038d668d915a1b3934ff06b1e8109a350b897112ffca416c",
   "places-county.csv": "c7b7bb656b80910f30e8b6d6664bf18736d886a7977c47abc076982608df2444",
   "rucc-county.csv": "105168caf3a8b466d31ce8401cbe47ca17465e3d91d183fffd008e0ac53975d2",
   "zcta-county-nih.csv": "bf9ffbc76abc0ddac37037fd3eb2141d7d80f8372e729bedfc36e36221b8f158"
  },
  "outputs": {
   "evidence/reach/county_table.csv": {
-   "bytes": 543124,
-   "sha256": "49a625acee2906fd56811171e09155d85023f1796ecf867352b58b07fb18dcd9"
+   "bytes": 539901,
+   "sha256": "11bc3a105272e8fb7f2f3aea653b97cbd6d615e3bca12f69570455ddb4ef6da0"
   },
   "evidence/reach/findings.json": {
-   "bytes": 3234,
-   "sha256": "9554f98eddc1a8d8c73c1a38c46092ea3f997e0c3f86fd76ff0c931996b96a2b"
+   "bytes": 3114,
+   "sha256": "d6ad8e17dbb73ef70fbf3f91176453296ea2f9cdc2168e5c67f0cf1626353c20"
   },
   "evidence/reach/nih_projects.csv": {
-   "bytes": 158899,
-   "sha256": "44c59ad244fae5622dc755ae4d017ffcc947d98b770c610cf4cd06728627a378"
+   "bytes": 158124,
+   "sha256": "e935f6c2921e78dfa55db224449a092b93351e85db7ca1364fb3d61050286920"
   },
   "site/reach/data/counties.json": {
    "bytes": 273286,

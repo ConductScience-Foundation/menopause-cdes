@@ -316,16 +316,16 @@ def main():
     # evidence outputs
     EVID.mkdir(parents=True, exist_ok=True)
     with open(EVID / "county_table.csv", "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(table[0]))
+        w = csv.DictWriter(f, fieldnames=list(table[0]), lineterminator="\n")
         w.writeheader()
         w.writerows(table)
     pcols = ["core_project_num", "appl_id", "title", "org_name", "org_city", "org_state", "zip", "county_fips",
              "placed_by", "ic", "activity_code", "first_fy", "last_fy", "title_match"]
     with open(EVID / "nih_projects.csv", "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=pcols, extrasaction="ignore")
+        w = csv.DictWriter(f, fieldnames=pcols, extrasaction="ignore", lineterminator="\n")
         w.writeheader()
         w.writerows(projects)
-    (EVID / "findings.json").write_text(json.dumps(findings, indent=1) + "\n", encoding="utf-8")
+    (EVID / "findings.json").write_text(json.dumps(findings, indent=1) + "\n", encoding="utf-8", newline="\n")
 
     # page data
     SITE.mkdir(parents=True, exist_ok=True)
@@ -339,7 +339,7 @@ def main():
     page = {"version": VERSION, "fields": fields, "rows": [[r[k] for k in fields] for r in table],
             "states": states, "rucc": {r["rucc_2023"]: r["rucc_description"] for r in table},
             "findings": findings}
-    (SITE / "counties.json").write_text(json.dumps(page, separators=(",", ":")), encoding="utf-8")
+    (SITE / "counties.json").write_text(json.dumps(page, separators=(",", ":")), encoding="utf-8", newline="\n")
     (SITE / "map.json").write_text(json.dumps(build_map(c, shapes["cb_2024_us_county_20m"][0],
                                                         shapes["cb_2024_us_state_20m"][0]),
                                               separators=(",", ":")), encoding="utf-8")
@@ -356,7 +356,7 @@ def main():
                           p["title_match"]] for p in sorted(proj_by[f], key=lambda p: (-p["last_fy"], p["title"]))]
         (SITE / "state" / f"{st}.json").write_text(
             json.dumps({"health_centers": hc, "sites": sv, "projects": pv}, separators=(",", ":"),
-                       ensure_ascii=False), encoding="utf-8")
+                       ensure_ascii=False), encoding="utf-8", newline="\n")
 
     outputs = sorted([*EVID.glob("*.csv"), EVID / "findings.json", *SITE.rglob("*.json")])
     manifest = {
@@ -368,7 +368,7 @@ def main():
         "outputs": {p.as_posix(): {"bytes": p.stat().st_size, "sha256": sha256(p)} for p in outputs},
         "rows": {"county_table": len(table), "nih_projects": len(projects)},
     }
-    (EVID / "manifest.json").write_text(json.dumps(manifest, indent=1) + "\n", encoding="utf-8")
+    (EVID / "manifest.json").write_text(json.dumps(manifest, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(findings, indent=1))
     print("page data bytes:", sum(p.stat().st_size for p in SITE.rglob("*.json")))
 

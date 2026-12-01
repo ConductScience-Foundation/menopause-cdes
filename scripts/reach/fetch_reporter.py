@@ -76,7 +76,7 @@ def main():
         "totals": {"title_or_abstract": broad_total, "title": title_total},
         "title_appl_ids": title_ids,
         "projects": sorted((keep(p) for p in broad), key=lambda r: r["appl_id"]),
-    }, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    }, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     print(f"{broad_total} records match in title or abstract, {title_total} in title; wrote {OUT}")
 
 

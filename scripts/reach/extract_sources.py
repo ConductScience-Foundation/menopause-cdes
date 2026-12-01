@@ -101,7 +101,7 @@ def main():
                               "relationship-files.2020.html",
                               "Census 2020 ZCTA to county relationship file", "2020")
 
-    (OUT / "sources.json").write_text(json.dumps(src, indent=1) + "\n", encoding="utf-8")
+    (OUT / "sources.json").write_text(json.dumps(src, indent=1) + "\n", encoding="utf-8", newline="\n")
     for f in sorted(OUT.glob("*.csv")):
         print(f.name, sum(1 for _ in f.open(encoding="utf-8")) - 1, "rows")
 
