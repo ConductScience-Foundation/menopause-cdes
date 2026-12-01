@@ -170,13 +170,11 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["measure", "model", "how", "status", "references"],
+        "required": ["measure", "model", "how", "references"],
         "properties": {
           "measure": { "type": "string" },
           "model": { "type": "string" },
           "how": { "type": "string" },
-          "tool": { "type": "string" },
-          "status": { "enum": ["live", "future"], "description": "live: a ConductScience tool records or tracks this now; future: none yet." },
           "references": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/reference" } }
         }
       }
