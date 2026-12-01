@@ -1,7 +1,7 @@
 {
  "about": "Answer key for run 4 of Check a study: whole public dbGaP data dictionaries of four cohorts no earlier tuning or test used as dictionaries. Fixed on 2026-12-01 from the variable descriptions and answer codes, before any version of the matcher was run on these files.",
- "rule": "Each label says a variable records an element's fact (right: its values can fill the element, with a recode if needed) or is on the element's topic but no recode makes it the element (related). Every other suggestion is wrong. Labels cover every core element and computed core element, plus the six supplemental elements moving into the core (mcde-s16, s17, s48, s49, s50, s130). Variables were found by searching every name and description for each element's words, then read one by one. A variable whose description gives only a code (such as SF-36 items named mh1) is not labelled.",
- "elements": "core, plus mcde-s16 mcde-s17 mcde-s48 mcde-s49 mcde-s50 mcde-s130",
+ "rule": "Each label says a variable records an element's fact (right: its values can fill the element, with a recode if needed) or is on the element's topic but no recode makes it the element (related). Every other suggestion is wrong. Labels cover all 31 core questions and every computed core element. The labels for mcde-c20, mcde-c21 and mcde-k07, which joined the core on 2026-12-01, were added that day, before any matcher that targets them ran on these files. Variables were found by searching every name and description for each element's words, then read one by one. A variable whose description gives only a code (such as SF-36 items named mh1) is not labelled.",
+ "elements": "every core element: 31 questions and the computed elements",
  "overlap": "Each cohort has a few variables in the crosswalk's hand-reviewed concepts (menopausal status, age at menopause), which the shipped knowledge learned from; they are taken out of the knowledge when that cohort is scored.",
  "cohorts": [
   {
@@ -1092,6 +1092,34 @@
      "mcde-s50",
      "right",
      "BMI"
+    ],
+    [
+     "*",
+     "EAGE39",
+     "mcde-c20",
+     "related",
+     "age stopped taking estrogen or progestin, not age first used"
+    ],
+    [
+     "*",
+     "EAGE58",
+     "mcde-c20",
+     "related",
+     "age stopped taking estrogen or progestin, not age first used"
+    ],
+    [
+     "*",
+     "PAGE39",
+     "mcde-c20",
+     "related",
+     "age stopped taking estrogen or progestin, not age first used"
+    ],
+    [
+     "*",
+     "PAGE58",
+     "mcde-c20",
+     "related",
+     "age stopped taking estrogen or progestin, not age first used"
     ]
    ]
   },
@@ -1485,6 +1513,13 @@
     ],
     [
      "*",
+     "BIRTHC",
+     "mcde-c21",
+     "right",
+     "pills, shots or implants for birth control in the last month"
+    ],
+    [
+     "*",
      "WEIGHT",
      "mcde-s49",
      "right",
@@ -1788,6 +1823,20 @@
      "mcde-s50",
      "right",
      "BMI"
+    ],
+    [
+     "pht004715",
+     "MHEA37",
+     "mcde-c21",
+     "right",
+     "birth control medication; contraceptives on the medication list"
+    ],
+    [
+     "pht004715",
+     "MED_CONTRACEPTIVES",
+     "mcde-c21",
+     "right",
+     "birth control medication; contraceptives on the medication list"
     ],
     [
      "pht004715",
@@ -2325,6 +2374,27 @@
      "mcde-s50",
      "right",
      "BMI"
+    ],
+    [
+     "pht001902",
+     "BCONTROL",
+     "mcde-c21",
+     "right",
+     "birth control on the medication list"
+    ],
+    [
+     "pht001902",
+     "OTHHPILL",
+     "mcde-c21",
+     "related",
+     "other hormones or birth control pills together"
+    ],
+    [
+     "pht001902",
+     "OTHPILSP",
+     "mcde-c21",
+     "related",
+     "other hormones or birth control pills together"
     ],
     [
      "pht001902",

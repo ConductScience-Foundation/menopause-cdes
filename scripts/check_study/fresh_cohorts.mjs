@@ -11,9 +11,9 @@
 // Scoring is per cohort, as a researcher would load each file of it: every match shown by default (score at or above
 // the threshold; weak matches are counted apart) is a suggestion. A suggestion is right if the key labels the variable
 // right for that element, related if labelled related, and wrong otherwise. An element counts as found in a cohort if
-// the key has a right variable for it there and at least one of them is suggested for it. The six supplemental
-// elements moving into the core are scored as core. Variables of the cohort in the shipped knowledge (from the
-// crosswalk's reviewed concepts) are taken out of the knowledge while that cohort is scored.
+// the key has a right variable for it there and at least one of them is suggested for it. Variables of the cohort in
+// the shipped knowledge (from the crosswalk's reviewed concepts) are taken out of the knowledge while that cohort is
+// scored.
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
@@ -26,7 +26,6 @@ const CACHE = path.join(ROOT, "scripts/check_study/cache");
 const KEY = "scripts/check_study/data/fresh-cohorts-key.json";
 const OUT = "scripts/check_study/data/fresh-cohorts-result.json";
 const SETS = "site/check/test-sets.json";
-export const PROMOTED = ["mcde-s16", "mcde-s17", "mcde-s48", "mcde-s49", "mcde-s50", "mcde-s130"];
 const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");
 const round = (x) => Math.round(x * 10000) / 10000;
 
@@ -45,8 +44,7 @@ async function file(study, f) {
 
 export async function score() {
   const key = JSON.parse(read(KEY));
-  const elements = JSON.parse(read("site/data/menopause-cdes.json")).elements
-    .map((e) => (PROMOTED.includes(e.id) ? { ...e, tier: "core" } : e));
+  const elements = JSON.parse(read("site/data/menopause-cdes.json")).elements;
   const params = JSON.parse(read("site/check/knowledge.json")).params;
   const exemplars = shippedExemplars();
   const cohorts = [];
