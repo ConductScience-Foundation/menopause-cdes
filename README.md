@@ -3,7 +3,9 @@
 A working first draft of menopause common data elements: standard questions with fixed allowed answers, so studies,
 clinics and health systems record menopause the same way and their data can be combined.
 
-Version 0.0.1. Status: draft in progress. Nothing here is validated for clinical use.
+Version 0.1.0. Status: working draft for comment. Nothing here is validated for clinical use.
+
+Browse it: https://conductscience-foundation.github.io/menopause-cdes/
 
 ## What is here
 
@@ -28,6 +30,15 @@ Every LOINC, SNOMED CT and UMLS code was looked up in its source before it was a
 
 Data and text: Creative Commons Attribution 4.0 (`LICENSES/CC-BY-4.0.txt`). Code: Apache License 2.0 (`LICENSE`).
 Codes from LOINC, SNOMED CT and UMLS remain under their own terms, listed in `LICENSES/THIRD-PARTY.md`.
+
+## Check and rebuild
+
+```sh
+py -3.12 scripts/build.py        # regenerate exports and the site bundle from elements/
+py -3.12 scripts/check.py        # schema, wording, exports, FHIR structure, calculator tests, PubMed IDs, pages
+```
+
+`scripts/check_codes.py` re-checks every code against a local UMLS release (set `MCDE_UMLS_META`).
 
 ## Contributing
 
