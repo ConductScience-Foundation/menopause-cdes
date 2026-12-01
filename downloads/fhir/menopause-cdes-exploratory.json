@@ -761,6 +761,30 @@
               }
             }
           ]
+        },
+        {
+          "linkId": "mcde_x22",
+          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x22",
+          "text": "Collagen type I N-terminal telopeptide (NTX) in urine, per creatinine, a bone resorption marker",
+          "type": "decimal",
+          "extension": [
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
+              "valueCoding": {
+                "system": "http://unitsofmeasure.org",
+                "code": "nmol{BCE}/mmol{creat}",
+                "display": "nmol BCE/mmol creatinine"
+              }
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/minValue",
+              "valueDecimal": 0
+            },
+            {
+              "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
+              "valueDecimal": 500
+            }
+          ]
         }
       ]
     }
