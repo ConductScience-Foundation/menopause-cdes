@@ -4,7 +4,8 @@
   "module": "core",
   "domain": "reproductive-history",
   "label": "Ovaries removed (none, one, both)",
-  "question": "Have you had one or both of your ovaries removed (either when you had your uterus removed or at another time)?",
+  "question": "Have you had one or both of your ovaries removed?",
+  "help": "Count any surgery, with your uterus or at another time.",
   "type": "single",
   "answers": [
     {

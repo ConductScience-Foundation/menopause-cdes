@@ -9,7 +9,7 @@
   "answers": [
     {
       "value": 1,
-      "label": "Natural: menopause or the change of life"
+      "label": "Natural menopause (change of life)"
     },
     {
       "value": 2,
@@ -21,7 +21,7 @@
     },
     {
       "value": 4,
-      "label": "Procedure to remove the lining of the uterus (endometrial ablation)"
+      "label": "Lining of the uterus removed (ablation)"
     },
     {
       "value": 5,
@@ -29,7 +29,7 @@
     },
     {
       "value": 6,
-      "label": "Medicines that stop periods, for example for endometriosis, fibroids or breast cancer"
+      "label": "Medicine that stops periods, such as for endometriosis, fibroids or breast cancer"
     },
     {
       "value": 7,
@@ -37,7 +37,7 @@
     },
     {
       "value": 8,
-      "label": "Menopausal hormone therapy"
+      "label": "Hormone therapy for menopause"
     },
     {
       "value": 9,
