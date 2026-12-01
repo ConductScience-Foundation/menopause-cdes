@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Menopause Data Elements</title>
+<meta name="description" content="A draft open set of menopause common data elements: standard questions with fixed answers, exports for REDCap and FHIR, and a menopause stage calculator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-brand" href="index.html">Open Menopause Data Elements</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="browse.html">Browse</a>
+      <a href="calculator.html">Calculator</a>
+      <a href="evidence/">Evidence</a>
+      <a href="reach/">Reach</a>
+      <a href="downloads.html">Downloads</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page">
+<p class="label">Draft <span data-version>0.0.0</span>, in response to NIH RFI NOT-OD-26-111</p>
+<h1>Open menopause data elements</h1>
+<p class="lede">Standard menopause questions with fixed answers, so studies, clinics and health systems record menopause
+  the same way and their data can be combined.</p>
+<div class="btn-row">
+  <a class="btn" href="browse.html">Browse the elements</a>
+  <a class="btn secondary" href="calculator.html">Try the stage calculator</a>
+  <a class="btn secondary" href="downloads.html">Downloads</a>
+</div>
+
+<h2>Three tiers</h2>
+<p>The tiers follow the NIH request: a short core everyone collects, supplemental modules chosen by study aim, and
+  exploratory measures for new technology.</p>
+<div class="grid grid-3" id="tiers">
+  <div class="card tinted">
+    <p class="num" data-count="core">&nbsp;</p>
+    <h3><span class="tag tag-core">Core</span></h3>
+    <p>Collected in every study: periods in the past year, last period, cycle changes, surgery, hormone therapy, hot
+      flashes, sleep, vaginal and urinary symptoms, general health, PHQ-2 and GAD-2. Stage, type and age at
+      menopause are computed from these answers.</p>
+    <p><a href="browse.html?tier=core">Browse core</a></p>
+  </div>
+  <div class="card tinted">
+    <p class="num" data-count="supplemental">&nbsp;</p>
+    <h3><span class="tag tag-supplemental">Supplemental</span></h3>
+    <p>Chosen by study aim: reproductive history, symptoms in detail, heart and bone, hormone tests, breast cancer
+      risk, treatment detail, lifestyle, access to care and background. Licensed questionnaires are named and cited,
+      not reproduced.</p>
+    <p><a href="browse.html?tier=supplemental">Browse supplemental</a></p>
+  </div>
+  <div class="card tinted">
+    <p class="num" data-count="exploratory">&nbsp;</p>
+    <h3><span class="tag tag-exploratory">Exploratory</span></h3>
+    <p>New measures: daily symptom check-ins, wearables and connected devices, short cognition tasks and emerging
+      biomarkers.</p>
+    <p><a href="browse.html?tier=exploratory">Browse exploratory</a></p>
+  </div>
+</div>
+
+<h2>What each element records</h2>
+<div class="grid grid-2">
+  <div class="card">
+    <h3>Question and answers</h3>
+    <p>The exact wording, the allowed answers with their stored values, when to ask it and which earlier answer
+      opens it.</p>
+  </div>
+  <div class="card">
+    <h3>Codes and sources</h3>
+    <p>LOINC, SNOMED CT and UMLS codes checked in UMLS 2026AA, the survey or protocol the wording came from, and its
+      license.</p>
+  </div>
+  <div class="card">
+    <h3>Rodent twin</h3>
+    <p>Where one exists, the matching measure in mouse and rat menopause models, so lab and human studies line up.</p>
+  </div>
+  <div class="card">
+    <h3>Links to the NIH request</h3>
+    <p>Which of the six RFI topics the element answers: priority domains, tiering, standards, populations,
+      implementation and engagement.</p>
+  </div>
+</div>
+
+<h2>Use it</h2>
+<ul>
+  <li>Import the <a href="downloads.html">REDCap data dictionary</a> to start a project with every element.</li>
+  <li>Load the <a href="downloads.html">FHIR R4 Questionnaires</a> into a FHIR-based app or EHR form builder.</li>
+  <li>Read the <a href="evidence/">evidence</a> on how menopause is measured today, and the
+    <a href="reach/">reach map</a> of where midlife women live relative to research.</li>
+</ul>
+<script type="module">
+  import { data } from "./js/site.js";
+  data().then((d) => {
+    for (const el of document.querySelectorAll("[data-count]")) {
+      const n = d.elements.filter((e) => e.tier === el.dataset.count).length;
+      el.textContent = n + " elements";
+    }
+  }).catch(() => {});
+</script>
+</main>
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p>Version <span data-version>0.0.0</span>. Draft for review, not for clinical use.</p>
+    <p>Data and text CC BY 4.0, code Apache 2.0. LOINC, SNOMED CT and UMLS content stays under its own terms.</p>
+    <p><a href="about.html">About and license</a> &middot; <a href="https://github.com/ConductScience-Foundation/menopause-cdes">Source on GitHub</a></p>
+  </div>
+</footer>
+<script type="module" src="js/site.js"></script>
+</body>
+</html>
