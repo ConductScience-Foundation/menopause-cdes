@@ -1,15 +1,28 @@
 {
   "id": "mcde-c07",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "reproductive-history",
   "label": "Uterus removed (hysterectomy)",
+  "definition": "Whether the person has had a hysterectomy, that is, surgery to remove the uterus.",
   "question": "Have you had a hysterectomy, that is, surgery to remove your uterus or womb?",
   "type": "single",
   "answers": [
     {
       "value": 1,
-      "label": "Yes"
+      "label": "Yes",
+      "codes": [
+        {
+          "system": "ICD-10-CM",
+          "code": "Z90.71",
+          "display": "Acquired absence of cervix and uterus",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
     },
     {
       "value": 0,
@@ -35,6 +48,11 @@
       "system": "LOINC",
       "code": "64633-1",
       "display": "Have you had a hysterectomy - womb removed [PhenX]",
+      "status": {
+        "value": "TRIAL",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -114,6 +132,15 @@
           "note": "Same wording as 2021. Codebook page 381."
         }
       ]
+    }
+  ],
+  "cde_repository": [
+    {
+      "tiny_id": "7JNbXDcj2jx",
+      "name": "Have you had a hysterectomy (womb removed)?",
+      "steward": "LOINC",
+      "match": "close",
+      "checked": "2026-12-01"
     }
   ]
 }

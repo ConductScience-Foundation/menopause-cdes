@@ -1,10 +1,13 @@
 {
   "id": "mcde-k01",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "menopausal-status",
   "label": "Menopause stage (STRAW+10)",
+  "definition": "The person's menopause stage under the STRAW+10 bleeding criteria, worked out from the answers on periods, surgery and treatments. It also records when bleeding cannot be used for staging and when answers needed for staging are missing. In REDCap, scripts/redcap_fill.mjs fills it from a data export; the site's stage calculator (calculator.html) works it out for one person.",
   "question": "Menopause stage by STRAW+10 bleeding criteria",
+  "help": "Not asked: worked out from the answers. In REDCap, fill it, with mcde_k01a, mcde_k02 to mcde_k04 and mcde_k07, from a data export: node scripts/redcap_fill.mjs export.csv --as-of YYYY-MM (or --date-field FIELD). For one person, use the stage calculator: https://conductscience-foundation.github.io/menopause-cdes/calculator.html",
   "type": "computed",
   "result": "single",
   "answers": [
@@ -116,6 +119,7 @@
     {
       "value": 8,
       "label": "Postmenopause, time since final period not known",
+      "definition": "No period in the past 12 months, but the month of the last period was not given.",
       "codes": [
         {
           "system": "SNOMED CT",
@@ -131,6 +135,7 @@
     {
       "value": 9,
       "label": "Postmenopause after removal of both ovaries",
+      "definition": "Both ovaries removed. STRAW+10 stages natural reproductive aging, so no substage is given.",
       "codes": [
         {
           "system": "SNOMED CT",
@@ -140,16 +145,27 @@
             "source": "UMLS 2026AA",
             "date": "2026-11-30"
           }
+        },
+        {
+          "system": "ICD-10-CM",
+          "code": "E89.4",
+          "display": "Postprocedural ovarian failure",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
         }
       ]
     },
     {
       "value": 10,
-      "label": "Cannot be determined from bleeding"
+      "label": "Cannot be determined from bleeding",
+      "definition": "Bleeding cannot be used for staging because of surgery, ablation, hormones, other treatment or pregnancy; mcde-k01a records why."
     },
     {
       "value": 11,
-      "label": "Not enough answers"
+      "label": "Not enough answers",
+      "definition": "Answers needed for staging are missing."
     }
   ],
   "computed": {
@@ -217,5 +233,28 @@
       ]
     }
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "mH5BwACy5F8",
+      "name": "Post-menopausal indicator",
+      "steward": "NINDS",
+      "match": "related",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "tvvUXe3Cced",
+      "name": "Menopause indicator",
+      "steward": "NINDS",
+      "match": "related",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "7TcJuEYR6hp",
+      "name": "Gonadal female status",
+      "steward": "NINDS",
+      "match": "related",
+      "checked": "2026-12-01"
+    }
+  ]
 }

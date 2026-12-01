@@ -1,9 +1,11 @@
 {
   "id": "mcde-c12",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "symptoms",
   "label": "Hot flashes or night sweats in the past 7 days",
+  "definition": "The total number of hot flashes or night sweats, day and night, the person had in the past 7 days.",
   "question": "In the past 7 days, how many hot flashes or night sweats did you have in all?",
   "help": "Count day and night. A hot flash is a sudden feeling of heat, often with sweating or flushing. Enter 0 if none.",
   "type": "integer",
@@ -14,35 +16,7 @@
   "min": 0,
   "max": 350,
   "collect": "each-visit",
-  "codes": [
-    {
-      "system": "SNOMED CT",
-      "code": "198436008",
-      "display": "Menopausal flushing",
-      "verified_in": {
-        "source": "UMLS 2026AA",
-        "date": "2026-11-30"
-      }
-    },
-    {
-      "system": "SNOMED CT",
-      "code": "42984000",
-      "display": "Night sweats",
-      "verified_in": {
-        "source": "UMLS 2026AA",
-        "date": "2026-11-30"
-      }
-    },
-    {
-      "system": "UMLS",
-      "code": "C0600142",
-      "display": "Menopausal flushing",
-      "verified_in": {
-        "source": "UMLS 2026AA",
-        "date": "2026-11-30"
-      }
-    }
-  ],
+  "codes": [],
   "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -85,5 +59,15 @@
       ]
     }
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "codes_note": "No LOINC or SNOMED CT code for the number of hot flashes or night sweats in a week was found in UMLS 2026AA (searched hot flash, hot flush, flushing, night sweats and vasomotor on 2026-12-01). SNOMED CT 198436008 Menopausal flushing and 42984000 Night sweats name the symptoms, not a count, so they are not used here.",
+  "cde_repository": [
+    {
+      "tiny_id": "7ylsSPKaTU",
+      "name": "Hot flash 6 month status",
+      "steward": "NINDS",
+      "match": "related",
+      "checked": "2026-12-01"
+    }
+  ]
 }

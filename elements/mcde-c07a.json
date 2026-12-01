@@ -1,9 +1,11 @@
 {
   "id": "mcde-c07a",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "reproductive-history",
   "label": "Age when uterus removed",
+  "definition": "The person's age, in whole years, when the uterus was removed.",
   "question": "How old were you when your uterus was removed?",
   "type": "integer",
   "unit": {

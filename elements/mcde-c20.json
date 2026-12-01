@@ -1,9 +1,11 @@
 {
   "id": "mcde-c20",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "treatments",
   "label": "Age when hormone therapy was first used",
+  "definition": "The person's age, in whole years, when they first used hormone therapy for menopause of any kind. Birth control does not count.",
   "question": "How old were you when you first used hormone therapy for menopause?",
   "help": "Count any kind: pills, patches, gels, sprays, vaginal products, shots or implants. Do not count birth control.",
   "type": "integer",
@@ -44,7 +46,7 @@
   },
   "collect": "each-visit",
   "codes": [],
-  "codes_note": "No code added yet: not looked up in UMLS for this draft.",
+  "codes_note": "No code for age at first use of menopausal hormone therapy was found in UMLS 2026AA (searched 2026-12-01). LOINC 63879-1 asks age at first use of estrogens other than Premarin pills (California Teachers Study), which is narrower.",
   "source": {
     "wording": "adapted",
     "name": "NHANES 2005-2006, Reproductive Health (RHQ_D)",
@@ -70,5 +72,14 @@
       "cite": "Harlow SD, Menopause, 2012"
     }
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "QyWgQPqi3oe",
+      "name": "At what age did you first use estrogens other than Premarin® pills?",
+      "steward": "LOINC",
+      "match": "related",
+      "checked": "2026-12-01"
+    }
+  ]
 }

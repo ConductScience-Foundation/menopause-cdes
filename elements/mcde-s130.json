@@ -1,9 +1,11 @@
 {
   "id": "mcde-s130",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "outcomes",
   "label": "Stress in the past 30 days",
+  "definition": "How often in the past 30 days the person felt stress: tense, restless, nervous or anxious, or unable to sleep at night because the mind was troubled.",
   "question": "Stress means a situation in which a person feels tense, restless, nervous or anxious or is unable to sleep at night because their mind is troubled all the time. Within the last 30 days, how often have you felt this kind of stress?",
   "type": "single",
   "answers": [
@@ -63,5 +65,14 @@
     "data-tiering",
     "standards"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "myxwL0eqtM",
+      "name": "Do you feel stress - tense, restless, nervous, or anxious, or unable to sleep at night because your mind is troubled all the time - these days [OSQ]",
+      "steward": "NLM",
+      "match": "close",
+      "checked": "2026-12-01"
+    }
+  ]
 }

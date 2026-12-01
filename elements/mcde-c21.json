@@ -1,16 +1,29 @@
 {
   "id": "mcde-c21",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "menstrual-history",
   "label": "Hormonal birth control now",
+  "definition": "Whether the person now uses hormonal birth control: the pill, patch, ring, shot, implant or a hormonal IUD. A copper IUD does not count.",
   "question": "Are you now using hormonal birth control, such as the pill, patch, ring, shot, implant or a hormonal IUD?",
   "help": "Include pills taken without a break. Do not count a copper IUD.",
   "type": "single",
   "answers": [
     {
       "value": 1,
-      "label": "Yes"
+      "label": "Yes",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "1237404009",
+          "display": "Uses hormonal contraception",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
     },
     {
       "value": 0,
@@ -23,7 +36,7 @@
   ],
   "collect": "each-visit",
   "codes": [],
-  "codes_note": "No code added yet: not looked up in UMLS for this draft.",
+  "codes_note": "No code for this question was found in UMLS 2026AA (searched 2026-12-01); LOINC 64628-1 asks about any method of birth control. Answer 1 carries SNOMED CT 1237404009 Uses hormonal contraception.",
   "source": {
     "wording": "adapted",
     "name": "NHANES 2011-2012, Reproductive Health (RHQ_G)",
@@ -49,5 +62,14 @@
       "cite": "Harlow SD, Menopause, 2012"
     }
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "7J_q_uq0qQ",
+      "name": "Birth control method current former use type",
+      "steward": "NINDS",
+      "match": "related",
+      "checked": "2026-12-01"
+    }
+  ]
 }

@@ -1,9 +1,11 @@
 {
   "id": "mcde-c05",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "menstrual-history",
   "label": "60 days or more without a period",
+  "definition": "Whether the person went 60 days or more without a menstrual period at any time in the past 12 months. A STRAW+10 marker of the late menopausal transition.",
   "question": "In the past 12 months, have you gone 60 days or more without a period?",
   "type": "single",
   "answers": [
@@ -70,5 +72,14 @@
       ]
     }
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "Xytge_5j3jg",
+      "name": "No menstrual period 3 or more Mos PhenX",
+      "steward": "LOINC",
+      "match": "related",
+      "checked": "2026-12-01"
+    }
+  ]
 }

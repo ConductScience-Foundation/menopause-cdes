@@ -69,48 +69,7 @@ def load():
             d = json.load(f)
         d["_file"] = path.name
         items.append(d)
-    if PENDING.exists():
-        pending = json.loads(PENDING.read_text(encoding="utf-8"))["elements"]
-        by_id = {d["id"]: d for d in items}
-        for element_id, changes in pending.items():
-            if "version" not in by_id[element_id]:  # not yet written into the file
-                patch(by_id[element_id], changes)
     return sorted(items, key=lambda d: sort_key(d["id"]))
-
-
-# shortcut: change sets for element files another workstream is editing, applied at load time; once that work merges,
-# write them into the files and delete this file.
-PENDING = ROOT / "scripts" / "pending" / "lane-h-elements.json"
-
-
-def patch(d, changes):
-    """Apply one change set: fields to set, plus codes_add, codes_remove (by code), answers (by value), computed
-    (merged) and loinc_status (by LOINC code)."""
-    for k, v in changes.items():
-        if k == "answers":
-            for a in d.get("answers", []):
-                _set(a, v.get(str(a["value"]), {}))
-        elif k == "computed":
-            d["computed"].update(v)
-        elif k == "loinc_status":
-            for c in d["codes"] + [c for a in d.get("answers", []) for c in a.get("codes", [])]:
-                if c["system"] == "LOINC" and c["code"] in v:
-                    c["status"] = v[c["code"]]
-        else:
-            _set(d, {k: v})
-
-
-def _set(d, changes):
-    for k, v in changes.items():
-        if k == "codes_add":
-            have = {c["code"] for c in d.get("codes", [])}
-            d.setdefault("codes", []).extend(c for c in v if c["code"] not in have)
-        elif k == "codes_remove":
-            d["codes"] = [c for c in d.get("codes", []) if c["code"] not in v]
-            if not d["codes"] and "value" in d:  # an answer left with no codes drops the key
-                del d["codes"]
-        else:
-            d[k] = v
 
 
 def version():

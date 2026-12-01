@@ -1,9 +1,11 @@
 {
   "id": "mcde-k06",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "outcomes",
   "label": "GAD-2 score",
+  "definition": "The GAD-2 anxiety screening score: the sum of the two GAD-2 items, from 0 to 6.",
   "question": "GAD-2 score (0 to 6)",
   "type": "computed",
   "result": "integer",
@@ -15,7 +17,8 @@
       "mcde-c19d"
     ],
     "method": "Sum of the two items.",
-    "redcap_calc": "[mcde_c19c] + [mcde_c19d]"
+    "redcap_calc": "[mcde_c19c] + [mcde_c19d]",
+    "fhirpath": "%resource.repeat(item).where(linkId='mcde_c19c').answer.value.code.toInteger() + %resource.repeat(item).where(linkId='mcde_c19d').answer.value.code.toInteger()"
   },
   "collect": "each-visit",
   "codes": [

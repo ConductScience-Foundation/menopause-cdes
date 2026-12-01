@@ -1,9 +1,11 @@
 {
   "id": "mcde-s17",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "menstrual-history",
   "label": "Usual menstrual flow",
+  "definition": "The person's description of their usual menstrual flow in the past 12 months, from light to very heavy.",
   "question": "In the past 12 months, how would you describe your usual menstrual flow?",
   "type": "single",
   "answers": [

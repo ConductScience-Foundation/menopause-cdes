@@ -1,9 +1,11 @@
 {
   "id": "mcde-k03",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "menopausal-status",
   "label": "Age at menopause",
+  "definition": "The person's age at menopause in whole years: age at the final menstrual period for natural menopause, or age when both ovaries were removed for surgical menopause. Empty for other types. Worked out from the answers.",
   "question": "Age at menopause: age at the final period, or age when both ovaries were removed if no final period came 12 months or more before",
   "type": "computed",
   "result": "integer",
@@ -27,7 +29,8 @@
       "mcde-c20",
       "mcde-c21"
     ],
-    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period."
+    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period.",
+    "fhirpath": "iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '2', %resource.repeat(item).where(linkId='mcde_c08a').answer.value, iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '1', ((%resource.repeat(item).where(linkId='mcde_c03_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c03_month').answer.value) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12, {}))"
   },
   "collect": "each-visit",
   "codes": [
@@ -35,6 +38,11 @@
       "system": "LOINC",
       "code": "42802-9",
       "display": "Age at menopause",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -73,5 +81,28 @@
     "implementation",
     "populations"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "QkKlFkdc0qm",
+      "name": "Menopause begin age value",
+      "steward": "NINDS",
+      "match": "close",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "mJxWO5insg",
+      "name": "How old were you when your periods stopped [PhenX]",
+      "steward": "LOINC",
+      "match": "close",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "71fMu5snol",
+      "name": "Age at last menstrual period",
+      "steward": "LOINC",
+      "match": "close",
+      "checked": "2026-12-01"
+    }
+  ]
 }

@@ -1,9 +1,11 @@
 {
   "id": "mcde-s50",
+  "version": "1.0.0",
   "tier": "core",
   "module": "core",
   "domain": "physiological-changes",
   "label": "Body mass index",
+  "definition": "Body mass index: weight in kilograms divided by the square of height in meters, computed from the height and weight answers.",
   "question": "Body mass index: weight in kg divided by height in meters squared",
   "type": "computed",
   "result": "decimal",
@@ -17,7 +19,8 @@
       "mcde-s49"
     ],
     "method": "Weight (kg) / (height (m) x height (m)), one decimal place.",
-    "redcap_calc": "round([mcde_s49] / (([mcde_s48] / 100) ^ 2), 1)"
+    "redcap_calc": "round([mcde_s49] / (([mcde_s48] / 100) ^ 2), 1)",
+    "fhirpath": "(%resource.repeat(item).where(linkId='mcde_s49').answer.value / (%resource.repeat(item).where(linkId='mcde_s48').answer.value / 100).power(2)).round(1)"
   },
   "collect": "each-visit",
   "codes": [
@@ -25,6 +28,11 @@
       "system": "LOINC",
       "code": "39156-5",
       "display": "Body mass index (BMI) [Ratio]",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
@@ -67,5 +75,14 @@
       ]
     }
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "mkQeSXg7J1e",
+      "name": "Person Body Mass Index Value",
+      "steward": "NCI",
+      "match": "same",
+      "checked": "2026-12-01"
+    }
+  ]
 }
