@@ -273,10 +273,10 @@
       "required": ["q", "op"],
       "properties": {
         "q": { "type": "string", "pattern": "^mcde-[cksx][0-9]{2,3}[a-z]?$" },
-        "op": { "enum": ["=", ">=", "<=", ">", "<", "answered"], "description": "On a multiple-choice question, = means the answer includes value." },
+        "op": { "enum": ["=", ">=", "<=", ">", "<", "answered", "unanswered"], "description": "On a multiple-choice question, = means the answer includes value." },
         "value": { "type": "integer" }
       },
-      "if": { "properties": { "op": { "const": "answered" } } },
+      "if": { "properties": { "op": { "enum": ["answered", "unanswered"] } } },
       "then": { "not": { "required": ["value"] } },
       "else": { "required": ["value"] }
     },
