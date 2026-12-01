@@ -1,5 +1,28 @@
 # Changelog
 
+## 0.6.0, 2026-12-01
+
+- New core `mcde-c22`, age at the last period (NHANES RHQ060, public domain), asked only when there was no period in
+  12 months and its month is not known. With only an age, a surgery or hormone start 2 or more years later counts as
+  after the final period. Core: 32 questions and 9 computed values.
+- Age floor: before age 40, a cycle change, a 60-day gap or 12 months without periods is not given a STRAW+10 stage
+  (new reason 10, "Periods changed or stopped before age 40"; STRAW+10, PMID 22343510, says primary ovarian
+  insufficiency does not fit its model). A natural cause
+  named before 40 keeps its type and age, flagged as before 40.
+- Periods stopped for another or unknown reason are staged from bleeding with type "undetermined" when the surgery and
+  hormone questions are answered.
+- Low-dose vaginal estrogen alone no longer blocks reading bleeding (PMID 25327484, 32852449).
+- Periods stopped after chemotherapy or radiation: after 24 months without a period, type "After chemotherapy or radiation, by convention" with the
+  age at the last period. The 24 months is this project's convention, labeled as one (PMID 28632729, 20564648,
+  34315890).
+- `mcde-k07`, the Nurses' Health Study age convention (PMID 20051955, 23390532), now covers any woman whose status
+  bleeding cannot show, and notes when smoking was not recorded.
+- Eleven months since the last period counts as 12 at month resolution, so stage boundaries match years 2, 5 and 8.
+- Pooled NHANES 0.3.0 rerun: women 55 to 59 who cannot be staged 37.4% (was 36.3%), 94.0% of them because of a
+  hysterectomy or hormone therapy.
+- Check a study knows c22 (NHANES RHQ060) and reports 32 core questions; whole-cohort results now show as a table on
+  the page.
+
 ## 0.5.0, 2026-12-01
 
 - Stage rules respect the order of events: ovaries removed, a hysterectomy or hormone therapy begun 12 months or more

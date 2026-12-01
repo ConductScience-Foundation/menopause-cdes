@@ -1,6 +1,6 @@
 # Pooled NHANES
 
-Release 0.2.0. NHANES files retrieved 2026-11-30.
+Release 0.3.0. NHANES files retrieved 2026-11-30.
 
 Twelve public NHANES files, 1999-2000 to August 2021-August 2023, mapped onto the core menopause elements: 21,176
 women aged 40 and over in 23,053 records (the 2017-March 2020 pre-pandemic file holds the 2017-2018 sample again,
