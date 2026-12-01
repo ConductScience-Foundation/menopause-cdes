@@ -1,9 +1,11 @@
 {
   "id": "mcde-s171",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "health-center",
   "domain": "contextual-factors",
   "label": "Needs an interpreter",
+  "definition": "Whether the person needs an interpreter to talk with their doctor, nurse or other health care staff.",
   "question": "Do you need an interpreter to talk with your doctor, nurse or other health care staff?",
   "type": "single",
   "answers": [
@@ -37,6 +39,11 @@
       "system": "LOINC",
       "code": "54588-9",
       "display": "Interpreter needed",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-12-01"

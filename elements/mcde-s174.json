@@ -1,9 +1,11 @@
 {
   "id": "mcde-s174",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "health-center",
   "domain": "contextual-factors",
   "label": "Household size",
+  "definition": "The number of people, including the person, who live in the household and share its income.",
   "question": "Including yourself, how many people live in your household and share its income?",
   "type": "integer",
   "min": 1,
@@ -14,6 +16,11 @@
       "system": "LOINC",
       "code": "86639-2",
       "display": "Household size",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-12-01"
@@ -42,5 +49,21 @@
     "populations",
     "implementation"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "X1_LtB9WrU",
+      "name": "Household size [#]",
+      "steward": "NLM",
+      "match": "same",
+      "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "lZGFdiacDE",
+      "name": "Household Member Size",
+      "steward": "NIMHD",
+      "match": "close",
+      "checked": "2026-12-01"
+    }
+  ]
 }

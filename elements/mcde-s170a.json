@@ -1,9 +1,11 @@
 {
   "id": "mcde-s170a",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "health-center",
   "domain": "contextual-factors",
   "label": "Which other language",
+  "definition": "The other language the person uses with health care professionals, recorded as an IETF BCP 47 language tag.",
   "question": "Which language?",
   "help": "Record it as a language tag (IETF BCP 47, RFC 5646), the standard USCDI names, for example vi for Vietnamese.",
   "type": "text",

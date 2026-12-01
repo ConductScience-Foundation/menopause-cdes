@@ -1,9 +1,11 @@
 {
   "id": "mcde-s170",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "health-center",
   "domain": "contextual-factors",
   "label": "Language used with health care providers",
+  "definition": "The language the person uses most often with doctors and other health care professionals: English, Spanish, sign language or another language.",
   "question": "When you see a doctor or other health care professional, which language do you use most often?",
   "help": "Sign language counts as a language.",
   "type": "single",
@@ -82,6 +84,11 @@
       "system": "LOINC",
       "code": "54899-0",
       "display": "Preferred language",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-12-01"
@@ -126,5 +133,14 @@
     "populations",
     "implementation"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "XkNYPuO_Q",
+      "name": "Preferred Language ISO 639.2",
+      "steward": "ONC",
+      "match": "close",
+      "checked": "2026-12-01"
+    }
+  ]
 }

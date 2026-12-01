@@ -1,9 +1,11 @@
 {
   "id": "mcde-s173",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "health-center",
   "domain": "contextual-factors",
   "label": "Income as a percentage of the federal poverty guidelines",
+  "definition": "The person's household income as a percentage of the HHS federal poverty guidelines, in the UDS Table 4 bands, from income and household size collected within 12 months of the last visit.",
   "question": "Household income as a percentage of the federal poverty guidelines",
   "help": "From the most recent household income and household size on file, collected at or within 12 months of the last visit, compared with the HHS poverty guidelines for that year. Unknown if not collected in that time.",
   "type": "single",
@@ -26,7 +28,8 @@
     },
     {
       "value": 99,
-      "label": "Unknown"
+      "label": "Unknown",
+      "definition": "Income or household size was not collected at or within 12 months of the last visit."
     }
   ],
   "collect": "yearly",
@@ -35,6 +38,11 @@
       "system": "LOINC",
       "code": "74185-0",
       "display": "Percent of U.S. Federal Poverty Level",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-12-01"

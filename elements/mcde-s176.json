@@ -1,9 +1,11 @@
 {
   "id": "mcde-s176",
+  "version": "1.0.0",
   "tier": "supplemental",
   "module": "health-center",
   "domain": "contextual-factors",
   "label": "Transgender",
+  "definition": "Whether the person considers themselves transgender and, if so, which of three descriptions fits.",
   "question": "Do you consider yourself to be transgender?",
   "type": "single",
   "answers": [
@@ -89,6 +91,11 @@
       "system": "LOINC",
       "code": "76691-5",
       "display": "Gender identity",
+      "status": {
+        "value": "ACTIVE",
+        "source": "LOINC 2.83 on tx.fhir.org",
+        "date": "2026-12-01"
+      },
       "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-12-01"
@@ -132,5 +139,14 @@
     "standards",
     "populations"
   ],
-  "crosswalk": null
+  "crosswalk": null,
+  "cde_repository": [
+    {
+      "tiny_id": "a3qztqgYS",
+      "name": "What terms best express how you describe your gender identity?",
+      "steward": "RADx-UP",
+      "match": "related",
+      "checked": "2026-12-01"
+    }
+  ]
 }

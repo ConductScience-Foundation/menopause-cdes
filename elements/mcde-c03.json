@@ -65,6 +65,13 @@
       "steward": "NINDS",
       "match": "close",
       "checked": "2026-12-01"
+    },
+    {
+      "tiny_id": "DEzpoIIqD",
+      "name": "Postmenopausal last menstruation date",
+      "steward": "NINDS",
+      "match": "close",
+      "checked": "2026-12-01"
     }
   ]
 }
