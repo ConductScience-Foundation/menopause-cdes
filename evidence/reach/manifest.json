@@ -1,0 +1,319 @@
+{
+ "dataset": "menopause reach county table",
+ "version": "0.1.0",
+ "inputs": {
+  "acs-B01001": {
+   "name": "ACS 2020-2024 5-year estimates, table B01001",
+   "vintage": "2020-2024",
+   "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b01001.dat",
+   "page": "https://www.census.gov/programs-surveys/acs/data/summary-file.html",
+   "retrieved": "2026-11-25",
+   "sha256": "1637b18a96881b81e050df1cd3d5ac38a33208b9b69b40e1dbeb3c4e13718f0e"
+  },
+  "acs-B17001": {
+   "name": "ACS 2020-2024 5-year estimates, table B17001",
+   "vintage": "2020-2024",
+   "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b17001.dat",
+   "page": "https://www.census.gov/programs-surveys/acs/data/summary-file.html",
+   "retrieved": "2026-11-25",
+   "sha256": "707adda8aaff136382f4fe0858617d09062da48b1a3d2ab2e9a1047def09b531"
+  },
+  "acs-geos": {
+   "name": "ACS 2020-2024 5-year geography file",
+   "vintage": "2020-2024",
+   "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20245YR.txt",
+   "page": "https://www.census.gov/programs-surveys/acs/data/summary-file.html",
+   "retrieved": "2026-11-25",
+   "sha256": "b87a1d1a4db9f826d0d133d20cbf7d011932f9ec2cfa74eacf8c9cf387aea344"
+  },
+  "places": {
+   "name": "CDC PLACES: County Data (GIS Friendly Format), 2025 release",
+   "vintage": "2025 release",
+   "url": "https://data.cdc.gov/api/views/i46a-9kgh/rows.csv?accessType=DOWNLOAD",
+   "page": "https://data.cdc.gov/500-Cities-Places/PLACES-County-Data-GIS-Friendly-Format-2025-release/i46a-9kgh",
+   "retrieved": "2026-11-24",
+   "sha256": "a47cad3a852c5b35a031d548bc6dd4e9b5f7836bb7c851b84382160beafe15ef"
+  },
+  "rucc": {
+   "name": "USDA ERS Rural-Urban Continuum Codes",
+   "vintage": "2023",
+   "url": "https://www.ers.usda.gov/media/5768/2023-rural-urban-continuum-codes.csv",
+   "page": "https://www.ers.usda.gov/data-products/rural-urban-continuum-codes",
+   "retrieved": "2026-11-25",
+   "sha256": "ec455ee2a8bc5fc8e070575ea5bee7dce46fc6037f8c3449cbf56e8b45331fa7"
+  },
+  "hrsa": {
+   "name": "HRSA Health Center Service Delivery and Look-Alike Sites",
+   "vintage": "file of the retrieval date",
+   "url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+   "page": "https://data.hrsa.gov/data/download",
+   "retrieved": "2026-11-22",
+   "sha256": "62e7beb7896df6bc96fe845bd842d22cfda5621f4c827c01327b32b7f4bbd0b9"
+  },
+  "zcta": {
+   "name": "Census 2020 ZCTA to county relationship file",
+   "vintage": "2020",
+   "url": "https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_county20_natl.txt",
+   "page": "https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.2020.html",
+   "retrieved": "2026-11-22",
+   "sha256": "3ed41278d637dc249e0323306f68be8a6c234e3090f4de88ef328dee71aeaaaf"
+  },
+  "cb_2024_us_county_500k": {
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_500k.zip",
+   "retrieved": "2026-12-01",
+   "sha256": "da4051717caec55c75e3748c3608c2a3dbde8d1ff401bbaf4f952e3c3fb63ef1"
+  },
+  "cb_2024_us_county_20m": {
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_20m.zip",
+   "retrieved": "2026-12-01",
+   "sha256": "c9a54fd95422436b8822e0b070a45a9bc3de08eb13f943cdba66e7a9c2a135ff"
+  },
+  "cb_2024_us_state_20m": {
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_20m.zip",
+   "retrieved": "2026-12-01",
+   "sha256": "7bc773d83c01b6df69b8aada9c2b5983d97f22f4551947cc5c00b87c663223ef"
+  }
+ },
+ "extracts": {
+  "acs-county.csv": "22001a85051b4750ac617a92c4706f9573fcc75eb48f5dadddf2ffe8875772f5",
+  "hrsa-sites.csv": "63f8ffadde04ca4c5c1bd429271884a67f3f066c874483acba48d13b1511d3f4",
+  "nih-reporter-menopause.json": "dbb1a1c95f906896038d668d915a1b3934ff06b1e8109a350b897112ffca416c",
+  "places-county.csv": "c7b7bb656b80910f30e8b6d6664bf18736d886a7977c47abc076982608df2444",
+  "rucc-county.csv": "105168caf3a8b466d31ce8401cbe47ca17465e3d91d183fffd008e0ac53975d2",
+  "zcta-county-nih.csv": "bf9ffbc76abc0ddac37037fd3eb2141d7d80f8372e729bedfc36e36221b8f158"
+ },
+ "outputs": {
+  "evidence/reach/county_table.csv": {
+   "bytes": 539901,
+   "sha256": "11bc3a105272e8fb7f2f3aea653b97cbd6d615e3bca12f69570455ddb4ef6da0"
+  },
+  "evidence/reach/findings.json": {
+   "bytes": 3114,
+   "sha256": "d6ad8e17dbb73ef70fbf3f91176453296ea2f9cdc2168e5c67f0cf1626353c20"
+  },
+  "evidence/reach/nih_projects.csv": {
+   "bytes": 158124,
+   "sha256": "e935f6c2921e78dfa55db224449a092b93351e85db7ca1364fb3d61050286920"
+  },
+  "site/reach/data/counties.json": {
+   "bytes": 273286,
+   "sha256": "5c1facbc0011e997567eccd98a6613697ad23d8b6b11928d726d20d40ca5db6f"
+  },
+  "site/reach/data/map.json": {
+   "bytes": 478212,
+   "sha256": "e5eccb38f394c984ada1aa467ec2d794fae1321babacf61ef925f2cfc7822310"
+  },
+  "site/reach/data/state/01.json": {
+   "bytes": 18865,
+   "sha256": "abbcc35396aa6c6c83eaebd3f19a1ade84de56f93ee1ba41666e66abde89bff2"
+  },
+  "site/reach/data/state/02.json": {
+   "bytes": 15261,
+   "sha256": "ff3c35b09cae7f7e476c9caff02fd48cc8c3a08907deafc825d2fc4a04a90326"
+  },
+  "site/reach/data/state/04.json": {
+   "bytes": 23072,
+   "sha256": "a9a0159a0b259e510e44a991161be60bf931aab3357cfae8c95c67a9145cf5de"
+  },
+  "site/reach/data/state/05.json": {
+   "bytes": 20259,
+   "sha256": "39d4acda2168014f2776f4db3e5b5f209b0076c7505b5139245959a49b843d28"
+  },
+  "site/reach/data/state/06.json": {
+   "bytes": 250057,
+   "sha256": "6466a83c9ffa957dda45ab6ab20956d4451e29e1fdf76ecedfbe7b32ef44a20e"
+  },
+  "site/reach/data/state/08.json": {
+   "bytes": 25333,
+   "sha256": "89e798b0c20149278c1fa2e05ff4860012a29e35b0249f9a06f61327384722ca"
+  },
+  "site/reach/data/state/09.json": {
+   "bytes": 35552,
+   "sha256": "9804ab4d48ef30407a5c5c4b384ac7c9a709d9a35b7f4f2d153fada3669493f7"
+  },
+  "site/reach/data/state/10.json": {
+   "bytes": 2086,
+   "sha256": "6e515cea9fb22c581f2d835065b9d8f5b8a9c5cecc8e21e3f462593fc3dfc6f5"
+  },
+  "site/reach/data/state/11.json": {
+   "bytes": 6965,
+   "sha256": "26e82d51140e5e746ec790ac17ad9df5279814db8923cb7be38ff8ba25d60574"
+  },
+  "site/reach/data/state/12.json": {
+   "bytes": 60557,
+   "sha256": "4f3063ed21bd7de0683333556b1a5b162587348eef354e01e5ccb07196b5e5f0"
+  },
+  "site/reach/data/state/13.json": {
+   "bytes": 40203,
+   "sha256": "b46d39f25aeb2440da1cb764633b00e9d1f2d72111632ca2837daa09e7204b6e"
+  },
+  "site/reach/data/state/15.json": {
+   "bytes": 9895,
+   "sha256": "5f9bced9b5aaa9567f2108b9651530826929f2ca4e6dae967c9d21101f280ba5"
+  },
+  "site/reach/data/state/16.json": {
+   "bytes": 19398,
+   "sha256": "94317676a185a082788468f40b2d1fc5c5c1d2573f72741187a9d89fee414897"
+  },
+  "site/reach/data/state/17.json": {
+   "bytes": 46474,
+   "sha256": "177f7b84e63872491267adbc55d6a8a73256c47c4c21b869004d6d831c9f4b1e"
+  },
+  "site/reach/data/state/18.json": {
+   "bytes": 41465,
+   "sha256": "d187c7e2665d12e884bb9a6c0df787c3da1a1c587abdc998d96ac34334e02c3e"
+  },
+  "site/reach/data/state/19.json": {
+   "bytes": 10450,
+   "sha256": "178f4ff19de2e5997b55b78ef7cee747fcecd496a2b25d5464250d02a9c803d5"
+  },
+  "site/reach/data/state/20.json": {
+   "bytes": 15294,
+   "sha256": "79cc06ee65079842d2384785a41c105e3ac6251f174ce4974c58fb34c125e2c9"
+  },
+  "site/reach/data/state/21.json": {
+   "bytes": 51644,
+   "sha256": "53f37baac4a728a7ca3704a9f00d4b833ef1b1519f5862e4bc00a7c1d6ef5f0a"
+  },
+  "site/reach/data/state/22.json": {
+   "bytes": 47031,
+   "sha256": "a6226efa9db727401e84544ccb2c07acb3aca3946b96b7bf99cafed2e19651e4"
+  },
+  "site/reach/data/state/23.json": {
+   "bytes": 15068,
+   "sha256": "a8143e75d8a2c7c181158be4847d15abe17fef17d6bdc40550412ebdee51d110"
+  },
+  "site/reach/data/state/24.json": {
+   "bytes": 18255,
+   "sha256": "f0b3de77e013290b12a62d0f62fd9e3a35e941ff5185bffab371ad382b01ea32"
+  },
+  "site/reach/data/state/25.json": {
+   "bytes": 32777,
+   "sha256": "0b7d83900da5c2cd5f49260703f76ddec253457de8c8cf9348869e886eec7d74"
+  },
+  "site/reach/data/state/26.json": {
+   "bytes": 41426,
+   "sha256": "99757445456df4f6555fb3e8bbf3f930678f63945d03c11a22bf99125e54f405"
+  },
+  "site/reach/data/state/27.json": {
+   "bytes": 10948,
+   "sha256": "395ffcf90ab0d7ead9e3d6567531adbfeedf4bcfb070f8476fb0ea89394da9e5"
+  },
+  "site/reach/data/state/28.json": {
+   "bytes": 26254,
+   "sha256": "6a32c44ee408fe2aa578ef1e23bc792263f4c13d7dd8ed2028f396517b3fbe56"
+  },
+  "site/reach/data/state/29.json": {
+   "bytes": 38940,
+   "sha256": "9a435eb4c9f4f6b1fd0af857e1423dc61d72e22237a0bff35599340cd3646ced"
+  },
+  "site/reach/data/state/30.json": {
+   "bytes": 11802,
+   "sha256": "5ed52fa6d51397b6f319389fc40659d9801f714c81c4295abd54a4154d7a0989"
+  },
+  "site/reach/data/state/31.json": {
+   "bytes": 7656,
+   "sha256": "8d3cb59b49ef0a9e20991d493698a89ecf81998f552ee1802656f1065379797e"
+  },
+  "site/reach/data/state/32.json": {
+   "bytes": 6312,
+   "sha256": "b4ca22bf41fce6a9929db381bb7405bc2333e1b8fa75b9086b578224b068662a"
+  },
+  "site/reach/data/state/33.json": {
+   "bytes": 6011,
+   "sha256": "b05f94c49cbe82ee3bae89cbdc6ae18a77d8d8d334842859a72b4a11c7c2272e"
+  },
+  "site/reach/data/state/34.json": {
+   "bytes": 14362,
+   "sha256": "5d068eda11f02afaa933c4c0f26baf2973a9ec3e9811773c5858c968f9065433"
+  },
+  "site/reach/data/state/35.json": {
+   "bytes": 19307,
+   "sha256": "d055b277e50ee83eea0df6b0beb36dfee576200d91f6c6867cb9046343cd61bf"
+  },
+  "site/reach/data/state/36.json": {
+   "bytes": 76542,
+   "sha256": "ef57e13c7d03d902ffbb2448d807d178ce88a26e7b90c4a1bc680e566b031a2d"
+  },
+  "site/reach/data/state/37.json": {
+   "bytes": 69547,
+   "sha256": "9ae219e617059bd60d728fdf9f55ce2df746be998b6d1e7f543dda8cd9322bc1"
+  },
+  "site/reach/data/state/38.json": {
+   "bytes": 2674,
+   "sha256": "c034c2c4208e9349ac4ba0f978ecdc203de465a1dc2b5c6530c067a918f2a409"
+  },
+  "site/reach/data/state/39.json": {
+   "bytes": 53618,
+   "sha256": "c0de59a0c9dc7ffe7e12bfb3bb012f4729c53a81aa4d952362b2348b6cf9423c"
+  },
+  "site/reach/data/state/40.json": {
+   "bytes": 17792,
+   "sha256": "dcf211797825f2bb6385fff609a08e7d477516c983785e91be1d494ecb4bf9dd"
+  },
+  "site/reach/data/state/41.json": {
+   "bytes": 24421,
+   "sha256": "9a634adcb376c4348c11f910676b856d3318ad66d022404be4e3249f45c8adf1"
+  },
+  "site/reach/data/state/42.json": {
+   "bytes": 47989,
+   "sha256": "30580af7cb73fae1affb8c4b2629bfde77034864fb7d4acfd80638b325f2d69a"
+  },
+  "site/reach/data/state/44.json": {
+   "bytes": 6001,
+   "sha256": "87742583450f02433e39d18594c9765fbd7170151386d79a427d43ae4adc07a3"
+  },
+  "site/reach/data/state/45.json": {
+   "bytes": 26024,
+   "sha256": "b145f4ade59bd6aa74bf4b007f2c2207174a94aba88ad7b0ce14bdc206e9de60"
+  },
+  "site/reach/data/state/46.json": {
+   "bytes": 3369,
+   "sha256": "29a58eccc6a2247824a6c682547a30e8453eabeda093f0193e62e8877ce28aad"
+  },
+  "site/reach/data/state/47.json": {
+   "bytes": 21751,
+   "sha256": "8c7f44d55511f1e4740bb767162cbcd16d8f02f586788ba8202772899678dd94"
+  },
+  "site/reach/data/state/48.json": {
+   "bytes": 68062,
+   "sha256": "91a193af7f532f4a29c424a7746b6a31ec90524530e1f8d4a64dad9651188bd4"
+  },
+  "site/reach/data/state/49.json": {
+   "bytes": 6719,
+   "sha256": "c8068be728a4d06ce626181488820fbc4d0be027535b8203cc9a7f121789878e"
+  },
+  "site/reach/data/state/50.json": {
+   "bytes": 7643,
+   "sha256": "f5c09f93d6a112da2fab1db1a6fa3fc91df1155ffe2f2f1d68e37ffcd8c0efc6"
+  },
+  "site/reach/data/state/51.json": {
+   "bytes": 19671,
+   "sha256": "4da9bd3543c3422834bc398ab0b8241ee3ce911bd2cef27ca2744f7e3e520727"
+  },
+  "site/reach/data/state/53.json": {
+   "bytes": 35760,
+   "sha256": "5c03a223bb6214513f3d67b5d92832e4314d17aa70bd3c53e8523a1c0cf6dfb5"
+  },
+  "site/reach/data/state/54.json": {
+   "bytes": 42109,
+   "sha256": "f5c75e6feef61f56a6823c5a23b9dda66e52f02acd44de3c6189d63ccec3d6f0"
+  },
+  "site/reach/data/state/55.json": {
+   "bytes": 28423,
+   "sha256": "765a9f698cad60b2cbec3c1423cf01e6600ca3187dba8c7db1a3004afbe4193e"
+  },
+  "site/reach/data/state/56.json": {
+   "bytes": 2286,
+   "sha256": "b4197af26a60ab69f718b17cab1a5fa7feac1b71e16ca47053619e5a4a77fc3e"
+  },
+  "site/reach/data/state/72.json": {
+   "bytes": 13123,
+   "sha256": "67c0f5453603445fabf5f7969a761f71ace8ac7ff5fd84cb772b7ed8992fc0d6"
+  }
+ },
+ "rows": {
+  "county_table": 3222,
+  "nih_projects": 774
+ }
+}

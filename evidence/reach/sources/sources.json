@@ -1,0 +1,58 @@
+{
+ "acs-B01001": {
+  "name": "ACS 2020-2024 5-year estimates, table B01001",
+  "vintage": "2020-2024",
+  "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b01001.dat",
+  "page": "https://www.census.gov/programs-surveys/acs/data/summary-file.html",
+  "retrieved": "2026-11-25",
+  "sha256": "1637b18a96881b81e050df1cd3d5ac38a33208b9b69b40e1dbeb3c4e13718f0e"
+ },
+ "acs-B17001": {
+  "name": "ACS 2020-2024 5-year estimates, table B17001",
+  "vintage": "2020-2024",
+  "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b17001.dat",
+  "page": "https://www.census.gov/programs-surveys/acs/data/summary-file.html",
+  "retrieved": "2026-11-25",
+  "sha256": "707adda8aaff136382f4fe0858617d09062da48b1a3d2ab2e9a1047def09b531"
+ },
+ "acs-geos": {
+  "name": "ACS 2020-2024 5-year geography file",
+  "vintage": "2020-2024",
+  "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/documentation/Geos20245YR.txt",
+  "page": "https://www.census.gov/programs-surveys/acs/data/summary-file.html",
+  "retrieved": "2026-11-25",
+  "sha256": "b87a1d1a4db9f826d0d133d20cbf7d011932f9ec2cfa74eacf8c9cf387aea344"
+ },
+ "places": {
+  "name": "CDC PLACES: County Data (GIS Friendly Format), 2025 release",
+  "vintage": "2025 release",
+  "url": "https://data.cdc.gov/api/views/i46a-9kgh/rows.csv?accessType=DOWNLOAD",
+  "page": "https://data.cdc.gov/500-Cities-Places/PLACES-County-Data-GIS-Friendly-Format-2025-release/i46a-9kgh",
+  "retrieved": "2026-11-24",
+  "sha256": "a47cad3a852c5b35a031d548bc6dd4e9b5f7836bb7c851b84382160beafe15ef"
+ },
+ "rucc": {
+  "name": "USDA ERS Rural-Urban Continuum Codes",
+  "vintage": "2023",
+  "url": "https://www.ers.usda.gov/media/5768/2023-rural-urban-continuum-codes.csv",
+  "page": "https://www.ers.usda.gov/data-products/rural-urban-continuum-codes",
+  "retrieved": "2026-11-25",
+  "sha256": "ec455ee2a8bc5fc8e070575ea5bee7dce46fc6037f8c3449cbf56e8b45331fa7"
+ },
+ "hrsa": {
+  "name": "HRSA Health Center Service Delivery and Look-Alike Sites",
+  "vintage": "file of the retrieval date",
+  "url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+  "page": "https://data.hrsa.gov/data/download",
+  "retrieved": "2026-11-22",
+  "sha256": "62e7beb7896df6bc96fe845bd842d22cfda5621f4c827c01327b32b7f4bbd0b9"
+ },
+ "zcta": {
+  "name": "Census 2020 ZCTA to county relationship file",
+  "vintage": "2020",
+  "url": "https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_county20_natl.txt",
+  "page": "https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.2020.html",
+  "retrieved": "2026-11-22",
+  "sha256": "3ed41278d637dc249e0323306f68be8a6c234e3090f4de88ef328dee71aeaaaf"
+ }
+}
