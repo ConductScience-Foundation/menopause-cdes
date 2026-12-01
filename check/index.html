@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Check your study | Open Menopause Data Elements</title>
+<meta name="description" content="Load a study's data dictionary to see which core menopause questions it already collects, how its answers recode, and which questions are missing. The file stays in your browser.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="check.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-brand" href="../index.html">Open Menopause Data Elements</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../index.html">Home</a>
+      <a href="../browse.html">Browse</a>
+      <a href="../calculator.html">Calculator</a>
+      <a href="../evidence/">Evidence</a>
+      <a href="../reach/">Reach</a>
+      <a href="../downloads.html">Downloads</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page">
+<h1>Check your study</h1>
+<p class="lede">Load a study's data dictionary to see which of the 24 core menopause questions it already collects,
+  whether its answers match or need recoding, and which questions are missing.</p>
+<div class="note"><p>Your file is read in this browser tab and is not uploaded. After the page loads, it makes no network
+  requests other than reading this site's own data files.</p></div>
+
+<section class="card tinted drop" id="drop" aria-labelledby="load-h">
+  <h2 id="load-h">Load a data dictionary</h2>
+  <div class="field">
+    <label for="file">Choose a file or drop it here</label>
+    <input type="file" id="file" accept=".csv,.tsv,.txt,.xml">
+    <span class="hint">A REDCap data dictionary; a dbGaP data dictionary (the public XML, or a tab or comma separated
+      file with VARNAME and VARDESC); or any CSV with columns for variable name, label and answer codes such as
+      "1=Yes; 2=No".</span>
+  </div>
+  <div class="field">
+    <label class="choice"><input type="checkbox" id="all"> Also match supplemental and exploratory elements</label>
+  </div>
+  <p class="examples-h">Or try a public example:</p>
+  <div class="btn-row">
+    <button class="btn secondary" type="button" data-example="examples/nhanes-2017-2018-rhq_j.csv">NHANES 2017-2018 reproductive health</button>
+    <button class="btn secondary" type="button" data-example="examples/mesa-exam1-main.data_dict.xml">MESA Exam 1, dbGaP</button>
+  </div>
+  <p class="small muted">Sources: the
+    <a href="https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/RHQ_J.htm">NHANES 2017-2018 reproductive health codebook</a>
+    (CDC), written as a CSV; and the
+    <a href="https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000209/phs000209.v13.p3/pheno_variable_summaries/phs000209.v13.pht001116.v10.MESA_Exam1Main.data_dict.xml">MESA Exam 1 public data dictionary</a>
+    (dbGaP study phs000209), unchanged.</p>
+</section>
+
+<section id="out" class="out" aria-live="polite"></section>
+
+<h2>How it matches</h2>
+<ol>
+  <li>Known names. Variable names that NHANES and dbGaP studies use for these facts, from the project's
+    <a href="../evidence/">crosswalk</a>, are a strong hint.</li>
+  <li>Wording. Each variable's label and question are compared word by word with every element and with the labels
+    of known matching and known non-matching variables. Abbreviations such as LMP and HRT are spelled out first.</li>
+  <li>Answers. Answer codes are compared with the element's answers. Where they differ, the page proposes a recode by
+    matching answer labels and marks codes it cannot place with "?" to set by hand.</li>
+</ol>
+<p>It runs as plain JavaScript in this page, with no outside service and no AI model.
+  <span id="accuracy"></span> <a href="accuracy.json">Accuracy details</a>.</p>
+<noscript><div class="note"><p>This page needs JavaScript.</p></div></noscript>
+</main>
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <p>Version <span data-version>0.0.0</span>. Draft for review, not for clinical use.</p>
+    <p>Data and text CC BY 4.0, code Apache 2.0. LOINC, SNOMED CT and UMLS content stays under its own terms.</p>
+    <p><a href="../about.html">About and license</a> &middot; <a href="https://github.com/ConductScience-Foundation/menopause-cdes">Source on GitHub</a></p>
+  </div>
+</footer>
+<script type="module" src="check.js"></script>
+</body>
+</html>
