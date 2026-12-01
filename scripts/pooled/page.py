@@ -464,10 +464,10 @@ TEMPLATE = """<!doctype html>
 def main():
     r = compute()
     out = {k: v for k, v in r.items() if k != "coverage"}
-    (EV / "results.json").write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
+    (EV / "results.json").write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8", newline="\n")
     dest = ROOT / "site" / "pooled" / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_text(page(r), encoding="utf-8")
+    dest.write_text(page(r), encoding="utf-8", newline="\n")
     for h in r["ht"]:
         print(h)
     print("validation: %d of %d inside; max gap %.1f" % (sum(v["inside"] for v in r["validation"]),

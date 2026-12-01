@@ -62,7 +62,7 @@ def main():
                   "data files (demographics and reproductive health questionnaire)",
         "home": "https://wwwn.cdc.gov/nchs/nhanes/",
         "files": files,
-    }, indent=2) + "\n", encoding="utf-8")
+    }, indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

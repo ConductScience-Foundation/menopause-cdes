@@ -235,7 +235,7 @@ def main():
         "elements": ["mcde-c01", "mcde-c02", "mcde-c03"] + ELEMENTS[1:] + ["mcde-k01", "mcde-k02", "mcde-k03",
                                                                           "mcde-k04"],
         "coverage": COVERAGE,
-    }, indent=1) + "\n", encoding="utf-8")
+    }, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(rows.groupby("cycle", sort=False).size().to_string())
     print("%d rows, %d women-cycles" % (len(rows), rows[["SEQN", "cycle"]].drop_duplicates().shape[0]))
 
