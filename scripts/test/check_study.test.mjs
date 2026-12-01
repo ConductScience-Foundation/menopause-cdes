@@ -36,7 +36,9 @@ test("accuracy.json holds the numbers the page states", () => {
   for (const k of ["known_matches", "suggestions", "wrong", "recall", "precision"]) assert.equal(typeof a.heldout[k], "number");
   assert.deepEqual(a.fresh_set.studies, [...new Set(FRESH.map((f) => f.study))]);
   assert.equal(a.heldout.known_matches, FRESH.reduce((n, f) => n + Object.keys(f.key).length, 0));
-  assert.deepEqual(a.history.map((r) => r.run), [1, 2, 3]);
+  assert.deepEqual(a.history.map((r) => r.run), [1, 2, 3, 4]);
+  const r4 = a.history[3];
+  assert.equal(r4.after.right + r4.after.related + r4.after.wrong, r4.after.suggestions);
   assert.equal(a.history[2].recall, a.heldout.recall);
   assert.equal(a.met, a.heldout.recall >= 0.9 && a.heldout.precision >= 0.9);
   assert.equal(a.heldout.wrong, a.heldout.suggestions - Math.round(a.heldout.precision * a.heldout.suggestions));
@@ -72,15 +74,16 @@ test("the project's own REDCap dictionary finds every core question with the sam
   for (const e of elements.filter((x) => x.tier === "core" && x.type !== "computed")) assert.equal(r.status.get(e.id), "same", e.id);
 });
 
-test("demo files: NHANES 2017-2018 finds 8 of 31, MESA Exam 1 finds 7 of 31", () => {
+test("demo files: NHANES 2017-2018 finds 8 of 31, MESA Exam 1 finds 6 of 31", () => {
   const nh = M.checkStudy(index, M.readDictionary(read("site/check/examples/nhanes-2017-2018-rhq_j.csv")).variables);
   assert.equal(nh.coverage.found, 8);
   assert.equal(nh.byElement.get("mcde-c02")[0].variable.name, "RHQ031");
   const mesa = M.checkStudy(index, M.readDictionary(read("site/check/examples/mesa-exam1-main.data_dict.xml")).variables);
-  assert.equal(mesa.coverage.found, 7);
-  // Breast cancer is not a menopause stage, and age at exam is not age at menopause: neither is shown by default.
+  assert.equal(mesa.coverage.found, 6);
+  // Breast cancer is not a menopause stage, age at exam is not age at menopause, ever taking hormone therapy is not its
+  // route and the year of the last period is not an age: none is shown by default.
   const shown = new Set(mesa.matches.map((m) => m.variable.name + " " + m.element.id));
-  assert.ok(!shown.has("brstcn1 mcde-k01") && !shown.has("age1c mcde-k03"));
+  assert.ok(!shown.has("brstcn1 mcde-k01") && !shown.has("age1c mcde-k03") && !shown.has("hrmrep1 mcde-c10") && !shown.has("mnspyr1 mcde-k03"));
   assert.ok(mesa.weak.every((m) => m.confidence <= index.params.threshold && m.confidence >= index.params.weakFloor - 0.005));
 });
 

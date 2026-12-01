@@ -150,6 +150,13 @@ function phenxExemplars() {
   return out;
 }
 
+// Shipped knowledge, with each exemplar's groups: every tuning variable except the MESA demo file, which the page
+// should meet unseen.
+export function shippedExemplars(all = items()) {
+  const tune = all.filter((it) => !it.excluded && it.half === "tune" && it.dataset !== "pht001116");
+  return [...exemplarsOf(tune), ...phenxExemplars()];
+}
+
 const round = (x) => Math.round(x * 10000) / 10000;
 
 function score(results) {
@@ -164,7 +171,11 @@ function score(results) {
 // Weak matches: from this score up to the tuned threshold, shown only on request and never counted in the headline.
 const WEAK_FLOOR = 0.25;
 const TOLERANCE = 0.01;
-// Every look at a held-out set, oldest first. Run 3 is filled in from the fresh set below.
+// How much a variable about a detail the element does not name (how long, what type, a data flag) scores less. Fixed,
+// not tuned: the key's negatives hold few such variables. Chosen on the WHI, MESA, CARDIA and SWAN hand checks (0.3 lost
+// tuning recall; 0.7 let through more wrong suggestions).
+const DETAIL = 0.5;
+// Every look at a held-out set, oldest first. Run 3 is filled in from the fresh set below, run 4 from run4().
 const HISTORY = [
   { run: 1, date: "2026-11-30", heldout: "odd half of the key (6 NHANES cycles, MESA Exam 1, odd dbGaP studies)",
     recall: 0.8927, precision: 0.8097, known_matches: 205, suggestions: 226,
@@ -176,6 +187,27 @@ const HISTORY = [
     note: "Every suggestion counted, including weak ones. Its dbGaP misses (status and age at menopause in a study's own " +
       "words) led to run 3, which tunes on the whole key and is scored on a fresh set." },
 ];
+
+// Run 4: whole dictionaries of four fresh cohorts, scored before and after matcher 0.3.0 (fresh_cohorts.mjs).
+function run4() {
+  const r = json("scripts/check_study/data/fresh-cohorts-result.json");
+  const side = (x) => ({ matcher: x.matcher, found: x.total.elements_found, in_key: x.total.elements_in_key,
+    suggestions: x.total.suggestions, right: x.total.right, related: x.total.related, wrong: x.total.wrong,
+    precision: x.total.precision });
+  const t = r.after.total;
+  return { run: 4, date: r.after.date, heldout: `whole data dictionaries of ${r.after.cohorts.length} fresh cohorts (` +
+      r.after.cohorts.map((c) => `${/\(([^)]+)\)$/.exec(c.name)[1]} ${c.study.split(".")[0]}`).join(", ") + `): ${t.files} files, ` +
+      `${t.variables} variables`,
+    cohorts: r.after.cohorts.length, variables: t.variables,
+    recall: t.recall, precision: t.precision, known_matches: t.elements_in_key, suggestions: t.suggestions,
+    counted: "Every match shown by default. A suggestion is right, related (on the topic, but no recode makes it the " +
+      "element) or wrong by a hand key fixed before any matcher ran on these files; precision counts only right ones. " +
+      "known_matches and recall count, per cohort, the core elements the key has a right variable for.",
+    before: side(r.before), after: side(r.after),
+    note: "The 0.2.0 baseline was scored first. Matcher 0.3.0 was then tuned on the WHI, MESA, CARDIA and SWAN " +
+      "dictionaries and the key of runs 1 to 3 only, and scored once on these files. Run 2's held-out half, scored " +
+      "leaving each study out, went from 186 to 188 of 205 known matches found, with 3 wrong both times." };
+}
 
 export function build({ log = false } = {}) {
   const elements = json("site/data/menopause-cdes.json").elements;
@@ -204,9 +236,9 @@ export function build({ log = false } = {}) {
   // Best tuning F1 at each threshold, over the other settings.
   const atThreshold = new Map();
   for (const nameBonus of [0.1, 0.2, 0.3]) for (const unknown of [0.5, 1]) for (const boost of [1, 2, 3, 4, 6]) for (const offTopic of [0.5, 1]) {
-    const { index, out } = run(tune, tuneKnowledge({ nameBonus, unknown, boost, offTopic, threshold: 0, margin: 0 }), true);
+    const { index, out } = run(tune, tuneKnowledge({ nameBonus, unknown, boost, offTopic, detail: DETAIL, threshold: 0, margin: 0 }), true);
     for (let t = 16; t <= 80; t += 2) for (let m = -10; m <= 20; m += 2) {
-      const params = { nameBonus, unknown, boost, offTopic, threshold: t / 100, margin: m / 100 };
+      const params = { nameBonus, unknown, boost, offTopic, detail: DETAIL, threshold: t / 100, margin: m / 100 };
       const res = out.map((r) => ({ it: r.it, pick: decide(index, r.s, params) }));
       const sc = score(res);
       const f = (2 * sc.recall * sc.precision) / (sc.recall + sc.precision || 1);
@@ -229,8 +261,7 @@ export function build({ log = false } = {}) {
     return null;
   }
 
-  // Shipped knowledge: every tuning variable except the MESA demo file, which the page should meet unseen.
-  const shipped = [...exemplarsOf(tune.filter((it) => it.dataset !== "pht001116")), ...phenx];
+  const shipped = shippedExemplars(all);
   // Fresh held-out set, scored once with exactly what the page ships.
   const fresh = scored.filter((it) => it.half === "fresh");
   const { index, out } = run(fresh, { params: bestParams, exemplars: shipped }, false);
@@ -254,7 +285,7 @@ export function build({ log = false } = {}) {
       `${new Set(FRESH.map((f) => f.study)).size} new studies`, recall: heldout.recall, precision: heldout.precision,
       known_matches: heldout.known_matches, suggestions: heldout.suggestions,
       note: "Tuned on the whole key of runs 1 and 2. Counts only matches shown by default; weak matches are in " +
-        "heldout.with_weak_matches. Last run: no further tuning." }],
+        "heldout.with_weak_matches. Rescored with each later matcher." }, run4()],
     split: "Tuning: all of the key used by runs 1 and 2 (12 NHANES reproductive health cycles, NHANES medical conditions " +
       "2017-2018, the crosswalk's dbGaP studies, ARIC, Jackson Heart Study and MESA Exam 1), each cycle or study scored " +
       "against the others. Held out: the fresh set, never used for tuning.",

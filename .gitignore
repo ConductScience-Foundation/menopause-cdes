@@ -4,3 +4,4 @@ __pycache__/
 .DS_Store
 .worktrees/
 /tmp/
+scripts/check_study/cache/
