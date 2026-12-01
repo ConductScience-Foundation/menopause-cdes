@@ -1,0 +1,58 @@
+{
+  "id": "mcde-s133",
+  "tier": "supplemental",
+  "module": "lifestyle",
+  "domain": "contextual-factors",
+  "label": "Overall diet",
+  "question": "In general, how healthy is your overall diet?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Excellent"
+    },
+    {
+      "value": 2,
+      "label": "Very good"
+    },
+    {
+      "value": 3,
+      "label": "Good"
+    },
+    {
+      "value": 4,
+      "label": "Fair"
+    },
+    {
+      "value": 5,
+      "label": "Poor"
+    },
+    {
+      "value": 99,
+      "label": "Don't know"
+    }
+  ],
+  "collect": "yearly",
+  "codes": [],
+  "codes_note": "No LOINC or SNOMED CT code for a rating of overall diet was found in UMLS 2026AA.",
+  "source": {
+    "wording": "adapted",
+    "name": "NHANES 2017-March 2020 Diet Behavior and Nutrition questionnaire, CDC",
+    "item": "DBQ700",
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_DBQ.htm",
+    "read_on": "2026-11-30",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-11-30"
+    },
+    "note": "Respondent fill {your/his/her} resolved to the self-report form; lead-in and 'Would you say' dropped."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "crosswalk": null
+}

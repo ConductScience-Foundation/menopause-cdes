@@ -62,6 +62,7 @@
       "terms_url": "https://creativecommons.org/licenses/by/4.0/"
     }
   },
+  "survey_module": true,
   "rfi_topics": [
     "priority-domains",
     "data-tiering"
@@ -81,5 +82,23 @@
       ]
     }
   ],
-  "crosswalk": null
+  "crosswalk": [
+    {
+      "source": "NHIS",
+      "variables": [
+        "MNPRXMED_A"
+      ],
+      "note": "NHIS asks about any prescription medicine for menopause symptoms, birth control included, so it is broader than this question. See mcde-s140.",
+      "cycles": [
+        {
+          "cycle": "2025",
+          "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2025/Adult-codebook.pdf",
+          "variables": [
+            "MNPRXMED_A"
+          ],
+          "note": "Codebook page 391."
+        }
+      ]
+    }
+  ]
 }

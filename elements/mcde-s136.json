@@ -1,0 +1,41 @@
+{
+  "id": "mcde-s136",
+  "tier": "supplemental",
+  "module": "body-heart-bone",
+  "domain": "physiological-changes",
+  "label": "Six-minute walk distance",
+  "question": "Distance walked in 6 minutes on a flat course (six-minute walk test)",
+  "type": "integer",
+  "unit": {
+    "ucum": "m",
+    "label": "meters"
+  },
+  "min": 0,
+  "max": 1000,
+  "collect": "yearly",
+  "codes": [
+    {
+      "system": "SNOMED CT",
+      "code": "1144649008",
+      "display": "6 minute walk test distance",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "crosswalk": null
+}

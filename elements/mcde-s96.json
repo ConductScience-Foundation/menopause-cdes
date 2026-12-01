@@ -14,7 +14,18 @@
     },
     {
       "value": 1,
-      "label": "Tranexamic acid"
+      "label": "Tranexamic acid",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "386960009",
+          "display": "Tranexamic acid",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 2,
@@ -26,7 +37,18 @@
     },
     {
       "value": 4,
-      "label": "Endometrial ablation"
+      "label": "Endometrial ablation",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "265060005",
+          "display": "Endometrial ablation",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 5,
@@ -34,7 +56,18 @@
     },
     {
       "value": 6,
-      "label": "Hysterectomy"
+      "label": "Hysterectomy",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "236886002",
+          "display": "Hysterectomy",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 7,
@@ -43,7 +76,7 @@
   ],
   "collect": "yearly",
   "codes": [],
-  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "codes_note": "No code for this question was found in UMLS 2026AA; answers carry a code where one fits the answer exactly.",
   "source": {
     "wording": "ours",
     "name": "Written for this project",

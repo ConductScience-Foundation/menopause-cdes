@@ -30,7 +30,7 @@
   ],
   "collect": "each-visit",
   "codes": [],
-  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "codes_note": "UMLS 2026AA has symptom interference items from other instruments, but none for interference from menopause symptoms.",
   "source": {
     "wording": "ours",
     "name": "Written for this project",

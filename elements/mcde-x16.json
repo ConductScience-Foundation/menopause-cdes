@@ -13,8 +13,17 @@
   "min": -500,
   "max": 2000,
   "collect": "each-visit",
-  "codes": [],
-  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "codes": [
+    {
+      "system": "SNOMED CT",
+      "code": "304776005",
+      "display": "Stroop neuropsychological screening test",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
   "source": {
     "wording": "none",
     "name": "Measured value; element defined for this project",

@@ -9,19 +9,63 @@
   "answers": [
     {
       "value": 1,
-      "label": "Pill by mouth"
+      "label": "Pill by mouth",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "26643006",
+          "display": "Oral route",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 2,
-      "label": "Skin patch"
+      "label": "Skin patch",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "45890007",
+          "display": "Transdermal route",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 3,
-      "label": "Gel, cream or spray on the skin"
+      "label": "Gel, cream or spray on the skin",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "45890007",
+          "display": "Transdermal route",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 4,
-      "label": "In the vagina: cream, tablet, ring or insert"
+      "label": "In the vagina: cream, tablet, ring or insert",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "16857009",
+          "display": "Vaginal route",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 5,
@@ -29,7 +73,18 @@
     },
     {
       "value": 6,
-      "label": "Implant or pellet under the skin"
+      "label": "Implant or pellet under the skin",
+      "codes": [
+        {
+          "system": "SNOMED CT",
+          "code": "34206005",
+          "display": "Subcutaneous route",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 7,
@@ -67,7 +122,7 @@
   },
   "collect": "each-visit",
   "codes": [],
-  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "codes_note": "No code for this question was found in UMLS 2026AA; answers carry SNOMED CT route codes. Injection has none, since it may be into muscle or under the skin.",
   "source": {
     "wording": "ours",
     "name": "Written for this project",

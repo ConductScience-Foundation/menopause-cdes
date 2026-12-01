@@ -8,13 +8,17 @@ Writes:
     exports/fhir/menopause-cdes-<tier>.json       FHIR R4 Questionnaire, one per tier
     exports/menopause-cdes-catalog.csv            one row per element
     exports/menopause-cdes.json                   every element in one JSON bundle
+    exports/valuesets/menopause-cdes-valuesets.*  each answer list as a FHIR R4 ValueSet (one Bundle) and as CSV
+    exports/survey-module/...                     the short survey module, as a REDCap data dictionary and CSV
     site/data/menopause-cdes.json                 the bundle the site reads
+    site/data/coverage.json                       coverage/notice-concepts.json, for the coverage page
     site/downloads/...                            copies of the exports for the site's download page
 """
 import csv
 import io
 import json
 import pathlib
+import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -45,6 +49,36 @@ def kind(e):
     return e["result"] if e["type"] == "computed" else e["type"]
 
 
+# ---------------- Reading level ----------------
+def syllables(word):
+    """Vowel groups, less a silent final e, ed or es. shortcut: a heuristic, wrong on some words (diabetes);
+    use a pronouncing dictionary if grades must be exact."""
+    w = word.lower()
+    if w.isdigit():
+        return len(w)
+    n = len(re.findall(r"[aeiouy]+", w))
+    if n > 1 and ((w.endswith("e") and not w.endswith(("le", "ee", "ye")))
+                  or (w.endswith("ed") and not w.endswith(("ted", "ded")))
+                  or (w.endswith("es") and not re.search(r"(s|x|z|ch|sh|g|c)es$", w))):
+        n -= 1
+    return max(1, n)
+
+
+def reading_grade(text):
+    """Flesch-Kincaid grade level, rounded to one decimal and never below 0."""
+    words = re.findall(r"[A-Za-z0-9]+(?:'[A-Za-z]+)?", text)
+    if not words:
+        return None
+    sentences = max(1, len([x for x in re.split(r"[.!?]+(?:\s|$)", text) if x.strip()]))
+    grade = 0.39 * len(words) / sentences + 11.8 * sum(map(syllables, words)) / len(words) - 15.59
+    return max(0.0, round(grade, 1))
+
+
+def question_text(e):
+    """What the respondent reads: the shared instruction, if any, then the question."""
+    return " ".join(x for x in (e.get("group", {}).get("stem"), e.get("question")) if x)
+
+
 # ---------------- Branching ----------------
 def redcap_logic(show_if, by_id):
     behavior, conds = mcde.conditions(show_if)
@@ -72,7 +106,9 @@ def text_logic(show_if):
 def redcap_rows(elements):
     by_id = {e["id"]: e for e in elements}
     rows = [{"Variable / Field Name": "record_id", "Form Name": "core", "Field Type": "text", "Field Label": "Record ID"}]
-    for e in elements:
+    order = {m: i for i, m in enumerate(mcde.modules(elements))}
+    # REDCap needs each instrument's fields together; new ids are added at the end of their letter, so sort by module.
+    for e in sorted(elements, key=lambda x: order[x["module"]]):
         if e["type"] == "reference":
             continue
         k = kind(e)
@@ -254,7 +290,8 @@ def fhir_questionnaire(elements, tier, version):
 # ---------------- Catalog and bundle ----------------
 CATALOG_HEADER = ["id", "tier", "module", "domain", "label", "question", "type", "answers", "unit", "min", "max", "show_if",
                   "collect", "codes", "codes_note", "wording", "source", "source_item", "source_url", "license_status",
-                  "instrument", "rfi_topics", "pubmed_ids", "rodent_twins", "rodent_status", "crosswalk"]
+                  "instrument", "rfi_topics", "pubmed_ids", "rodent_twins", "rodent_status", "crosswalk", "reading_grade",
+                  "survey_module"]
 
 
 def catalog_rows(elements):
@@ -278,13 +315,15 @@ def catalog_rows(elements):
             "rodent_twins": "; ".join(t["measure"] for t in twins),
             "rodent_status": "; ".join(t["status"] for t in twins),
             "crosswalk": "; ".join(crosswalk_text(x) for x in e.get("crosswalk") or []),
+            "reading_grade": "" if e.get("reading_grade") is None else str(e["reading_grade"]),
+            "survey_module": "yes" if e.get("survey_module") else "",
         })
     return rows
 
 
 def crosswalk_text(x):
-    if x["source"] == "NHANES":
-        return "NHANES " + " ".join(x["variables"])
+    if x["source"] in ("NHANES", "NHIS"):
+        return x["source"] + " " + " ".join(x["variables"])
     if x["source"] == "PhenX":
         return "PhenX %s item %s" % (x["protocol"], x["item"])
     return "dbGaP %s: %s variables in %s studies" % (x["concept"], x["variables"], x["studies"])
@@ -303,7 +342,7 @@ def _text(s):
 
 
 def add_crosswalk(elements):
-    """Fill each element's crosswalk from the evidence workstream's file, when it is present."""
+    """Add the evidence workstream's crosswalk rows to each element's own, when that file is present."""
     path = mcde.ROOT / CROSSWALK
     if not path.exists():
         return
@@ -312,7 +351,7 @@ def add_crosswalk(elements):
         c = found.get(e["id"])
         if not c:
             continue
-        rows = []
+        rows = list(e.get("crosswalk") or [])  # rows kept in the element file itself, such as NHIS
         n = c.get("nhanes") or {}
         if n.get("variables"):
             rows.append({"source": "NHANES", "variables": n["variables"], "note": n.get("note", ""),
@@ -346,18 +385,89 @@ def bundle(elements, version):
     }
 
 
+# ---------------- Value sets ----------------
+VALUESET_HEADER = ["valueset", "element", "element_label", "value", "label", "code_system", "code_system_uri", "code", "display"]
+
+
+def answered(elements):
+    return [e for e in elements if e.get("answers")]
+
+
+def valueset(e, version):
+    include = [{"system": LOCAL_CS + e["id"], "concept": [{"code": str(a["value"]), "display": a["label"]} for a in e["answers"]]}]
+    for system in SYSTEMS:
+        coded = [c for a in e["answers"] for c in a.get("codes", []) if c["system"] == system]
+        if coded:
+            include.append({"system": SYSTEMS[system], "concept": [{"code": c["code"], "display": c["display"]} for c in coded]})
+    return {
+        "resourceType": "ValueSet",
+        "id": e["id"],
+        "url": BASE + "fhir/ValueSet/" + e["id"],
+        "version": version,
+        "name": "Mcde" + e["id"][5:].capitalize(),
+        "title": e["label"] + ": answers",
+        "status": "draft",
+        "experimental": True,
+        "publisher": "ConductScience",
+        "description": "Allowed answers for element %s: its stored values and, where they exist, the LOINC or SNOMED CT "
+                       "codes for the same answers. A record may use either." % e["id"],
+        "copyright": NOTICE,
+        "compose": {"include": include},
+    }
+
+
+def valueset_rows(elements):
+    rows = []
+    for e in answered(elements):
+        for a in e["answers"]:
+            base = {"valueset": BASE + "fhir/ValueSet/" + e["id"], "element": e["id"], "element_label": e["label"],
+                    "value": a["value"], "label": a["label"]}
+            rows.append(dict(base, code_system="local", code_system_uri=LOCAL_CS + e["id"], code=a["value"], display=a["label"]))
+            for c in a.get("codes", []):
+                rows.append(dict(base, code_system=c["system"], code_system_uri=SYSTEMS[c["system"]], code=c["code"], display=c["display"]))
+    return rows
+
+
+# ---------------- Survey module ----------------
+def survey_module(elements):
+    """The flagged elements, with branching cut to conditions on questions inside the module."""
+    keep = [dict(e) for e in elements if e.get("survey_module")]
+    ids = {e["id"] for e in keep}
+    for e in keep:
+        behavior, conds = mcde.conditions(e.get("show_if"))
+        conds = [c for c in conds if c["q"] in ids]
+        e.pop("show_if", None)
+        if len(conds) == 1:
+            e["show_if"] = conds[0]
+        elif conds:
+            e["show_if"] = {behavior: conds}
+    return keep
+
+
 def outputs():
     elements = mcde.load()
     add_crosswalk(elements)
+    for e in elements:
+        if e["type"] not in ("computed", "reference") and e["source"]["wording"] != "none":
+            e["reading_grade"] = reading_grade(question_text(e))
     version = mcde.version()
     files = {}
     files["exports/redcap/menopause-cdes-redcap.csv"] = write_csv(redcap_rows(elements), REDCAP_HEADER)
     for tier in mcde.TIERS:
         files["exports/fhir/menopause-cdes-%s.json" % tier] = json.dumps(fhir_questionnaire(elements, tier, version), indent=2, ensure_ascii=False) + "\n"
     files["exports/menopause-cdes-catalog.csv"] = write_csv(catalog_rows(elements), CATALOG_HEADER)
+    vs = {"resourceType": "Bundle", "id": "menopause-cdes-valuesets", "type": "collection",
+          "entry": [{"fullUrl": BASE + "fhir/ValueSet/" + e["id"], "resource": valueset(e, version)} for e in answered(elements)]}
+    files["exports/valuesets/menopause-cdes-valuesets.json"] = json.dumps(vs, indent=1, ensure_ascii=False) + "\n"
+    files["exports/valuesets/menopause-cdes-valuesets.csv"] = write_csv(valueset_rows(elements), VALUESET_HEADER)
+    survey = survey_module(elements)
+    files["exports/survey-module/menopause-cdes-survey-module-redcap.csv"] = write_csv(redcap_rows(survey), REDCAP_HEADER)
+    files["exports/survey-module/menopause-cdes-survey-module.csv"] = write_csv(catalog_rows(survey), CATALOG_HEADER)
     b = bundle(elements, version)
     files["exports/menopause-cdes.json"] = json.dumps(b, indent=1, ensure_ascii=False) + "\n"
     files["site/data/menopause-cdes.json"] = json.dumps(b, ensure_ascii=False, separators=(",", ":")) + "\n"
+    coverage = json.loads((mcde.ROOT / "coverage" / "notice-concepts.json").read_text(encoding="utf-8"))
+    files["site/data/coverage.json"] = json.dumps(coverage, ensure_ascii=False, separators=(",", ":")) + "\n"
     for path in list(files):
         if path.startswith("exports/"):
             files["site/downloads/" + path[len("exports/"):]] = files[path]

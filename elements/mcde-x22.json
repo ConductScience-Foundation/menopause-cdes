@@ -1,0 +1,41 @@
+{
+  "id": "mcde-x22",
+  "tier": "exploratory",
+  "module": "emerging-biomarkers",
+  "domain": "biomarkers",
+  "label": "N-terminal telopeptide (NTX)",
+  "question": "Collagen type I N-terminal telopeptide (NTX) in urine, per creatinine, a bone resorption marker",
+  "type": "decimal",
+  "unit": {
+    "ucum": "nmol{BCE}/mmol{creat}",
+    "label": "nmol BCE/mmol creatinine"
+  },
+  "min": 0,
+  "max": 500,
+  "collect": "each-visit",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "14115-0",
+      "display": "Collagen crosslinked N-telopeptide/Creatinine [Molar ratio] in Urine",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "crosswalk": null
+}

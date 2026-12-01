@@ -14,7 +14,18 @@
     },
     {
       "value": 1,
-      "label": "Stool"
+      "label": "Stool",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA30063-4",
+          "display": "Stool",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-11-30"
+          }
+        }
+      ]
     },
     {
       "value": 2,
@@ -31,7 +42,7 @@
   ],
   "collect": "each-visit",
   "codes": [],
-  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "codes_note": "No code for this question was found in UMLS 2026AA; answers carry a code where one fits the answer exactly.",
   "source": {
     "wording": "ours",
     "name": "Written for this project",

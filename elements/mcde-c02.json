@@ -54,8 +54,9 @@
       "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
       "read_on": "2026-11-30"
     },
-    "note": "Respondent fill {you/SP} resolved to the self-report form."
+    "note": "Respondent fill {you/SP} resolved to the self-report form. The same words are NHIS 2025 item MNPPD12M_A, also public domain."
   },
+  "survey_module": true,
   "rfi_topics": [
     "priority-domains",
     "data-tiering",
@@ -83,5 +84,23 @@
       ]
     }
   ],
-  "crosswalk": null
+  "crosswalk": [
+    {
+      "source": "NHIS",
+      "variables": [
+        "MNPPD12M_A"
+      ],
+      "note": "NHIS 2025 asks its menopause items of women 40 to 70 who have not had a hysterectomy or ovaries removed, are not pregnant and have not given birth in the past 12 months.",
+      "cycles": [
+        {
+          "cycle": "2025",
+          "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2025/Adult-codebook.pdf",
+          "variables": [
+            "MNPPD12M_A"
+          ],
+          "note": "Same wording. Codebook page 392."
+        }
+      ]
+    }
+  ]
 }

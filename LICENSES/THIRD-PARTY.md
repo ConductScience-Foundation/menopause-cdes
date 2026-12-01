@@ -5,7 +5,7 @@ The project's own data and text are under CC BY 4.0 (`LICENSES/CC-BY-4.0.txt`) a
 
 ## LOINC
 
-Elements carry LOINC codes and LOINC long common names (and, for PHQ-2 and GAD-2 answers, LOINC answer codes).
+Elements carry LOINC codes and LOINC long common names (and, for some answers such as the PHQ-2, GAD-2 and race answers, LOINC answer codes).
 
 This material contains content from LOINC (http://loinc.org). LOINC is copyright © Regenstrief Institute, Inc. and the
 Logical Observation Identifiers Names and Codes (LOINC) Committee and is available at no cost under the license at
@@ -45,6 +45,11 @@ codes (`scripts/check_codes.py`) needs your own UMLS license and copy of the rel
 ## Question wording from other sources
 
 - NHANES, NHIS and BRFSS questions are works of the US government and are in the public domain (17 U.S.C. 105).
+- The VA military sexual trauma screening questions and the VA Personal Health Inventory are VA works; VA states that
+  "government-produced materials appearing on this and other VA websites are not copyright protected"
+  (https://department.va.gov/copyright-policy/).
+- The hot flash severity definitions and severity score come from FDA documents, works of the US government
+  (17 U.S.C. 105).
 - PhenX Toolkit protocols: the toolkit states that its protocols are freely available.
 - PHQ-2 and GAD-2 items: the holder states that no permission is required to reproduce, translate, display or
   distribute them (https://www.phqscreeners.com/select-screener).

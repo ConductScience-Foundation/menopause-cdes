@@ -1,0 +1,41 @@
+{
+  "id": "mcde-s135",
+  "tier": "supplemental",
+  "module": "body-heart-bone",
+  "domain": "physiological-changes",
+  "label": "Body fat percentage",
+  "question": "Body fat as a percentage of body weight, by DXA or bioelectrical impedance",
+  "type": "decimal",
+  "unit": {
+    "ucum": "%",
+    "label": "%"
+  },
+  "min": 0,
+  "max": 80,
+  "collect": "yearly",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "41982-0",
+      "display": "Percentage of body fat Measured",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "none",
+    "name": "Measured value; element defined for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards"
+  ],
+  "crosswalk": null
+}

@@ -65,12 +65,6 @@
     },
     "note": "Our wording and answers. Since 2007-2008, NHANES asks only whether both ovaries were removed (RHQ305, https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/RHQ_L.htm); answer 2 matches that question."
   },
-  "rfi_topics": [
-    "priority-domains",
-    "data-tiering",
-    "standards",
-    "populations"
-  ],
   "rodent": [
     {
       "measure": "Removal of both ovaries (ovariectomy, OVX)",
@@ -90,5 +84,30 @@
       ]
     }
   ],
-  "crosswalk": null
+  "survey_module": true,
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations"
+  ],
+  "crosswalk": [
+    {
+      "source": "NHIS",
+      "variables": [
+        "OVREMEV_A"
+      ],
+      "note": "A yes or no on both ovaries: answer 2 (Yes, both ovaries) is a yes, answers 0 and 1 are a no.",
+      "cycles": [
+        {
+          "cycle": "2025",
+          "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2025/Adult-codebook.pdf",
+          "variables": [
+            "OVREMEV_A"
+          ],
+          "note": "'Have you had BOTH ovaries removed, either as a part of a hysterectomy or as one or more separate surgeries?' Codebook page 382."
+        }
+      ]
+    }
+  ]
 }

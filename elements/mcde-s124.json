@@ -1,0 +1,70 @@
+{
+  "id": "mcde-s124",
+  "tier": "supplemental",
+  "module": "background",
+  "domain": "contextual-factors",
+  "label": "Exposures at work or where you live",
+  "question": "At work or where you live, have you been regularly exposed to any of these? Choose all that apply.",
+  "type": "multiple",
+  "answers": [
+    {
+      "value": 0,
+      "label": "None of these",
+      "exclusive": true
+    },
+    {
+      "value": 1,
+      "label": "Night or rotating shift work"
+    },
+    {
+      "value": 2,
+      "label": "Heavy lifting or hard physical work"
+    },
+    {
+      "value": 3,
+      "label": "Chemicals, solvents or pesticides"
+    },
+    {
+      "value": 4,
+      "label": "Dust, smoke or fumes"
+    },
+    {
+      "value": 5,
+      "label": "Extreme heat"
+    },
+    {
+      "value": 6,
+      "label": "Loud noise"
+    },
+    {
+      "value": 7,
+      "label": "Burn pits or other airborne hazards during military service"
+    },
+    {
+      "value": 8,
+      "label": "Other"
+    },
+    {
+      "value": 99,
+      "label": "Don't know",
+      "exclusive": true
+    }
+  ],
+  "collect": "yearly",
+  "codes": [],
+  "codes_note": "No code for this list of exposures was found in UMLS 2026AA.",
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "populations"
+  ],
+  "crosswalk": null
+}

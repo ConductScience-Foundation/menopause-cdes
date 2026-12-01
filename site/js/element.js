@@ -34,9 +34,9 @@ function codesTable(codes) {
 
 function crosswalk(rows) {
   return rows.map((r) => {
-    if (r.source === "NHANES") {
+    if (r.source === "NHANES" || r.source === "NHIS") {
       const cycles = (r.cycles || []).map((c) => `<li><a href="${esc(c.url)}">${esc(c.cycle)}</a>: ${esc(c.variables.join(", "))}${c.note ? ". " + esc(c.note) : ""}</li>`).join("");
-      return `<h3>NHANES</h3><p>Variables ${esc(r.variables.join(", "))}.${r.note ? " " + esc(r.note) : ""}</p>${cycles ? `<details><summary>By survey cycle</summary><ul>${cycles}</ul></details>` : ""}`;
+      return `<h3>${esc(r.source)}</h3><p>Variables ${esc(r.variables.join(", "))}.${r.note ? " " + esc(r.note) : ""}</p>${cycles ? `<details><summary>By survey cycle</summary><ul>${cycles}</ul></details>` : ""}`;
     }
     if (r.source === "PhenX") {
       return `<h3>PhenX protocol ${esc(r.protocol)}, ${esc(r.name)}</h3><p>Item ${esc(r.item)}: “${esc(r.text)}”${r.note ? ` <span class="muted">(${esc(r.note)})</span>` : ""}</p>
@@ -77,6 +77,8 @@ function render(d, e) {
     ${e.unit ? `<dt>Unit</dt><dd>${esc(e.unit.label)} <span class="muted">(UCUM ${esc(e.unit.ucum)})</span></dd>` : ""}
     ${"min" in e || "max" in e ? `<dt>Allowed range</dt><dd>${esc(e.min ?? "")} to ${esc(e.max ?? "")}</dd>` : ""}
     <dt>How often</dt><dd>${esc(d.collect[e.collect])}</dd>
+    ${e.reading_grade != null ? `<dt>Reading level</dt><dd>Grade ${esc(e.reading_grade.toFixed(1))} <span class="muted">(Flesch-Kincaid, on the question as asked; a guide only)</span></dd>` : ""}
+    ${e.survey_module ? `<dt>Survey module</dt><dd>In the short module for national surveys (<a href="downloads.html">downloads</a>)</dd>` : ""}
     ${e.type === "reference" ? "" : `<dt>Ask</dt><dd>${showIf(e.show_if, byId)}</dd>`}
     ${e.computed ? `<dt>Computed from</dt><dd>${e.computed.from.map((x) => link(x, byId)).join(", ")}</dd><dt>Method</dt><dd>${esc(e.computed.method)}${e.computed.redcap_calc ? ` <code>${esc(e.computed.redcap_calc)}</code>` : ""}</dd>` : ""}
     ${e.id.startsWith("mcde-k0") && e.id <= "mcde-k04" ? `<dt>Try it</dt><dd><a href="calculator.html">Stage calculator</a></dd>` : ""}

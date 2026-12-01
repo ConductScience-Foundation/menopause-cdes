@@ -1,0 +1,43 @@
+{
+  "id": "mcde-s123",
+  "tier": "supplemental",
+  "module": "background",
+  "domain": "contextual-factors",
+  "label": "Occupation",
+  "question": "What kind of work are you doing? If you are not working now, what kind of work did you do in your most recent job?",
+  "help": "For example: registered nurse, personnel manager, supervisor of order department, secretary, accountant.",
+  "type": "text",
+  "collect": "yearly",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "85658-3",
+      "display": "Occupation [Type]",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-11-30"
+      }
+    }
+  ],
+  "source": {
+    "wording": "adapted",
+    "name": "NHIS 2024 Adult Questionnaire, CDC",
+    "item": "EMDKIND1_A",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Survey_Questionnaires/NHIS/2024/EnglishQuest.pdf",
+    "read_on": "2026-11-30",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-11-30"
+    },
+    "note": "Fill are/were resolved to 'are'; the sentence on the most recent job added. Help is the item's read-if-necessary text."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations"
+  ],
+  "crosswalk": null
+}

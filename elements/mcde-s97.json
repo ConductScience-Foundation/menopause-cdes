@@ -34,7 +34,7 @@
   ],
   "collect": "each-visit",
   "codes": [],
-  "codes_note": "Not yet coded: no UMLS search was run for this element in this draft.",
+  "codes_note": "UMLS 2026AA has a FACIT treatment satisfaction item, a different question, and no code for satisfaction with menopause treatment.",
   "source": {
     "wording": "ours",
     "name": "Written for this project",

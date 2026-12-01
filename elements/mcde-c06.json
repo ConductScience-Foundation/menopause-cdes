@@ -101,5 +101,23 @@
       "cite": "Harlow SD, Menopause, 2012"
     }
   ],
-  "crosswalk": null
+  "crosswalk": [
+    {
+      "source": "NHIS",
+      "variables": [
+        "MNPSTPMED_A"
+      ],
+      "note": "NHIS asks yes or no whether treatment for irregular bleeding stopped periods; answers 4, 6 and 7 here overlap it. See mcde-s141.",
+      "cycles": [
+        {
+          "cycle": "2025",
+          "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2025/Adult-codebook.pdf",
+          "variables": [
+            "MNPSTPMED_A"
+          ],
+          "note": "Codebook page 393."
+        }
+      ]
+    }
+  ]
 }
