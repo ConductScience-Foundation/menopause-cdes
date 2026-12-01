@@ -12,6 +12,7 @@ apply() adds to the files scripts/build.py writes, for each language:
 """
 import copy
 import json
+import re
 
 import mcde
 
@@ -36,8 +37,9 @@ def english(e):
 
 
 def must_translate(e, t):
-    """Elements a language file has to cover: every core question, and every element in a module it lists."""
-    return (e["tier"] == "core" and e["id"].startswith("mcde-c")) or e["module"] in t.get("modules", [])
+    """Elements a language file has to cover: every core question (not computed values or named instruments), and
+    every element in a module it lists."""
+    return (e["tier"] == "core" and e["type"] not in ("computed", "reference")) or e["module"] in t.get("modules", [])
 
 
 def check(elements):
@@ -73,16 +75,34 @@ def check(elements):
     return errors
 
 
-def translated(e, tr, lang):
-    """A copy of element e with its text in lang."""
+def current(e, tr, lang):
+    """The parts of entry tr that translate e's English as it is now: {field: text, "answers": {value: text}}.
+    A part that is missing, empty or made from older English is left out, so the build never uses or trips on it;
+    check() reports it."""
+    en = english(e)
+    out = {f: tr[f][lang] for f in FIELDS if f in en and tr.get(f, {}).get("en") == en[f] and tr[f].get(lang)}
+    got = tr.get("answers", {})
+    out["answers"] = {v: got[v][lang] for v, label in en.get("answers", {}).items()
+                      if got.get(v, {}).get("en") == label and got[v].get(lang)}
+    return out
+
+
+def complete(e, cur):
+    """True when cur covers every string of e."""
+    en = english(e)
+    return all(f in cur for f in FIELDS if f in en) and len(cur["answers"]) == len(en.get("answers", {}))
+
+
+def translated(e, cur):
+    """A copy of element e with the translated parts in cur."""
     e = copy.deepcopy(e)
-    if "stem" in tr:
-        e["group"]["stem"] = tr["stem"][lang]
+    if "stem" in cur:
+        e["group"]["stem"] = cur["stem"]
     for f in ("question", "help"):
-        if f in tr:
-            e[f] = tr[f][lang]
+        if f in cur:
+            e[f] = cur[f]
     for a in e.get("answers", []):
-        a["label"] = tr["answers"][str(a["value"])][lang]
+        a["label"] = cur["answers"].get(str(a["value"]), a["label"])
     return e
 
 
@@ -92,24 +112,24 @@ def put(obj, key, lang, text):
         {"url": EXT, "extension": [{"url": "lang", "valueCode": lang}, {"url": "content", "valueString": text}]})
 
 
-def add_to_item(item, by_link, by_group, lang, t):
-    """Put the translation extension on one FHIR item, its answers and its help, then its children."""
+def add_to_item(item, by_link, by_group, lang, cur):
+    """Put the translation extension on one FHIR item, its answers and its help, then its children.
+    cur is {element id: current(...)}."""
     lid = item["linkId"]
-    e = by_link.get(lid) or by_link.get(lid[:-5] if lid.endswith("_help") else None)
-    tr = t["elements"].get(e["id"]) if e else None
     if lid in by_group:  # a shared instruction, such as the PHQ-2 stem
-        tr = t["elements"].get(by_group[lid])
-        if tr and "stem" in tr:
-            put(item, "_text", lang, tr["stem"][lang])
-    elif tr and lid.endswith("_help"):
-        put(item, "_text", lang, tr["help"][lang])
-    elif tr and "question" in tr:
-        put(item, "_text", lang, tr["question"][lang])
+        text = cur.get(by_group[lid], {}).get("stem")
+    elif lid.endswith("_help") and lid[:-5] in by_link:
+        text = cur.get(by_link[lid[:-5]]["id"], {}).get("help")
+    else:
+        c = cur.get(by_link[lid]["id"], {}) if lid in by_link else {}
+        text = c.get("question")
         for o in item.get("answerOption", []):
-            c = o["valueCoding"]
-            put(c, "_display", lang, tr["answers"][c["code"]][lang])
+            if o["valueCoding"]["code"] in c.get("answers", {}):
+                put(o["valueCoding"], "_display", lang, c["answers"][o["valueCoding"]["code"]])
+    if text:
+        put(item, "_text", lang, text)
     for child in item.get("item", []):
-        add_to_item(child, by_link, by_group, lang, t)
+        add_to_item(child, by_link, by_group, lang, cur)
 
 
 def has_text(items):
@@ -118,26 +138,30 @@ def has_text(items):
 
 def apply(files, elements, build):
     """Add every language to the files build.py is about to write. build is the build module (for the REDCap writer)."""
+    by_id = {e["id"]: e for e in elements}
     by_link = {mcde.var(e["id"]): e for e in elements}
     by_group = {}
     for e in elements:
         if e.get("group"):
             by_group.setdefault(e["group"]["id"], e["id"])
     for lang, t in load().items():
+        cur = {eid: current(by_id[eid], tr, lang) for eid, tr in t["elements"].items() if eid in by_id}
         for tier in mcde.TIERS:
             path = "exports/fhir/menopause-cdes-%s.json" % tier
             q = json.loads(files[path])
             for item in q["item"]:
-                add_to_item(item, by_link, by_group, lang, t)
+                add_to_item(item, by_link, by_group, lang, cur)
             if has_text(q["item"]):
                 q["description"] += (" Item text and answers carry a %s translation (FHIR translation extension) where "
                                      "one exists; see translations/%s.json for which wording is official and which is "
                                      "a %s." % (t["name"], lang, DRAFT))
             files[path] = json.dumps(q, indent=2, ensure_ascii=False) + "\n"
-        keep = [translated(e, t["elements"][e["id"]], lang) if e["id"] in t["elements"] else e
+        keep = [translated(e, cur[e["id"]]) if e["id"] in cur else e
                 for e in elements if e["module"] in {"core"} | set(t.get("modules", []))]
         rows = build.redcap_rows(keep)
         months = " | ".join("%d, %s" % (i + 1, m) for i, m in enumerate(t["months"]))
+        units = t.get("units", {})
+        unit = lambda m: "%s %s." % (t.get("unit", "Unit:"), units.get(m.group(1), m.group(1)))  # noqa: E731
         for r in rows:
             name = r["Variable / Field Name"]
             if name.endswith("_month"):
@@ -145,8 +169,11 @@ def apply(files, elements, build):
             elif name.endswith("_year"):
                 r["Field Label"] = t["year"]
             if "Field Note" in r:  # record_id has none
-                r["Field Note"] = r["Field Note"].replace("Unit: per day.", t["per_day"])
+                r["Field Note"] = re.sub(r"Unit: ([^.]+)\.", unit, r["Field Note"])
         files["exports/redcap/menopause-cdes-redcap-%s.csv" % lang] = build.write_csv(rows, build.REDCAP_HEADER)
         text = (DIR / (lang + ".json")).read_text(encoding="utf-8")
         files["exports/translations/menopause-cdes-%s.json" % lang] = text
-        files["site/data/translations-%s.json" % lang] = json.dumps(t, ensure_ascii=False, separators=(",", ":")) + "\n"
+        # The element page shows only translations that cover the element's current text in full.
+        shown = {eid: tr for eid, tr in t["elements"].items() if eid in cur and complete(by_id[eid], cur[eid])}
+        site = json.dumps(dict(t, elements=shown), ensure_ascii=False, separators=(",", ":"))
+        files["site/data/translations-%s.json" % lang] = site + "\n"
