@@ -1,0 +1,43 @@
+{
+ "resourceType": "ValueSet",
+ "id": "mcde-c17",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c17",
+ "version": "1.0.0",
+ "name": "McdeC17",
+ "title": "Bother from urinary urgency: answers",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Allowed answers for draft element mcde-c17, version 1.0.0: every value in its local code system. The code system lists a standard code for an answer where one exists.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "compose": {
+  "include": [
+   {
+    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c17",
+    "version": "1.0.0",
+    "concept": [
+     {
+      "code": "0",
+      "display": "Not at all"
+     },
+     {
+      "code": "1",
+      "display": "A little bit"
+     },
+     {
+      "code": "2",
+      "display": "Somewhat"
+     },
+     {
+      "code": "3",
+      "display": "Quite a bit"
+     },
+     {
+      "code": "4",
+      "display": "Very much"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -182,9 +182,15 @@ def hl7_validator():
     files = sorted(str(p) for d in ("fhir", "valuesets") for p in (ROOT / "exports" / d).rglob("*.json"))
     tmp = pathlib.Path(tempfile.mkdtemp(prefix="mcde-hl7-"))
     try:
+        # The validator reads a Bundle as one resource, so the local CodeSystems go in one file each; then it checks
+        # every answer code against its CodeSystem.
+        (tmp / "cs").mkdir()
+        bundle = json.loads((ROOT / "exports" / "valuesets" / "menopause-cdes-codesystems.json").read_text(encoding="utf-8"))
+        for entry in bundle["entry"]:
+            (tmp / "cs" / (entry["resource"]["id"] + ".json")).write_text(json.dumps(entry["resource"]), encoding="utf-8")
         out = tmp / "outcome.json"
         r = subprocess.run([java, "-jar", jar, *files, "-version", "4.0.1", "-ig", str(ROOT / "exports" / "fhir" / "extensions"),
-                            "-ig", "hl7.fhir.uv.sdc#3.0.0", "-output", str(out)],
+                            "-ig", str(tmp / "cs"), "-ig", "hl7.fhir.uv.sdc#3.0.0", "-output", str(out)],
                            cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
         if not out.exists():
             return ["validator gave no result: " + (r.stdout + r.stderr)[-3000:]]

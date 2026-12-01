@@ -1,0 +1,173 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "mcde-s111",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s111",
+ "version": "1.0.0",
+ "name": "McdeS111Answers",
+ "title": "Race and ethnicity: stored answer values",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Stored answer values for draft element mcde-s111 (Race and ethnicity), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "caseSensitive": true,
+ "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s111",
+ "content": "complete",
+ "count": 7,
+ "property": [
+  {
+   "code": "standard-code",
+   "description": "The same answer in LOINC, SNOMED CT, RxNorm, ICD-10-CM or CDC Race and Ethnicity, looked up in that code system's source.",
+   "type": "Coding"
+  }
+ ],
+ "concept": [
+  {
+   "code": "1",
+   "display": "American Indian or Alaska Native",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://loinc.org",
+      "code": "LA6155-1",
+      "display": "American Indian or Alaska Native"
+     }
+    },
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "urn:oid:2.16.840.1.113883.6.238",
+      "code": "1002-5",
+      "display": "American Indian or Alaska Native"
+     }
+    }
+   ]
+  },
+  {
+   "code": "2",
+   "display": "Asian",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://loinc.org",
+      "code": "LA6156-9",
+      "display": "Asian"
+     }
+    },
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "urn:oid:2.16.840.1.113883.6.238",
+      "code": "2028-9",
+      "display": "Asian"
+     }
+    }
+   ]
+  },
+  {
+   "code": "3",
+   "display": "Black or African American",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://loinc.org",
+      "code": "LA10610-6",
+      "display": "Black or African American"
+     }
+    },
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "urn:oid:2.16.840.1.113883.6.238",
+      "code": "2054-5",
+      "display": "Black or African American"
+     }
+    }
+   ]
+  },
+  {
+   "code": "4",
+   "display": "Hispanic or Latino",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://loinc.org",
+      "code": "LA6214-6",
+      "display": "Hispanic or Latino"
+     }
+    },
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "urn:oid:2.16.840.1.113883.6.238",
+      "code": "2135-2",
+      "display": "Hispanic or Latino"
+     }
+    }
+   ]
+  },
+  {
+   "code": "5",
+   "display": "Middle Eastern or North African",
+   "definition": "Middle Eastern or North African. In CDC Race and Ethnicity 1.3, code 2118-8 sits under White (2106-3); the 2024 OMB standard makes it a separate minimum category.",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "urn:oid:2.16.840.1.113883.6.238",
+      "code": "2118-8",
+      "display": "Middle Eastern or North African"
+     }
+    }
+   ]
+  },
+  {
+   "code": "6",
+   "display": "Native Hawaiian or Pacific Islander",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://loinc.org",
+      "code": "LA6266-6",
+      "display": "Native Hawaiian or Pacific Islander"
+     }
+    },
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "urn:oid:2.16.840.1.113883.6.238",
+      "code": "2076-8",
+      "display": "Native Hawaiian or Other Pacific Islander"
+     }
+    }
+   ]
+  },
+  {
+   "code": "7",
+   "display": "White",
+   "property": [
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "http://loinc.org",
+      "code": "LA4457-3",
+      "display": "White"
+     }
+    },
+    {
+     "code": "standard-code",
+     "valueCoding": {
+      "system": "urn:oid:2.16.840.1.113883.6.238",
+      "code": "2106-3",
+      "display": "White"
+     }
+    }
+   ]
+  }
+ ]
+}

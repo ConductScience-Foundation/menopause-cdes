@@ -1,0 +1,47 @@
+{
+ "resourceType": "ValueSet",
+ "id": "mcde-s85",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s85",
+ "version": "1.0.0",
+ "name": "McdeS85",
+ "title": "Breast density on most recent mammogram: answers",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Allowed answers for draft element mcde-s85, version 1.0.0: every value in its local code system. The code system lists a standard code for an answer where one exists.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "compose": {
+  "include": [
+   {
+    "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s85",
+    "version": "1.0.0",
+    "concept": [
+     {
+      "code": "1",
+      "display": "Almost entirely fatty"
+     },
+     {
+      "code": "2",
+      "display": "Scattered areas of fibroglandular density"
+     },
+     {
+      "code": "3",
+      "display": "Heterogeneously dense"
+     },
+     {
+      "code": "4",
+      "display": "Extremely dense"
+     },
+     {
+      "code": "0",
+      "display": "I have never had a mammogram"
+     },
+     {
+      "code": "99",
+      "display": "Don't know"
+     }
+    ]
+   }
+  ]
+ }
+}

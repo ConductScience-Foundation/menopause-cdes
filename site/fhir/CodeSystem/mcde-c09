@@ -1,0 +1,53 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "mcde-c09",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-c09",
+ "version": "1.0.0",
+ "name": "McdeC09Answers",
+ "title": "Current menopausal hormone therapy: stored answer values",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Stored answer values for draft element mcde-c09 (Current menopausal hormone therapy), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "caseSensitive": true,
+ "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-c09",
+ "content": "complete",
+ "count": 7,
+ "concept": [
+  {
+   "code": "0",
+   "display": "No, never",
+   "definition": "Has never used hormone therapy for menopause."
+  },
+  {
+   "code": "1",
+   "display": "Yes, estrogen alone",
+   "definition": "An estrogen without a progestogen."
+  },
+  {
+   "code": "2",
+   "display": "Yes, estrogen with a progestogen (progesterone or a progestin)",
+   "definition": "An estrogen together with a progestogen, in one product or in separate products."
+  },
+  {
+   "code": "3",
+   "display": "Yes, another hormone, for example testosterone, tibolone or DHEA",
+   "definition": "A hormone other than an estrogen or progestogen, used for menopause, such as testosterone, tibolone or DHEA (prasterone)."
+  },
+  {
+   "code": "4",
+   "display": "Yes, but not sure which",
+   "definition": "Uses hormone therapy but does not know which kind."
+  },
+  {
+   "code": "5",
+   "display": "No, but I used it in the past",
+   "definition": "Does not use hormone therapy now but used it before."
+  },
+  {
+   "code": "99",
+   "display": "Don't know"
+  }
+ ]
+}

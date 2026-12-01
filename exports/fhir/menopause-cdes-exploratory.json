@@ -21,7 +21,6 @@
       "item": [
         {
           "linkId": "mcde_x01",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x01",
           "code": [
             {
               "system": "http://snomed.info/sct",
@@ -32,22 +31,24 @@
               "system": "http://snomed.info/sct",
               "code": "42984000",
               "display": "Night sweats"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0600142",
-              "display": "Menopausal flushing"
             }
           ],
           "text": "Hot flashes or night sweats in the past 24 hours, all levels",
           "type": "integer",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The total number of hot flashes or night sweats in the past 24 hours, all severities: the sum of the mild, moderate and severe counts."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "{#}",
-                "display": "hot flashes"
+                "code": "{#}"
               }
             },
             {
@@ -57,22 +58,35 @@
             {
               "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
               "valueInteger": 150
+            },
+            {
+              "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-calculatedExpression",
+              "valueExpression": {
+                "language": "text/fhirpath",
+                "expression": "%resource.repeat(item).where(linkId='mcde_x01a').answer.value + %resource.repeat(item).where(linkId='mcde_x01b').answer.value + %resource.repeat(item).where(linkId='mcde_x01c').answer.value"
+              }
             }
           ],
           "readOnly": true
         },
         {
           "linkId": "mcde_x01a",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x01a",
           "text": "In the past 24 hours, how many mild hot flashes or night sweats did you have?",
           "type": "integer",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The number of mild hot flashes or night sweats the person had in the past 24 hours."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "{#}",
-                "display": "hot flashes"
+                "code": "{#}"
               }
             },
             {
@@ -94,16 +108,22 @@
         },
         {
           "linkId": "mcde_x01b",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x01b",
           "text": "In the past 24 hours, how many moderate hot flashes or night sweats did you have?",
           "type": "integer",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The number of moderate hot flashes or night sweats the person had in the past 24 hours."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "{#}",
-                "display": "hot flashes"
+                "code": "{#}"
               }
             },
             {
@@ -125,16 +145,22 @@
         },
         {
           "linkId": "mcde_x01c",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x01c",
           "text": "In the past 24 hours, how many severe hot flashes or night sweats did you have?",
           "type": "integer",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The number of severe hot flashes or night sweats the person had in the past 24 hours."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "{#}",
-                "display": "hot flashes"
+                "code": "{#}"
               }
             },
             {
@@ -156,16 +182,22 @@
         },
         {
           "linkId": "mcde_x01d",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x01d",
           "text": "Moderate and severe hot flashes or night sweats in the past 24 hours",
           "type": "integer",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The number of moderate and severe hot flashes or night sweats in the past 24 hours: the daily frequency FDA's main endpoints for vasomotor symptom trials use."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "{#}",
-                "display": "hot flashes"
+                "code": "{#}"
               }
             },
             {
@@ -175,16 +207,30 @@
             {
               "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
               "valueInteger": 100
+            },
+            {
+              "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-calculatedExpression",
+              "valueExpression": {
+                "language": "text/fhirpath",
+                "expression": "%resource.repeat(item).where(linkId='mcde_x01b').answer.value + %resource.repeat(item).where(linkId='mcde_x01c').answer.value"
+              }
             }
           ],
           "readOnly": true
         },
         {
           "linkId": "mcde_x01e",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x01e",
           "text": "Mean severity of hot flashes or night sweats in the past 24 hours (1 mild to 3 severe)",
           "type": "decimal",
           "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The mean severity of the person's hot flashes or night sweats in the past 24 hours, from 1 (mild) to 3 (severe). Blank on a day with none."
+            },
             {
               "url": "http://hl7.org/fhir/StructureDefinition/minValue",
               "valueDecimal": 1
@@ -192,53 +238,64 @@
             {
               "url": "http://hl7.org/fhir/StructureDefinition/maxValue",
               "valueDecimal": 3
+            },
+            {
+              "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-calculatedExpression",
+              "valueExpression": {
+                "language": "text/fhirpath",
+                "expression": "iif((%resource.repeat(item).where(linkId='mcde_x01a').answer.value + %resource.repeat(item).where(linkId='mcde_x01b').answer.value + %resource.repeat(item).where(linkId='mcde_x01c').answer.value) > 0, (%resource.repeat(item).where(linkId='mcde_x01a').answer.value + 2 * %resource.repeat(item).where(linkId='mcde_x01b').answer.value + 3 * %resource.repeat(item).where(linkId='mcde_x01c').answer.value) / (%resource.repeat(item).where(linkId='mcde_x01a').answer.value + %resource.repeat(item).where(linkId='mcde_x01b').answer.value + %resource.repeat(item).where(linkId='mcde_x01c').answer.value), {})"
+              }
             }
           ],
           "readOnly": true
         },
         {
           "linkId": "mcde_x02",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x02",
           "code": [
             {
               "system": "http://snomed.info/sct",
               "code": "198436008",
               "display": "Menopausal flushing"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0600142",
-              "display": "Menopausal flushing"
             }
           ],
           "text": "Most severe hot flash or night sweat in the past 24 hours",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The most severe level of hot flash or night sweat the person had in the past 24 hours, or none."
+            }
+          ],
           "readOnly": true,
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x02",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x02",
                 "code": "0",
                 "display": "None"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x02",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x02",
                 "code": "1",
                 "display": "Mild"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x02",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x02",
                 "code": "2",
                 "display": "Moderate"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x02",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x02",
                 "code": "3",
                 "display": "Severe"
               }
@@ -247,53 +304,57 @@
         },
         {
           "linkId": "mcde_x03",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x03",
           "code": [
             {
               "system": "http://snomed.info/sct",
               "code": "198436008",
               "display": "Menopausal flushing"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0600142",
-              "display": "Menopausal flushing"
             }
           ],
           "text": "Today, how much did hot flashes or night sweats bother you?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "How much hot flashes or night sweats bothered the person today, on a five-point scale from not at all to very much."
+            }
+          ],
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x03",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x03",
                 "code": "0",
                 "display": "Not at all"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x03",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x03",
                 "code": "1",
                 "display": "A little bit"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x03",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x03",
                 "code": "2",
                 "display": "Somewhat"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x03",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x03",
                 "code": "3",
                 "display": "Quite a bit"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x03",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x03",
                 "code": "4",
                 "display": "Very much"
               }
@@ -302,53 +363,57 @@
         },
         {
           "linkId": "mcde_x04",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x04",
           "code": [
             {
               "system": "http://snomed.info/sct",
               "code": "301345002",
               "display": "Difficulty sleeping"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0235162",
-              "display": "Difficulty sleeping"
             }
           ],
           "text": "Last night, how much did hot flashes, night sweats or other menopause symptoms disturb your sleep?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "How much hot flashes, night sweats or other menopause symptoms disturbed the person's sleep last night, on a five-point scale from not at all to very much."
+            }
+          ],
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x04",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x04",
                 "code": "0",
                 "display": "Not at all"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x04",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x04",
                 "code": "1",
                 "display": "A little bit"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x04",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x04",
                 "code": "2",
                 "display": "Somewhat"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x04",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x04",
                 "code": "3",
                 "display": "Quite a bit"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x04",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x04",
                 "code": "4",
                 "display": "Very much"
               }
@@ -357,53 +422,57 @@
         },
         {
           "linkId": "mcde_x05",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x05",
           "code": [
             {
               "system": "http://snomed.info/sct",
               "code": "26329005",
               "display": "Poor concentration"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0233417",
-              "display": "Poor concentration"
             }
           ],
           "text": "Today, how much trouble did you have concentrating or remembering things?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "How much trouble the person had concentrating or remembering things today, on a five-point scale from not at all to very much."
+            }
+          ],
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x05",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x05",
                 "code": "0",
                 "display": "Not at all"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x05",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x05",
                 "code": "1",
                 "display": "A little bit"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x05",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x05",
                 "code": "2",
                 "display": "Somewhat"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x05",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x05",
                 "code": "3",
                 "display": "Quite a bit"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x05",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x05",
                 "code": "4",
                 "display": "Very much"
               }
@@ -412,7 +481,6 @@
         },
         {
           "linkId": "mcde_x06",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x06",
           "code": [
             {
               "system": "http://snomed.info/sct",
@@ -422,24 +490,34 @@
           ],
           "text": "Did you have any vaginal bleeding or spotting today?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "Whether the person had vaginal bleeding or spotting today."
+            }
+          ],
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x06",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x06",
                 "code": "0",
                 "display": "No"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x06",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x06",
                 "code": "1",
                 "display": "Spotting"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x06",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x06",
                 "code": "2",
                 "display": "Bleeding"
               }
@@ -455,16 +533,22 @@
       "item": [
         {
           "linkId": "mcde_x07",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x07",
           "text": "Nightly skin temperature difference from personal baseline",
           "type": "decimal",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The difference between the person's nightly skin temperature and their personal baseline, in degrees Celsius, from a wearable device."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "Cel",
-                "display": "°C"
+                "code": "Cel"
               }
             },
             {
@@ -479,16 +563,10 @@
         },
         {
           "linkId": "mcde_x08",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x08",
           "code": [
             {
               "system": "http://loinc.org",
               "code": "93832-4",
-              "display": "Sleep duration"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C5203606",
               "display": "Sleep duration"
             }
           ],
@@ -496,11 +574,18 @@
           "type": "integer",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The person's total sleep time last night, in minutes, from a wearable device."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "min",
-                "display": "minutes"
+                "code": "min"
               }
             },
             {
@@ -515,22 +600,25 @@
         },
         {
           "linkId": "mcde_x09",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x09",
           "text": "Which wearable device or app recorded these data? Give the make and model.",
-          "type": "string"
+          "type": "string",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The make and model of the wearable device or app that recorded the person's data."
+            }
+          ]
         },
         {
           "linkId": "mcde_x10",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x10",
           "code": [
             {
               "system": "http://loinc.org",
               "code": "29463-7",
-              "display": "Body weight"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0944911",
               "display": "Body weight"
             }
           ],
@@ -538,11 +626,18 @@
           "type": "decimal",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The person's body weight in kilograms, from a connected scale."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "kg",
-                "display": "kg"
+                "code": "kg"
               }
             },
             {
@@ -557,27 +652,36 @@
         },
         {
           "linkId": "mcde_x11",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x11",
           "text": "Do you track your periods or menopause symptoms in a phone app or on a device?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "Whether the person tracks their periods or menopause symptoms in a phone app or on a device."
+            }
+          ],
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x11",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x11",
                 "code": "1",
                 "display": "Yes"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x11",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x11",
                 "code": "0",
                 "display": "No"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x11",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x11",
                 "code": "99",
                 "display": "Don't know"
               }
@@ -586,7 +690,6 @@
         },
         {
           "linkId": "mcde_x12",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x12",
           "code": [
             {
               "system": "http://snomed.info/sct",
@@ -596,24 +699,34 @@
           ],
           "text": "In the past 2 weeks, have you used a light therapy device?",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "Whether the person used a light therapy device in the past 2 weeks."
+            }
+          ],
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x12",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x12",
                 "code": "1",
                 "display": "Yes"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x12",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x12",
                 "code": "0",
                 "display": "No"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x12",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x12",
                 "code": "99",
                 "display": "Don't know"
               }
@@ -622,9 +735,18 @@
         },
         {
           "linkId": "mcde_x13",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x13",
           "text": "Recording of you reading a short passage aloud for about 30 seconds",
-          "type": "attachment"
+          "type": "attachment",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "An audio recording of the person reading a short passage aloud for about 30 seconds."
+            }
+          ]
         }
       ]
     },
@@ -635,16 +757,22 @@
       "item": [
         {
           "linkId": "mcde_x14",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x14",
           "text": "Percent correct on a 2-back working memory task",
           "type": "decimal",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The percentage of correct responses on a 2-back working memory task."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "%",
-                "display": "%"
+                "code": "%"
               }
             },
             {
@@ -659,23 +787,22 @@
         },
         {
           "linkId": "mcde_x15",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x15",
-          "code": [
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C0034746",
-              "display": "Reaction Time"
-            }
-          ],
           "text": "Median simple reaction time",
           "type": "decimal",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The person's median simple reaction time, in milliseconds."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "ms",
-                "display": "ms"
+                "code": "ms"
               }
             },
             {
@@ -690,7 +817,6 @@
         },
         {
           "linkId": "mcde_x16",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x16",
           "code": [
             {
               "system": "http://snomed.info/sct",
@@ -702,11 +828,18 @@
           "type": "decimal",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "Stroop interference: the median reaction time on incongruent trials minus the median on congruent trials, in milliseconds."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "ms",
-                "display": "ms"
+                "code": "ms"
               }
             },
             {
@@ -728,16 +861,10 @@
       "item": [
         {
           "linkId": "mcde_x17",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x17",
           "code": [
             {
               "system": "http://loinc.org",
               "code": "97507-8",
-              "display": "Average glucose [Mass/volume] in Interstitial fluid during Reporting Period"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C5452325",
               "display": "Average glucose [Mass/volume] in Interstitial fluid during Reporting Period"
             }
           ],
@@ -745,11 +872,18 @@
           "type": "decimal",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The mean glucose over the monitoring period from a continuous glucose monitor, in mg/dL."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "mg/dL",
-                "display": "mg/dL"
+                "code": "mg/dL"
               }
             },
             {
@@ -764,16 +898,10 @@
         },
         {
           "linkId": "mcde_x18",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x18",
           "code": [
             {
               "system": "http://loinc.org",
               "code": "97510-2",
-              "display": "Glucose measurements in range out of Total glucose measurements during reporting period"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C5452326",
               "display": "Glucose measurements in range out of Total glucose measurements during reporting period"
             }
           ],
@@ -781,11 +909,18 @@
           "type": "decimal",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "The percentage of monitored time with glucose from 70 to 180 mg/dL, from a continuous glucose monitor."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "%",
-                "display": "%"
+                "code": "%"
               }
             },
             {
@@ -800,16 +935,10 @@
         },
         {
           "linkId": "mcde_x19",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x19",
           "code": [
             {
               "system": "http://loinc.org",
               "code": "41171-0",
-              "display": "Collagen crosslinked C-telopeptide [Mass/volume] in Serum or Plasma"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C1545099",
               "display": "Collagen crosslinked C-telopeptide [Mass/volume] in Serum or Plasma"
             }
           ],
@@ -817,11 +946,18 @@
           "type": "decimal",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "C-terminal telopeptide of type I collagen (CTX) in serum or plasma, a marker of bone resorption, in pg/mL."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "pg/mL",
-                "display": "pg/mL"
+                "code": "pg/mL"
               }
             },
             {
@@ -836,16 +972,10 @@
         },
         {
           "linkId": "mcde_x20",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x20",
           "code": [
             {
               "system": "http://loinc.org",
               "code": "47255-5",
-              "display": "Procollagen type I.N-terminal propeptide [Mass/volume] in Serum or Plasma"
-            },
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/umls",
-              "code": "C1831323",
               "display": "Procollagen type I.N-terminal propeptide [Mass/volume] in Serum or Plasma"
             }
           ],
@@ -853,11 +983,18 @@
           "type": "decimal",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "Procollagen type 1 N-terminal propeptide (P1NP) in serum, a marker of bone formation, in ng/mL."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "ng/mL",
-                "display": "ng/mL"
+                "code": "ng/mL"
               }
             },
             {
@@ -872,14 +1009,23 @@
         },
         {
           "linkId": "mcde_x21",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x21",
           "text": "Which microbiome samples were collected at this visit? Choose all that apply.",
           "type": "choice",
+          "extension": [
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "Which microbiome samples were collected from the person at the visit."
+            }
+          ],
           "repeats": true,
           "answerOption": [
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x21",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x21",
                 "code": "0",
                 "display": "None"
               },
@@ -892,28 +1038,28 @@
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x21",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x21",
                 "code": "1",
                 "display": "Stool"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x21",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x21",
                 "code": "2",
                 "display": "Vaginal swab"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x21",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x21",
                 "code": "3",
                 "display": "Oral swab or saliva"
               }
             },
             {
               "valueCoding": {
-                "system": "https://conductscience-foundation.github.io/menopause-cdes/codes/mcde-x21",
+                "system": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-x21",
                 "code": "4",
                 "display": "Other"
               }
@@ -922,7 +1068,6 @@
         },
         {
           "linkId": "mcde_x22",
-          "definition": "https://conductscience-foundation.github.io/menopause-cdes/#mcde-x22",
           "code": [
             {
               "system": "http://loinc.org",
@@ -934,11 +1079,18 @@
           "type": "decimal",
           "extension": [
             {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-version",
+              "valueString": "1.0.0"
+            },
+            {
+              "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+              "valueMarkdown": "N-terminal telopeptide of type I collagen (NTX) in urine relative to urine creatinine, a marker of bone resorption, in nmol BCE/mmol creatinine."
+            },
+            {
               "url": "http://hl7.org/fhir/StructureDefinition/questionnaire-unit",
               "valueCoding": {
                 "system": "http://unitsofmeasure.org",
-                "code": "nmol{BCE}/mmol{creat}",
-                "display": "nmol BCE/mmol creatinine"
+                "code": "nmol{BCE}/mmol{creat}"
               }
             },
             {

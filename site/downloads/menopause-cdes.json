@@ -3,6 +3,7 @@
  "version": "0.4.1",
  "license": "Data and text CC BY 4.0; code Apache-2.0; LOINC, SNOMED CT and UMLS under their own terms (LICENSES/THIRD-PARTY.md)",
  "rfi": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-111.html",
+ "element_version_rule": "Each element has its own MAJOR.MINOR.PATCH version. MAJOR: what is recorded changes (question meaning, time frame, answer values or their meaning, unit, type or computing method), so data under two versions need a rule to pool. MINOR: earlier data stay valid (an answer added without changing others, a code added, removed or corrected, a branching change). PATCH: wording, help, definitions or links that do not change meaning. Any element change also changes the set's version.",
  "tiers": [
   "core",
   "supplemental",
@@ -160,10 +161,12 @@
  "elements": [
   {
    "id": "mcde-c01",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "contextual-factors",
    "label": "Month and year of birth",
+   "definition": "The month and year the person was born, as the person reports them.",
    "question": "What is your month and year of birth?",
    "help": "Used with the date of your last period to work out age at menopause.",
    "type": "date-month",
@@ -173,6 +176,11 @@
      "system": "LOINC",
      "code": "21112-8",
      "display": "Birth date",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -210,14 +218,32 @@
     "data-tiering"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "X1mJv5j3jx",
+     "name": "Birth date",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "OtsN78xANu1",
+     "name": "Birth date",
+     "steward": "NINDS",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 0.0
   },
   {
    "id": "mcde-c02",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "menstrual-history",
    "label": "Any period in the past 12 months",
+   "definition": "Whether the person has had at least one menstrual period in the 12 months before the visit. Bleeding caused by a medical condition, hormone therapy or surgery does not count.",
    "question": "Have you had at least one menstrual period in the past 12 months?",
    "help": "Please do not include bleedings caused by medical conditions, hormone therapy, or surgeries.",
    "type": "single",
@@ -241,6 +267,11 @@
      "system": "LOINC",
      "code": "63889-0",
      "display": "Have you had a menstrual period within the last year [PhenX]",
+     "status": {
+      "value": "TRIAL",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -478,14 +509,25 @@
      "availability": "This protocol is freely available; permission not required for use."
     }
    ],
+   "cde_repository": [
+    {
+     "tiny_id": "mJbz_9jhix",
+     "name": "Have you had a menstrual period within the last year [PhenX]",
+     "steward": "LOINC",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 4.0
   },
   {
    "id": "mcde-c03",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "menstrual-history",
    "label": "Month and year of last menstrual period",
+   "definition": "The month and year in which the person's most recent menstrual period started.",
    "question": "In what month and year did your last menstrual period start?",
    "help": "If you are not sure, give your best estimate.",
    "type": "date-month",
@@ -495,6 +537,11 @@
      "system": "LOINC",
      "code": "8665-2",
      "display": "Last menstrual period start date",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -593,14 +640,39 @@
      "summary": null
     }
    ],
+   "cde_repository": [
+    {
+     "tiny_id": "myxgh_cjhsg",
+     "name": "LMP Start date",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "bAEg65B8teb",
+     "name": "Menstrual period last date",
+     "steward": "NINDS",
+     "match": "close",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "DEzpoIIqD",
+     "name": "Postmenopausal last menstruation date",
+     "steward": "NINDS",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 2.6
   },
   {
    "id": "mcde-c04",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "menstrual-history",
    "label": "Cycle length changed by 7 days or more",
+   "definition": "Whether the length of the person's menstrual cycle, from the start of one period to the start of the next, changed by 7 days or more more than once in the past 12 months. A STRAW+10 marker of the early menopausal transition.",
    "question": "In the past 12 months, has the length of your cycle changed by 7 days or more, more than once?",
    "help": "A cycle runs from the first day of one period to the first day of the next. For example: 28 days, then 36 days, then another change like that.",
    "type": "single",
@@ -690,14 +762,32 @@
      "note": "related, not the same: typical cycle length last year"
     }
    ],
+   "cde_repository": [
+    {
+     "tiny_id": "7J6eeO9j3je",
+     "name": "Menstrual cycle typical days PhenX",
+     "steward": "LOINC",
+     "match": "related",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "Q1l4ZDKT68",
+     "name": "Menstrual period regularity type",
+     "steward": "NINDS",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 5.2
   },
   {
    "id": "mcde-c05",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "menstrual-history",
    "label": "60 days or more without a period",
+   "definition": "Whether the person went 60 days or more without a menstrual period at any time in the past 12 months. A STRAW+10 marker of the late menopausal transition.",
    "question": "In the past 12 months, have you gone 60 days or more without a period?",
    "type": "single",
    "answers": [
@@ -782,32 +872,67 @@
      "note": "related, not the same: 3 or more months, since age 18"
     }
    ],
+   "cde_repository": [
+    {
+     "tiny_id": "Xytge_5j3jg",
+     "name": "No menstrual period 3 or more Mos PhenX",
+     "steward": "LOINC",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 5.2
   },
   {
    "id": "mcde-c06",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "menopausal-status",
    "label": "Why periods stopped or changed",
+   "definition": "The reasons the person gives for their periods stopping or changing, such as natural menopause, surgery, cancer treatment, medicines, hormones or pregnancy. More than one reason can be recorded.",
    "question": "What is the reason your periods stopped or changed? Choose all that apply.",
    "type": "multiple",
    "answers": [
     {
      "value": 1,
-     "label": "Natural menopause (change of life)"
+     "label": "Natural menopause (change of life)",
+     "definition": "Periods stopped or changed with age, with no other cause given."
     },
     {
      "value": 2,
-     "label": "Uterus removed (hysterectomy)"
+     "label": "Uterus removed (hysterectomy)",
+     "codes": [
+      {
+       "system": "ICD-10-CM",
+       "code": "Z90.71",
+       "display": "Acquired absence of cervix and uterus",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
     },
     {
      "value": 3,
-     "label": "Both ovaries removed"
+     "label": "Both ovaries removed",
+     "codes": [
+      {
+       "system": "ICD-10-CM",
+       "code": "Z90.722",
+       "display": "Acquired absence of ovaries, bilateral",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
     },
     {
      "value": 4,
-     "label": "Lining of the uterus removed (ablation)"
+     "label": "Lining of the uterus removed (ablation)",
+     "definition": "A procedure that removes or destroys the lining of the uterus to reduce bleeding."
     },
     {
      "value": 5,
@@ -815,11 +940,13 @@
     },
     {
      "value": 6,
-     "label": "Medicine that stops periods, such as for endometriosis, fibroids or breast cancer"
+     "label": "Medicine that stops periods, such as for endometriosis, fibroids or breast cancer",
+     "definition": "Medicines that suppress the ovaries or the lining of the uterus, used for example for endometriosis, fibroids or breast cancer."
     },
     {
      "value": 7,
-     "label": "Hormonal birth control or a hormonal IUD"
+     "label": "Hormonal birth control or a hormonal IUD",
+     "definition": "Birth control pills, patch, ring, shot, implant or a hormonal IUD."
     },
     {
      "value": 8,
@@ -1068,20 +1195,56 @@
      "summary": null
     }
    ],
+   "cde_repository": [
+    {
+     "tiny_id": "QkXMO9s3og",
+     "name": "Cause of menopause PhenX",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "71Nz_5o2ol",
+     "name": "Cause of menopause if other",
+     "steward": "LOINC",
+     "match": "related",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "cw7bCMmA8p5",
+     "name": "Post-menopausal cause type",
+     "steward": "NINDS",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 1.5
   },
   {
    "id": "mcde-c07",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "reproductive-history",
    "label": "Uterus removed (hysterectomy)",
+   "definition": "Whether the person has had a hysterectomy, that is, surgery to remove the uterus.",
    "question": "Have you had a hysterectomy, that is, surgery to remove your uterus or womb?",
    "type": "single",
    "answers": [
     {
      "value": 1,
-     "label": "Yes"
+     "label": "Yes",
+     "codes": [
+      {
+       "system": "ICD-10-CM",
+       "code": "Z90.71",
+       "display": "Acquired absence of cervix and uterus",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
     },
     {
      "value": 0,
@@ -1107,6 +1270,11 @@
      "system": "LOINC",
      "code": "64633-1",
      "display": "Have you had a hysterectomy - womb removed [PhenX]",
+     "status": {
+      "value": "TRIAL",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -1352,14 +1520,25 @@
      "summary": null
     }
    ],
+   "cde_repository": [
+    {
+     "tiny_id": "7JNbXDcj2jx",
+     "name": "Have you had a hysterectomy (womb removed)?",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 9.3
   },
   {
    "id": "mcde-c07a",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "reproductive-history",
    "label": "Age when uterus removed",
+   "definition": "The person's age, in whole years, when the uterus was removed.",
    "question": "How old were you when your uterus was removed?",
    "type": "integer",
    "unit": {
@@ -1394,10 +1573,12 @@
   },
   {
    "id": "mcde-c08",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "reproductive-history",
    "label": "Ovaries removed (none, one, both)",
+   "definition": "Whether the person has had no ovary, one ovary or both ovaries removed, at any time and for any reason.",
    "question": "Have you had one or both of your ovaries removed?",
    "help": "Count any surgery, with your uterus or at another time.",
    "type": "single",
@@ -1408,7 +1589,18 @@
     },
     {
      "value": 1,
-     "label": "Yes, one ovary"
+     "label": "Yes, one ovary",
+     "codes": [
+      {
+       "system": "ICD-10-CM",
+       "code": "Z90.721",
+       "display": "Acquired absence of ovaries, unilateral",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
     },
     {
      "value": 2,
@@ -1421,6 +1613,15 @@
        "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
+       }
+      },
+      {
+       "system": "ICD-10-CM",
+       "code": "Z90.722",
+       "display": "Acquired absence of ovaries, bilateral",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
        }
       }
      ]
@@ -1684,14 +1885,25 @@
      "summary": null
     }
    ],
+   "cde_repository": [
+    {
+     "tiny_id": "Rn48GR5Ee",
+     "name": "Had both ovaries removed",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 2.5
   },
   {
    "id": "mcde-c08a",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "reproductive-history",
    "label": "Age when last ovary removed",
+   "definition": "The person's age, in whole years, when the ovaries were removed, or when the last remaining ovary was removed if they were removed at different times.",
    "question": "How old were you when your ovaries were removed? If at different times, give your age when the last one was removed.",
    "type": "integer",
    "unit": {
@@ -1729,41 +1941,58 @@
     "populations"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "AxG3THRRwKZ",
+     "name": "Post-menopausal surgery date",
+     "steward": "NINDS",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 3.2
   },
   {
    "id": "mcde-c09",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "treatments",
    "label": "Current menopausal hormone therapy",
+   "definition": "Whether the person uses hormone therapy for menopause or its symptoms now, used it only in the past, or never used it; for current use, which kind: estrogen alone, estrogen with a progestogen, or another hormone. Birth control does not count.",
    "question": "Are you now using hormone therapy for menopause or its symptoms?",
    "help": "Count pills, patches, gels, sprays, vaginal products, injections and implants. Do not count birth control.",
    "type": "single",
    "answers": [
     {
      "value": 0,
-     "label": "No, never"
+     "label": "No, never",
+     "definition": "Has never used hormone therapy for menopause."
     },
     {
      "value": 1,
-     "label": "Yes, estrogen alone"
+     "label": "Yes, estrogen alone",
+     "definition": "An estrogen without a progestogen."
     },
     {
      "value": 2,
-     "label": "Yes, estrogen with a progestogen (progesterone or a progestin)"
+     "label": "Yes, estrogen with a progestogen (progesterone or a progestin)",
+     "definition": "An estrogen together with a progestogen, in one product or in separate products."
     },
     {
      "value": 3,
-     "label": "Yes, another hormone, for example testosterone, tibolone or DHEA"
+     "label": "Yes, another hormone, for example testosterone, tibolone or DHEA",
+     "definition": "A hormone other than an estrogen or progestogen, used for menopause, such as testosterone, tibolone or DHEA (prasterone)."
     },
     {
      "value": 4,
-     "label": "Yes, but not sure which"
+     "label": "Yes, but not sure which",
+     "definition": "Uses hormone therapy but does not know which kind."
     },
     {
      "value": 5,
-     "label": "No, but I used it in the past"
+     "label": "No, but I used it in the past",
+     "definition": "Does not use hormone therapy now but used it before."
     },
     {
      "value": 99,
@@ -2070,14 +2299,39 @@
      "summary": null
     }
    ],
+   "cde_repository": [
+    {
+     "tiny_id": "OmRUOMpBoE",
+     "name": "Menopause treatment type",
+     "steward": "NINDS",
+     "match": "related",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "Q1wmvci3se",
+     "name": "Ever estrogen CTS",
+     "steward": "LOINC",
+     "match": "related",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "71El7Pqs3ie",
+     "name": "Ever progesterone progestin CTS",
+     "steward": "LOINC",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 8.0
   },
   {
    "id": "mcde-c10",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "treatments",
    "label": "Route of hormone therapy",
+   "definition": "How the person takes their current menopausal hormone therapy: by mouth, through the skin, in the vagina, by injection or by implant. More than one route can be recorded.",
    "question": "How do you take your hormone therapy? Choose all that apply.",
    "type": "multiple",
    "answers": [
@@ -2113,18 +2367,7 @@
     },
     {
      "value": 3,
-     "label": "Gel, cream or spray on the skin",
-     "codes": [
-      {
-       "system": "SNOMED CT",
-       "code": "45890007",
-       "display": "Transdermal route",
-       "verified_in": {
-        "source": "UMLS 2026AA",
-        "date": "2026-11-30"
-       }
-      }
-     ]
+     "label": "Gel, cream or spray on the skin"
     },
     {
      "value": 4,
@@ -2148,6 +2391,7 @@
     {
      "value": 6,
      "label": "Implant or pellet under the skin",
+     "definition": "A small implant or pellet placed under the skin that releases hormone over weeks or months.",
      "codes": [
       {
        "system": "SNOMED CT",
@@ -2196,7 +2440,7 @@
    },
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "No code for this question was found in UMLS 2026AA; answers carry SNOMED CT route codes. Injection has none, since it may be into muscle or under the skin.",
+   "codes_note": "No code for this question was found in UMLS 2026AA; answers carry SNOMED CT route codes. Injection has none, since it may be into muscle or under the skin. Gel, cream or spray on the skin has none: it may act through the skin (SNOMED CT 45890007 Transdermal route, used for the patch) or on the skin, so no single route fits.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2385,14 +2629,32 @@
      ]
     }
    ],
+   "cde_repository": [
+    {
+     "tiny_id": "DjePDd_mYF",
+     "name": "Medication hormone replacement therapy route type",
+     "steward": "NINDS",
+     "match": "close",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "myyxQPqsnil",
+     "name": "Estrogen admin method CTS",
+     "steward": "LOINC",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 2.6
   },
   {
    "id": "mcde-c11",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "treatments",
    "label": "Current non-hormonal treatment for menopause symptoms",
+   "definition": "Which non-hormonal treatments the person used for menopause symptoms in the past month, including prescription medicines, vaginal products and supplements.",
    "question": "In the past month, have you used any of these for menopause symptoms? Choose all that apply.",
    "type": "multiple",
    "answers": [
@@ -2403,7 +2665,8 @@
     },
     {
      "value": 1,
-     "label": "An antidepressant, such as paroxetine or venlafaxine"
+     "label": "An antidepressant, such as paroxetine or venlafaxine",
+     "definition": "An antidepressant used for hot flashes, usually a selective serotonin reuptake inhibitor (SSRI) or serotonin-norepinephrine reuptake inhibitor (SNRI)."
     },
     {
      "value": 2,
@@ -2417,12 +2680,22 @@
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
        }
+      },
+      {
+       "system": "RxNorm",
+       "code": "25480",
+       "display": "gabapentin",
+       "verified_in": {
+        "source": "RxNav",
+        "date": "2026-12-01"
+       }
       }
      ]
     },
     {
      "value": 3,
-     "label": "Fezolinetant or elinzanetant (newer pills for hot flashes)"
+     "label": "Fezolinetant or elinzanetant (newer pills for hot flashes)",
+     "definition": "A neurokinin 3 receptor antagonist such as fezolinetant, or a neurokinin 1 and 3 receptor antagonist such as elinzanetant."
     },
     {
      "value": 4,
@@ -2435,6 +2708,15 @@
        "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
+       }
+      },
+      {
+       "system": "RxNorm",
+       "code": "2599",
+       "display": "clonidine",
+       "verified_in": {
+        "source": "RxNav",
+        "date": "2026-12-01"
        }
       }
      ]
@@ -2451,12 +2733,22 @@
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
        }
+      },
+      {
+       "system": "RxNorm",
+       "code": "32675",
+       "display": "oxybutynin",
+       "verified_in": {
+        "source": "RxNav",
+        "date": "2026-12-01"
+       }
       }
      ]
     },
     {
      "value": 6,
-     "label": "Vaginal moisturizer or lube"
+     "label": "Vaginal moisturizer or lube",
+     "definition": "A non-hormonal product used in the vagina to relieve dryness or to ease sex."
     },
     {
      "value": 7,
@@ -2474,7 +2766,7 @@
    ],
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "No code for this question was found in UMLS 2026AA; answers carry a code where one fits the answer exactly.",
+   "codes_note": "No code for this question was found in UMLS 2026AA; answers carry a SNOMED CT substance code and an RxNorm ingredient code where the answer names one medicine. Answers that name a class of medicines have none.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2492,10 +2784,12 @@
   },
   {
    "id": "mcde-c12",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "symptoms",
    "label": "Hot flashes or night sweats in the past 7 days",
+   "definition": "The total number of hot flashes or night sweats, day and night, the person had in the past 7 days.",
    "question": "In the past 7 days, how many hot flashes or night sweats did you have in all?",
    "help": "Count day and night. A hot flash is a sudden feeling of heat, often with sweating or flushing. Enter 0 if none.",
    "type": "integer",
@@ -2506,35 +2800,7 @@
    "min": 0,
    "max": 350,
    "collect": "each-visit",
-   "codes": [
-    {
-     "system": "SNOMED CT",
-     "code": "198436008",
-     "display": "Menopausal flushing",
-     "verified_in": {
-      "source": "UMLS 2026AA",
-      "date": "2026-11-30"
-     }
-    },
-    {
-     "system": "SNOMED CT",
-     "code": "42984000",
-     "display": "Night sweats",
-     "verified_in": {
-      "source": "UMLS 2026AA",
-      "date": "2026-11-30"
-     }
-    },
-    {
-     "system": "UMLS",
-     "code": "C0600142",
-     "display": "Menopausal flushing",
-     "verified_in": {
-      "source": "UMLS 2026AA",
-      "date": "2026-11-30"
-     }
-    }
-   ],
+   "codes": [],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2578,14 +2844,26 @@
     }
    ],
    "crosswalk": null,
+   "codes_note": "No LOINC or SNOMED CT code for the number of hot flashes or night sweats in a week was found in UMLS 2026AA (searched hot flash, hot flush, flushing, night sweats and vasomotor on 2026-12-01). SNOMED CT 198436008 Menopausal flushing and 42984000 Night sweats name the symptoms, not a count, so they are not used here.",
+   "cde_repository": [
+    {
+     "tiny_id": "7ylsSPKaTU",
+     "name": "Hot flash 6 month status",
+     "steward": "NINDS",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 4.2
   },
   {
    "id": "mcde-c13",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "symptoms",
    "label": "Bother from hot flashes or night sweats",
+   "definition": "How much hot flashes or night sweats bothered the person in the past 7 days, on a five-point scale from not at all to very much.",
    "question": "In the past 7 days, how much did hot flashes or night sweats bother you?",
    "type": "single",
    "answers": [
@@ -2616,26 +2894,7 @@
     "value": 1
    },
    "collect": "each-visit",
-   "codes": [
-    {
-     "system": "SNOMED CT",
-     "code": "198436008",
-     "display": "Menopausal flushing",
-     "verified_in": {
-      "source": "UMLS 2026AA",
-      "date": "2026-11-30"
-     }
-    },
-    {
-     "system": "UMLS",
-     "code": "C0600142",
-     "display": "Menopausal flushing",
-     "verified_in": {
-      "source": "UMLS 2026AA",
-      "date": "2026-11-30"
-     }
-    }
-   ],
+   "codes": [],
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -2662,14 +2921,26 @@
     }
    ],
    "crosswalk": null,
+   "codes_note": "No LOINC or SNOMED CT code for bother from hot flashes or night sweats was found in UMLS 2026AA (searched hot flash, hot flush, flushing, night sweats and vasomotor on 2026-12-01). SNOMED CT 198436008 Menopausal flushing names the symptom, not how much it bothers the person, so it is not used here.",
+   "cde_repository": [
+    {
+     "tiny_id": "7ylsSPKaTU",
+     "name": "Hot flash 6 month status",
+     "steward": "NINDS",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 3.6
   },
   {
    "id": "mcde-c14",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "symptoms",
    "label": "Sleep disturbed by menopause symptoms",
+   "definition": "How much menopause symptoms such as hot flashes or night sweats disturbed the person's sleep in the past 2 weeks, on a five-point scale from not at all to very much.",
    "question": "In the past 2 weeks, how much did menopause symptoms, such as hot flashes or night sweats, disturb your sleep?",
    "type": "single",
    "answers": [
@@ -2739,14 +3010,25 @@
     }
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "XkReS35snoe",
+     "name": "Has your difficulty with sleeping occurred or worsened during any of the following conditions ...menopause? (ask for women over 35)",
+     "steward": "LOINC",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 7.0
   },
   {
    "id": "mcde-c15",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "symptoms",
    "label": "Bother from vaginal dryness",
+   "definition": "How much vaginal dryness bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
    "question": "In the past 2 weeks, how much has vaginal dryness bothered you?",
    "type": "single",
    "answers": [
@@ -2816,14 +3098,25 @@
     }
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "mkpuOyO31Xx",
+     "name": "In the past 30 days How much has vaginal dryness affected your satisfaction with your sex life?",
+     "steward": "PROMIS / Neuro-QOL",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 4.8
   },
   {
    "id": "mcde-c16",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "symptoms",
    "label": "Bother from pain with sexual activity",
+   "definition": "How much pain during sexual activity bothered the person in the past 2 weeks, on a five-point scale from not at all to very much. Separate answers record no sexual activity in that time and a choice not to answer.",
    "question": "In the past 2 weeks, how much has pain during sexual activity bothered you?",
    "type": "single",
    "answers": [
@@ -2849,11 +3142,13 @@
     },
     {
      "value": 98,
-     "label": "I have not been sexually active in the past 2 weeks"
+     "label": "I have not been sexually active in the past 2 weeks",
+     "definition": "Not sexually active in the past 2 weeks, so bother from pain was not rated."
     },
     {
      "value": 97,
-     "label": "Prefer not to answer"
+     "label": "Prefer not to answer",
+     "definition": "The person chose not to answer."
     }
    ],
    "collect": "each-visit",
@@ -2905,10 +3200,12 @@
   },
   {
    "id": "mcde-c17",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "symptoms",
    "label": "Bother from urinary urgency",
+   "definition": "How much urinary urgency, a sudden strong need to urinate, bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
    "question": "In the past 2 weeks, how much has a sudden, strong need to urinate bothered you?",
    "type": "single",
    "answers": [
@@ -2977,10 +3274,12 @@
   },
   {
    "id": "mcde-c18",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "outcomes",
    "label": "Self-rated general health",
+   "definition": "The person's rating of their own general health, from excellent to poor.",
    "question": "Would you say that in general your health is:",
    "type": "single",
    "answers": [
@@ -3054,10 +3353,15 @@
     {
      "system": "LOINC",
      "code": "61577-3",
-     "display": "In general, would you say your health is",
+     "display": "In general, would you say your health is [PROMIS]",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
-      "source": "UMLS 2026AA",
-      "date": "2026-11-30"
+      "source": "tx.fhir.org",
+      "date": "2026-12-01"
      }
     },
     {
@@ -3090,14 +3394,32 @@
     "standards"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "m1mftkd2kQg",
+     "name": "In general, would you say your health is:",
+     "steward": "PROMIS / Neuro-QOL",
+     "match": "same",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "3Uu0O02eiJe",
+     "name": "Self-Reported Health",
+     "steward": "NIMHD",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 2.3
   },
   {
    "id": "mcde-c19a",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "outcomes",
    "label": "PHQ-2 item 1: little interest or pleasure",
+   "definition": "PHQ-2 item 1: how often in the past 2 weeks the person was bothered by little interest or pleasure in doing things, scored 0 to 3.",
    "question": "Little interest or pleasure in doing things",
    "group": {
     "id": "phq2",
@@ -3172,6 +3494,11 @@
      "system": "LOINC",
      "code": "44250-9",
      "display": "Little interest or pleasure in doing things in last 2 weeks",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -3213,14 +3540,25 @@
     }
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "QkWPURx5Fz",
+     "name": "Little interest or pleasure in doing things in last 2 weeks [Reported.PHQ]",
+     "steward": "NLM",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 6.3
   },
   {
    "id": "mcde-c19b",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "outcomes",
    "label": "PHQ-2 item 2: feeling down",
+   "definition": "PHQ-2 item 2: how often in the past 2 weeks the person was bothered by feeling down, depressed or hopeless, scored 0 to 3.",
    "question": "Feeling down, depressed, or hopeless",
    "group": {
     "id": "phq2",
@@ -3295,6 +3633,11 @@
      "system": "LOINC",
      "code": "44255-8",
      "display": "Feeling down, depressed, or hopeless in last 2 weeks",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -3336,14 +3679,25 @@
     }
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "QkzDLClcYG",
+     "name": "Feeling down, depressed, or hopeless in last 2 weeks [Reported.PHQ]",
+     "steward": "NLM",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 6.4
   },
   {
    "id": "mcde-c19c",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "outcomes",
    "label": "GAD-2 item 1: nervous, anxious or on edge",
+   "definition": "GAD-2 item 1: how often in the past 2 weeks the person was bothered by feeling nervous, anxious or on edge, scored 0 to 3.",
    "question": "Feeling nervous, anxious or on edge",
    "group": {
     "id": "gad2",
@@ -3418,6 +3772,11 @@
      "system": "LOINC",
      "code": "69725-0",
      "display": "Feeling nervous, anxious or on edge in last 2 weeks",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -3482,14 +3841,32 @@
     }
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "XkGBBfIlQ",
+     "name": "Feeling nervous",
+     "steward": "NEI",
+     "match": "same",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "m1ufksx5W",
+     "name": "Generalized Anxiety Disorder (GAD-7) - feeling nervous scale",
+     "steward": "NINDS",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 5.4
   },
   {
    "id": "mcde-c19d",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "outcomes",
    "label": "GAD-2 item 2: cannot stop worrying",
+   "definition": "GAD-2 item 2: how often in the past 2 weeks the person was bothered by not being able to stop or control worrying, scored 0 to 3.",
    "question": "Not being able to stop or control worrying",
    "group": {
     "id": "gad2",
@@ -3564,6 +3941,11 @@
      "system": "LOINC",
      "code": "68509-9",
      "display": "Not able to stop or control worrying in the last 2 weeks",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -3628,14 +4010,25 @@
     }
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "X1Q9BGUem",
+     "name": "Not control worry",
+     "steward": "NEI",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 5.3
   },
   {
    "id": "mcde-c20",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "treatments",
    "label": "Age when hormone therapy was first used",
+   "definition": "The person's age, in whole years, when they first used hormone therapy for menopause of any kind. Birth control does not count.",
    "question": "How old were you when you first used hormone therapy for menopause?",
    "help": "Count any kind: pills, patches, gels, sprays, vaginal products, shots or implants. Do not count birth control.",
    "type": "integer",
@@ -3676,7 +4069,7 @@
    },
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "No code added yet: not looked up in UMLS for this draft.",
+   "codes_note": "No code for age at first use of menopausal hormone therapy was found in UMLS 2026AA (searched 2026-12-01). LOINC 63879-1 asks age at first use of estrogens other than Premarin pills (California Teachers Study), which is narrower.",
    "source": {
     "wording": "adapted",
     "name": "NHANES 2005-2006, Reproductive Health (RHQ_D)",
@@ -3703,21 +4096,43 @@
     }
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "QyWgQPqi3oe",
+     "name": "At what age did you first use estrogens other than Premarin® pills?",
+     "steward": "LOINC",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 5.8
   },
   {
    "id": "mcde-c21",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "menstrual-history",
    "label": "Hormonal birth control now",
+   "definition": "Whether the person now uses hormonal birth control: the pill, patch, ring, shot, implant or a hormonal IUD. A copper IUD does not count.",
    "question": "Are you now using hormonal birth control, such as the pill, patch, ring, shot, implant or a hormonal IUD?",
    "help": "Include pills taken without a break. Do not count a copper IUD.",
    "type": "single",
    "answers": [
     {
      "value": 1,
-     "label": "Yes"
+     "label": "Yes",
+     "codes": [
+      {
+       "system": "SNOMED CT",
+       "code": "1237404009",
+       "display": "Uses hormonal contraception",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
     },
     {
      "value": 0,
@@ -3730,7 +4145,7 @@
    ],
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "No code added yet: not looked up in UMLS for this draft.",
+   "codes_note": "No code for this question was found in UMLS 2026AA (searched 2026-12-01); LOINC 64628-1 asks about any method of birth control. Answer 1 carries SNOMED CT 1237404009 Uses hormonal contraception.",
    "source": {
     "wording": "adapted",
     "name": "NHANES 2011-2012, Reproductive Health (RHQ_G)",
@@ -3757,15 +4172,27 @@
     }
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "7J_q_uq0qQ",
+     "name": "Birth control method current former use type",
+     "steward": "NINDS",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 8.0
   },
   {
    "id": "mcde-k01",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "menopausal-status",
    "label": "Menopause stage (STRAW+10)",
+   "definition": "The person's menopause stage under the STRAW+10 bleeding criteria, worked out from the answers on periods, surgery and treatments. It also records when bleeding cannot be used for staging and when answers needed for staging are missing. In REDCap, scripts/redcap_fill.mjs fills it from a data export; the site's stage calculator (calculator.html) works it out for one person.",
    "question": "Menopause stage by STRAW+10 bleeding criteria",
+   "help": "Not asked: worked out from the answers. In REDCap, fill it, with mcde_k01a, mcde_k02 to mcde_k04 and mcde_k07, from a data export: node scripts/redcap_fill.mjs export.csv --as-of YYYY-MM (or --date-field FIELD). For one person, use the stage calculator: https://conductscience-foundation.github.io/menopause-cdes/calculator.html",
    "type": "computed",
    "result": "single",
    "answers": [
@@ -3877,6 +4304,7 @@
     {
      "value": 8,
      "label": "Postmenopause, time since final period not known",
+     "definition": "No period in the past 12 months, but the month of the last period was not given.",
      "codes": [
       {
        "system": "SNOMED CT",
@@ -3892,6 +4320,7 @@
     {
      "value": 9,
      "label": "Postmenopause after removal of both ovaries",
+     "definition": "Both ovaries removed. STRAW+10 stages natural reproductive aging, so no substage is given.",
      "codes": [
       {
        "system": "SNOMED CT",
@@ -3901,16 +4330,27 @@
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
        }
+      },
+      {
+       "system": "ICD-10-CM",
+       "code": "E89.4",
+       "display": "Postprocedural ovarian failure",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
       }
      ]
     },
     {
      "value": 10,
-     "label": "Cannot be determined from bleeding"
+     "label": "Cannot be determined from bleeding",
+     "definition": "Bleeding cannot be used for staging because of surgery, ablation, hormones, other treatment or pregnancy; mcde-k01a records why."
     },
     {
      "value": 11,
-     "label": "Not enough answers"
+     "label": "Not enough answers",
+     "definition": "Answers needed for staging are missing."
     }
    ],
    "computed": {
@@ -4074,14 +4514,39 @@
       ]
      }
     }
+   ],
+   "cde_repository": [
+    {
+     "tiny_id": "mH5BwACy5F8",
+     "name": "Post-menopausal indicator",
+     "steward": "NINDS",
+     "match": "related",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "tvvUXe3Cced",
+     "name": "Menopause indicator",
+     "steward": "NINDS",
+     "match": "related",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "7TcJuEYR6hp",
+     "name": "Gonadal female status",
+     "steward": "NINDS",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
    ]
   },
   {
    "id": "mcde-k01a",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "menopausal-status",
    "label": "Why stage cannot be determined from bleeding",
+   "definition": "The reasons the person's bleeding pattern cannot be used to assign a STRAW+10 stage, such as a hysterectomy with the ovaries kept, endometrial ablation or hormone use.",
    "question": "Reasons bleeding cannot be used for staging",
    "type": "computed",
    "result": "multiple",
@@ -4116,7 +4581,8 @@
     },
     {
      "value": 8,
-     "label": "Answers disagree about the last period"
+     "label": "Answers disagree about the last period",
+     "definition": "The reported month of the last period disagrees with the answer about periods in the past 12 months."
     },
     {
      "value": 9,
@@ -4168,17 +4634,20 @@
   },
   {
    "id": "mcde-k02",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "menopausal-status",
    "label": "Menopause type",
+   "definition": "Whether the person's menopause was natural or surgical (both ovaries removed), whether periods stopped after chemotherapy or radiation (which may be temporary), or whether the type cannot be determined or menopause has not yet happened. Worked out from the answers.",
    "question": "Menopause type",
    "type": "computed",
    "result": "single",
    "answers": [
     {
      "value": 1,
-     "label": "Natural"
+     "label": "Natural",
+     "definition": "Twelve months without a period, with no surgical or medical cause."
     },
     {
      "value": 2,
@@ -4192,20 +4661,32 @@
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
        }
+      },
+      {
+       "system": "ICD-10-CM",
+       "code": "E89.4",
+       "display": "Postprocedural ovarian failure",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
       }
      ]
     },
     {
      "value": 3,
-     "label": "Periods stopped after chemotherapy or radiation; may be temporary"
+     "label": "Periods stopped after chemotherapy or radiation; may be temporary",
+     "definition": "Periods stopped after chemotherapy or radiation. They can come back, even after 12 months, so no age at menopause is given."
     },
     {
      "value": 4,
-     "label": "Undetermined"
+     "label": "Undetermined",
+     "definition": "The type cannot be worked out, for example after a hysterectomy with the ovaries kept, while using hormones, or when periods stopped with medicines."
     },
     {
      "value": 5,
-     "label": "Not yet reached"
+     "label": "Not yet reached",
+     "definition": "The person has not reached menopause."
     }
    ],
    "computed": {
@@ -4232,6 +4713,11 @@
      "system": "LOINC",
      "code": "63891-6",
      "display": "Cause of menopause [PhenX]",
+     "status": {
+      "value": "TRIAL",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -4287,14 +4773,32 @@
      "pmid": "22343510",
      "cite": "Harlow SD, Menopause, 2012"
     }
+   ],
+   "cde_repository": [
+    {
+     "tiny_id": "cw7bCMmA8p5",
+     "name": "Post-menopausal cause type",
+     "steward": "NINDS",
+     "match": "close",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "QkXMO9s3og",
+     "name": "Cause of menopause PhenX",
+     "steward": "LOINC",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
    ]
   },
   {
    "id": "mcde-k03",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "menopausal-status",
    "label": "Age at menopause",
+   "definition": "The person's age at menopause in whole years: age at the final menstrual period for natural menopause, or age when both ovaries were removed for surgical menopause. Empty for other types. Worked out from the answers.",
    "question": "Age at menopause: age at the final period, or age when both ovaries were removed if no final period came 12 months or more before",
    "type": "computed",
    "result": "integer",
@@ -4318,7 +4822,8 @@
      "mcde-c20",
      "mcde-c21"
     ],
-    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period."
+    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period.",
+    "fhirpath": "iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '2', %resource.repeat(item).where(linkId='mcde_c08a').answer.value, iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '1', ((%resource.repeat(item).where(linkId='mcde_c03_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c03_month').answer.value) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12, {}))"
    },
    "collect": "each-visit",
    "codes": [
@@ -4326,6 +4831,11 @@
      "system": "LOINC",
      "code": "42802-9",
      "display": "Age at menopause",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -4661,14 +5171,39 @@
       ]
      }
     }
+   ],
+   "cde_repository": [
+    {
+     "tiny_id": "QkKlFkdc0qm",
+     "name": "Menopause begin age value",
+     "steward": "NINDS",
+     "match": "close",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "mJxWO5insg",
+     "name": "How old were you when your periods stopped [PhenX]",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "71fMu5snol",
+     "name": "Age at last menstrual period",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
    ]
   },
   {
    "id": "mcde-k04",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "menopausal-status",
    "label": "Years since menopause",
+   "definition": "Whole years from menopause (the final menstrual period for natural menopause, or removal of both ovaries for surgical menopause) to the visit. Worked out from the answers.",
    "question": "Whole years since the final period, or since both ovaries were removed if no final period came 12 months or more before",
    "type": "computed",
    "result": "integer",
@@ -4692,7 +5227,8 @@
      "mcde-c20",
      "mcde-c21"
     ],
-    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period."
+    "method": "Stage calculator (site/js/stage.js): STRAW+10 bleeding criteria, read with the order of surgery, hormone therapy and the last period.",
+    "fhirpath": "iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '2', iif((((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12) - %resource.repeat(item).where(linkId='mcde_c08a').answer.value < 0, 0, (((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c01_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c01_month').answer.value)) div 12) - %resource.repeat(item).where(linkId='mcde_c08a').answer.value), iif(%resource.repeat(item).where(linkId='mcde_k02').answer.value.code = '1', ((today().toString().substring(0, 4).toInteger() * 12 + today().toString().substring(5, 2).toInteger()) - (%resource.repeat(item).where(linkId='mcde_c03_year').answer.value * 12 + %resource.repeat(item).where(linkId='mcde_c03_month').answer.value)) div 12, {}))"
    },
    "collect": "each-visit",
    "codes": [],
@@ -4714,10 +5250,12 @@
   },
   {
    "id": "mcde-k05",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "outcomes",
    "label": "PHQ-2 score",
+   "definition": "The PHQ-2 depression screening score: the sum of the two PHQ-2 items, from 0 to 6.",
    "question": "PHQ-2 score (0 to 6)",
    "type": "computed",
    "result": "integer",
@@ -4729,7 +5267,8 @@
      "mcde-c19b"
     ],
     "method": "Sum of the two items.",
-    "redcap_calc": "[mcde_c19a] + [mcde_c19b]"
+    "redcap_calc": "[mcde_c19a] + [mcde_c19b]",
+    "fhirpath": "%resource.repeat(item).where(linkId='mcde_c19a').answer.value.code.toInteger() + %resource.repeat(item).where(linkId='mcde_c19b').answer.value.code.toInteger()"
    },
    "collect": "each-visit",
    "codes": [
@@ -4737,6 +5276,11 @@
      "system": "LOINC",
      "code": "55758-7",
      "display": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -4777,14 +5321,32 @@
      "cite": "Kroenke K, Med Care, 2003"
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "mJQDICeqYf",
+     "name": "Patient Health Questionnaire 2 item (PHQ-2) total score [Reported]",
+     "steward": "NLM",
+     "match": "same",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "CehsJrhZu",
+     "name": "PHQ 2 total score",
+     "steward": "NINR",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ]
   },
   {
    "id": "mcde-k06",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "outcomes",
    "label": "GAD-2 score",
+   "definition": "The GAD-2 anxiety screening score: the sum of the two GAD-2 items, from 0 to 6.",
    "question": "GAD-2 score (0 to 6)",
    "type": "computed",
    "result": "integer",
@@ -4796,7 +5358,8 @@
      "mcde-c19d"
     ],
     "method": "Sum of the two items.",
-    "redcap_calc": "[mcde_c19c] + [mcde_c19d]"
+    "redcap_calc": "[mcde_c19c] + [mcde_c19d]",
+    "fhirpath": "%resource.repeat(item).where(linkId='mcde_c19c').answer.value.code.toInteger() + %resource.repeat(item).where(linkId='mcde_c19d').answer.value.code.toInteger()"
    },
    "collect": "each-visit",
    "codes": [
@@ -4871,10 +5434,12 @@
   },
   {
    "id": "mcde-k07",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "menopausal-status",
    "label": "Postmenopausal by age convention",
+   "definition": "Whether the person counts as postmenopausal by the Nurses' Health Study age convention (age 56 or older, or 54 or older if smoking now), given only when bleeding cannot show menopause: after a hysterectomy with the ovaries kept, or when periods stopped for another or unknown reason.",
    "question": "Postmenopausal by the Nurses' Health Study age convention, when bleeding cannot show it after a hysterectomy with ovaries kept, or when no reason is given for the end of periods",
    "type": "computed",
    "result": "single",
@@ -4907,7 +5472,7 @@
    },
    "collect": "each-visit",
    "codes": [],
-   "codes_note": "No code added yet: not looked up in UMLS for this draft.",
+   "codes_note": "No code for postmenopausal status by an age convention was found in UMLS 2026AA (searched 2026-12-01). Answer 1 is not coded as SNOMED CT 76498008 Postmenopausal state, because the status is assumed from age, not observed.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -4937,10 +5502,12 @@
   },
   {
    "id": "mcde-s01",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "reproductive-history",
    "domain": "reproductive-history",
    "label": "Age at first menstrual period",
+   "definition": "The person's age, in whole years, at their first menstrual period (menarche).",
    "question": "How old were you when you had your first menstrual period?",
    "type": "integer",
    "unit": {
@@ -4955,6 +5522,11 @@
      "system": "LOINC",
      "code": "42798-9",
      "display": "Age at menarche",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -4999,14 +5571,39 @@
     "standards"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "mJlzO5i3sg",
+     "name": "Age at first menstrual period",
+     "steward": "LOINC",
+     "match": "same",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "QypT1d9057",
+     "name": "Menarche begin age value",
+     "steward": "NINDS",
+     "match": "same",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "7yxHw5o3sl",
+     "name": "How old were you when your menstrual periods began [PhenX]",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 2.6
   },
   {
    "id": "mcde-s02",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "reproductive-history",
    "domain": "reproductive-history",
    "label": "Ever pregnant",
+   "definition": "Whether the person has ever been pregnant, counting a current pregnancy, live births, miscarriages, stillbirths, tubal pregnancies and abortions.",
    "question": "Have you ever been pregnant? Please include current pregnancy, live births, miscarriages, stillbirths, tubal pregnancies and abortions.",
    "type": "single",
    "answers": [
@@ -5029,6 +5626,11 @@
      "system": "LOINC",
      "code": "63892-4",
      "display": "Have you ever been pregnant [PhenX]",
+     "status": {
+      "value": "TRIAL",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -5067,10 +5669,12 @@
   },
   {
    "id": "mcde-s03",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "reproductive-history",
    "domain": "reproductive-history",
    "label": "Number of pregnancies",
+   "definition": "The total number of times the person has been pregnant, counting every outcome.",
    "question": "How many times have you been pregnant?",
    "type": "integer",
    "unit": {
@@ -5090,6 +5694,11 @@
      "system": "LOINC",
      "code": "11996-6",
      "display": "[#] Pregnancies",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -5118,14 +5727,32 @@
     "data-tiering"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "P2Q_lo94F",
+     "name": "Including live births, stillbirths, miscarriages, abortions, and tubal and other ectopic pregnancies, how many times have you been pregnant [PhenX]",
+     "steward": "LOINC",
+     "match": "same",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "QyXFYBcbHU",
+     "name": "[#] Pregnancies",
+     "steward": "NLM",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 2.3
   },
   {
    "id": "mcde-s04",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "reproductive-history",
    "domain": "reproductive-history",
    "label": "Number of live births",
+   "definition": "The number of the person's pregnancies that ended in a live birth.",
    "question": "How many of your pregnancies ended in a live birth?",
    "help": "Count twins or other multiple births as one.",
    "type": "integer",
@@ -5146,6 +5773,11 @@
      "system": "LOINC",
      "code": "11636-8",
      "display": "[#] Births.live",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -5174,14 +5806,32 @@
     "data-tiering"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "QL88jFanx6",
+     "name": "[#] Births.live",
+     "steward": "LOINC",
+     "match": "same",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "4UGAoVWjmft",
+     "name": "Number of Live Births",
+     "steward": "GRDR",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 3.7
   },
   {
    "id": "mcde-s05",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "reproductive-history",
    "domain": "reproductive-history",
    "label": "Number of miscarriages",
+   "definition": "The number of the person's pregnancies that ended in a miscarriage.",
    "question": "How many of your pregnancies ended in a miscarriage?",
    "help": "A miscarriage is a pregnancy loss before 20 weeks.",
    "type": "integer",
@@ -5202,6 +5852,11 @@
      "system": "LOINC",
      "code": "11614-5",
      "display": "[#] Abortions.spontaneous",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -5230,14 +5885,25 @@
     "data-tiering"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "XnRJAFEcm0r",
+     "name": "Spontaneous miscarriage count",
+     "steward": "NINDS",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 6.3
   },
   {
    "id": "mcde-s06",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "reproductive-history",
    "domain": "reproductive-history",
    "label": "Age at first birth",
+   "definition": "The person's age, in whole years, when they first gave birth.",
    "question": "How old were you when you first gave birth?",
    "type": "integer",
    "unit": {
@@ -5277,10 +5943,12 @@
   },
   {
    "id": "mcde-s07",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "reproductive-history",
    "domain": "reproductive-history",
    "label": "Pregnancy complications",
+   "definition": "Which pregnancy complications a health professional told the person they had during or after any pregnancy: gestational diabetes, high blood pressure, preeclampsia or eclampsia, or preterm birth.",
    "question": "During or after any pregnancy, did a doctor or other health professional tell you that you had any of these? Choose all that apply.",
    "type": "multiple",
    "answers": [
@@ -5300,6 +5968,15 @@
        "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
+       }
+      },
+      {
+       "system": "ICD-10-CM",
+       "code": "Z86.32",
+       "display": "Personal history of gestational diabetes",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
        }
       }
      ]
@@ -5337,6 +6014,11 @@
      "system": "LOINC",
      "code": "65869-0",
      "display": "Pregnancy complication",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -5357,14 +6039,25 @@
     "populations"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "XJsgtw9o2ol",
+     "name": "Diabetes women pregnancy PhenX",
+     "steward": "LOINC",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 6.8
   },
   {
    "id": "mcde-s08",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "reproductive-history",
    "domain": "reproductive-history",
    "label": "Fertility treatment",
+   "definition": "Whether the person has ever had treatment to help them get pregnant, such as fertility medicines, IVF or insemination.",
    "question": "Have you ever had treatment to help you get pregnant, such as fertility medicines, IVF or insemination?",
    "type": "single",
    "answers": [
@@ -5410,16 +6103,29 @@
   },
   {
    "id": "mcde-s09",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "reproductive-history",
    "domain": "reproductive-history",
    "label": "Told had endometriosis",
+   "definition": "Whether a health professional has ever told the person that they had endometriosis.",
    "question": "Has a doctor or other health professional ever told you that you had endometriosis?",
    "type": "single",
    "answers": [
     {
      "value": 1,
-     "label": "Yes"
+     "label": "Yes",
+     "codes": [
+      {
+       "system": "ICD-10-CM",
+       "code": "N80.9",
+       "display": "Endometriosis, unspecified",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
     },
     {
      "value": 0,
@@ -5435,10 +6141,10 @@
     {
      "system": "SNOMED CT",
      "code": "129103003",
-     "display": "Endometriosis (clinical)",
+     "display": "Endometriosis",
      "verified_in": {
-      "source": "UMLS 2026AA",
-      "date": "2026-11-30"
+      "source": "tx.fhir.org",
+      "date": "2026-12-01"
      }
     },
     {
@@ -5464,20 +6170,42 @@
     "data-tiering"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "q4kTZb7Ls",
+     "name": "Has a doctor or other medical care provider ever told you you had endometriosis [PhenX]",
+     "steward": "LOINC",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 10.1
   },
   {
    "id": "mcde-s10",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "reproductive-history",
    "domain": "reproductive-history",
    "label": "Told had uterine fibroids",
+   "definition": "Whether a health professional has ever told the person that they had uterine fibroids.",
    "question": "Has a doctor or other health professional ever told you that you had uterine fibroids?",
    "type": "single",
    "answers": [
     {
      "value": 1,
-     "label": "Yes"
+     "label": "Yes",
+     "codes": [
+      {
+       "system": "ICD-10-CM",
+       "code": "D25.9",
+       "display": "Leiomyoma of uterus, unspecified",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
     },
     {
      "value": 0,
@@ -5522,21 +6250,43 @@
     "data-tiering"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "XJqhi9o3oe",
+     "name": "Confirmed by ultrasound/hysterectomy?",
+     "steward": "LOINC",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 9.1
   },
   {
    "id": "mcde-s11",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "reproductive-history",
    "domain": "reproductive-history",
    "label": "Told had polyendocrine metabolic ovarian syndrome (formerly polycystic ovary syndrome)",
+   "definition": "Whether a health professional has ever told the person that they had polycystic ovary syndrome (PCOS), now also called polyendocrine metabolic ovarian syndrome.",
    "question": "Has a doctor or other health professional ever told you that you had polycystic ovary syndrome (PCOS)?",
    "help": "PCOS is also called polyendocrine metabolic ovarian syndrome (PMOS).",
    "type": "single",
    "answers": [
     {
      "value": 1,
-     "label": "Yes"
+     "label": "Yes",
+     "codes": [
+      {
+       "system": "ICD-10-CM",
+       "code": "E28.2",
+       "display": "Polycystic ovarian syndrome",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
     },
     {
      "value": 0,
@@ -5581,20 +6331,42 @@
     "data-tiering"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "mkGB_DF6pL",
+     "name": "Polycystic ovary syndrome indicator",
+     "steward": "NINDS",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 11.2
   },
   {
    "id": "mcde-s12",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "reproductive-history",
    "domain": "reproductive-history",
    "label": "Told had adenomyosis",
+   "definition": "Whether a health professional has ever told the person that they had adenomyosis.",
    "question": "Has a doctor or other health professional ever told you that you had adenomyosis?",
    "type": "single",
    "answers": [
     {
      "value": 1,
-     "label": "Yes"
+     "label": "Yes",
+     "codes": [
+      {
+       "system": "ICD-10-CM",
+       "code": "N80.03",
+       "display": "Adenomyosis of the uterus",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
     },
     {
      "value": 0,
@@ -5643,10 +6415,12 @@
   },
   {
    "id": "mcde-s13",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "reproductive-history",
    "domain": "reproductive-history",
    "label": "Mother's age at menopause",
+   "definition": "The age, in whole years, at which the person's mother's periods stopped for good, as the person reports it.",
    "question": "How old was your mother when her periods stopped for good?",
    "help": "Leave blank if you do not know.",
    "type": "integer",
@@ -5676,10 +6450,12 @@
   },
   {
    "id": "mcde-s14",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "reproductive-history",
    "domain": "reproductive-history",
    "label": "Ever used hormonal birth control",
+   "definition": "Whether the person has ever used hormonal birth control, such as the pill, patch, ring, shot, implant or hormonal IUD.",
    "question": "Have you ever used hormonal birth control, such as the pill, patch, ring, shot, implant or hormonal IUD?",
    "type": "single",
    "answers": [
@@ -5712,14 +6488,25 @@
     "data-tiering"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "JChJxBUm6g",
+     "name": "Medication oral contraceptive current former take indicator",
+     "steward": "NINDS",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 7.8
   },
   {
    "id": "mcde-s15",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "reproductive-history",
    "domain": "reproductive-history",
    "label": "Years of hormonal birth control",
+   "definition": "The total number of years the person has used hormonal birth control.",
    "question": "For how many years in total have you used hormonal birth control?",
    "help": "Round to the nearest year. Enter 0 if less than a year.",
    "type": "integer",
@@ -5754,10 +6541,12 @@
   },
   {
    "id": "mcde-s16",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "menstrual-history",
    "label": "Days of bleeding in a typical period",
+   "definition": "How many days a typical period lasted in the past 12 months, in bands.",
    "question": "In the past 12 months, how many days did a typical period last?",
    "type": "single",
    "answers": [
@@ -5825,10 +6614,12 @@
   },
   {
    "id": "mcde-s17",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "menstrual-history",
    "label": "Usual menstrual flow",
+   "definition": "The person's description of their usual menstrual flow in the past 12 months, from light to very heavy.",
    "question": "In the past 12 months, how would you describe your usual menstrual flow?",
    "type": "single",
    "answers": [
@@ -5878,10 +6669,12 @@
   },
   {
    "id": "mcde-s18",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "menstrual-detail",
    "domain": "menstrual-history",
    "label": "Number of periods in past 12 months",
+   "definition": "The number of menstrual periods the person had in the past 12 months.",
    "question": "How many periods have you had in the past 12 months?",
    "type": "integer",
    "unit": {
@@ -5896,6 +6689,11 @@
      "system": "LOINC",
      "code": "92656-8",
      "display": "Number of menstrual periods per year",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -5924,14 +6722,25 @@
     "data-tiering"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "8xjX_tZFP",
+     "name": "Number of menstrual periods per year",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 3.7
   },
   {
    "id": "mcde-s19",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "menstrual-detail",
    "domain": "menstrual-history",
    "label": "Hormones used to control or stop periods",
+   "definition": "Whether the person used hormones to control or stop their periods at any time in the past 12 months, such as birth control pills taken without a break or a hormonal IUD. Current hormonal birth control is asked in the core (mcde-c21); this question adds the past 12 months and hormones taken for bleeding rather than birth control.",
    "question": "In the past 12 months, have you used hormones to control or stop your periods, such as birth control pills taken without a break or a hormonal IUD?",
    "type": "single",
    "answers": [
@@ -5968,10 +6777,12 @@
   },
   {
    "id": "mcde-s20",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-detail",
    "domain": "symptoms",
    "label": "Bother from trouble sleeping",
+   "definition": "How much trouble falling asleep or staying asleep bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
    "question": "In the past 2 weeks, how much has trouble falling asleep or staying asleep bothered you?",
    "type": "single",
    "answers": [
@@ -6034,10 +6845,12 @@
   },
   {
    "id": "mcde-s21",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-detail",
    "domain": "symptoms",
    "label": "Bother from joint or muscle pain",
+   "definition": "How much joint or muscle pain bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
    "question": "In the past 2 weeks, how much has joint or muscle pain bothered you?",
    "type": "single",
    "answers": [
@@ -6109,10 +6922,12 @@
   },
   {
    "id": "mcde-s22",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-detail",
    "domain": "symptoms",
    "label": "Bother from tiredness or low energy",
+   "definition": "How much tiredness or low energy bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
    "question": "In the past 2 weeks, how much has tiredness or low energy bothered you?",
    "type": "single",
    "answers": [
@@ -6175,10 +6990,12 @@
   },
   {
    "id": "mcde-s23",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-detail",
    "domain": "symptoms",
    "label": "Bother from trouble concentrating or remembering",
+   "definition": "How much trouble concentrating or remembering things bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
    "question": "In the past 2 weeks, how much has trouble concentrating or remembering things bothered you?",
    "type": "single",
    "answers": [
@@ -6273,10 +7090,12 @@
   },
   {
    "id": "mcde-s24",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-detail",
    "domain": "symptoms",
    "label": "Bother from irritability",
+   "definition": "How much feeling irritable bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
    "question": "In the past 2 weeks, how much has feeling irritable bothered you?",
    "type": "single",
    "answers": [
@@ -6339,10 +7158,12 @@
   },
   {
    "id": "mcde-s25",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-detail",
    "domain": "symptoms",
    "label": "Bother from mood changes",
+   "definition": "How much mood changes that come and go quickly bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
    "question": "In the past 2 weeks, how much has mood changes that come and go quickly bothered you?",
    "type": "single",
    "answers": [
@@ -6405,10 +7226,12 @@
   },
   {
    "id": "mcde-s26",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-detail",
    "domain": "symptoms",
    "label": "Bother from low interest in sex",
+   "definition": "How much low interest in sex bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
    "question": "In the past 2 weeks, how much has low interest in sex bothered you?",
    "type": "single",
    "answers": [
@@ -6471,10 +7294,12 @@
   },
   {
    "id": "mcde-s27",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-detail",
    "domain": "symptoms",
    "label": "Bother from vaginal or vulvar discomfort",
+   "definition": "How much vaginal or vulvar discomfort or irritation bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
    "question": "In the past 2 weeks, how much has vaginal or vulvar discomfort or irritation bothered you?",
    "type": "single",
    "answers": [
@@ -6543,10 +7368,12 @@
   },
   {
    "id": "mcde-s28",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-detail",
    "domain": "symptoms",
    "label": "Bother from pain or burning when urinating",
+   "definition": "How much pain or burning when urinating bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
    "question": "In the past 2 weeks, how much has pain or burning when you urinate bothered you?",
    "type": "single",
    "answers": [
@@ -6615,10 +7442,12 @@
   },
   {
    "id": "mcde-s29",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-detail",
    "domain": "symptoms",
    "label": "Bother from leaking urine",
+   "definition": "How much leaking urine bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
    "question": "In the past 2 weeks, how much has leaking urine bothered you?",
    "type": "single",
    "answers": [
@@ -6681,10 +7510,12 @@
   },
   {
    "id": "mcde-s30",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-detail",
    "domain": "symptoms",
    "label": "Times up at night to urinate",
+   "definition": "The number of times the person got up to urinate on a typical night in the past 2 weeks.",
    "question": "In the past 2 weeks, on a typical night, how many times did you get up to urinate?",
    "type": "integer",
    "unit": {
@@ -6731,10 +7562,12 @@
   },
   {
    "id": "mcde-s31",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-detail",
    "domain": "symptoms",
    "label": "Urinary tract infections in past 12 months",
+   "definition": "The number of urinary tract (bladder) infections the person had in the past 12 months.",
    "question": "In the past 12 months, how many urinary tract infections (bladder infections) have you had?",
    "type": "integer",
    "unit": {
@@ -6781,10 +7614,12 @@
   },
   {
    "id": "mcde-s32",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-detail",
    "domain": "symptoms",
    "label": "Bother from heavy or irregular bleeding",
+   "definition": "How much heavy or irregular vaginal bleeding bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
    "question": "In the past 2 weeks, how much has heavy or irregular vaginal bleeding bothered you?",
    "type": "single",
    "answers": [
@@ -6856,10 +7691,12 @@
   },
   {
    "id": "mcde-s33",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-detail",
    "domain": "symptoms",
    "label": "Bother from weight gain",
+   "definition": "How much weight gain bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
    "question": "In the past 2 weeks, how much has weight gain bothered you?",
    "type": "single",
    "answers": [
@@ -6922,10 +7759,12 @@
   },
   {
    "id": "mcde-s34",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-detail",
    "domain": "symptoms",
    "label": "Not feeling like yourself",
+   "definition": "How much not feeling like themselves bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
    "question": "In the past 2 weeks, how much has not feeling like yourself bothered you?",
    "type": "single",
    "answers": [
@@ -6970,10 +7809,12 @@
   },
   {
    "id": "mcde-s35",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-detail",
    "domain": "patient-reported-outcomes",
    "label": "Interference with work, home life or relationships",
+   "definition": "How much menopause symptoms got in the way of the person's work, home life or relationships in the past 2 weeks, on a five-point scale from not at all to very much.",
    "question": "In the past 2 weeks, how much have menopause symptoms got in the way of your work, home life or relationships?",
    "type": "single",
    "answers": [
@@ -7018,10 +7859,12 @@
   },
   {
    "id": "mcde-s36",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-detail",
    "domain": "patient-reported-outcomes",
    "label": "Most bothersome symptom",
+   "definition": "The one symptom that bothers the person most at the time of the visit, or that no symptom bothers them.",
    "question": "Which one symptom bothers you most right now?",
    "type": "single",
    "answers": [
@@ -7076,6 +7919,11 @@
      "system": "LOINC",
      "code": "94074-2",
      "display": "Most bothersome concern",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -7106,10 +7954,12 @@
   },
   {
    "id": "mcde-s37",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-instruments",
    "domain": "patient-reported-outcomes",
    "label": "MENQOL",
+   "definition": "Names the Menopause-Specific Quality of Life Questionnaire (MENQOL), which measures menopause-specific quality of life in vasomotor, psychosocial, physical and sexual domains. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
    "type": "reference",
    "collect": "each-visit",
    "instrument": {
@@ -7152,10 +8002,12 @@
   },
   {
    "id": "mcde-s38",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-instruments",
    "domain": "symptoms",
    "label": "MRS",
+   "definition": "Names the Menopause Rating Scale (MRS), which measures the severity of menopause symptoms in somatic, psychological and urogenital domains. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
    "type": "reference",
    "collect": "each-visit",
    "instrument": {
@@ -7193,10 +8045,12 @@
   },
   {
    "id": "mcde-s39",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-instruments",
    "domain": "symptoms",
    "label": "Greene Climacteric Scale",
+   "definition": "Names the Greene Climacteric Scale, which measures climacteric symptoms in psychological, somatic, vasomotor and sexual domains. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
    "type": "reference",
    "collect": "each-visit",
    "instrument": {
@@ -7233,10 +8087,12 @@
   },
   {
    "id": "mcde-s40",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-instruments",
    "domain": "patient-reported-outcomes",
    "label": "HFRDIS",
+   "definition": "Names the Hot Flash Related Daily Interference Scale (HFRDIS), which measures how much hot flashes interfere with daily life. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
    "type": "reference",
    "collect": "each-visit",
    "instrument": {
@@ -7275,10 +8131,12 @@
   },
   {
    "id": "mcde-s41",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-instruments",
    "domain": "patient-reported-outcomes",
    "label": "WPAI",
+   "definition": "Names the Work Productivity and Activity Impairment Questionnaire (WPAI), which measures work time missed, lower output at work and limits on daily activities. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
    "type": "reference",
    "collect": "each-visit",
    "instrument": {
@@ -7316,10 +8174,12 @@
   },
   {
    "id": "mcde-s42",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "sexual-health-instruments",
    "domain": "patient-reported-outcomes",
    "label": "FSFI",
+   "definition": "Names the Female Sexual Function Index (FSFI), which measures sexual function in six domains. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
    "type": "reference",
    "collect": "each-visit",
    "instrument": {
@@ -7357,10 +8217,12 @@
   },
   {
    "id": "mcde-s43",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "sexual-health-instruments",
    "domain": "patient-reported-outcomes",
    "label": "FSDS-R",
+   "definition": "Names the Female Sexual Distress Scale-Revised (FSDS-R), which measures distress about sexual function. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
    "type": "reference",
    "collect": "each-visit",
    "instrument": {
@@ -7397,10 +8259,12 @@
   },
   {
    "id": "mcde-s44",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "sexual-health-instruments",
    "domain": "patient-reported-outcomes",
    "label": "DIVA",
+   "definition": "Names the Day-to-Day Impact of Vaginal Aging questionnaire (DIVA), which measures how vaginal symptoms affect daily functioning and well-being after menopause. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
    "type": "reference",
    "collect": "each-visit",
    "instrument": {
@@ -7444,10 +8308,12 @@
   },
   {
    "id": "mcde-s45",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "mental-health",
    "domain": "outcomes",
    "label": "PC-PTSD-5",
+   "definition": "Names the Primary Care PTSD Screen for DSM-5 (PC-PTSD-5), which measures probable post-traumatic stress disorder. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
    "type": "reference",
    "collect": "each-visit",
    "instrument": {
@@ -7463,6 +8329,11 @@
      "system": "LOINC",
      "code": "102010-6",
      "display": "The Primary Care PTSD Screen for DSM-5 [PC-PTSD-5]",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -7506,10 +8377,12 @@
   },
   {
    "id": "mcde-s46",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "mental-health",
    "domain": "outcomes",
    "label": "PSS",
+   "definition": "Names the Perceived Stress Scale (PSS-10 or PSS-4), which measures perceived stress. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
    "type": "reference",
    "collect": "each-visit",
    "instrument": {
@@ -7524,6 +8397,11 @@
      "system": "LOINC",
      "code": "106875-8",
      "display": "Perceived stress scale-10 [PSS-10]",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -7566,10 +8444,12 @@
   },
   {
    "id": "mcde-s47",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "mental-health",
    "domain": "outcomes",
    "label": "Days of poor mental health, past 30 days",
+   "definition": "The number of days in the past 30 on which the person's mental health, including stress, depression and problems with emotions, was not good.",
    "question": "Now thinking about your mental health, which includes stress, depression, and problems with emotions, for how many days during the past 30 days was your mental health not good?",
    "type": "integer",
    "unit": {
@@ -7584,6 +8464,11 @@
      "system": "LOINC",
      "code": "66578-6",
      "display": "Now thinking about your mental health, which includes stress, depression, and problems with emotions, for how many days during the past 30 days was your mental health not good [HRQOL]",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -7622,10 +8507,12 @@
   },
   {
    "id": "mcde-s48",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "physiological-changes",
    "label": "Height",
+   "definition": "The person's height without shoes in centimeters, as the person reports it or as measured.",
    "question": "About how tall are you without shoes?",
    "help": "In centimeters. To change inches to centimeters, multiply by 2.54. A measured height can be used instead.",
    "type": "decimal",
@@ -7641,6 +8528,11 @@
      "system": "LOINC",
      "code": "8302-2",
      "display": "Body height",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -7676,14 +8568,25 @@
     "standards"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "myBxWsqs3og",
+     "name": "Body height",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 2.3
   },
   {
    "id": "mcde-s49",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "physiological-changes",
    "label": "Weight",
+   "definition": "The person's weight without shoes in kilograms, as the person reports it or as measured.",
    "question": "About how much do you weigh without shoes?",
    "help": "In kilograms. To change pounds to kilograms, divide by 2.2. A measured weight can be used instead.",
    "type": "decimal",
@@ -7699,6 +8602,11 @@
      "system": "LOINC",
      "code": "29463-7",
      "display": "Body weight",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -7748,14 +8656,25 @@
     }
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "XyYetL9ohse",
+     "name": "Body weight",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 2.3
   },
   {
    "id": "mcde-s50",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "physiological-changes",
    "label": "Body mass index",
+   "definition": "Body mass index: weight in kilograms divided by the square of height in meters, computed from the height and weight answers.",
    "question": "Body mass index: weight in kg divided by height in meters squared",
    "type": "computed",
    "result": "decimal",
@@ -7769,7 +8688,8 @@
      "mcde-s49"
     ],
     "method": "Weight (kg) / (height (m) x height (m)), one decimal place.",
-    "redcap_calc": "round([mcde_s49] / (([mcde_s48] / 100) ^ 2), 1)"
+    "redcap_calc": "round([mcde_s49] / (([mcde_s48] / 100) ^ 2), 1)",
+    "fhirpath": "(%resource.repeat(item).where(linkId='mcde_s49').answer.value / (%resource.repeat(item).where(linkId='mcde_s48').answer.value / 100).power(2)).round(1)"
    },
    "collect": "each-visit",
    "codes": [
@@ -7777,6 +8697,11 @@
      "system": "LOINC",
      "code": "39156-5",
      "display": "Body mass index (BMI) [Ratio]",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -7819,14 +8744,25 @@
      ]
     }
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "mkQeSXg7J1e",
+     "name": "Person Body Mass Index Value",
+     "steward": "NCI",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ]
   },
   {
    "id": "mcde-s51",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "physiological-changes",
    "label": "Waist circumference",
+   "definition": "The person's waist circumference in centimeters, measured at the visit.",
    "question": "Waist circumference",
    "type": "decimal",
    "unit": {
@@ -7869,14 +8805,25 @@
     "data-tiering",
     "standards"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "QkXW0O9onoe",
+     "name": "Circumf by NHANES",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ]
   },
   {
    "id": "mcde-s52",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "outcomes",
    "label": "Systolic blood pressure",
+   "definition": "The person's systolic blood pressure in mmHg, measured at the visit.",
    "question": "Systolic blood pressure",
    "type": "integer",
    "unit": {
@@ -7891,6 +8838,11 @@
      "system": "LOINC",
      "code": "8480-6",
      "display": "Systolic blood pressure",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -7919,14 +8871,25 @@
     "data-tiering",
     "standards"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "XZO3pRNw42G",
+     "name": "Blood pressure systolic measurement",
+     "steward": "NINDS",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ]
   },
   {
    "id": "mcde-s53",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "outcomes",
    "label": "Diastolic blood pressure",
+   "definition": "The person's diastolic blood pressure in mmHg, measured at the visit.",
    "question": "Diastolic blood pressure",
    "type": "integer",
    "unit": {
@@ -7941,6 +8904,11 @@
      "system": "LOINC",
      "code": "8462-4",
      "display": "Diastolic blood pressure",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -7973,10 +8941,12 @@
   },
   {
    "id": "mcde-s54",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "outcomes",
    "label": "Ever told high blood pressure",
+   "definition": "Whether a health professional has ever told the person that they had hypertension (high blood pressure).",
    "question": "Have you ever been told by a doctor or other health professional that you had hypertension, also called high blood pressure?",
    "type": "single",
    "answers": [
@@ -8034,14 +9004,25 @@
     "standards"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "7yfxtL5jnix",
+     "name": "Ever told by doctor or nurse that you have high blood pressure",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 10.6
   },
   {
    "id": "mcde-s55",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "treatments",
    "label": "Taking blood pressure medicine",
+   "definition": "Whether the person is now taking medicine prescribed for high blood pressure.",
    "question": "Are you now taking any medication prescribed by a doctor for your high blood pressure?",
    "type": "single",
    "answers": [
@@ -8099,10 +9080,12 @@
   },
   {
    "id": "mcde-s56",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "outcomes",
    "label": "Total cholesterol",
+   "definition": "Total cholesterol concentration in serum or plasma, in mg/dL.",
    "question": "Total cholesterol in serum or plasma",
    "type": "decimal",
    "unit": {
@@ -8117,6 +9100,11 @@
      "system": "LOINC",
      "code": "2093-3",
      "display": "Cholesterol [Mass/volume] in Serum or Plasma",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -8149,10 +9137,12 @@
   },
   {
    "id": "mcde-s57",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "outcomes",
    "label": "HDL cholesterol",
+   "definition": "HDL cholesterol concentration in serum or plasma, in mg/dL.",
    "question": "HDL cholesterol in serum or plasma",
    "type": "decimal",
    "unit": {
@@ -8167,6 +9157,11 @@
      "system": "LOINC",
      "code": "2085-9",
      "display": "Cholesterol in HDL [Mass/volume] in Serum or Plasma",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -8199,10 +9194,12 @@
   },
   {
    "id": "mcde-s58",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "outcomes",
    "label": "LDL cholesterol",
+   "definition": "LDL cholesterol concentration in serum or plasma, in mg/dL, measured directly or calculated.",
    "question": "LDL cholesterol in serum or plasma",
    "type": "decimal",
    "unit": {
@@ -8217,6 +9214,11 @@
      "system": "LOINC",
      "code": "13457-7",
      "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -8226,6 +9228,11 @@
      "system": "LOINC",
      "code": "18262-6",
      "display": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -8258,10 +9265,12 @@
   },
   {
    "id": "mcde-s59",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "outcomes",
    "label": "Triglycerides",
+   "definition": "Triglyceride concentration in serum or plasma, in mg/dL.",
    "question": "Triglycerides in serum or plasma",
    "type": "decimal",
    "unit": {
@@ -8276,6 +9285,11 @@
      "system": "LOINC",
      "code": "2571-8",
      "display": "Triglyceride [Mass/volume] in Serum or Plasma",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -8308,10 +9322,12 @@
   },
   {
    "id": "mcde-s60",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "treatments",
    "label": "Taking cholesterol medicine",
+   "definition": "Whether the person is now taking medicine prescribed to lower blood cholesterol.",
    "question": "Are you now taking any medication prescribed by a doctor to lower your blood cholesterol?",
    "type": "single",
    "answers": [
@@ -8360,14 +9376,25 @@
     "standards"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "mJwlSv5s2ix",
+     "name": "Have you ever taken medication for high blood cholesterol?",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 10.7
   },
   {
    "id": "mcde-s61",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "outcomes",
    "label": "Hemoglobin A1c",
+   "definition": "Hemoglobin A1c: the percentage of hemoglobin in whole blood that is glycated.",
    "question": "Hemoglobin A1c",
    "type": "decimal",
    "unit": {
@@ -8382,6 +9409,11 @@
      "system": "LOINC",
      "code": "4548-4",
      "display": "Hemoglobin A1c/Hemoglobin.total in Blood",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -8410,14 +9442,25 @@
     "data-tiering",
     "standards"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "7JXGK79sHR",
+     "name": "Laboratory procedure glycosylated hemoglobin value",
+     "steward": "NINDS",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ]
   },
   {
    "id": "mcde-s62",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "outcomes",
    "label": "Ever told diabetes",
+   "definition": "Whether a health professional has ever told the person that they have diabetes, not counting diabetes only during pregnancy.",
    "question": "Other than during pregnancy, have you ever been told by a doctor or health professional that you have diabetes or sugar diabetes?",
    "type": "single",
    "answers": [
@@ -8475,14 +9518,25 @@
     "standards"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "71LxKvqi3sx",
+     "name": "Doctor or health care professional ever told you that you have diabetes",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 11.2
   },
   {
    "id": "mcde-s63",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "outcomes",
    "label": "Estimated glomerular filtration rate",
+   "definition": "Estimated glomerular filtration rate from serum creatinine by the CKD-EPI 2021 equation, in mL/min/1.73 m2.",
    "question": "Estimated glomerular filtration rate (eGFR), CKD-EPI 2021 creatinine equation",
    "type": "decimal",
    "unit": {
@@ -8497,6 +9551,11 @@
      "system": "LOINC",
      "code": "98979-8",
      "display": "Glomerular filtration rate [Volume Rate/Area] in Serum, Plasma or Blood by Creatinine-based formula (CKD-EPI 2021)/1.73 sq M",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -8535,10 +9594,12 @@
   },
   {
    "id": "mcde-s64",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "outcomes",
    "label": "Hemoglobin",
+   "definition": "Hemoglobin concentration in blood, in g/dL.",
    "question": "Hemoglobin in blood",
    "type": "decimal",
    "unit": {
@@ -8553,6 +9614,11 @@
      "system": "LOINC",
      "code": "718-7",
      "display": "Hemoglobin [Mass/volume] in Blood",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -8586,10 +9652,12 @@
   },
   {
    "id": "mcde-s65",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "contextual-factors",
    "label": "Smoked 100 cigarettes",
+   "definition": "Whether the person has smoked at least 100 cigarettes in their life.",
    "question": "Have you smoked at least 100 cigarettes in your entire life?",
    "type": "single",
    "answers": [
@@ -8612,6 +9680,11 @@
      "system": "LOINC",
      "code": "63581-3",
      "display": "Smoked at least 100 cigarettes in entire life",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -8646,14 +9719,32 @@
     "standards"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "QkEe6_9j3og",
+     "name": "Smoked 100 Cigs entire life",
+     "steward": "LOINC",
+     "match": "same",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "UUjoD4nCQ90",
+     "name": "Tobacco smoked 100 cigarettes indicator",
+     "steward": "NINDS",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 5.9
   },
   {
    "id": "mcde-s66",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "contextual-factors",
    "label": "Smoke cigarettes now",
+   "definition": "How often the person smokes cigarettes now: every day, some days or not at all.",
    "question": "Do you now smoke cigarettes every day, some days, or not at all?",
    "type": "single",
    "answers": [
@@ -8685,6 +9776,11 @@
      "system": "LOINC",
      "code": "72166-2",
      "display": "Tobacco smoking status",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -8719,14 +9815,32 @@
     "standards"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "Q1Llaucshjg",
+     "name": "Cigarette smoking current PhenX",
+     "steward": "LOINC",
+     "match": "same",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "Jk1u29MIgQ",
+     "name": "Cigarettes Smoking Frequency",
+     "steward": "NINR",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 4.9
   },
   {
    "id": "mcde-s67",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "outcomes",
    "label": "10-year cardiovascular disease risk (PREVENT)",
+   "definition": "The person's predicted 10-year risk of total cardiovascular disease from the American Heart Association PREVENT equations, in percent, when calculated.",
    "question": "10-year risk of total cardiovascular disease from the PREVENT equations",
    "type": "decimal",
    "unit": {
@@ -8762,10 +9876,12 @@
   },
   {
    "id": "mcde-s68",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "outcomes",
    "label": "Coronary artery calcium score",
+   "definition": "The coronary artery calcium score from a CT scan, in Agatston units.",
    "question": "Coronary artery calcium (CAC) score, Agatston units, from CT",
    "type": "integer",
    "unit": {
@@ -8812,16 +9928,29 @@
   },
   {
    "id": "mcde-s69",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "outcomes",
    "label": "Told had sleep apnea",
+   "definition": "Whether a health professional has ever told the person that they have sleep apnea.",
    "question": "Has a doctor or other health professional ever told you that you have sleep apnea?",
    "type": "single",
    "answers": [
     {
      "value": 1,
-     "label": "Yes"
+     "label": "Yes",
+     "codes": [
+      {
+       "system": "ICD-10-CM",
+       "code": "G47.30",
+       "display": "Sleep apnea, unspecified",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
     },
     {
      "value": 0,
@@ -8870,10 +9999,12 @@
   },
   {
    "id": "mcde-s70",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "physiological-changes",
    "label": "Bone mineral density, femoral neck T-score",
+   "definition": "The femoral neck bone mineral density T-score measured by dual-energy x-ray absorptiometry (DXA).",
    "question": "Femoral neck bone mineral density T-score by DXA",
    "type": "decimal",
    "unit": {
@@ -8934,10 +10065,12 @@
   },
   {
    "id": "mcde-s71",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "hormone-tests",
    "domain": "biomarkers",
    "label": "Follicle-stimulating hormone (FSH)",
+   "definition": "Follicle-stimulating hormone (FSH) concentration in serum or plasma, in mIU/mL.",
    "question": "Follicle-stimulating hormone (FSH) in serum or plasma",
    "type": "decimal",
    "unit": {
@@ -8952,6 +10085,11 @@
      "system": "LOINC",
      "code": "15067-2",
      "display": "Follitropin [Units/volume] in Serum or Plasma",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -8990,10 +10128,12 @@
   },
   {
    "id": "mcde-s72",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "hormone-tests",
    "domain": "biomarkers",
    "label": "Luteinizing hormone (LH)",
+   "definition": "Luteinizing hormone (LH) concentration in serum or plasma, in mIU/mL.",
    "question": "Luteinizing hormone (LH) in serum or plasma",
    "type": "decimal",
    "unit": {
@@ -9008,6 +10148,11 @@
      "system": "LOINC",
      "code": "10501-5",
      "display": "Lutropin [Units/volume] in Serum or Plasma",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -9040,10 +10185,12 @@
   },
   {
    "id": "mcde-s73",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "hormone-tests",
    "domain": "biomarkers",
    "label": "Estradiol",
+   "definition": "Estradiol concentration in serum or plasma, in pg/mL.",
    "question": "Estradiol in serum or plasma",
    "type": "decimal",
    "unit": {
@@ -9058,6 +10205,11 @@
      "system": "LOINC",
      "code": "2243-4",
      "display": "Estradiol (E2) [Mass/volume] in Serum or Plasma",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -9086,14 +10238,25 @@
     "data-tiering",
     "standards"
    ],
-   "crosswalk": null
+   "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "QyZ1udt6aI",
+     "name": "Estradiol test result value",
+     "steward": "NINDS",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ]
   },
   {
    "id": "mcde-s74",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "hormone-tests",
    "domain": "biomarkers",
    "label": "Progesterone",
+   "definition": "Progesterone concentration in serum or plasma, in ng/mL.",
    "question": "Progesterone in serum or plasma",
    "type": "decimal",
    "unit": {
@@ -9108,6 +10271,11 @@
      "system": "LOINC",
      "code": "2839-9",
      "display": "Progesterone [Mass/volume] in Serum or Plasma",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -9140,10 +10308,12 @@
   },
   {
    "id": "mcde-s75",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "hormone-tests",
    "domain": "biomarkers",
    "label": "Testosterone, total",
+   "definition": "Total testosterone concentration in serum or plasma, in ng/dL.",
    "question": "Testosterone, total in serum or plasma",
    "type": "decimal",
    "unit": {
@@ -9158,6 +10328,11 @@
      "system": "LOINC",
      "code": "2986-8",
      "display": "Testosterone [Mass/volume] in Serum or Plasma",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -9190,10 +10365,12 @@
   },
   {
    "id": "mcde-s76",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "hormone-tests",
    "domain": "biomarkers",
    "label": "Testosterone, free",
+   "definition": "Free testosterone concentration in serum or plasma, in pg/mL.",
    "question": "Testosterone, free in serum or plasma",
    "type": "decimal",
    "unit": {
@@ -9208,6 +10385,11 @@
      "system": "LOINC",
      "code": "2991-8",
      "display": "Testosterone Free [Mass/volume] in Serum or Plasma",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -9240,10 +10422,12 @@
   },
   {
    "id": "mcde-s77",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "hormone-tests",
    "domain": "biomarkers",
    "label": "Sex hormone-binding globulin (SHBG)",
+   "definition": "Sex hormone-binding globulin (SHBG) concentration in serum or plasma, in nmol/L.",
    "question": "Sex hormone-binding globulin (SHBG) in serum or plasma",
    "type": "decimal",
    "unit": {
@@ -9258,6 +10442,11 @@
      "system": "LOINC",
      "code": "13967-5",
      "display": "Sex hormone binding globulin [Moles/volume] in Serum or Plasma",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -9290,10 +10479,12 @@
   },
   {
    "id": "mcde-s78",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "hormone-tests",
    "domain": "biomarkers",
    "label": "Anti-Müllerian hormone (AMH)",
+   "definition": "Anti-Müllerian hormone (AMH) concentration in serum or plasma, in ng/mL.",
    "question": "Anti-Müllerian hormone (AMH) in serum or plasma",
    "type": "decimal",
    "unit": {
@@ -9308,6 +10499,11 @@
      "system": "LOINC",
      "code": "38476-8",
      "display": "Mullerian inhibiting substance [Mass/volume] in Serum or Plasma",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -9346,10 +10542,12 @@
   },
   {
    "id": "mcde-s79",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "hormone-tests",
    "domain": "biomarkers",
    "label": "Inhibin B",
+   "definition": "Inhibin B concentration in serum or plasma, in pg/mL.",
    "question": "Inhibin B in serum or plasma",
    "type": "decimal",
    "unit": {
@@ -9364,6 +10562,11 @@
      "system": "LOINC",
      "code": "34319-4",
      "display": "Inhibin B [Mass/volume] in Serum or Plasma",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -9402,10 +10605,12 @@
   },
   {
    "id": "mcde-s80",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "hormone-tests",
    "domain": "biomarkers",
    "label": "Antral follicle count",
+   "definition": "The number of antral follicles counted in both ovaries by transvaginal ultrasound.",
    "question": "Antral follicle count, both ovaries, by transvaginal ultrasound",
    "type": "integer",
    "unit": {
@@ -9440,10 +10645,12 @@
   },
   {
    "id": "mcde-s81",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "breast-cancer-risk",
    "domain": "breast-cancer-risk",
    "label": "Personal history of breast cancer",
+   "definition": "Whether a health professional has ever told the person that they had breast cancer.",
    "question": "Has a doctor or other health professional ever told you that you had breast cancer?",
    "type": "single",
    "answers": [
@@ -9498,10 +10705,12 @@
   },
   {
    "id": "mcde-s82",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "breast-cancer-risk",
    "domain": "breast-cancer-risk",
    "label": "Ever had a breast biopsy",
+   "definition": "Whether the person has ever had a breast biopsy.",
    "question": "Have you ever had a breast biopsy?",
    "type": "single",
    "answers": [
@@ -9562,10 +10771,12 @@
   },
   {
    "id": "mcde-s83",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "breast-cancer-risk",
    "domain": "breast-cancer-risk",
    "label": "Number of breast biopsies",
+   "definition": "The number of breast biopsies the person has had.",
    "question": "How many breast biopsies have you had?",
    "type": "integer",
    "unit": {
@@ -9605,10 +10816,12 @@
   },
   {
    "id": "mcde-s84",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "breast-cancer-risk",
    "domain": "breast-cancer-risk",
    "label": "Biopsy showed atypical hyperplasia",
+   "definition": "Whether any of the person's breast biopsies showed atypical hyperplasia.",
    "question": "Did any breast biopsy show atypical hyperplasia?",
    "type": "single",
    "answers": [
@@ -9674,16 +10887,19 @@
   },
   {
    "id": "mcde-s85",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "breast-cancer-risk",
    "domain": "breast-cancer-risk",
    "label": "Breast density on most recent mammogram",
+   "definition": "The breast density category on the report of the person's most recent mammogram, or that they have never had a mammogram.",
    "question": "What did your most recent mammogram report say about breast density?",
    "type": "single",
    "answers": [
     {
      "value": 1,
      "label": "Almost entirely fatty",
+     "definition": "BI-RADS breast density category a: the breasts are almost entirely fatty.",
      "codes": [
       {
        "system": "SNOMED CT",
@@ -9699,6 +10915,7 @@
     {
      "value": 2,
      "label": "Scattered areas of fibroglandular density",
+     "definition": "BI-RADS breast density category b: scattered areas of fibroglandular density.",
      "codes": [
       {
        "system": "SNOMED CT",
@@ -9714,6 +10931,7 @@
     {
      "value": 3,
      "label": "Heterogeneously dense",
+     "definition": "BI-RADS breast density category c: heterogeneously dense, which may hide small masses.",
      "codes": [
       {
        "system": "SNOMED CT",
@@ -9729,6 +10947,7 @@
     {
      "value": 4,
      "label": "Extremely dense",
+     "definition": "BI-RADS breast density category d: extremely dense, which lowers the sensitivity of mammography.",
      "codes": [
       {
        "system": "SNOMED CT",
@@ -9788,10 +11007,12 @@
   },
   {
    "id": "mcde-s86",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "breast-cancer-risk",
    "domain": "breast-cancer-risk",
    "label": "First-degree relatives with breast cancer",
+   "definition": "The number of the person's first-degree female relatives (mother, sisters, daughters) who have had breast cancer.",
    "question": "How many of your first-degree relatives (mother, sisters, daughters) have had breast cancer?",
    "type": "integer",
    "unit": {
@@ -9848,16 +11069,29 @@
   },
   {
    "id": "mcde-s87",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "breast-cancer-risk",
    "domain": "breast-cancer-risk",
    "label": "Family history of ovarian cancer",
+   "definition": "Whether the person's mother, a sister or a daughter has had ovarian cancer.",
    "question": "Has your mother, a sister or a daughter had ovarian cancer?",
    "type": "single",
    "answers": [
     {
      "value": 1,
-     "label": "Yes"
+     "label": "Yes",
+     "codes": [
+      {
+       "system": "ICD-10-CM",
+       "code": "Z80.41",
+       "display": "Family history of malignant neoplasm of ovary",
+       "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+       }
+      }
+     ]
     },
     {
      "value": 0,
@@ -9912,10 +11146,12 @@
   },
   {
    "id": "mcde-s88",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "breast-cancer-risk",
    "domain": "breast-cancer-risk",
    "label": "Genetic testing for inherited cancer risk",
+   "definition": "Whether the person has ever had genetic testing for inherited cancer risk, such as for BRCA1 or BRCA2.",
    "question": "Have you ever had genetic testing for inherited cancer risk, such as BRCA1 or BRCA2?",
    "type": "single",
    "answers": [
@@ -9961,10 +11197,12 @@
   },
   {
    "id": "mcde-s89",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "breast-cancer-risk",
    "domain": "breast-cancer-risk",
    "label": "Genetic test result",
+   "definition": "The result of the person's genetic test for inherited cancer risk: a gene change that raises risk, no such change, or a change of uncertain meaning.",
    "question": "Did the test find a gene change that raises cancer risk?",
    "type": "single",
    "answers": [
@@ -9978,7 +11216,8 @@
     },
     {
      "value": 2,
-     "label": "A change of uncertain meaning"
+     "label": "A change of uncertain meaning",
+     "definition": "A variant of uncertain significance: a gene change whose effect on cancer risk is not known."
     },
     {
      "value": 99,
@@ -10010,10 +11249,12 @@
   },
   {
    "id": "mcde-s90",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "breast-cancer-risk",
    "domain": "breast-cancer-risk",
    "label": "Calculated lifetime breast cancer risk",
+   "definition": "The person's calculated lifetime risk of breast cancer, in percent, when a risk tool has been used.",
    "question": "Lifetime breast cancer risk, if calculated",
    "type": "decimal",
    "unit": {
@@ -10052,20 +11293,24 @@
   },
   {
    "id": "mcde-s91",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "breast-cancer-risk",
    "domain": "breast-cancer-risk",
    "label": "Tool used for breast cancer risk",
+   "definition": "Which risk tool calculated the person's lifetime breast cancer risk.",
    "question": "Which tool calculated the risk?",
    "type": "single",
    "answers": [
     {
      "value": 1,
-     "label": "Gail model (Breast Cancer Risk Assessment Tool)"
+     "label": "Gail model (Breast Cancer Risk Assessment Tool)",
+     "definition": "The Gail model, used in the National Cancer Institute's Breast Cancer Risk Assessment Tool."
     },
     {
      "value": 2,
-     "label": "Tyrer-Cuzick (IBIS)"
+     "label": "Tyrer-Cuzick (IBIS)",
+     "definition": "The Tyrer-Cuzick model, from the International Breast Cancer Intervention Study (IBIS)."
     },
     {
      "value": 3,
@@ -10111,10 +11356,12 @@
   },
   {
    "id": "mcde-s92",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "treatment-detail",
    "domain": "treatments",
    "label": "Compounded hormone therapy",
+   "definition": "Whether the person's menopausal hormone therapy is a compounded product, prepared by a pharmacy for that person.",
    "question": "Is your menopausal hormone therapy a compounded product, mixed by a pharmacy just for you?",
    "type": "single",
    "answers": [
@@ -10164,10 +11411,12 @@
   },
   {
    "id": "mcde-s93",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "treatment-detail",
    "domain": "treatments",
    "label": "Years of menopausal hormone therapy",
+   "definition": "The total number of years the person has used menopausal hormone therapy.",
    "question": "In total, for how many years have you used menopausal hormone therapy?",
    "help": "Enter 0 if never or less than a year.",
    "type": "integer",
@@ -10221,10 +11470,12 @@
   },
   {
    "id": "mcde-s94",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "treatment-detail",
    "domain": "treatments",
    "label": "Non-drug approaches for menopause symptoms",
+   "definition": "Which non-drug approaches the person used to manage menopause symptoms in the past 12 months, such as cognitive behavioral therapy, hypnosis, exercise, yoga or acupuncture.",
    "question": "In the past 12 months, have you used any of these to manage menopause symptoms? Choose all that apply.",
    "type": "multiple",
    "answers": [
@@ -10235,11 +11486,13 @@
     },
     {
      "value": 1,
-     "label": "Cognitive behavioral therapy"
+     "label": "Cognitive behavioral therapy",
+     "definition": "A structured talking therapy for symptoms, in person, online or in a group."
     },
     {
      "value": 2,
      "label": "Clinical hypnosis",
+     "definition": "Hypnosis led by a trained clinician.",
      "codes": [
       {
        "system": "SNOMED CT",
@@ -10281,7 +11534,8 @@
     },
     {
      "value": 7,
-     "label": "Tai chi or qigong"
+     "label": "Tai chi or qigong",
+     "definition": "Slow movement and breathing practices from Chinese tradition."
     },
     {
      "value": 8,
@@ -10327,10 +11581,12 @@
   },
   {
    "id": "mcde-s95",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "treatment-detail",
    "domain": "treatments",
    "label": "Weight loss medicine",
+   "definition": "Whether the person is now taking a prescription medicine for weight loss, such as semaglutide or tirzepatide.",
    "question": "Are you now taking a prescription medicine for weight loss, such as semaglutide or tirzepatide?",
    "type": "single",
    "answers": [
@@ -10367,10 +11623,12 @@
   },
   {
    "id": "mcde-s96",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "treatment-detail",
    "domain": "treatments",
    "label": "Treatment for heavy or irregular periods",
+   "definition": "Which treatments the person had for heavy or irregular periods in the past 12 months, from medicines to surgery.",
    "question": "In the past 12 months, have you had any of these for heavy or irregular periods? Choose all that apply.",
    "type": "multiple",
    "answers": [
@@ -10390,6 +11648,15 @@
        "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
+       }
+      },
+      {
+       "system": "RxNorm",
+       "code": "10691",
+       "display": "tranexamic acid",
+       "verified_in": {
+        "source": "RxNav",
+        "date": "2026-12-01"
        }
       }
      ]
@@ -10443,7 +11710,7 @@
    ],
    "collect": "yearly",
    "codes": [],
-   "codes_note": "No code for this question was found in UMLS 2026AA; answers carry a code where one fits the answer exactly.",
+   "codes_note": "No code for this question was found in UMLS 2026AA; answers carry a code where one fits the answer exactly, and an RxNorm ingredient code where the answer names one medicine.",
    "source": {
     "wording": "ours",
     "name": "Written for this project",
@@ -10461,10 +11728,12 @@
   },
   {
    "id": "mcde-s97",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "treatment-detail",
    "domain": "treatments",
    "label": "Satisfaction with menopause treatment",
+   "definition": "How satisfied the person is with their current treatment for menopause symptoms, from very satisfied to very dissatisfied, or that they use no treatment.",
    "question": "How satisfied are you with your current treatment for menopause symptoms?",
    "type": "single",
    "answers": [
@@ -10524,10 +11793,12 @@
   },
   {
    "id": "mcde-s98",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "treatment-detail",
    "domain": "treatments",
    "label": "Side effects from menopause treatment",
+   "definition": "Whether the person had side effects from any treatment for menopause symptoms in the past 2 weeks.",
    "question": "In the past 2 weeks, have you had side effects from any treatment for menopause symptoms?",
    "type": "single",
    "answers": [
@@ -10579,10 +11850,12 @@
   },
   {
    "id": "mcde-s99",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "lifestyle",
    "domain": "contextual-factors",
    "label": "Any exercise in past month",
+   "definition": "Whether the person took part in any physical activity or exercise outside their regular job in the past month.",
    "question": "During the past month, other than your regular job, did you participate in any physical activities or exercises such as running, calisthenics, golf, gardening, or walking for exercise?",
    "type": "single",
    "answers": [
@@ -10625,10 +11898,12 @@
   },
   {
    "id": "mcde-s100",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "lifestyle",
    "domain": "contextual-factors",
    "label": "IPAQ-SF",
+   "definition": "Names the International Physical Activity Questionnaire, short form (IPAQ-SF), which measures vigorous and moderate activity, walking and sitting. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
    "type": "reference",
    "collect": "each-visit",
    "instrument": {
@@ -10643,6 +11918,11 @@
      "system": "LOINC",
      "code": "77582-5",
      "display": "International Physical Activity Questionnaire Self-Administered Short Form [IPAQ]",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -10694,10 +11974,12 @@
   },
   {
    "id": "mcde-s101",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "lifestyle",
    "domain": "contextual-factors",
    "label": "Usual hours of sleep",
+   "definition": "The number of hours of sleep the person usually gets at night.",
    "question": "On a usual night, how many hours of sleep do you get?",
    "type": "decimal",
    "unit": {
@@ -10712,6 +11994,11 @@
      "system": "LOINC",
      "code": "93832-4",
      "display": "Sleep duration",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -10740,14 +12027,25 @@
     "data-tiering"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "myznPZiaaI",
+     "name": "Typical sleep hour number",
+     "steward": "NINDS",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 2.9
   },
   {
    "id": "mcde-s102",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "lifestyle",
    "domain": "contextual-factors",
    "label": "Days with alcohol, past 30 days",
+   "definition": "The number of days in the past 30 on which the person had at least one drink of alcohol.",
    "question": "In the past 30 days, on how many days did you have at least one drink of alcohol?",
    "type": "integer",
    "unit": {
@@ -10762,6 +12060,11 @@
      "system": "LOINC",
      "code": "63597-9",
      "display": "During the past 30 days, on how many days did you drink one or more drinks of an alcoholic beverage [PhenX]",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -10790,14 +12093,25 @@
     "data-tiering"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "7JM7I5snjx",
+     "name": "Alcohol 30D freq PhenX",
+     "steward": "LOINC",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 5.9
   },
   {
    "id": "mcde-s103",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "lifestyle",
    "domain": "contextual-factors",
    "label": "Days with cannabis, past 30 days",
+   "definition": "The number of days in the past 30 on which the person used cannabis (marijuana).",
    "question": "In the past 30 days, on how many days did you use cannabis (marijuana)?",
    "type": "integer",
    "unit": {
@@ -10835,10 +12149,12 @@
   },
   {
    "id": "mcde-s104",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "lifestyle",
    "domain": "contextual-factors",
    "label": "Social and emotional support",
+   "definition": "How often the person gets the social and emotional support they need, from always to never.",
    "question": "How often do you get the social and emotional support that you need?",
    "type": "single",
    "answers": [
@@ -10903,10 +12219,12 @@
   },
   {
    "id": "mcde-s105",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "lifestyle",
    "domain": "contextual-factors",
    "label": "Loneliness",
+   "definition": "How often the person feels lonely, from always to never.",
    "question": "How often do you feel lonely?",
    "type": "single",
    "answers": [
@@ -10981,10 +12299,12 @@
   },
   {
    "id": "mcde-s106",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "care-access",
    "domain": "contextual-factors",
    "label": "Has a personal health care provider",
+   "definition": "Whether the person has one person, or more than one, whom they think of as their personal health care provider.",
    "question": "Do you have one person (or a group of doctors) that you think of as your personal health care provider?",
    "type": "single",
    "answers": [
@@ -11032,10 +12352,12 @@
   },
   {
    "id": "mcde-s107",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "care-access",
    "domain": "contextual-factors",
    "label": "Could not afford to see a doctor",
+   "definition": "Whether there was a time in the past 12 months when the person needed to see a doctor but could not because of cost.",
    "question": "Was there a time in the past 12 months when you needed to see a doctor but could not because you could not afford it?",
    "type": "single",
    "answers": [
@@ -11079,10 +12401,12 @@
   },
   {
    "id": "mcde-s108",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "care-access",
    "domain": "contextual-factors",
    "label": "Talked with a provider about menopause",
+   "definition": "Whether the person talked with a health care provider about menopause or its symptoms in the past 12 months.",
    "question": "In the past 12 months, have you talked with a health care provider about menopause or menopause symptoms?",
    "type": "single",
    "answers": [
@@ -11120,10 +12444,12 @@
   },
   {
    "id": "mcde-s109",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "care-access",
    "domain": "contextual-factors",
    "label": "Wanted menopause care but did not get it",
+   "definition": "Whether there was a time in the past 12 months when the person wanted care for menopause symptoms but did not get it.",
    "question": "In the past 12 months, was there a time you wanted care for menopause symptoms but did not get it?",
    "type": "single",
    "answers": [
@@ -11161,10 +12487,12 @@
   },
   {
    "id": "mcde-s110",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "care-access",
    "domain": "contextual-factors",
    "label": "Barriers to menopause care",
+   "definition": "What kept the person from getting the menopause care they wanted, such as cost, distance, appointments or not being taken seriously.",
    "question": "What got in the way? Choose all that apply.",
    "type": "multiple",
    "answers": [
@@ -11227,10 +12555,12 @@
   },
   {
    "id": "mcde-s111",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "background",
    "domain": "contextual-factors",
    "label": "Race and ethnicity",
+   "definition": "The racial and ethnic groups the person identifies with, recorded with the combined question and the seven minimum categories of the 2024 OMB standard (SPD 15). More than one can be recorded.",
    "question": "What is your race and/or ethnicity? Select all that apply.",
    "type": "multiple",
    "answers": [
@@ -11245,6 +12575,15 @@
        "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
+       }
+      },
+      {
+       "system": "CDC Race and Ethnicity",
+       "code": "1002-5",
+       "display": "American Indian or Alaska Native",
+       "verified_in": {
+        "source": "tx.fhir.org",
+        "date": "2026-12-01"
        }
       }
      ]
@@ -11261,6 +12600,15 @@
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
        }
+      },
+      {
+       "system": "CDC Race and Ethnicity",
+       "code": "2028-9",
+       "display": "Asian",
+       "verified_in": {
+        "source": "tx.fhir.org",
+        "date": "2026-12-01"
+       }
       }
      ]
     },
@@ -11275,6 +12623,15 @@
        "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
+       }
+      },
+      {
+       "system": "CDC Race and Ethnicity",
+       "code": "2054-5",
+       "display": "Black or African American",
+       "verified_in": {
+        "source": "tx.fhir.org",
+        "date": "2026-12-01"
        }
       }
      ]
@@ -11291,12 +12648,33 @@
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
        }
+      },
+      {
+       "system": "CDC Race and Ethnicity",
+       "code": "2135-2",
+       "display": "Hispanic or Latino",
+       "verified_in": {
+        "source": "tx.fhir.org",
+        "date": "2026-12-01"
+       }
       }
      ]
     },
     {
      "value": 5,
-     "label": "Middle Eastern or North African"
+     "label": "Middle Eastern or North African",
+     "definition": "Middle Eastern or North African. In CDC Race and Ethnicity 1.3, code 2118-8 sits under White (2106-3); the 2024 OMB standard makes it a separate minimum category.",
+     "codes": [
+      {
+       "system": "CDC Race and Ethnicity",
+       "code": "2118-8",
+       "display": "Middle Eastern or North African",
+       "verified_in": {
+        "source": "tx.fhir.org",
+        "date": "2026-12-01"
+       }
+      }
+     ]
     },
     {
      "value": 6,
@@ -11309,6 +12687,15 @@
        "verified_in": {
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
+       }
+      },
+      {
+       "system": "CDC Race and Ethnicity",
+       "code": "2076-8",
+       "display": "Native Hawaiian or Other Pacific Islander",
+       "verified_in": {
+        "source": "tx.fhir.org",
+        "date": "2026-12-01"
        }
       }
      ]
@@ -11325,13 +12712,22 @@
         "source": "UMLS 2026AA",
         "date": "2026-11-30"
        }
+      },
+      {
+       "system": "CDC Race and Ethnicity",
+       "code": "2106-3",
+       "display": "White",
+       "verified_in": {
+        "source": "tx.fhir.org",
+        "date": "2026-12-01"
+       }
       }
      ]
     }
    ],
    "collect": "once",
    "codes": [],
-   "codes_note": "No code for this combined race and ethnicity question was found in UMLS 2026AA; answers carry LOINC answer codes. Middle Eastern or North African has none.",
+   "codes_note": "No code for this combined race and ethnicity question was found in UMLS 2026AA. Answers carry CDC Race and Ethnicity codes and LOINC answer codes; Middle Eastern or North African has a CDC code but no LOINC answer code.",
    "source": {
     "wording": "verbatim",
     "name": "OMB Statistical Policy Directive No. 15 (2024), 89 FR 22182",
@@ -11352,14 +12748,25 @@
     "populations"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "LakF0YkywC",
+     "name": "Race/Ethnicity Self-Identification",
+     "steward": "NIMHD",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 3.7
   },
   {
    "id": "mcde-s112",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "background",
    "domain": "contextual-factors",
    "label": "Highest grade or year of school",
+   "definition": "The highest grade or year of school the person has completed, in six levels.",
    "question": "What is the highest grade or year of school you completed?",
    "type": "single",
    "answers": [
@@ -11394,6 +12801,11 @@
      "system": "LOINC",
      "code": "82589-3",
      "display": "Highest level of education",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -11429,14 +12841,25 @@
     "populations"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "Co2d1RyYS3",
+     "name": "Current Educational Attainment",
+     "steward": "Project 5",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 3.7
   },
   {
    "id": "mcde-s113",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "background",
    "domain": "contextual-factors",
    "label": "Employment status",
+   "definition": "The person's current employment status.",
    "question": "Are you currently...?",
    "type": "single",
    "answers": [
@@ -11479,6 +12902,11 @@
      "system": "LOINC",
      "code": "67875-5",
      "display": "Employment status - current",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -11515,14 +12943,25 @@
     "populations"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "iGFUTXpqQ",
+     "name": "Employment status - current",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 5.2
   },
   {
    "id": "mcde-s114",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "background",
    "domain": "contextual-factors",
    "label": "Ever served on active duty",
+   "definition": "Whether the person has ever served on active duty in the US Armed Forces, including the National Guard or a reserve unit.",
    "question": "Have you ever served on active duty in the United States Armed Forces, either in the regular military or in a National Guard or military reserve unit?",
    "help": "Active duty does not include training for the Reserves or National Guard, but does include activation, for example, for the Persian Gulf War.",
    "type": "single",
@@ -11546,6 +12985,11 @@
      "system": "LOINC",
      "code": "68507-3",
      "display": "Did you ever serve on active duty in the armed forces of the U.S. [SAMHSA]",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -11586,10 +13030,12 @@
   },
   {
    "id": "mcde-s115",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "background",
    "domain": "contextual-factors",
    "label": "Now on active duty",
+   "definition": "Whether the person is now serving on active duty in the US Armed Forces.",
    "question": "Are you now serving on active duty?",
    "type": "single",
    "answers": [
@@ -11651,10 +13097,12 @@
   },
   {
    "id": "mcde-s116",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "background",
    "domain": "contextual-factors",
    "label": "Health care from the VA",
+   "definition": "Whether the person got any health care from the Department of Veterans Affairs (VA) in the past 12 months.",
    "question": "In the past 12 months, did you get any of your health care from the Department of Veterans Affairs (VA)?",
    "type": "single",
    "answers": [
@@ -11698,10 +13146,12 @@
   },
   {
    "id": "mcde-s117",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "background",
    "domain": "contextual-factors",
    "label": "Deaf or serious difficulty hearing",
+   "definition": "Whether the person is deaf or has serious difficulty hearing.",
    "question": "Are you deaf or do you have serious difficulty hearing?",
    "type": "single",
    "answers": [
@@ -11724,6 +13174,11 @@
      "system": "LOINC",
      "code": "69856-3",
      "display": "Are you deaf, or do you have serious difficulty hearing",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -11760,14 +13215,25 @@
     "populations"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "cObBbq_0KP",
+     "name": "Are you deaf, or do you have serious difficulty hearing?",
+     "steward": "RADx-UP",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 6.0
   },
   {
    "id": "mcde-s118",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "background",
    "domain": "contextual-factors",
    "label": "Blind or serious difficulty seeing",
+   "definition": "Whether the person is blind or has serious difficulty seeing, even when wearing glasses.",
    "question": "Are you blind or do you have serious difficulty seeing, even when wearing glasses?",
    "type": "single",
    "answers": [
@@ -11790,6 +13256,11 @@
      "system": "LOINC",
      "code": "69857-1",
      "display": "Are you blind, or do you have serious difficulty seeing, even when wearing glasses",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -11825,14 +13296,25 @@
     "populations"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "AJTS9KhIu",
+     "name": "Are you blind, or do you have serious difficulty seeing, even when wearing glasses?",
+     "steward": "RADx-UP",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 7.6
   },
   {
    "id": "mcde-s119",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "background",
    "domain": "contextual-factors",
    "label": "Serious difficulty concentrating, remembering or deciding",
+   "definition": "Whether a physical, mental or emotional condition gives the person serious difficulty concentrating, remembering or making decisions.",
    "question": "Because of a physical, mental, or emotional condition, do you have serious difficulty concentrating, remembering, or making decisions?",
    "type": "single",
    "answers": [
@@ -11855,6 +13337,11 @@
      "system": "LOINC",
      "code": "69858-9",
      "display": "Because of a physical, mental, or emotional condition, do you have serious difficulty concentrating, remembering, or making decisions",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -11890,14 +13377,25 @@
     "populations"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "JfFcXSGO6T",
+     "name": "Because of a physical, mental, or emotional condition, do you have serious difficulty concentrating, remembering, or making decisions? \n\n(5 years of age or older)",
+     "steward": "RADx-UP",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 17.7
   },
   {
    "id": "mcde-s120",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "background",
    "domain": "contextual-factors",
    "label": "Serious difficulty walking or climbing stairs",
+   "definition": "Whether the person has serious difficulty walking or climbing stairs.",
    "question": "Do you have serious difficulty walking or climbing stairs?",
    "type": "single",
    "answers": [
@@ -11920,6 +13418,11 @@
      "system": "LOINC",
      "code": "69859-7",
      "display": "Do you have serious difficulty walking or climbing stairs",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -11955,14 +13458,25 @@
     "populations"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "Ny8BBx9W4",
+     "name": "Do you have serious difficulty walking or climbing stairs? \n\n(5 years of age or older)",
+     "steward": "RADx-UP",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 7.6
   },
   {
    "id": "mcde-s121",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "background",
    "domain": "contextual-factors",
    "label": "Difficulty dressing or bathing",
+   "definition": "Whether the person has difficulty dressing or bathing.",
    "question": "Do you have difficulty dressing or bathing?",
    "type": "single",
    "answers": [
@@ -11985,6 +13499,11 @@
      "system": "LOINC",
      "code": "69860-5",
      "display": "Do you have difficulty dressing or bathing",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -12020,14 +13539,25 @@
     "populations"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "RKahskp_pB",
+     "name": "Do you have difficulty dressing or bathing?\n\n(5 years of age or older)",
+     "steward": "RADx-UP",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 7.4
   },
   {
    "id": "mcde-s122",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "background",
    "domain": "contextual-factors",
    "label": "Difficulty doing errands alone",
+   "definition": "Whether a physical, mental or emotional condition makes it difficult for the person to do errands alone, such as visiting a doctor's office or shopping.",
    "question": "Because of a physical, mental, or emotional condition, do you have difficulty doing errands alone such as visiting a doctor's office or shopping?",
    "type": "single",
    "answers": [
@@ -12050,6 +13580,11 @@
      "system": "LOINC",
      "code": "69861-3",
      "display": "Because of a physical, mental, or emotional condition, do you have difficulty doing errands alone such as visiting a physician's office or shopping",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -12085,14 +13620,25 @@
     "populations"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "Jcbg6TYfC",
+     "name": "Because of a physical, mental, or emotional condition, do you have difficulty doing errands alone such as visiting a doctor's office or shopping? \n\n(15 years of age or older)",
+     "steward": "RADx-UP",
+     "match": "same",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 14.9
   },
   {
    "id": "mcde-s123",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "background",
    "domain": "contextual-factors",
    "label": "Occupation",
+   "definition": "The kind of work the person does now, or did in their most recent job, in their own words.",
    "question": "What kind of work are you doing? If you are not working now, what kind of work did you do in your most recent job?",
    "help": "For example: registered nurse, personnel manager, supervisor of order department, secretary, accountant.",
    "type": "text",
@@ -12102,6 +13648,11 @@
      "system": "LOINC",
      "code": "85658-3",
      "display": "Occupation [Type]",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -12129,14 +13680,25 @@
     "populations"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "7JkWQo5s2jl",
+     "name": "Job occupation NHANES",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 2.0
   },
   {
    "id": "mcde-s124",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "background",
    "domain": "contextual-factors",
    "label": "Exposures at work or where you live",
+   "definition": "Which exposures the person has regularly had at work or where they live, such as night or rotating shifts, heavy physical work, chemicals, dust or fumes, heat, noise or military burn pits.",
    "question": "At work or where you live, have you been regularly exposed to any of these? Choose all that apply.",
    "type": "multiple",
    "answers": [
@@ -12147,7 +13709,8 @@
     },
     {
      "value": 1,
-     "label": "Night or rotating shift work"
+     "label": "Night or rotating shift work",
+     "definition": "Regular work at night, or on shifts that rotate between day and night."
     },
     {
      "value": 2,
@@ -12171,7 +13734,8 @@
     },
     {
      "value": 7,
-     "label": "Burn pits or other airborne hazards during military service"
+     "label": "Burn pits or other airborne hazards during military service",
+     "definition": "Smoke from open-air burning of waste at military sites, and other airborne hazards during military service."
     },
     {
      "value": 8,
@@ -12204,10 +13768,12 @@
   },
   {
    "id": "mcde-s125",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "background",
    "domain": "contextual-factors",
    "label": "Annual household income",
+   "definition": "The person's annual household income from all sources, in bands.",
    "question": "What is your annual household income from all sources?",
    "type": "single",
    "answers": [
@@ -12293,14 +13859,25 @@
     "populations"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "_N_myh18QM",
+     "name": "Annual Household Income Range",
+     "steward": "NIMHD",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 6.3
   },
   {
    "id": "mcde-s126",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "background",
    "domain": "contextual-factors",
    "label": "Home ZIP code",
+   "definition": "The ZIP code of the person's home.",
    "question": "What is the ZIP code where you live?",
    "help": "Used to assign a rural or urban setting, for example a Rural-Urban Commuting Area code. In small areas a ZIP code can help identify a person, so store it apart from other answers.",
    "type": "text",
@@ -12330,14 +13907,32 @@
     "populations"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "eT7V_ETn_6",
+     "name": "Postal Zip Code",
+     "steward": "NIMHD",
+     "match": "same",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "7kijL9i3sx",
+     "name": "Current zip code",
+     "steward": "LOINC",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 0.0
   },
   {
    "id": "mcde-s127",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "background",
    "domain": "contextual-factors",
    "label": "Military sexual trauma: unwanted sexual attention",
+   "definition": "Whether the person received threatening unwanted sexual attention while in the military. The first of two military sexual trauma screening items.",
    "question": "When you were in the military, did you ever receive unwanted sexual attention you found threatening (for example, touching, cornering, pressure for sexual favors, sexual texts or online messages, or inappropriate verbal remarks, etc.)?",
    "type": "single",
    "answers": [
@@ -12396,10 +13991,12 @@
   },
   {
    "id": "mcde-s128",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "background",
    "domain": "contextual-factors",
    "label": "Military sexual trauma: sexual contact against your will",
+   "definition": "Whether the person had sexual contact against their will, or when unable to say no, while in the military. The second of two military sexual trauma screening items.",
    "question": "Did you have sexual contact against your will or when you were unable to say no (for example, after being forced or threatened or to avoid other consequences)?",
    "help": "Asked right after the question above, about time in the military.",
    "type": "single",
@@ -12450,10 +14047,12 @@
   },
   {
    "id": "mcde-s129",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "mental-health",
    "domain": "outcomes",
    "label": "Ever told had a depressive disorder",
+   "definition": "Whether a health professional has ever told the person that they had a depressive disorder, including depression, major depression, dysthymia or minor depression.",
    "question": "Has a doctor, nurse, or other health professional ever told you that you had a depressive disorder, including depression, major depression, dysthymia, or minor depression?",
    "type": "single",
    "answers": [
@@ -12507,10 +14106,12 @@
   },
   {
    "id": "mcde-s130",
+   "version": "1.0.0",
    "tier": "core",
    "module": "core",
    "domain": "outcomes",
    "label": "Stress in the past 30 days",
+   "definition": "How often in the past 30 days the person felt stress: tense, restless, nervous or anxious, or unable to sleep at night because the mind was troubled.",
    "question": "Stress means a situation in which a person feels tense, restless, nervous or anxious or is unable to sleep at night because their mind is troubled all the time. Within the last 30 days, how often have you felt this kind of stress?",
    "type": "single",
    "answers": [
@@ -12571,14 +14172,25 @@
     "standards"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "myxwL0eqtM",
+     "name": "Do you feel stress - tense, restless, nervous, or anxious, or unable to sleep at night because your mind is troubled all the time - these days [OSQ]",
+     "steward": "NLM",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 7.9
   },
   {
    "id": "mcde-s131",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-instruments",
    "domain": "patient-reported-outcomes",
    "label": "VA Whole Health Personal Health Inventory",
+   "definition": "Names the VA Whole Health Personal Health Inventory, short form (VA IB 10-930), which measures self-rated physical, mental and day-to-day well-being and what matters most to the person. A study that uses it records the items and scores under the holder's terms; the items are not reproduced here.",
    "type": "reference",
    "collect": "each-visit",
    "instrument": {
@@ -12613,10 +14225,12 @@
   },
   {
    "id": "mcde-s132",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "symptom-detail",
    "domain": "patient-reported-outcomes",
    "label": "Bother from feelings about how your body looks",
+   "definition": "How much feelings about how their body looks bothered the person in the past 2 weeks, on a five-point scale from not at all to very much.",
    "question": "In the past 2 weeks, how much have feelings about how your body looks bothered you?",
    "type": "single",
    "answers": [
@@ -12670,10 +14284,12 @@
   },
   {
    "id": "mcde-s133",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "lifestyle",
    "domain": "contextual-factors",
    "label": "Overall diet",
+   "definition": "The person's rating of how healthy their overall diet is, from excellent to poor.",
    "question": "In general, how healthy is your overall diet?",
    "type": "single",
    "answers": [
@@ -12729,10 +14345,12 @@
   },
   {
    "id": "mcde-s134",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "lifestyle",
    "domain": "contextual-factors",
    "label": "Muscle-strengthening exercise",
+   "definition": "How many times per week, in the past month, the person did physical activities or exercises to strengthen their muscles.",
    "question": "During the past month, how many times per week did you do physical activities or exercises to strengthen your muscles?",
    "help": "Do not count aerobic activities like walking, running, or bicycling. Count activities using your own body weight like yoga, sit-ups or push-ups and those using weight machines, free weights, or elastic bands. Enter 0 if never.",
    "type": "integer",
@@ -12769,10 +14387,12 @@
   },
   {
    "id": "mcde-s135",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "physiological-changes",
    "label": "Body fat percentage",
+   "definition": "Body fat as a percentage of body weight, measured by DXA or bioelectrical impedance.",
    "question": "Body fat as a percentage of body weight, by DXA or bioelectrical impedance",
    "type": "decimal",
    "unit": {
@@ -12787,6 +14407,11 @@
      "system": "LOINC",
      "code": "41982-0",
      "display": "Percentage of body fat Measured",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -12810,10 +14435,12 @@
   },
   {
    "id": "mcde-s136",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "body-heart-bone",
    "domain": "physiological-changes",
    "label": "Six-minute walk distance",
+   "definition": "The distance in meters the person walks in 6 minutes on a flat course (six-minute walk test).",
    "question": "Distance walked in 6 minutes on a flat course (six-minute walk test)",
    "type": "integer",
    "unit": {
@@ -12851,10 +14478,12 @@
   },
   {
    "id": "mcde-s137",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "reproductive-history",
    "domain": "reproductive-history",
    "label": "Told periods stopped from low energy",
+   "definition": "Whether a health professional has ever told the person that their periods stopped because of low body weight, a lot of exercise or not eating enough.",
    "question": "Has a doctor or other health professional ever told you that your periods stopped because of low body weight, a lot of exercise or not eating enough?",
    "type": "single",
    "answers": [
@@ -12900,10 +14529,12 @@
   },
   {
    "id": "mcde-s138",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "breast-cancer-risk",
    "domain": "breast-cancer-risk",
    "label": "Relative with breast cancer before age 50",
+   "definition": "Whether any of the person's first-degree relatives with breast cancer was diagnosed before age 50.",
    "question": "Was any of them diagnosed with breast cancer before age 50?",
    "type": "single",
    "answers": [
@@ -12954,10 +14585,12 @@
   },
   {
    "id": "mcde-s139",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "nhis-menopause",
    "domain": "symptoms",
    "label": "Any menopause symptoms in the past 12 months",
+   "definition": "Whether the person had any symptoms commonly associated with menopause in the past 12 months, such as hot flashes, night sweats, sleep problems, irregular bleeding or vaginal dryness.",
    "question": "The next questions are about menopause. Symptoms commonly associated with menopause include hot flashes, night sweats, insomnia or sleep disturbances, irregular vaginal bleeding or menstrual cycles, and vaginal dryness. In the past 12 months, have you experienced any of these symptoms associated with menopause?",
    "type": "single",
    "answers": [
@@ -13037,10 +14670,12 @@
   },
   {
    "id": "mcde-s140",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "nhis-menopause",
    "domain": "treatments",
    "label": "Prescription medicine for menopause symptoms",
+   "definition": "Whether the person is currently taking any prescription medicine to treat symptoms associated with menopause.",
    "question": "Are you currently taking any prescription medication to treat symptoms associated with menopause?",
    "help": "Examples of medication to treat symptoms associated with menopause may include Veozah and paroxetine, also known as Brisdelle, estrogen hormone therapy such as Premarin as tablets or cream, or birth control.",
    "type": "single",
@@ -13108,10 +14743,12 @@
   },
   {
    "id": "mcde-s141",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "nhis-menopause",
    "domain": "menstrual-history",
    "label": "Periods stopped by treatment for irregular bleeding",
+   "definition": "Whether the person's menstrual periods stopped because of medical treatment for irregular vaginal bleeding, such as an IUD, uterine ablation, birth control pills or other hormones.",
    "question": "Has your menstrual period stopped because you received medical treatment for irregular vaginal bleeding, such as an IUD, uterine ablation, birth control pills, or other hormone treatment?",
    "help": "NHIS asks this only when the answer to mcde-c02 (any period in the past 12 months) is No.",
    "type": "single",
@@ -13174,10 +14811,12 @@
   },
   {
    "id": "mcde-s170",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "health-center",
    "domain": "contextual-factors",
    "label": "Language used with health care providers",
+   "definition": "The language the person uses most often with doctors and other health care professionals: English, Spanish, sign language or another language.",
    "question": "When you see a doctor or other health care professional, which language do you use most often?",
    "help": "Sign language counts as a language.",
    "type": "single",
@@ -13256,6 +14895,11 @@
      "system": "LOINC",
      "code": "54899-0",
      "display": "Preferred language",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-12-01"
@@ -13301,14 +14945,25 @@
     "implementation"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "XkNYPuO_Q",
+     "name": "Preferred Language ISO 639.2",
+     "steward": "ONC",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 7.7
   },
   {
    "id": "mcde-s170a",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "health-center",
    "domain": "contextual-factors",
    "label": "Which other language",
+   "definition": "The other language the person uses with health care professionals, recorded as an IETF BCP 47 language tag.",
    "question": "Which language?",
    "help": "Record it as a language tag (IETF BCP 47, RFC 5646), the standard USCDI names, for example vi for Vietnamese.",
    "type": "text",
@@ -13337,10 +14992,12 @@
   },
   {
    "id": "mcde-s171",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "health-center",
    "domain": "contextual-factors",
    "label": "Needs an interpreter",
+   "definition": "Whether the person needs an interpreter to talk with their doctor, nurse or other health care staff.",
    "question": "Do you need an interpreter to talk with your doctor, nurse or other health care staff?",
    "type": "single",
    "answers": [
@@ -13374,6 +15031,11 @@
      "system": "LOINC",
      "code": "54588-9",
      "display": "Interpreter needed",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-12-01"
@@ -13408,10 +15070,12 @@
   },
   {
    "id": "mcde-s172",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "health-center",
    "domain": "contextual-factors",
    "label": "Primary medical insurance",
+   "definition": "The person's primary medical insurance at the time of the last visit, in the categories of the HRSA Uniform Data System (UDS) Table 4.",
    "question": "What was the patient's primary medical insurance at the time of the last visit?",
    "help": "Take it from registration or ask the patient. Medicare Advantage counts as Medicare; Medicaid managed care counts as Medicaid; a plan bought on an exchange counts as private unless Medicaid pays for it.",
    "type": "single",
@@ -13426,7 +15090,8 @@
     },
     {
      "value": 3,
-     "label": "CHIP Medicaid"
+     "label": "CHIP Medicaid",
+     "definition": "Children's Health Insurance Program (CHIP) coverage run through the state's Medicaid program."
     },
     {
      "value": 4,
@@ -13434,15 +15099,18 @@
     },
     {
      "value": 5,
-     "label": "Dually Eligible (Medicare and Medicaid)"
+     "label": "Dually Eligible (Medicare and Medicaid)",
+     "definition": "Enrolled in both Medicare and Medicaid."
     },
     {
      "value": 6,
-     "label": "Other Public Insurance (Non-CHIP)"
+     "label": "Other Public Insurance (Non-CHIP)",
+     "definition": "Other government coverage that is not CHIP, such as a state or local program."
     },
     {
      "value": 7,
-     "label": "Other Public Insurance CHIP"
+     "label": "Other Public Insurance CHIP",
+     "definition": "CHIP coverage run as a separate program, not through Medicaid."
     },
     {
      "value": 8,
@@ -13455,6 +15123,11 @@
      "system": "LOINC",
      "code": "76437-3",
      "display": "Primary insurance",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-12-01"
@@ -13491,14 +15164,32 @@
     "implementation"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "QkEaFKX8Q8",
+     "name": "Primary insurance",
+     "steward": "NLM",
+     "match": "close",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "30SezEMA6C",
+     "name": "What is the primary kind of health insurance or health care plan that you have now?",
+     "steward": "RADx-UP",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 8.4
   },
   {
    "id": "mcde-s173",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "health-center",
    "domain": "contextual-factors",
    "label": "Income as a percentage of the federal poverty guidelines",
+   "definition": "The person's household income as a percentage of the HHS federal poverty guidelines, in the UDS Table 4 bands, from income and household size collected within 12 months of the last visit.",
    "question": "Household income as a percentage of the federal poverty guidelines",
    "help": "From the most recent household income and household size on file, collected at or within 12 months of the last visit, compared with the HHS poverty guidelines for that year. Unknown if not collected in that time.",
    "type": "single",
@@ -13521,7 +15212,8 @@
     },
     {
      "value": 99,
-     "label": "Unknown"
+     "label": "Unknown",
+     "definition": "Income or household size was not collected at or within 12 months of the last visit."
     }
    ],
    "collect": "yearly",
@@ -13530,6 +15222,11 @@
      "system": "LOINC",
      "code": "74185-0",
      "display": "Percent of U.S. Federal Poverty Level",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-12-01"
@@ -13571,10 +15268,12 @@
   },
   {
    "id": "mcde-s174",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "health-center",
    "domain": "contextual-factors",
    "label": "Household size",
+   "definition": "The number of people, including the person, who live in the household and share its income.",
    "question": "Including yourself, how many people live in your household and share its income?",
    "type": "integer",
    "min": 1,
@@ -13585,6 +15284,11 @@
      "system": "LOINC",
      "code": "86639-2",
      "display": "Household size",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-12-01"
@@ -13614,14 +15318,32 @@
     "implementation"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "X1_LtB9WrU",
+     "name": "Household size [#]",
+     "steward": "NLM",
+     "match": "same",
+     "checked": "2026-12-01"
+    },
+    {
+     "tiny_id": "lZGFdiacDE",
+     "name": "Household Member Size",
+     "steward": "NIMHD",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 8.5
   },
   {
    "id": "mcde-s175",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "health-center",
    "domain": "contextual-factors",
    "label": "Sexual orientation",
+   "definition": "The person's sexual orientation as they describe it: lesbian or gay, straight, bisexual or something else.",
    "question": "Do you think of yourself as lesbian or gay; straight, that is, not lesbian or gay; bisexual; something else; or you don't know the answer?",
    "type": "single",
    "answers": [
@@ -13727,6 +15449,11 @@
      "system": "LOINC",
      "code": "76690-7",
      "display": "Sexual orientation",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-12-01"
@@ -13771,14 +15498,25 @@
     "populations"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "X14HAd6pL",
+     "name": "Sexual orientation type",
+     "steward": "NINDS",
+     "match": "close",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 9.7
   },
   {
    "id": "mcde-s176",
+   "version": "1.0.0",
    "tier": "supplemental",
    "module": "health-center",
    "domain": "contextual-factors",
    "label": "Transgender",
+   "definition": "Whether the person considers themselves transgender and, if so, which of three descriptions fits.",
    "question": "Do you consider yourself to be transgender?",
    "type": "single",
    "answers": [
@@ -13794,15 +15532,6 @@
         "source": "UMLS 2026AA",
         "date": "2026-12-01"
        }
-      },
-      {
-       "system": "SNOMED CT",
-       "code": "407376001",
-       "display": "Male-to-female transsexual",
-       "verified_in": {
-        "source": "UMLS 2026AA",
-        "date": "2026-12-01"
-       }
       }
      ]
     },
@@ -13813,15 +15542,6 @@
       {
        "system": "LOINC",
        "code": "LA22880-1",
-       "display": "Female-to-male transsexual",
-       "verified_in": {
-        "source": "UMLS 2026AA",
-        "date": "2026-12-01"
-       }
-      },
-      {
-       "system": "SNOMED CT",
-       "code": "407377005",
        "display": "Female-to-male transsexual",
        "verified_in": {
         "source": "UMLS 2026AA",
@@ -13864,6 +15584,11 @@
      "system": "LOINC",
      "code": "76691-5",
      "display": "Gender identity",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-12-01"
@@ -13888,6 +15613,7 @@
      }
     }
    ],
+   "codes_note": "SNOMED CT inactivated 407376001 (Male-to-female transsexual) and 407377005 (Female-to-male transsexual) on 2026-02-01 (international release 2026-07-01, read on tx.fhir.org 2026-12-01), so answers 1 and 2 carry their LOINC answer codes only.",
    "source": {
     "wording": "adapted",
     "name": "BRFSS 2023 Questionnaire, CDC",
@@ -13908,14 +15634,25 @@
     "populations"
    ],
    "crosswalk": null,
+   "cde_repository": [
+    {
+     "tiny_id": "a3qztqgYS",
+     "name": "What terms best express how you describe your gender identity?",
+     "steward": "RADx-UP",
+     "match": "related",
+     "checked": "2026-12-01"
+    }
+   ],
    "reading_grade": 7.4
   },
   {
    "id": "mcde-x01",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "daily-check-in",
    "domain": "symptoms",
    "label": "Hot flashes or night sweats, past 24 hours",
+   "definition": "The total number of hot flashes or night sweats in the past 24 hours, all severities: the sum of the mild, moderate and severe counts.",
    "question": "Hot flashes or night sweats in the past 24 hours, all levels",
    "type": "computed",
    "result": "integer",
@@ -13932,7 +15669,8 @@
      "mcde-x01c"
     ],
     "method": "Sum of the mild, moderate and severe counts.",
-    "redcap_calc": "[mcde_x01a] + [mcde_x01b] + [mcde_x01c]"
+    "redcap_calc": "[mcde_x01a] + [mcde_x01b] + [mcde_x01c]",
+    "fhirpath": "%resource.repeat(item).where(linkId='mcde_x01a').answer.value + %resource.repeat(item).where(linkId='mcde_x01b').answer.value + %resource.repeat(item).where(linkId='mcde_x01c').answer.value"
    },
    "collect": "daily",
    "codes": [
@@ -13998,10 +15736,12 @@
   },
   {
    "id": "mcde-x01a",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "daily-check-in",
    "domain": "symptoms",
    "label": "Mild hot flashes, past 24 hours",
+   "definition": "The number of mild hot flashes or night sweats the person had in the past 24 hours.",
    "question": "In the past 24 hours, how many mild hot flashes or night sweats did you have?",
    "help": "Mild: sensation of heat without sweating. Enter 0 if none.",
    "type": "integer",
@@ -14049,10 +15789,12 @@
   },
   {
    "id": "mcde-x01b",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "daily-check-in",
    "domain": "symptoms",
    "label": "Moderate hot flashes, past 24 hours",
+   "definition": "The number of moderate hot flashes or night sweats the person had in the past 24 hours.",
    "question": "In the past 24 hours, how many moderate hot flashes or night sweats did you have?",
    "help": "Moderate: sensation of heat with sweating, able to continue activity. Enter 0 if none.",
    "type": "integer",
@@ -14100,10 +15842,12 @@
   },
   {
    "id": "mcde-x01c",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "daily-check-in",
    "domain": "symptoms",
    "label": "Severe hot flashes, past 24 hours",
+   "definition": "The number of severe hot flashes or night sweats the person had in the past 24 hours.",
    "question": "In the past 24 hours, how many severe hot flashes or night sweats did you have?",
    "help": "Severe: sensation of heat with sweating, causing cessation of activity. Enter 0 if none.",
    "type": "integer",
@@ -14151,10 +15895,12 @@
   },
   {
    "id": "mcde-x01d",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "daily-check-in",
    "domain": "symptoms",
    "label": "Moderate to severe hot flashes, past 24 hours",
+   "definition": "The number of moderate and severe hot flashes or night sweats in the past 24 hours: the daily frequency FDA's main endpoints for vasomotor symptom trials use.",
    "question": "Moderate and severe hot flashes or night sweats in the past 24 hours",
    "type": "computed",
    "result": "integer",
@@ -14170,7 +15916,8 @@
      "mcde-x01c"
     ],
     "method": "Sum of the moderate and severe counts: the daily frequency FDA's main endpoints use.",
-    "redcap_calc": "[mcde_x01b] + [mcde_x01c]"
+    "redcap_calc": "[mcde_x01b] + [mcde_x01c]",
+    "fhirpath": "%resource.repeat(item).where(linkId='mcde_x01b').answer.value + %resource.repeat(item).where(linkId='mcde_x01c').answer.value"
    },
    "collect": "daily",
    "codes": [],
@@ -14199,10 +15946,12 @@
   },
   {
    "id": "mcde-x01e",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "daily-check-in",
    "domain": "symptoms",
    "label": "Hot flash severity score, past 24 hours",
+   "definition": "The mean severity of the person's hot flashes or night sweats in the past 24 hours, from 1 (mild) to 3 (severe). Blank on a day with none.",
    "question": "Mean severity of hot flashes or night sweats in the past 24 hours (1 mild to 3 severe)",
    "type": "computed",
    "result": "decimal",
@@ -14215,7 +15964,8 @@
      "mcde-x01c"
     ],
     "method": "(mild x 1 + moderate x 2 + severe x 3) / (mild + moderate + severe). Blank on a day with none.",
-    "redcap_calc": "if(([mcde_x01a] + [mcde_x01b] + [mcde_x01c]) > 0, ([mcde_x01a] * 1 + [mcde_x01b] * 2 + [mcde_x01c] * 3) / ([mcde_x01a] + [mcde_x01b] + [mcde_x01c]), '')"
+    "redcap_calc": "if(([mcde_x01a] + [mcde_x01b] + [mcde_x01c]) > 0, ([mcde_x01a] * 1 + [mcde_x01b] * 2 + [mcde_x01c] * 3) / ([mcde_x01a] + [mcde_x01b] + [mcde_x01c]), '')",
+    "fhirpath": "iif((%resource.repeat(item).where(linkId='mcde_x01a').answer.value + %resource.repeat(item).where(linkId='mcde_x01b').answer.value + %resource.repeat(item).where(linkId='mcde_x01c').answer.value) > 0, (%resource.repeat(item).where(linkId='mcde_x01a').answer.value + 2 * %resource.repeat(item).where(linkId='mcde_x01b').answer.value + 3 * %resource.repeat(item).where(linkId='mcde_x01c').answer.value) / (%resource.repeat(item).where(linkId='mcde_x01a').answer.value + %resource.repeat(item).where(linkId='mcde_x01b').answer.value + %resource.repeat(item).where(linkId='mcde_x01c').answer.value), {})"
    },
    "collect": "daily",
    "codes": [],
@@ -14244,10 +15994,12 @@
   },
   {
    "id": "mcde-x02",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "daily-check-in",
    "domain": "symptoms",
    "label": "Worst hot flash, past 24 hours",
+   "definition": "The most severe level of hot flash or night sweat the person had in the past 24 hours, or none.",
    "question": "Most severe hot flash or night sweat in the past 24 hours",
    "type": "computed",
    "result": "single",
@@ -14332,10 +16084,12 @@
   },
   {
    "id": "mcde-x03",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "daily-check-in",
    "domain": "symptoms",
    "label": "Bother from hot flashes today",
+   "definition": "How much hot flashes or night sweats bothered the person today, on a five-point scale from not at all to very much.",
    "question": "Today, how much did hot flashes or night sweats bother you?",
    "type": "single",
    "answers": [
@@ -14410,10 +16164,12 @@
   },
   {
    "id": "mcde-x04",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "daily-check-in",
    "domain": "symptoms",
    "label": "Sleep disturbed last night",
+   "definition": "How much hot flashes, night sweats or other menopause symptoms disturbed the person's sleep last night, on a five-point scale from not at all to very much.",
    "question": "Last night, how much did hot flashes, night sweats or other menopause symptoms disturb your sleep?",
    "type": "single",
    "answers": [
@@ -14488,10 +16244,12 @@
   },
   {
    "id": "mcde-x05",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "daily-check-in",
    "domain": "symptoms",
    "label": "Trouble concentrating today",
+   "definition": "How much trouble the person had concentrating or remembering things today, on a five-point scale from not at all to very much.",
    "question": "Today, how much trouble did you have concentrating or remembering things?",
    "type": "single",
    "answers": [
@@ -14578,10 +16336,12 @@
   },
   {
    "id": "mcde-x06",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "daily-check-in",
    "domain": "menstrual-history",
    "label": "Bleeding today",
+   "definition": "Whether the person had vaginal bleeding or spotting today.",
    "question": "Did you have any vaginal bleeding or spotting today?",
    "type": "single",
    "answers": [
@@ -14591,11 +16351,13 @@
     },
     {
      "value": 1,
-     "label": "Spotting"
+     "label": "Spotting",
+     "definition": "A few drops of blood, not enough to need a pad, tampon or cup."
     },
     {
      "value": 2,
-     "label": "Bleeding"
+     "label": "Bleeding",
+     "definition": "Enough blood to need a pad, tampon or cup."
     }
    ],
    "collect": "daily",
@@ -14628,10 +16390,12 @@
   },
   {
    "id": "mcde-x07",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "devices",
    "domain": "physiological-changes",
    "label": "Night skin temperature change from baseline (wearable)",
+   "definition": "The difference between the person's nightly skin temperature and their personal baseline, in degrees Celsius, from a wearable device.",
    "question": "Nightly skin temperature difference from personal baseline",
    "type": "decimal",
    "unit": {
@@ -14679,10 +16443,12 @@
   },
   {
    "id": "mcde-x08",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "devices",
    "domain": "physiological-changes",
    "label": "Sleep duration (wearable)",
+   "definition": "The person's total sleep time last night, in minutes, from a wearable device.",
    "question": "Total sleep time last night, from a wearable",
    "type": "integer",
    "unit": {
@@ -14697,6 +16463,11 @@
      "system": "LOINC",
      "code": "93832-4",
      "display": "Sleep duration",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -14729,10 +16500,12 @@
   },
   {
    "id": "mcde-x09",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "devices",
    "domain": "contextual-factors",
    "label": "Wearable or app used",
+   "definition": "The make and model of the wearable device or app that recorded the person's data.",
    "question": "Which wearable device or app recorded these data? Give the make and model.",
    "type": "text",
    "collect": "once",
@@ -14756,10 +16529,12 @@
   },
   {
    "id": "mcde-x10",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "devices",
    "domain": "physiological-changes",
    "label": "Weight from a connected scale",
+   "definition": "The person's body weight in kilograms, from a connected scale.",
    "question": "Body weight from a connected scale",
    "type": "decimal",
    "unit": {
@@ -14774,6 +16549,11 @@
      "system": "LOINC",
      "code": "29463-7",
      "display": "Body weight",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -14820,10 +16600,12 @@
   },
   {
    "id": "mcde-x11",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "devices",
    "domain": "contextual-factors",
    "label": "Tracks periods or symptoms in an app",
+   "definition": "Whether the person tracks their periods or menopause symptoms in a phone app or on a device.",
    "question": "Do you track your periods or menopause symptoms in a phone app or on a device?",
    "type": "single",
    "answers": [
@@ -14861,10 +16643,12 @@
   },
   {
    "id": "mcde-x12",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "devices",
    "domain": "treatments",
    "label": "Light therapy device",
+   "definition": "Whether the person used a light therapy device in the past 2 weeks.",
    "question": "In the past 2 weeks, have you used a light therapy device?",
    "type": "single",
    "answers": [
@@ -14911,10 +16695,12 @@
   },
   {
    "id": "mcde-x13",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "devices",
    "domain": "physiological-changes",
    "label": "Voice sample",
+   "definition": "An audio recording of the person reading a short passage aloud for about 30 seconds.",
    "question": "Recording of you reading a short passage aloud for about 30 seconds",
    "type": "file",
    "collect": "each-visit",
@@ -14939,10 +16725,12 @@
   },
   {
    "id": "mcde-x14",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "cognition",
    "domain": "outcomes",
    "label": "Working memory: n-back accuracy",
+   "definition": "The percentage of correct responses on a 2-back working memory task.",
    "question": "Percent correct on a 2-back working memory task",
    "type": "decimal",
    "unit": {
@@ -14995,10 +16783,12 @@
   },
   {
    "id": "mcde-x15",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "cognition",
    "domain": "outcomes",
    "label": "Processing speed: simple reaction time",
+   "definition": "The person's median simple reaction time, in milliseconds.",
    "question": "Median simple reaction time",
    "type": "decimal",
    "unit": {
@@ -15037,10 +16827,12 @@
   },
   {
    "id": "mcde-x16",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "cognition",
    "domain": "outcomes",
    "label": "Attention and inhibition: Stroop interference",
+   "definition": "Stroop interference: the median reaction time on incongruent trials minus the median on congruent trials, in milliseconds.",
    "question": "Stroop interference: median reaction time on incongruent minus congruent trials",
    "type": "decimal",
    "unit": {
@@ -15079,10 +16871,12 @@
   },
   {
    "id": "mcde-x17",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "emerging-biomarkers",
    "domain": "biomarkers",
    "label": "Mean glucose (continuous glucose monitor)",
+   "definition": "The mean glucose over the monitoring period from a continuous glucose monitor, in mg/dL.",
    "question": "Mean glucose over the monitoring period, from a continuous glucose monitor",
    "type": "decimal",
    "unit": {
@@ -15097,6 +16891,11 @@
      "system": "LOINC",
      "code": "97507-8",
      "display": "Average glucose [Mass/volume] in Interstitial fluid during Reporting Period",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -15130,10 +16929,12 @@
   },
   {
    "id": "mcde-x18",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "emerging-biomarkers",
    "domain": "biomarkers",
    "label": "Time in range 70 to 180 mg/dL (continuous glucose monitor)",
+   "definition": "The percentage of monitored time with glucose from 70 to 180 mg/dL, from a continuous glucose monitor.",
    "question": "Percent of time with glucose from 70 to 180 mg/dL",
    "type": "decimal",
    "unit": {
@@ -15148,6 +16949,11 @@
      "system": "LOINC",
      "code": "97510-2",
      "display": "Glucose measurements in range out of Total glucose measurements during reporting period",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -15181,10 +16987,12 @@
   },
   {
    "id": "mcde-x19",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "emerging-biomarkers",
    "domain": "biomarkers",
    "label": "C-terminal telopeptide (CTX)",
+   "definition": "C-terminal telopeptide of type I collagen (CTX) in serum or plasma, a marker of bone resorption, in pg/mL.",
    "question": "Collagen type I C-terminal telopeptide (CTX) in serum or plasma, a bone resorption marker",
    "type": "decimal",
    "unit": {
@@ -15199,6 +17007,11 @@
      "system": "LOINC",
      "code": "41171-0",
      "display": "Collagen crosslinked C-telopeptide [Mass/volume] in Serum or Plasma",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -15245,10 +17058,12 @@
   },
   {
    "id": "mcde-x20",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "emerging-biomarkers",
    "domain": "biomarkers",
    "label": "Procollagen type 1 N-terminal propeptide (P1NP)",
+   "definition": "Procollagen type 1 N-terminal propeptide (P1NP) in serum, a marker of bone formation, in ng/mL.",
    "question": "Procollagen type 1 N-terminal propeptide (P1NP) in serum, a bone formation marker",
    "type": "decimal",
    "unit": {
@@ -15263,6 +17078,11 @@
      "system": "LOINC",
      "code": "47255-5",
      "display": "Procollagen type I.N-terminal propeptide [Mass/volume] in Serum or Plasma",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"
@@ -15309,10 +17129,12 @@
   },
   {
    "id": "mcde-x21",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "emerging-biomarkers",
    "domain": "biomarkers",
    "label": "Microbiome samples collected",
+   "definition": "Which microbiome samples were collected from the person at the visit.",
    "question": "Which microbiome samples were collected at this visit? Choose all that apply.",
    "type": "multiple",
    "answers": [
@@ -15370,10 +17192,12 @@
   },
   {
    "id": "mcde-x22",
+   "version": "1.0.0",
    "tier": "exploratory",
    "module": "emerging-biomarkers",
    "domain": "biomarkers",
    "label": "N-terminal telopeptide (NTX)",
+   "definition": "N-terminal telopeptide of type I collagen (NTX) in urine relative to urine creatinine, a marker of bone resorption, in nmol BCE/mmol creatinine.",
    "question": "Collagen type I N-terminal telopeptide (NTX) in urine, per creatinine, a bone resorption marker",
    "type": "decimal",
    "unit": {
@@ -15388,6 +17212,11 @@
      "system": "LOINC",
      "code": "14115-0",
      "display": "Collagen crosslinked N-telopeptide/Creatinine [Molar ratio] in Urine",
+     "status": {
+      "value": "ACTIVE",
+      "source": "LOINC 2.83 on tx.fhir.org",
+      "date": "2026-12-01"
+     },
      "verified_in": {
       "source": "UMLS 2026AA",
       "date": "2026-11-30"

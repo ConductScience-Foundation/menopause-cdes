@@ -1,0 +1,56 @@
+{
+  "resourceType": "StructureDefinition",
+  "id": "element-definition",
+  "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition",
+  "version": "0.4.1",
+  "name": "ElementDefinition",
+  "title": "Data element definition",
+  "status": "draft",
+  "experimental": true,
+  "publisher": "ConductScience",
+  "description": "What the data element this item asks records, in plain words, separate from the question text. Defined by this draft; not registered with HL7.",
+  "fhirVersion": "4.0.1",
+  "kind": "complex-type",
+  "abstract": false,
+  "context": [
+    {
+      "type": "element",
+      "expression": "Questionnaire.item"
+    }
+  ],
+  "type": "Extension",
+  "baseDefinition": "http://hl7.org/fhir/StructureDefinition/Extension",
+  "derivation": "constraint",
+  "differential": {
+    "element": [
+      {
+        "id": "Extension",
+        "path": "Extension",
+        "short": "Data element definition",
+        "definition": "What the data element this item asks records, in plain words, separate from the question text.",
+        "min": 0,
+        "max": "1"
+      },
+      {
+        "id": "Extension.extension",
+        "path": "Extension.extension",
+        "max": "0"
+      },
+      {
+        "id": "Extension.url",
+        "path": "Extension.url",
+        "fixedUri": "https://conductscience-foundation.github.io/menopause-cdes/fhir/StructureDefinition/element-definition"
+      },
+      {
+        "id": "Extension.value[x]",
+        "path": "Extension.value[x]",
+        "min": 1,
+        "type": [
+          {
+            "code": "markdown"
+          }
+        ]
+      }
+    ]
+  }
+}

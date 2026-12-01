@@ -1,0 +1,55 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "mcde-s172",
+ "url": "https://conductscience-foundation.github.io/menopause-cdes/fhir/CodeSystem/mcde-s172",
+ "version": "1.0.0",
+ "name": "McdeS172Answers",
+ "title": "Primary medical insurance: stored answer values",
+ "status": "draft",
+ "experimental": true,
+ "publisher": "ConductScience",
+ "description": "Stored answer values for draft element mcde-s172 (Primary medical insurance), version 1.0.0. Local to this draft: not registered with HL7 and given no OID.",
+ "copyright": "Element text and structure: CC BY 4.0, ConductScience. Wording from US government surveys is public domain; PHQ-2 and GAD-2 items are free to use as stated by their holder. This material contains content from LOINC (http://loinc.org); see LICENSES/THIRD-PARTY.md for the LOINC, SNOMED CT and UMLS notices. Draft for review: not for clinical use.",
+ "caseSensitive": true,
+ "valueSet": "https://conductscience-foundation.github.io/menopause-cdes/fhir/ValueSet/mcde-s172",
+ "content": "complete",
+ "count": 8,
+ "concept": [
+  {
+   "code": "1",
+   "display": "None/Uninsured"
+  },
+  {
+   "code": "2",
+   "display": "Medicaid (Title XIX)"
+  },
+  {
+   "code": "3",
+   "display": "CHIP Medicaid",
+   "definition": "Children's Health Insurance Program (CHIP) coverage run through the state's Medicaid program."
+  },
+  {
+   "code": "4",
+   "display": "Medicare"
+  },
+  {
+   "code": "5",
+   "display": "Dually Eligible (Medicare and Medicaid)",
+   "definition": "Enrolled in both Medicare and Medicaid."
+  },
+  {
+   "code": "6",
+   "display": "Other Public Insurance (Non-CHIP)",
+   "definition": "Other government coverage that is not CHIP, such as a state or local program."
+  },
+  {
+   "code": "7",
+   "display": "Other Public Insurance CHIP",
+   "definition": "CHIP coverage run as a separate program, not through Medicaid."
+  },
+  {
+   "code": "8",
+   "display": "Private Insurance"
+  }
+ ]
+}
