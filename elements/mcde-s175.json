@@ -1,0 +1,156 @@
+{
+  "id": "mcde-s175",
+  "tier": "supplemental",
+  "module": "health-center",
+  "domain": "contextual-factors",
+  "label": "Sexual orientation",
+  "question": "Do you think of yourself as lesbian or gay; straight, that is, not lesbian or gay; bisexual; something else; or you don't know the answer?",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "Lesbian or gay",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA22875-1",
+          "display": "Homosexual",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        },
+        {
+          "system": "SNOMED CT",
+          "code": "38628009",
+          "display": "Gay",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
+    },
+    {
+      "value": 2,
+      "label": "Straight, that is, not lesbian or gay",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA22876-9",
+          "display": "Heterosexual",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        },
+        {
+          "system": "SNOMED CT",
+          "code": "20430005",
+          "display": "Heterosexual",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
+    },
+    {
+      "value": 3,
+      "label": "Bisexual",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA22877-7",
+          "display": "Bisexual",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        },
+        {
+          "system": "SNOMED CT",
+          "code": "42035005",
+          "display": "Bisexual",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
+    },
+    {
+      "value": 4,
+      "label": "Something else",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "LA16253-9",
+          "display": "Something else",
+          "verified_in": {
+            "source": "UMLS 2026AA",
+            "date": "2026-12-01"
+          }
+        }
+      ]
+    },
+    {
+      "value": 5,
+      "label": "I don't know the answer"
+    },
+    {
+      "value": 97,
+      "label": "Prefer not to answer"
+    }
+  ],
+  "collect": "once",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "76690-7",
+      "display": "Sexual orientation",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "system": "SNOMED CT",
+      "code": "66621004",
+      "display": "Sexual orientation",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C4019054",
+      "display": "Sexual orientation",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+      }
+    }
+  ],
+  "source": {
+    "name": "NHIS 2025 Adult Questionnaire, CDC",
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Survey_Questionnaires/NHIS/2025/NHIS-English-Questionnaire.pdf",
+    "wording": "adapted",
+    "item": "ORN.0020.00.1 (ORIENT_A)",
+    "read_on": "2026-12-01",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-12-01"
+    },
+    "note": "The source's fill for women ('Lesbian or gay') is written in; Refused shown as Prefer not to answer. HRSA removed sexual orientation from UDS reporting from calendar year 2025 (Program Assistance Letter 2025-03) and USCDI removed it in the v5 errata of March 2025, so CDC's NHIS wording is used. Health centers that still collect it can map their answers here."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "standards",
+    "populations"
+  ],
+  "crosswalk": null
+}

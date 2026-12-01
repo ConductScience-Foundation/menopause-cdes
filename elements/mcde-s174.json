@@ -1,0 +1,46 @@
+{
+  "id": "mcde-s174",
+  "tier": "supplemental",
+  "module": "health-center",
+  "domain": "contextual-factors",
+  "label": "Household size",
+  "question": "Including yourself, how many people live in your household and share its income?",
+  "type": "integer",
+  "min": 1,
+  "max": 30,
+  "collect": "yearly",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "86639-2",
+      "display": "Household size",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C0682277",
+      "display": "Household size",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+      }
+    }
+  ],
+  "source": {
+    "wording": "ours",
+    "name": "Written for this project",
+    "license": {
+      "status": "cc-by-4.0",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "populations",
+    "implementation"
+  ],
+  "crosswalk": null
+}

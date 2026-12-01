@@ -17,6 +17,7 @@ import tempfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import mcde  # noqa: E402
+import translations  # noqa: E402
 
 ROOT = mcde.ROOT
 
@@ -168,6 +169,8 @@ def main():
         ("elements: schema, ids, branching, codes", lambda: check_elements(elements)),
         ("no licensed item wording", lambda: check_licensed_text(elements)),
         ("every notice concept mapped (coverage/notice-concepts.json)", lambda: check_coverage(elements)),
+        ("translations cover their elements and match the current English", lambda: translations.check(elements)),
+        ("translations test", lambda: run([sys.executable, "scripts/test/test_translations.py"])),
         ("exports regenerate byte-identical", check_exports),
         ("reading level test", lambda: run([sys.executable, "scripts/test/test_reading_level.py"])),
         ("FHIR R4 Questionnaire, structural (not HL7-validated)", lambda: run([sys.executable, "scripts/check_fhir.py"])),

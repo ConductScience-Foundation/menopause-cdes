@@ -45,6 +45,7 @@ MODULES = {
     "lifestyle": "Lifestyle",
     "care-access": "Access to care",
     "background": "Background",
+    "health-center": "Health center (UDS)",
     "nhis-menopause": "NHIS menopause items",
     "daily-check-in": "Daily check-in",
     "devices": "Devices and apps",

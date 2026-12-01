@@ -23,6 +23,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import mcde  # noqa: E402
+import translations  # noqa: E402
 
 BASE = "https://conductscience-foundation.github.io/menopause-cdes/"
 LOCAL_CS = BASE + "codes/"
@@ -468,6 +469,7 @@ def outputs():
     files["site/data/menopause-cdes.json"] = json.dumps(b, ensure_ascii=False, separators=(",", ":")) + "\n"
     coverage = json.loads((mcde.ROOT / "coverage" / "notice-concepts.json").read_text(encoding="utf-8"))
     files["site/data/coverage.json"] = json.dumps(coverage, ensure_ascii=False, separators=(",", ":")) + "\n"
+    translations.apply(files, elements, sys.modules[__name__])
     for path in list(files):
         if path.startswith("exports/"):
             files["site/downloads/" + path[len("exports/"):]] = files[path]

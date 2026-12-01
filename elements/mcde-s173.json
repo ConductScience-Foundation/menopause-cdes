@@ -1,0 +1,75 @@
+{
+  "id": "mcde-s173",
+  "tier": "supplemental",
+  "module": "health-center",
+  "domain": "contextual-factors",
+  "label": "Income as a percentage of the federal poverty guidelines",
+  "question": "Household income as a percentage of the federal poverty guidelines",
+  "help": "From the most recent household income and household size on file, collected at or within 12 months of the last visit, compared with the HHS poverty guidelines for that year. Unknown if not collected in that time.",
+  "type": "single",
+  "answers": [
+    {
+      "value": 1,
+      "label": "100% and below"
+    },
+    {
+      "value": 2,
+      "label": "101-150%"
+    },
+    {
+      "value": 3,
+      "label": "151-200%"
+    },
+    {
+      "value": 4,
+      "label": "Over 200%"
+    },
+    {
+      "value": 99,
+      "label": "Unknown"
+    }
+  ],
+  "collect": "yearly",
+  "codes": [
+    {
+      "system": "LOINC",
+      "code": "74185-0",
+      "display": "Percent of U.S. Federal Poverty Level",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+      }
+    },
+    {
+      "system": "UMLS",
+      "code": "C3669015",
+      "display": "Percent of U.S. Federal Poverty Level",
+      "verified_in": {
+        "source": "UMLS 2026AA",
+        "date": "2026-12-01"
+      }
+    }
+  ],
+  "source": {
+    "name": "HRSA Uniform Data System, 2026 UDS Manual",
+    "url": "https://bphc.hrsa.gov/sites/default/files/bphc/compliance/2026-uds-manual.pdf",
+    "wording": "adapted",
+    "item": "Table 4, lines 1 to 5, Income as Percentage of Poverty Guideline",
+    "read_on": "2026-12-01",
+    "license": {
+      "status": "public-domain",
+      "terms_url": "https://www.copyright.gov/title17/92chap1.html#105",
+      "quote": "Copyright protection under this title is not available for any work of the United States Government (17 U.S.C. 105).",
+      "read_on": "2026-12-01"
+    },
+    "note": "Answers are the Table 4 line names word for word; the help restates the manual's instructions. Studies without a health center record can derive it from household income (mcde-s125) and household size (mcde-s174), though income ranges blur the 150% and 200% cut points."
+  },
+  "rfi_topics": [
+    "priority-domains",
+    "data-tiering",
+    "standards",
+    "populations",
+    "implementation"
+  ],
+  "crosswalk": null
+}
