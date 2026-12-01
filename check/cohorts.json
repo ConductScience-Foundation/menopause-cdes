@@ -1,7 +1,7 @@
 {
  "about": "Check a study run on every public dbGaP data dictionary of each cohort. Each file is checked on its own with the page's matcher and settings; a core question is found if any file has a match shown by default (weak matches are not counted), and has the same answers if any matching variable does. Written by scripts/check_study/cohorts.mjs.",
  "matcher": "0.3.0",
- "data_version": "0.4.1",
+ "data_version": "0.6.0",
  "threshold": 0.4,
  "not_on_dbgap": [
   "MsFLASH (Menopause Strategies: Finding Lasting Answers for Symptoms and Health): no dbGaP study found"
@@ -17,9 +17,9 @@
    "variables": 47,
    "variables_matched": 5,
    "core": {
-    "total": 31,
-    "found": 1,
-    "same": 0,
+    "total": 32,
+    "found": 2,
+    "same": 1,
     "different": 1,
     "missing": [
      "mcde-c01",
@@ -56,17 +56,16 @@
     "confirmed_by_hand": []
    },
    "computed_recorded": [
-    "mcde-k01",
-    "mcde-k03"
+    "mcde-k01"
    ],
    "knowledge_overlap": "3 variables of this study (menopausal status, age at menopause) are in the key the matcher was tuned on",
    "spot_check": {
-    "checked": 5,
-    "right": 3,
+    "checked": 4,
+    "right": 2,
     "related": 2,
     "wrong": 0,
     "error_rate": 0,
-    "not_right_rate": 0.4,
+    "not_right_rate": 0.5,
     "items": [
      {
       "dataset": "pht008167",
@@ -154,7 +153,7 @@
       "element": "mcde-k03",
       "verdict": "right",
       "note": "age at final menstrual period",
-      "still_matched": true
+      "still_matched": false
      },
      {
       "dataset": "pht008167",
@@ -188,6 +187,19 @@
       }
      ]
     },
+    "mcde-c22": {
+     "status": "same",
+     "matches": [
+      {
+       "dataset": "pht008167",
+       "variable": "age_fmp",
+       "label": "Age at final menstrual period",
+       "confidence": 1,
+       "match": "label",
+       "answers": "same"
+      }
+     ]
+    },
     "mcde-k01": {
      "status": "computed, recorded directly",
      "matches": [
@@ -196,7 +208,7 @@
        "variable": "status0",
        "label": "Menopausal status at baseline",
        "confidence": 1,
-       "match": "known name",
+       "match": "label",
        "answers": "different"
       },
       {
@@ -204,21 +216,8 @@
        "variable": "mstatus",
        "label": "Menopausal status at visit",
        "confidence": 1,
-       "match": "known name",
+       "match": "label",
        "answers": "different"
-      }
-     ]
-    },
-    "mcde-k03": {
-     "status": "computed, recorded directly",
-     "matches": [
-      {
-       "dataset": "pht008167",
-       "variable": "age_fmp",
-       "label": "Age at final menstrual period",
-       "confidence": 1,
-       "match": "known name",
-       "answers": "same"
       }
      ]
     }
@@ -260,7 +259,7 @@
    "variables": 7293,
    "variables_matched": 74,
    "core": {
-    "total": 31,
+    "total": 32,
     "found": 13,
     "same": 2,
     "different": 11,
@@ -278,6 +277,7 @@
      "mcde-c19b",
      "mcde-c19d",
      "mcde-c21",
+     "mcde-c22",
      "mcde-s16",
      "mcde-s17",
      "mcde-s48",
@@ -567,7 +567,7 @@
        "dataset": "pht003397",
        "variable": "HYSTEREC",
        "label": "Hysterectomy",
-       "confidence": 0.84,
+       "confidence": 0.85,
        "match": "label",
        "answers": "different"
       },
@@ -575,7 +575,7 @@
        "dataset": "pht003407",
        "variable": "HYST",
        "label": "Hysterectomy",
-       "confidence": 0.84,
+       "confidence": 0.85,
        "match": "label",
        "answers": "different"
       },
@@ -591,7 +591,7 @@
        "dataset": "pht002769",
        "variable": "F33HYST",
        "label": "F33 Hysterectomy Ever",
-       "confidence": 0.79,
+       "confidence": 0.8,
        "match": "label",
        "answers": "different"
       },
@@ -599,7 +599,7 @@
        "dataset": "pht002770",
        "variable": "F33HYST",
        "label": "F33 Hysterectomy Ever",
-       "confidence": 0.79,
+       "confidence": 0.8,
        "match": "label",
        "answers": "different"
       },
@@ -607,7 +607,7 @@
        "dataset": "pht003413",
        "variable": "F33HYST",
        "label": "F33 Hysterectomy Ever",
-       "confidence": 0.79,
+       "confidence": 0.8,
        "match": "label",
        "answers": "different"
       },
@@ -615,7 +615,7 @@
        "dataset": "pht003414",
        "variable": "F33HYST",
        "label": "F33 Hysterectomy Ever",
-       "confidence": 0.79,
+       "confidence": 0.8,
        "match": "label",
        "answers": "different"
       },
@@ -623,7 +623,7 @@
        "dataset": "pht006221",
        "variable": "HYSTSURG",
        "label": "Surgery assoc. w/ hysterectomy",
-       "confidence": 0.75,
+       "confidence": 0.76,
        "match": "label",
        "answers": "different"
       },
@@ -631,7 +631,7 @@
        "dataset": "pht000998",
        "variable": "HYST3M",
        "label": "Hysterectomy last 3 months",
-       "confidence": 0.74,
+       "confidence": 0.75,
        "match": "label",
        "answers": "different"
       },
@@ -1175,7 +1175,7 @@
        "variable": "esp_menopause_status_baseline",
        "label": "BASELINE MENOPAUSE STATUS",
        "confidence": 1,
-       "match": "known name",
+       "match": "label",
        "answers": "different"
       }
      ]
@@ -1714,7 +1714,7 @@
    "variables": 22252,
    "variables_matched": 73,
    "core": {
-    "total": 31,
+    "total": 32,
     "found": 8,
     "same": 4,
     "different": 4,
@@ -1737,6 +1737,7 @@
      "mcde-c19c",
      "mcde-c19d",
      "mcde-c21",
+     "mcde-c22",
      "mcde-s16",
      "mcde-s17",
      "mcde-s48",
@@ -2021,7 +2022,7 @@
        "dataset": "pht001111",
        "variable": "mnspmo1",
        "label": "MONTH OF LAST MENSTRUAL PERIOD",
-       "confidence": 0.59,
+       "confidence": 0.58,
        "match": "label",
        "answers": "different"
       },
@@ -2029,7 +2030,7 @@
        "dataset": "pht001116",
        "variable": "mnspmo1",
        "label": "MONTH OF LAST MENSTRUAL PERIOD",
-       "confidence": 0.59,
+       "confidence": 0.58,
        "match": "label",
        "answers": "different"
       },
@@ -2037,7 +2038,7 @@
        "dataset": "pht001121",
        "variable": "mnspmof",
        "label": "MONTH OF LAST MENSTRUAL PERIOD",
-       "confidence": 0.59,
+       "confidence": 0.58,
        "match": "label",
        "answers": "different"
       },
@@ -2066,7 +2067,7 @@
        "dataset": "pht001111",
        "variable": "hystrct1",
        "label": "HYSTERECTOMY",
-       "confidence": 0.84,
+       "confidence": 0.85,
        "match": "label",
        "answers": "different"
       },
@@ -2074,7 +2075,7 @@
        "dataset": "pht001116",
        "variable": "hystrct1",
        "label": "HYSTERECTOMY",
-       "confidence": 0.84,
+       "confidence": 0.85,
        "match": "label",
        "answers": "different"
       },
@@ -2082,7 +2083,7 @@
        "dataset": "pht001118",
        "variable": "hystrct2",
        "label": "HYSTERECTOMY",
-       "confidence": 0.84,
+       "confidence": 0.85,
        "match": "label",
        "answers": "different"
       },
@@ -2090,7 +2091,7 @@
        "dataset": "pht001119",
        "variable": "hystrct3",
        "label": "HYSTERECTOMY",
-       "confidence": 0.84,
+       "confidence": 0.85,
        "match": "label",
        "answers": "different"
       },
@@ -2098,7 +2099,7 @@
        "dataset": "pht001120",
        "variable": "hystrct4",
        "label": "HYSTERECTOMY",
-       "confidence": 0.84,
+       "confidence": 0.85,
        "match": "label",
        "answers": "different"
       },
@@ -2106,7 +2107,7 @@
        "dataset": "pht001121",
        "variable": "hystrctf",
        "label": "HYSTERECTOMY",
-       "confidence": 0.84,
+       "confidence": 0.85,
        "match": "label",
        "answers": "different"
       },
@@ -2114,7 +2115,7 @@
        "dataset": "pht003086",
        "variable": "hystrct5",
        "label": "HYSTERECTOMY",
-       "confidence": 0.84,
+       "confidence": 0.85,
        "match": "label",
        "answers": "different"
       },
@@ -2122,7 +2123,7 @@
        "dataset": "pht003091",
        "variable": "hystrct5",
        "label": "HYSTERECTOMY",
-       "confidence": 0.84,
+       "confidence": 0.85,
        "match": "label",
        "answers": "different"
       }
@@ -2276,7 +2277,7 @@
        "dataset": "pht001111",
        "variable": "ovarem1",
        "label": "SURGERY TO REMOVE OVARIES",
-       "confidence": 0.55,
+       "confidence": 0.56,
        "match": "label",
        "answers": "different"
       },
@@ -2284,7 +2285,7 @@
        "dataset": "pht001116",
        "variable": "ovarem1",
        "label": "SURGERY TO REMOVE OVARIES",
-       "confidence": 0.55,
+       "confidence": 0.56,
        "match": "label",
        "answers": "different"
       },
@@ -2292,7 +2293,7 @@
        "dataset": "pht001118",
        "variable": "ovarem2",
        "label": "SURGERY TO REMOVE OVARIES",
-       "confidence": 0.55,
+       "confidence": 0.56,
        "match": "label",
        "answers": "different"
       },
@@ -2300,7 +2301,7 @@
        "dataset": "pht001119",
        "variable": "ovarem3",
        "label": "SURGERY TO REMOVE OVARIES",
-       "confidence": 0.55,
+       "confidence": 0.56,
        "match": "label",
        "answers": "different"
       },
@@ -2308,7 +2309,7 @@
        "dataset": "pht001120",
        "variable": "ovarem4",
        "label": "SURGERY TO REMOVE OVARIES",
-       "confidence": 0.55,
+       "confidence": 0.56,
        "match": "label",
        "answers": "different"
       },
@@ -2316,7 +2317,7 @@
        "dataset": "pht003086",
        "variable": "ovarem5",
        "label": "SURGERY TO REMOVE OVARIES",
-       "confidence": 0.55,
+       "confidence": 0.56,
        "match": "label",
        "answers": "different"
       },
@@ -2324,7 +2325,7 @@
        "dataset": "pht003091",
        "variable": "ovarem5",
        "label": "SURGERY TO REMOVE OVARIES",
-       "confidence": 0.55,
+       "confidence": 0.56,
        "match": "label",
        "answers": "different"
       }
@@ -2481,7 +2482,7 @@
        "variable": "ESP_menopause_status_baseline",
        "label": "BASELINE MENOPAUSE STATUS",
        "confidence": 1,
-       "match": "known name",
+       "match": "label",
        "answers": "different"
       },
       {
@@ -3029,7 +3030,7 @@
    "variables": 9612,
    "variables_matched": 40,
    "core": {
-    "total": 31,
+    "total": 32,
     "found": 9,
     "same": 0,
     "different": 9,
@@ -3051,6 +3052,7 @@
      "mcde-c19d",
      "mcde-c20",
      "mcde-c21",
+     "mcde-c22",
      "mcde-s16",
      "mcde-s17",
      "mcde-s48",
@@ -3273,7 +3275,7 @@
        "dataset": "pht001840",
        "variable": "F68MPDAT",
        "label": "MONTH AND YEAR OF LAST PERIOD",
-       "confidence": 0.6,
+       "confidence": 0.59,
        "match": "label",
        "answers": "different"
       },
@@ -3281,7 +3283,7 @@
        "dataset": "pht001704",
        "variable": "D47Q13D",
        "label": "Q13: DATE-LAST MENSTRUAL PERIOD",
-       "confidence": 0.54,
+       "confidence": 0.53,
        "match": "label",
        "answers": "different"
       },
@@ -3289,7 +3291,7 @@
        "dataset": "pht001795",
        "variable": "E53LMPDT",
        "label": "DATE OF LAST MENSTRUAL PERIOD",
-       "confidence": 0.54,
+       "confidence": 0.53,
        "match": "label",
        "answers": "different"
       }
@@ -3302,7 +3304,7 @@
        "dataset": "pht001840",
        "variable": "F68MSDMP",
        "label": "SINCE 18 > 3 MOS TIME WITHOUT PERIOD? Q 19",
-       "confidence": 0.48,
+       "confidence": 0.47,
        "match": "label",
        "answers": "different"
       }
@@ -3328,7 +3330,7 @@
        "dataset": "pht001569",
        "variable": "A08HYSTR",
        "label": "HYSTERECTOMY",
-       "confidence": 0.84,
+       "confidence": 0.85,
        "match": "label",
        "answers": "different"
       },
@@ -3337,6 +3339,14 @@
        "variable": "B08HYSTR",
        "label": "HYSTERECTOMY. Q 6",
        "confidence": 0.83,
+       "match": "label",
+       "answers": "different"
+      },
+      {
+       "dataset": "pht001715",
+       "variable": "D08HYSTR",
+       "label": "HAD A HYSTERECTOMY? Q 40",
+       "confidence": 0.82,
        "match": "label",
        "answers": "different"
       },
@@ -3365,18 +3375,10 @@
        "answers": "different"
       },
       {
-       "dataset": "pht001715",
-       "variable": "D08HYSTR",
-       "label": "HAD A HYSTERECTOMY? Q 40",
-       "confidence": 0.81,
-       "match": "label",
-       "answers": "different"
-      },
-      {
        "dataset": "pht001811",
        "variable": "F08PROLP",
        "label": "HYSTERECTOMY-PROLAPSE? Q 38a",
-       "confidence": 0.56,
+       "confidence": 0.57,
        "match": "label",
        "answers": "different"
       },
@@ -3408,7 +3410,7 @@
        "dataset": "pht001811",
        "variable": "F08PGCMP",
        "label": "HYSTERECTOMY-PREGNANCY COMPLICATIONS? Q 38a",
-       "confidence": 0.54,
+       "confidence": 0.55,
        "match": "label",
        "answers": "different"
       },
@@ -3416,7 +3418,7 @@
        "dataset": "pht001811",
        "variable": "F08OTHR",
        "label": "HYSTERECTOMY-OTHER. Q 38a",
-       "confidence": 0.54,
+       "confidence": 0.55,
        "match": "label",
        "answers": "different"
       },
@@ -3424,7 +3426,7 @@
        "dataset": "pht001811",
        "variable": "F08ABPAP",
        "label": "HYSTERECTOMY-ABNORMAL PAP SMEAR? Q 38a",
-       "confidence": 0.53,
+       "confidence": 0.54,
        "match": "label",
        "answers": "different"
       },
@@ -3485,7 +3487,7 @@
        "dataset": "pht001656",
        "variable": "C08NOVRM",
        "label": "# OVARIES REMOVED. Q 15a",
-       "confidence": 0.6,
+       "confidence": 0.61,
        "match": "label",
        "answers": "different"
       },
@@ -3501,7 +3503,7 @@
        "dataset": "pht001715",
        "variable": "D08OVYRM",
        "label": "EITHER OVARY REMOVED? Q 41",
-       "confidence": 0.58,
+       "confidence": 0.59,
        "match": "label",
        "answers": "different"
       },
@@ -3509,7 +3511,7 @@
        "dataset": "pht001761",
        "variable": "E08OVYRM",
        "label": "EITHER OVARY REMOVED? Q 41",
-       "confidence": 0.58,
+       "confidence": 0.59,
        "match": "label",
        "answers": "different"
       },
@@ -3581,7 +3583,7 @@
        "variable": "E09MENOP",
        "label": "UNDERGONE MENOPAUSE? Q 1",
        "confidence": 1,
-       "match": "label",
+       "match": "known name",
        "answers": "different"
       },
       {
