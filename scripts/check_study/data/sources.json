@@ -30,6 +30,42 @@
   "sha256": "49654d8436dbbecfb184f360a80ff96e91c28f508b03a9c1eaf6b59439bbf591"
  },
  {
+  "file": "scripts/check_study/data/fresh/hmp-crohns-diet.data_dict.xml",
+  "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs000252/phs000252.v2.p1/pheno_variable_summaries/phs000252.v2.pht001271.v1.HMP_Gut_Crohns_Diet_COMBO_Subject_Phenotypes.data_dict.xml",
+  "retrieved": "2026-11-30",
+  "sha256": "11e6f8b078a226263e557c233778cc05668e997592fdda33aa1571c1647859e7"
+ },
+ {
+  "file": "scripts/check_study/data/fresh/gecco-pmh-ccfr-subject.data_dict.xml",
+  "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001078/phs001078.v1.p1/pheno_variable_summaries/phs001078.v1.pht005744.v1.GECCO_PMH_CCFR_Subject_Phenotypes.data_dict.xml",
+  "retrieved": "2026-11-30",
+  "sha256": "a0172984c0f4aa834cb55243815d17d0fe6944060e9336b05f7c36ff5b01a702"
+ },
+ {
+  "file": "scripts/check_study/data/fresh/gecco-pmh-ccfr-sample.data_dict.xml",
+  "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs001078/phs001078.v1.p1/pheno_variable_summaries/phs001078.v1.pht005745.v1.GECCO_PMH_CCFR_Sample_Attributes.data_dict.xml",
+  "retrieved": "2026-11-30",
+  "sha256": "0ac9d07764e5cc0e068dca9622974362cfad59f8340594409e72f1d941e46194"
+ },
+ {
+  "file": "scripts/check_study/data/fresh/apollo-4c.data_dict.xml",
+  "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs003636/phs003636.v1.p1/pheno_variable_summaries/phs003636.v1.pht015306.v1.APOLLO_4C_Subject_Phenotypes.data_dict.xml",
+  "retrieved": "2026-11-30",
+  "sha256": "7edb62500d154887f2b4c7124e69e2c2190e3f67818042e40311e1c2ad2e3168"
+ },
+ {
+  "file": "scripts/check_study/data/fresh/ovarian-profiling.data_dict.xml",
+  "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs004702/phs004702.v1.p1/pheno_variable_summaries/phs004702.v1.pht018042.v1.OC_Fallopian_Tubes_Subject_Phenotypes.data_dict.xml",
+  "retrieved": "2026-11-30",
+  "sha256": "e41ab21b61c742eeab14fdccccbbc44c0617c65ba28f16ca1773309803d0a8a7"
+ },
+ {
+  "file": "scripts/check_study/data/fresh/e2112-d1.data_dict.xml",
+  "url": "https://ftp.ncbi.nlm.nih.gov/dbgap/studies/phs004252/phs004252.v1.p1/pheno_variable_summaries/phs004252.v1.pht017594.v1.NCT02115282_D1.data_dict.xml",
+  "retrieved": "2026-11-30",
+  "sha256": "761c415daaba614776c167f6bb44a04e82b599a12d8cecf1cdf36e701215eaed"
+ },
+ {
   "file": "scripts/check_study/data/nhanes_mcq_j.json",
   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm",
   "retrieved": "2026-11-30",

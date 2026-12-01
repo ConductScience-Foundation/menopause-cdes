@@ -4,12 +4,13 @@
 
 Writes:
   site/check/examples/nhanes-2017-2018-rhq_j.csv     demo: NHANES 2017-2018 reproductive health (from evidence/)
-  site/check/examples/mesa-exam1-main.data_dict.xml  demo and held-out test: MESA Exam 1 (dbGaP phs000209)
+  site/check/examples/mesa-exam1-main.data_dict.xml  demo and tuning: MESA Exam 1 (dbGaP phs000209)
   scripts/check_study/data/aric-hhxb.data_dict.xml   tuning: ARIC medical history, visit 2 (dbGaP phs000280)
   scripts/check_study/data/aric-rhxa.data_dict.xml   tuning: ARIC reproductive history, visit 1 (dbGaP phs000280)
   scripts/check_study/data/aric-geneva-subject-phenotypes.data_dict.xml   tuning: ARIC derived variables (phs000280)
   scripts/check_study/data/jhs-analysis1.data_dict.xml                     tuning: Jackson Heart Study visit 1 (phs000286)
-  scripts/check_study/data/nhanes_mcq_j.json         held-out test: NHANES 2017-2018 medical conditions (MCQ_J)
+  scripts/check_study/data/nhanes_mcq_j.json         tuning: NHANES 2017-2018 medical conditions (MCQ_J)
+  scripts/check_study/data/fresh/*.data_dict.xml     fresh held-out set (run 3), labelled in FRESH in build.mjs
   scripts/check_study/data/sources.json              URL, retrieval date and SHA-256 of every file above
 
 Public metadata only (variable names, descriptions and answer codes); no subject-level data. Standard library only.
@@ -45,13 +46,26 @@ XML = {
         FTP + "phs000280/phs000280.v9.p3/pheno_variable_summaries/phs000280.v9.pht000114.v5.GENEVA_ARIC_Subject_Phenotypes.data_dict.xml",
     DATA / "jhs-analysis1.data_dict.xml":
         FTP + "phs000286/phs000286.v7.p2/pheno_variable_summaries/phs000286.v7.pht008729.v2.analysis1.data_dict.xml",
+    # Fresh held-out set for run 3.
+    DATA / "fresh" / "hmp-crohns-diet.data_dict.xml":
+        FTP + "phs000252/phs000252.v2.p1/pheno_variable_summaries/phs000252.v2.pht001271.v1.HMP_Gut_Crohns_Diet_COMBO_Subject_Phenotypes.data_dict.xml",
+    DATA / "fresh" / "gecco-pmh-ccfr-subject.data_dict.xml":
+        FTP + "phs001078/phs001078.v1.p1/pheno_variable_summaries/phs001078.v1.pht005744.v1.GECCO_PMH_CCFR_Subject_Phenotypes.data_dict.xml",
+    DATA / "fresh" / "gecco-pmh-ccfr-sample.data_dict.xml":
+        FTP + "phs001078/phs001078.v1.p1/pheno_variable_summaries/phs001078.v1.pht005745.v1.GECCO_PMH_CCFR_Sample_Attributes.data_dict.xml",
+    DATA / "fresh" / "apollo-4c.data_dict.xml":
+        FTP + "phs003636/phs003636.v1.p1/pheno_variable_summaries/phs003636.v1.pht015306.v1.APOLLO_4C_Subject_Phenotypes.data_dict.xml",
+    DATA / "fresh" / "ovarian-profiling.data_dict.xml":
+        FTP + "phs004702/phs004702.v1.p1/pheno_variable_summaries/phs004702.v1.pht018042.v1.OC_Fallopian_Tubes_Subject_Phenotypes.data_dict.xml",
+    DATA / "fresh" / "e2112-d1.data_dict.xml":
+        FTP + "phs004252/phs004252.v1.p1/pheno_variable_summaries/phs004252.v1.pht017594.v1.NCT02115282_D1.data_dict.xml",
 }
 MCQ = "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm"
 DEMO_CYCLE = "2017-2018"
 
 
 def get(url: str) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": "menopause-cdes/0.2"})
+    req = urllib.request.Request(url, headers={"User-Agent": "menopause-cdes/0.3"})
     with urllib.request.urlopen(req, timeout=60) as r:
         body = r.read()
     time.sleep(1)
@@ -65,7 +79,7 @@ def answers(values: list[dict]) -> str:
 
 
 def main() -> None:
-    DATA.mkdir(parents=True, exist_ok=True)
+    (DATA / "fresh").mkdir(parents=True, exist_ok=True)
     EXAMPLES.mkdir(parents=True, exist_ok=True)
     today = dt.date.today().isoformat()
     sources = []
